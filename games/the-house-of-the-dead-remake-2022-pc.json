@@ -1,0 +1,38 @@
+{
+  "id": "the-house-of-the-dead-remake-2022-pc",
+  "name": "The House of the Dead: Remake",
+  "platform": "PC",
+  "size": "7 GB",
+  "hltb": "Main: 1, +Extra: 2",
+  "dev": "MegaPixel Studio",
+  "pub": "Forever Entertainment",
+  "notes": "",
+  "release": "28.04.2022",
+  "ea_release": "",
+  "screenshot": "images/screenshots/the-house-of-the-dead-remake-2022-pc.jpg",
+  "logo": "images/logos/the-house-of-the-dead-remake-2022-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1694600",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/The_House_of_the_Dead%3A_Remake",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "thehouseofthedead",
+  "series_status": null,
+  "series_note": null
+}

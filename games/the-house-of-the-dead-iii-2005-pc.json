@@ -1,0 +1,33 @@
+{
+  "id": "the-house-of-the-dead-iii-2005-pc",
+  "name": "The House of the Dead III",
+  "platform": "PC",
+  "size": "0.4 GB",
+  "hltb": "Main: 1, +Extra: 2",
+  "dev": "Wow Entertainment",
+  "pub": "SEGA",
+  "notes": "",
+  "release": "11.02.2005",
+  "ea_release": "",
+  "screenshot": "images/screenshots/the-house-of-the-dead-iii-2005-pc.jpg",
+  "logo": "images/logos/the-house-of-the-dead-iii-2005-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/The_House_of_the_Dead_III",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "thehouseofthedead",
+  "series_status": null,
+  "series_note": null
+}

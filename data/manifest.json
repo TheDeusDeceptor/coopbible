@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-11-29T03:46:49Z",
+  "updated": "2026-11-29T14:59:54Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -30300,9 +30300,9 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
+      "series": "thehouseofthedead",
       "series_status": null,
-      "series_note": null
+      "series_note": "Included as part of \"**Typing**\" port."
     },
     "six-days-in-fallujah-2023-pc": {
       "id": "six-days-in-fallujah-2023-pc",
@@ -43897,6 +43897,316 @@
       "series": "ninjagaiden",
       "series_status": null,
       "series_note": null
+    },
+    "the-house-of-the-dead-1998-pc": {
+      "id": "the-house-of-the-dead-1998-pc",
+      "name": "The House of the Dead",
+      "platform": "PC",
+      "size": "0.1 GB",
+      "hltb": "Main: 1, +Extra: 2",
+      "dev": "Wow Entertainment",
+      "pub": "Sega",
+      "notes": "",
+      "release": "29.05.1998",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-house-of-the-dead-1998-pc.jpg",
+      "logo": "images/logos/the-house-of-the-dead-1998-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/The_House_of_the_Dead",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "thehouseofthedead",
+      "series_status": null,
+      "series_note": "*Arcade would be better choice, presumably.*"
+    },
+    "the-house-of-the-dead-2-2001-pc": {
+      "id": "the-house-of-the-dead-2-2001-pc",
+      "name": "The House of the Dead 2",
+      "platform": "PC",
+      "size": "0.6 GB",
+      "hltb": "Main: 1, +Extra: 2",
+      "dev": "Wow Entertainment",
+      "pub": "Sega",
+      "notes": "",
+      "release": "25.01.2001",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-house-of-the-dead-2-2001-pc.jpg",
+      "logo": "images/logos/the-house-of-the-dead-2-2001-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/The_House_of_the_Dead_2",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "thehouseofthedead",
+      "series_status": null,
+      "series_note": "*PC?*"
+    },
+    "zombie-revenge-1999-dreamcast": {
+      "id": "zombie-revenge-1999-dreamcast",
+      "name": "Zombie Revenge",
+      "platform": "Dreamcast",
+      "size": "",
+      "hltb": "Main: 1, +Extra: 3",
+      "dev": "Data East",
+      "pub": "SEGA",
+      "notes": "",
+      "release": "31.12.1999",
+      "ea_release": "",
+      "screenshot": "images/screenshots/zombie-revenge-1999-dreamcast.jpg",
+      "logo": "images/logos/zombie-revenge-1999-dreamcast.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "thehouseofthedead",
+      "series_status": null,
+      "series_note": null
+    },
+    "the-house-of-the-dead-iii-2005-pc": {
+      "id": "the-house-of-the-dead-iii-2005-pc",
+      "name": "The House of the Dead III",
+      "platform": "PC",
+      "size": "0.4 GB",
+      "hltb": "Main: 1, +Extra: 2",
+      "dev": "Wow Entertainment",
+      "pub": "SEGA",
+      "notes": "",
+      "release": "11.02.2005",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-house-of-the-dead-iii-2005-pc.jpg",
+      "logo": "images/logos/the-house-of-the-dead-iii-2005-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/The_House_of_the_Dead_III",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "thehouseofthedead",
+      "series_status": null,
+      "series_note": null
+    },
+    "the-house-of-the-dead-4-2012-ps3": {
+      "id": "the-house-of-the-dead-4-2012-ps3",
+      "name": "The House of the Dead 4",
+      "platform": "PS3",
+      "size": "",
+      "hltb": "Main: 2, +Extra: 2",
+      "dev": "Wow Entertainment",
+      "pub": "SEGA",
+      "notes": "",
+      "release": "17.04.2012",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-house-of-the-dead-4-2012-ps3.jpg",
+      "logo": "images/logos/the-house-of-the-dead-4-2012-ps3.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "thehouseofthedead",
+      "series_status": null,
+      "series_note": null
+    },
+    "the-house-of-the-dead-4-special-2012-ps3": {
+      "id": "the-house-of-the-dead-4-special-2012-ps3",
+      "name": "The House of the Dead 4: Special",
+      "platform": "PS3",
+      "size": "",
+      "hltb": "Main: 1, +Extra: 1",
+      "dev": "Wow Entertainment",
+      "pub": "SEGA",
+      "notes": "",
+      "release": "17.04.2012",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-house-of-the-dead-4-special-2012-ps3.jpg",
+      "logo": "images/logos/the-house-of-the-dead-4-special-2012-ps3.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "thehouseofthedead",
+      "series_status": null,
+      "series_note": "Included in THotD4 PS3 port. Also playable as separate arcade version."
+    },
+    "loving-deads-the-house-of-the-dead-ex-2008-arcade": {
+      "id": "loving-deads-the-house-of-the-dead-ex-2008-arcade",
+      "name": "Loving Deads: The House of the Dead EX",
+      "platform": "Arcade",
+      "size": "",
+      "hltb": "Main: 1",
+      "dev": "Wow Entertainment",
+      "pub": "SEGA",
+      "notes": "",
+      "release": "17.12.2008",
+      "ea_release": "",
+      "screenshot": "images/screenshots/loving-deads-the-house-of-the-dead-ex-2008-arcade.jpg",
+      "logo": "images/logos/loving-deads-the-house-of-the-dead-ex-2008-arcade.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "thehouseofthedead",
+      "series_status": null,
+      "series_note": null
+    },
+    "the-house-of-the-dead-scarlet-dawn-2018-arcade": {
+      "id": "the-house-of-the-dead-scarlet-dawn-2018-arcade",
+      "name": "The House of the Dead: Scarlet Dawn",
+      "platform": "Arcade",
+      "size": "",
+      "hltb": "Main: 1",
+      "dev": "SEGA",
+      "pub": "SEGA",
+      "notes": "",
+      "release": "18.09.2018",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-house-of-the-dead-scarlet-dawn-2018-pc.jpg",
+      "logo": "images/logos/the-house-of-the-dead-scarlet-dawn-2018-pc.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "thehouseofthedead",
+      "series_status": null,
+      "series_note": null
+    },
+    "the-house-of-the-dead-remake-2022-pc": {
+      "id": "the-house-of-the-dead-remake-2022-pc",
+      "name": "The House of the Dead: Remake",
+      "platform": "PC",
+      "size": "7 GB",
+      "hltb": "Main: 1, +Extra: 2",
+      "dev": "MegaPixel Studio",
+      "pub": "Forever Entertainment",
+      "notes": "",
+      "release": "28.04.2022",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-house-of-the-dead-remake-2022-pc.jpg",
+      "logo": "images/logos/the-house-of-the-dead-remake-2022-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1694600",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/The_House_of_the_Dead%3A_Remake",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "thehouseofthedead",
+      "series_status": null,
+      "series_note": null
+    },
+    "the-house-of-the-dead-2-remake-2025-pc": {
+      "id": "the-house-of-the-dead-2-remake-2025-pc",
+      "name": "The House of the Dead 2: Remake",
+      "platform": "PC",
+      "size": "7 GB",
+      "hltb": "Main: 1",
+      "dev": "MegaPixel Studio",
+      "pub": "Forever Entertainment",
+      "notes": "",
+      "release": "07.08.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-house-of-the-dead-2-remake-2025-pc.jpg",
+      "logo": "images/logos/the-house-of-the-dead-2-remake-2025-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3376690",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/The_House_of_the_Dead_2%3A_Remake",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "thehouseofthedead",
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -45592,8 +45902,42 @@
       "id": "thehouseofthedead",
       "name": "The House of The Dead",
       "logo": "images/series/thehouseofthedead.png",
-      "order": [],
-      "display": {}
+      "order": [
+        "the-house-of-the-dead-1998-pc",
+        "the-house-of-the-dead-2-2001-pc",
+        "zombie-revenge-1999-dreamcast",
+        "the-house-of-the-dead-iii-2005-pc",
+        "the-house-of-the-dead-4-2012-ps3",
+        "the-house-of-the-dead-4-special-2012-ps3",
+        "loving-deads-the-house-of-the-dead-ex-2008-arcade",
+        "the-typing-of-the-dead-overkill-2013-pc",
+        "the-house-of-the-dead-scarlet-dawn-2018-arcade",
+        "the-house-of-the-dead-remake-2022-pc",
+        "the-house-of-the-dead-2-remake-2025-pc"
+      ],
+      "display": {
+        "the-house-of-the-dead-1998-pc": {
+          "display_release": "1997 *^_(1998)_^*",
+          "display_platform": "PC ^_or_^ Arcade"
+        },
+        "the-house-of-the-dead-2-2001-pc": {
+          "display_release": "1998 *^_(2001)_^*",
+          "display_platform": "PC ^_or_^ Arcade"
+        },
+        "the-house-of-the-dead-iii-2005-pc": {
+          "display_release": "2002 *^_(2005)_^*"
+        },
+        "the-house-of-the-dead-4-2012-ps3": {
+          "display_release": "2005 *^_(2012)_^*"
+        },
+        "the-house-of-the-dead-4-special-2012-ps3": {
+          "display_release": "2006 *^_(2012)_^*"
+        },
+        "the-typing-of-the-dead-overkill-2013-pc": {
+          "display_name": "The House of the Dead: Overkill",
+          "display_release": "2009 *^_(2013)_^*"
+        }
+      }
     }
   },
   "series_order": [

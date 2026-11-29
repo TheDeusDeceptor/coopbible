@@ -2,6 +2,40 @@
   "id": "thehouseofthedead",
   "name": "The House of The Dead",
   "logo": "images/series/thehouseofthedead.png",
-  "order": [],
-  "display": {}
+  "order": [
+    "the-house-of-the-dead-1998-pc",
+    "the-house-of-the-dead-2-2001-pc",
+    "zombie-revenge-1999-dreamcast",
+    "the-house-of-the-dead-iii-2005-pc",
+    "the-house-of-the-dead-4-2012-ps3",
+    "the-house-of-the-dead-4-special-2012-ps3",
+    "loving-deads-the-house-of-the-dead-ex-2008-arcade",
+    "the-typing-of-the-dead-overkill-2013-pc",
+    "the-house-of-the-dead-scarlet-dawn-2018-arcade",
+    "the-house-of-the-dead-remake-2022-pc",
+    "the-house-of-the-dead-2-remake-2025-pc"
+  ],
+  "display": {
+    "the-house-of-the-dead-1998-pc": {
+      "display_release": "1997 *^_(1998)_^*",
+      "display_platform": "PC ^_or_^ Arcade"
+    },
+    "the-house-of-the-dead-2-2001-pc": {
+      "display_release": "1998 *^_(2001)_^*",
+      "display_platform": "PC ^_or_^ Arcade"
+    },
+    "the-house-of-the-dead-iii-2005-pc": {
+      "display_release": "2002 *^_(2005)_^*"
+    },
+    "the-house-of-the-dead-4-2012-ps3": {
+      "display_release": "2005 *^_(2012)_^*"
+    },
+    "the-house-of-the-dead-4-special-2012-ps3": {
+      "display_release": "2006 *^_(2012)_^*"
+    },
+    "the-typing-of-the-dead-overkill-2013-pc": {
+      "display_name": "The House of the Dead: Overkill",
+      "display_release": "2009 *^_(2013)_^*"
+    }
+  }
 }

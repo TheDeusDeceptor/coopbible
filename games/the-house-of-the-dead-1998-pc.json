@@ -1,0 +1,33 @@
+{
+  "id": "the-house-of-the-dead-1998-pc",
+  "name": "The House of the Dead",
+  "platform": "PC",
+  "size": "0.1 GB",
+  "hltb": "Main: 1, +Extra: 2",
+  "dev": "Wow Entertainment",
+  "pub": "Sega",
+  "notes": "",
+  "release": "29.05.1998",
+  "ea_release": "",
+  "screenshot": "images/screenshots/the-house-of-the-dead-1998-pc.jpg",
+  "logo": "images/logos/the-house-of-the-dead-1998-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/The_House_of_the_Dead",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "thehouseofthedead",
+  "series_status": null,
+  "series_note": "*Arcade would be better choice, presumably.*"
+}
