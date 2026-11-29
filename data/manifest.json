@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-11-29T20:58:24Z",
+  "updated": "2026-11-29T22:06:00Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -45953,6 +45953,39 @@
       "series": "silenthill",
       "series_status": null,
       "series_note": null
+    },
+    "the-neverhood-1996-pc": {
+      "id": "the-neverhood-1996-pc",
+      "name": "The Neverhood",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 6, +Extra: 7",
+      "dev": "The Neverhood Inc.",
+      "pub": "DreamWorks Interactive",
+      "notes": "",
+      "release": "30.10.1996",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-neverhood-1996-pc.jpg",
+      "logo": "images/logos/the-neverhood-1996-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/The_Neverhood",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -46902,6 +46935,7 @@
       "portal-2-2011-pc"
     ],
     "backlog": [
+      "the-neverhood-1996-pc",
       "blood-ii-the-chosen-1998-pc",
       "blood-refreshed-supply-2025-pc",
       "tom-clancy-s-splinter-cell-2002-pc",
