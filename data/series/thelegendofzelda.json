@@ -1,0 +1,39 @@
+{
+  "id": "thelegendofzelda",
+  "name": "The Legend of Zelda",
+  "logo": "images/series/thelegendofzelda.png",
+  "order": [
+    "the-legend-of-zelda-ocarina-of-time-1998-n64",
+    "the-legend-of-zelda-majora-s-mask-2000-n64",
+    "the-legend-of-zelda-the-wind-waker-hd-2013-wiiu",
+    "the-legend-of-zelda-twilight-princess-2006-gamecube",
+    "the-legend-of-zelda-skyward-sword-hd-2021-switch",
+    "the-legend-of-zelda-breath-of-the-wild-2017-wiiu",
+    "the-legend-of-zelda-tears-of-the-kingdom-2023-switch"
+  ],
+  "display": {
+    "the-legend-of-zelda-ocarina-of-time-1998-n64": {
+      "display_name": "Zelda 64: Recompiled _(The Legend of Zelda: Ocarina of Time)_",
+      "display_release": "1998 *^_(2027)_^*",
+      "display_platform": "PC ^_(N64)_^"
+    },
+    "the-legend-of-zelda-majora-s-mask-2000-n64": {
+      "display_name": "Zelda 64: Recompiled _(The Legend of Zelda: Majora's Mask)_",
+      "display_release": "2000 *^_(2024)_^*",
+      "display_platform": "PC ^_(N64)_^"
+    },
+    "the-legend-of-zelda-the-wind-waker-hd-2013-wiiu": {
+      "display_name": "The Legend of Zelda: The Wind Waker _(HD)_",
+      "display_release": "2002 *^_(2013)_^*"
+    },
+    "the-legend-of-zelda-twilight-princess-2006-gamecube": {
+      "display_name": "Dusklight _(The Legend of Zelda: Twilight Princess)_",
+      "display_release": "2006 _^*(2026)*^_",
+      "display_platform": "PC"
+    },
+    "the-legend-of-zelda-skyward-sword-hd-2021-switch": {
+      "display_name": "The Legend of Zelda: Skyward Sword _(HD)_",
+      "display_release": "2011 *^_(2021)_^*"
+    }
+  }
+}

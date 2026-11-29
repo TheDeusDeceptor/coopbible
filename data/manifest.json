@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-11-29T14:59:54Z",
+  "updated": "2026-11-29T15:43:24Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -44207,6 +44207,195 @@
       "series": "thehouseofthedead",
       "series_status": null,
       "series_note": null
+    },
+    "the-legend-of-zelda-ocarina-of-time-1998-n64": {
+      "id": "the-legend-of-zelda-ocarina-of-time-1998-n64",
+      "name": "The Legend of Zelda: Ocarina of Time",
+      "platform": "N64",
+      "size": "",
+      "hltb": "Main: 27, +Extra: 30",
+      "dev": "Nintendo",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "21.11.1998",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-legend-of-zelda-ocarina-of-time-1998-n64.jpg",
+      "logo": "images/logos/the-legend-of-zelda-ocarina-of-time-1998-n64.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "thelegendofzelda",
+      "series_status": null,
+      "series_note": "Unreleased *yet*. **Ship of Harkinian** may serve as alternetive."
+    },
+    "the-legend-of-zelda-majora-s-mask-2000-n64": {
+      "id": "the-legend-of-zelda-majora-s-mask-2000-n64",
+      "name": "The Legend of Zelda: Majora's Mask",
+      "platform": "N64",
+      "size": "",
+      "hltb": "Main: 22, +Extra: 31",
+      "dev": "Nintendo",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "27.04.2000",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-legend-of-zelda-majora-s-mask-2000-n64.jpg",
+      "logo": "images/logos/the-legend-of-zelda-majora-s-mask-2000-n64.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "thelegendofzelda",
+      "series_status": null,
+      "series_note": null
+    },
+    "the-legend-of-zelda-the-wind-waker-hd-2013-wiiu": {
+      "id": "the-legend-of-zelda-the-wind-waker-hd-2013-wiiu",
+      "name": "The Legend of Zelda: The Wind Waker HD",
+      "platform": "WiiU",
+      "size": "",
+      "hltb": "Main: 25, +Extra: 33",
+      "dev": "Nintendo",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "20.09.2013",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-legend-of-zelda-the-wind-waker-hd-2013-wiiu.jpg",
+      "logo": "images/logos/the-legend-of-zelda-the-wind-waker-hd-2013-wiiu.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "thelegendofzelda",
+      "series_status": null,
+      "series_note": null
+    },
+    "the-legend-of-zelda-twilight-princess-2006-gamecube": {
+      "id": "the-legend-of-zelda-twilight-princess-2006-gamecube",
+      "name": "The Legend of Zelda: Twilight Princess",
+      "platform": "GameCube",
+      "size": "",
+      "hltb": "Main: 37, +Extra: 45",
+      "dev": "Nintendo",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "19.11.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-legend-of-zelda-twilight-princess-2006-gamecube.jpg",
+      "logo": "images/logos/the-legend-of-zelda-twilight-princess-2006-gamecube.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "thelegendofzelda",
+      "series_status": null,
+      "series_note": null
+    },
+    "the-legend-of-zelda-skyward-sword-hd-2021-switch": {
+      "id": "the-legend-of-zelda-skyward-sword-hd-2021-switch",
+      "name": "The Legend of Zelda: Skyward Sword HD",
+      "platform": "Switch",
+      "size": "",
+      "hltb": "Main: 31, +Extra: 39",
+      "dev": "Nintendo",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "16.07.2021",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-legend-of-zelda-skyward-sword-2021-switch.jpg",
+      "logo": "images/logos/the-legend-of-zelda-skyward-sword-2021-switch.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "thelegendofzelda",
+      "series_status": null,
+      "series_note": null
+    },
+    "the-legend-of-zelda-breath-of-the-wild-2017-wiiu": {
+      "id": "the-legend-of-zelda-breath-of-the-wild-2017-wiiu",
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "platform": "WiiU",
+      "size": "",
+      "hltb": "Main: 50, +Extra: 98",
+      "dev": "Nintendo",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "03.03.2017",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-legend-of-zelda-breath-of-the-wild-2017-wiiu.jpg",
+      "logo": "images/logos/the-legend-of-zelda-breath-of-the-wild-2017-wiiu.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "thelegendofzelda",
+      "series_status": null,
+      "series_note": null
+    },
+    "the-legend-of-zelda-tears-of-the-kingdom-2023-switch": {
+      "id": "the-legend-of-zelda-tears-of-the-kingdom-2023-switch",
+      "name": "The Legend of Zelda: Tears of the Kingdom",
+      "platform": "Switch",
+      "size": "",
+      "hltb": "Main: 59, +Extra: 118",
+      "dev": "Nintendo",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "12.05.2023",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-legend-of-zelda-tears-of-the-kingdom-2023-switch.jpg",
+      "logo": "images/logos/the-legend-of-zelda-tears-of-the-kingdom-2023-switch.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "thelegendofzelda",
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -45938,6 +46127,45 @@
           "display_release": "2009 *^_(2013)_^*"
         }
       }
+    },
+    "thelegendofzelda": {
+      "id": "thelegendofzelda",
+      "name": "The Legend of Zelda",
+      "logo": "images/series/thelegendofzelda.png",
+      "order": [
+        "the-legend-of-zelda-ocarina-of-time-1998-n64",
+        "the-legend-of-zelda-majora-s-mask-2000-n64",
+        "the-legend-of-zelda-the-wind-waker-hd-2013-wiiu",
+        "the-legend-of-zelda-twilight-princess-2006-gamecube",
+        "the-legend-of-zelda-skyward-sword-hd-2021-switch",
+        "the-legend-of-zelda-breath-of-the-wild-2017-wiiu",
+        "the-legend-of-zelda-tears-of-the-kingdom-2023-switch"
+      ],
+      "display": {
+        "the-legend-of-zelda-ocarina-of-time-1998-n64": {
+          "display_name": "Zelda 64: Recompiled _(The Legend of Zelda: Ocarina of Time)_",
+          "display_release": "1998 *^_(2027)_^*",
+          "display_platform": "PC ^_(N64)_^"
+        },
+        "the-legend-of-zelda-majora-s-mask-2000-n64": {
+          "display_name": "Zelda 64: Recompiled _(The Legend of Zelda: Majora's Mask)_",
+          "display_release": "2000 *^_(2024)_^*",
+          "display_platform": "PC ^_(N64)_^"
+        },
+        "the-legend-of-zelda-the-wind-waker-hd-2013-wiiu": {
+          "display_name": "The Legend of Zelda: The Wind Waker _(HD)_",
+          "display_release": "2002 *^_(2013)_^*"
+        },
+        "the-legend-of-zelda-twilight-princess-2006-gamecube": {
+          "display_name": "Dusklight _(The Legend of Zelda: Twilight Princess)_",
+          "display_release": "2006 _^*(2026)*^_",
+          "display_platform": "PC"
+        },
+        "the-legend-of-zelda-skyward-sword-hd-2021-switch": {
+          "display_name": "The Legend of Zelda: Skyward Sword _(HD)_",
+          "display_release": "2011 *^_(2021)_^*"
+        }
+      }
     }
   },
   "series_order": [
@@ -45959,6 +46187,7 @@
     "tomclancyssplintercell",
     "residentevil",
     "ninjagaiden",
-    "thehouseofthedead"
+    "thehouseofthedead",
+    "thelegendofzelda"
   ]
 }
