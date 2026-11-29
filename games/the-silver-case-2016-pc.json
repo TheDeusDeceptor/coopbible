@@ -1,0 +1,38 @@
+{
+  "id": "the-silver-case-2016-pc",
+  "name": "The Silver Case",
+  "platform": "PC",
+  "size": "7 GB",
+  "hltb": "Main: 15, +Extra: 16",
+  "dev": "Grasshopper Manufacture",
+  "pub": "Grasshopper Manufacture",
+  "notes": "",
+  "release": "06.10.2016",
+  "ea_release": "",
+  "screenshot": "images/screenshots/the-silver-case-2016-pc.jpg",
+  "logo": "images/logos/the-silver-case-2016-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/476650",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/The_Silver_Case",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "grasshoppermanufacture",
+  "series_status": null,
+  "series_note": null
+}

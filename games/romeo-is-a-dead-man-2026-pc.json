@@ -1,0 +1,38 @@
+{
+  "id": "romeo-is-a-dead-man-2026-pc",
+  "name": "Romeo is a Dead Man",
+  "platform": "PC",
+  "size": "60 GB",
+  "hltb": "Main: 13, +Extra: 16",
+  "dev": "Grasshopper Manufacture",
+  "pub": "Grasshopper Manufacture",
+  "notes": "",
+  "release": "10.02.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/romeo-is-a-dead-man-2026-pc.jpg",
+  "logo": "images/logos/romeo-is-a-dead-man-2026-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/3050900",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/ROMEO_IS_A_DEAD_MAN",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "grasshoppermanufacture",
+  "series_status": null,
+  "series_note": null
+}

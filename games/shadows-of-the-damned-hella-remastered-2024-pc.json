@@ -1,0 +1,38 @@
+{
+  "id": "shadows-of-the-damned-hella-remastered-2024-pc",
+  "name": "Shadows of the Damned: Hella Remastered",
+  "platform": "PC",
+  "size": "5 GB",
+  "hltb": "Main: 7, +Extra: 8",
+  "dev": "Grasshopper Manufacture",
+  "pub": "Grasshopper Manufacture",
+  "notes": "",
+  "release": "30.10.2024",
+  "ea_release": "",
+  "screenshot": "images/screenshots/shadows-of-the-damned-hella-remastered-2024-pc.jpg",
+  "logo": "images/logos/shadows-of-the-damned-hella-remastered-2024-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2535440",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Shadows_of_the_Damned%3A_Hella_Remastered",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "grasshoppermanufacture",
+  "series_status": null,
+  "series_note": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "killer7-2018-pc",
+  "name": "Killer7",
+  "platform": "PC",
+  "size": "3 GB",
+  "hltb": "Main: 14, +Extra: 16",
+  "dev": "Grasshopper Manufacture",
+  "pub": "NIS America",
+  "notes": "",
+  "release": "15.11.2018",
+  "ea_release": "",
+  "screenshot": "images/screenshots/killer7-2018-pc.jpg",
+  "logo": "images/logos/killer7-2018-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/868520",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Killer7",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "grasshoppermanufacture",
+  "series_status": null,
+  "series_note": null
+}

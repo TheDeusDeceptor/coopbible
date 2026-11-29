@@ -1,0 +1,56 @@
+{
+  "id": "grasshoppermanufacture",
+  "name": "Grasshopper Manufacture",
+  "logo": "images/series/grasshoppermanufacture.png",
+  "order": [
+    "the-silver-case-2016-pc",
+    "flower-sun-and-rain-murder-and-mystery-in-paradise-2008-nds",
+    "michigan-report-from-hell-2004-ps2",
+    "killer7-2018-pc",
+    "the-25th-ward-the-silver-case-2018-pc",
+    "samurai-champloo-sidetracked-2006-ps2",
+    "contact-2006-nds",
+    "blood-one-night-kiss-2006-ps2",
+    "shadows-of-the-damned-hella-remastered-2024-pc",
+    "evangelion-shin-gekijouban-3nd-impact-2011-psp",
+    "sine-mora-ex-2017-pc",
+    "liberation-maiden-2012-pc",
+    "lollipop-chainsaw-repop-2024-pc",
+    "black-knight-sword-2012-ps3",
+    "killer-is-dead-nightmare-edition-2014-pc",
+    "let-it-die-2018-pc",
+    "romeo-is-a-dead-man-2026-pc"
+  ],
+  "display": {
+    "the-silver-case-2016-pc": {
+      "display_release": "1999 *^_(2016)_^*"
+    },
+    "flower-sun-and-rain-murder-and-mystery-in-paradise-2008-nds": {
+      "display_release": "2001 *^_(2008)_^*"
+    },
+    "killer7-2018-pc": {
+      "display_release": "2005 *^_(2018)_^*"
+    },
+    "the-25th-ward-the-silver-case-2018-pc": {
+      "display_release": "2005 *^_(2018)_^*"
+    },
+    "shadows-of-the-damned-hella-remastered-2024-pc": {
+      "display_name": "Shadows of the Damned _(: Hella Remastered)_",
+      "display_release": "2011 *^_(2024)_^*"
+    },
+    "lollipop-chainsaw-repop-2024-pc": {
+      "display_name": "Lollipop Chainsaw _(RePOP)_",
+      "display_release": "2012 *^_(2024)_^*"
+    },
+    "killer-is-dead-nightmare-edition-2014-pc": {
+      "display_name": "Killer Is Dead _(Nightmare Edition)_",
+      "display_release": "2013 *^_(2014)_^*"
+    },
+    "let-it-die-2018-pc": {
+      "display_release": "2016 *^_(2018)_^*"
+    },
+    "sine-mora-ex-2017-pc": {
+      "display_release": "2012 *^_(2017)_^*"
+    }
+  }
+}

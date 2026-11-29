@@ -1,0 +1,38 @@
+{
+  "id": "lollipop-chainsaw-repop-2024-pc",
+  "name": "Lollipop Chainsaw RePOP",
+  "platform": "PC",
+  "size": "60 GB",
+  "hltb": "Main: 6, +Extra: 7",
+  "dev": "Grasshopper Manufacture",
+  "pub": "Dragami Games",
+  "notes": "",
+  "release": "11.09.2024",
+  "ea_release": "",
+  "screenshot": "images/screenshots/lollipop-chainsaw-repop-2024-pc.jpg",
+  "logo": "images/logos/lollipop-chainsaw-repop-2024-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2658450",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Lollipop_Chainsaw_RePOP",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "grasshoppermanufacture",
+  "series_status": null,
+  "series_note": null
+}

@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-11-29T18:52:46Z",
+  "updated": "2026-11-29T19:44:29Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -41929,7 +41929,7 @@
       "notes": "",
       "release": "01.03.2016",
       "ea_release": "",
-      "screenshot": "https://www.heypoorplayer.com/wp-content/uploads/2015/08/gearsult4.png",
+      "screenshot": "images/screenshots/gears-of-war-ultimate-edition-2016-pc.jpg",
       "logo": "images/logos/gears-of-war-ultimate-edition-2016-pc.png",
       "links": [
         {
@@ -44715,6 +44715,564 @@
       "series": "supermario",
       "series_status": null,
       "series_note": null
+    },
+    "the-silver-case-2016-pc": {
+      "id": "the-silver-case-2016-pc",
+      "name": "The Silver Case",
+      "platform": "PC",
+      "size": "7 GB",
+      "hltb": "Main: 15, +Extra: 16",
+      "dev": "Grasshopper Manufacture",
+      "pub": "Grasshopper Manufacture",
+      "notes": "",
+      "release": "06.10.2016",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-silver-case-2016-pc.jpg",
+      "logo": "images/logos/the-silver-case-2016-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/476650",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/The_Silver_Case",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "grasshoppermanufacture",
+      "series_status": null,
+      "series_note": null
+    },
+    "flower-sun-and-rain-murder-and-mystery-in-paradise-2008-nds": {
+      "id": "flower-sun-and-rain-murder-and-mystery-in-paradise-2008-nds",
+      "name": "Flower, Sun, and Rain: Murder and Mystery in Paradise",
+      "platform": "NDS",
+      "size": "",
+      "hltb": "Main: 11, +Extra: 13",
+      "dev": "h.a.n.d.",
+      "pub": "Marvelous Entertainment",
+      "notes": "",
+      "release": "06.03.2008",
+      "ea_release": "",
+      "screenshot": "images/screenshots/flower-sun-and-rain-murder-and-mystery-in-paradise-2008-nds.jpg",
+      "logo": "images/logos/flower-sun-and-rain-murder-and-mystery-in-paradise-2008-nds.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "grasshoppermanufacture",
+      "series_status": null,
+      "series_note": "NDS for English. *Although fan english patch for original PS2 release also avalible now...*"
+    },
+    "michigan-report-from-hell-2004-ps2": {
+      "id": "michigan-report-from-hell-2004-ps2",
+      "name": "Michigan: Report from Hell",
+      "platform": "PS2",
+      "size": "",
+      "hltb": "Main: 5, +Extra: 6",
+      "dev": "Grasshopper Manufacture",
+      "pub": "505 Gamestreet",
+      "notes": "",
+      "release": "05.08.2004",
+      "ea_release": "",
+      "screenshot": "images/screenshots/michigan-report-from-hell-2004-ps2.jpg",
+      "logo": "images/logos/michigan-report-from-hell-2004-ps2.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "grasshoppermanufacture",
+      "series_status": null,
+      "series_note": null
+    },
+    "killer7-2018-pc": {
+      "id": "killer7-2018-pc",
+      "name": "Killer7",
+      "platform": "PC",
+      "size": "3 GB",
+      "hltb": "Main: 14, +Extra: 16",
+      "dev": "Grasshopper Manufacture",
+      "pub": "NIS America",
+      "notes": "",
+      "release": "15.11.2018",
+      "ea_release": "",
+      "screenshot": "images/screenshots/killer7-2018-pc.jpg",
+      "logo": "images/logos/killer7-2018-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/868520",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Killer7",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "grasshoppermanufacture",
+      "series_status": null,
+      "series_note": null
+    },
+    "the-25th-ward-the-silver-case-2018-pc": {
+      "id": "the-25th-ward-the-silver-case-2018-pc",
+      "name": "The 25th Ward: The Silver Case",
+      "platform": "PC",
+      "size": "8 GB",
+      "hltb": "Main: 17, +Extra: 20",
+      "dev": "Grasshopper Manufacture",
+      "pub": "NIS America",
+      "notes": "",
+      "release": "13.03.2018",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-25th-ward-the-silver-case-2018-pc.jpg",
+      "logo": "images/logos/the-25th-ward-the-silver-case-2018-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/697650",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/The_25th_Ward%3A_The_Silver_Case",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "grasshoppermanufacture",
+      "series_status": null,
+      "series_note": null
+    },
+    "samurai-champloo-sidetracked-2006-ps2": {
+      "id": "samurai-champloo-sidetracked-2006-ps2",
+      "name": "Samurai Champloo: Sidetracked",
+      "platform": "PS2",
+      "size": "",
+      "hltb": "Main: 7, +Extra: 8",
+      "dev": "Grasshopper Manufacture",
+      "pub": "Bandai",
+      "notes": "",
+      "release": "23.02.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/samurai-champloo-sidetracked-2006-ps2.jpg",
+      "logo": "images/logos/samurai-champloo-sidetracked-2006-ps2.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "grasshoppermanufacture",
+      "series_status": null,
+      "series_note": null
+    },
+    "shadows-of-the-damned-hella-remastered-2024-pc": {
+      "id": "shadows-of-the-damned-hella-remastered-2024-pc",
+      "name": "Shadows of the Damned: Hella Remastered",
+      "platform": "PC",
+      "size": "5 GB",
+      "hltb": "Main: 7, +Extra: 8",
+      "dev": "Grasshopper Manufacture",
+      "pub": "Grasshopper Manufacture",
+      "notes": "",
+      "release": "30.10.2024",
+      "ea_release": "",
+      "screenshot": "images/screenshots/shadows-of-the-damned-hella-remastered-2024-pc.jpg",
+      "logo": "images/logos/shadows-of-the-damned-hella-remastered-2024-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2535440",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Shadows_of_the_Damned%3A_Hella_Remastered",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "grasshoppermanufacture",
+      "series_status": null,
+      "series_note": null
+    },
+    "lollipop-chainsaw-repop-2024-pc": {
+      "id": "lollipop-chainsaw-repop-2024-pc",
+      "name": "Lollipop Chainsaw RePOP",
+      "platform": "PC",
+      "size": "60 GB",
+      "hltb": "Main: 6, +Extra: 7",
+      "dev": "Grasshopper Manufacture",
+      "pub": "Dragami Games",
+      "notes": "",
+      "release": "11.09.2024",
+      "ea_release": "",
+      "screenshot": "images/screenshots/lollipop-chainsaw-repop-2024-pc.jpg",
+      "logo": "images/logos/lollipop-chainsaw-repop-2024-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2658450",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Lollipop_Chainsaw_RePOP",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "grasshoppermanufacture",
+      "series_status": null,
+      "series_note": null
+    },
+    "killer-is-dead-nightmare-edition-2014-pc": {
+      "id": "killer-is-dead-nightmare-edition-2014-pc",
+      "name": "Killer is Dead: Nightmare Edition",
+      "platform": "PC",
+      "size": "13 GB",
+      "hltb": "Main: 7, +Extra: 11",
+      "dev": "Grasshopper Manufacture",
+      "pub": "Deep Silver",
+      "notes": "",
+      "release": "23.05.2014",
+      "ea_release": "",
+      "screenshot": "images/screenshots/killer-is-dead-nightmare-edition-2014-pc.jpg",
+      "logo": "images/logos/killer-is-dead-nightmare-edition-2014-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/261110",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Killer_Is_Dead",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": "grasshoppermanufacture",
+      "series_status": null,
+      "series_note": null
+    },
+    "let-it-die-2018-pc": {
+      "id": "let-it-die-2018-pc",
+      "name": "Let It Die",
+      "platform": "PC",
+      "size": "40 GB",
+      "hltb": "Main: 83, +Extra: 253",
+      "dev": "",
+      "pub": "",
+      "notes": "",
+      "release": "26.09.2018",
+      "ea_release": "",
+      "screenshot": "images/screenshots/let-it-die-2018-pc.jpg",
+      "logo": "images/logos/let-it-die-2018-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/794600",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Let_It_Die",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "grasshoppermanufacture",
+      "series_status": null,
+      "series_note": null
+    },
+    "romeo-is-a-dead-man-2026-pc": {
+      "id": "romeo-is-a-dead-man-2026-pc",
+      "name": "Romeo is a Dead Man",
+      "platform": "PC",
+      "size": "60 GB",
+      "hltb": "Main: 13, +Extra: 16",
+      "dev": "Grasshopper Manufacture",
+      "pub": "Grasshopper Manufacture",
+      "notes": "",
+      "release": "10.02.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/romeo-is-a-dead-man-2026-pc.jpg",
+      "logo": "images/logos/romeo-is-a-dead-man-2026-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3050900",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/ROMEO_IS_A_DEAD_MAN",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "grasshoppermanufacture",
+      "series_status": null,
+      "series_note": null
+    },
+    "sine-mora-ex-2017-pc": {
+      "id": "sine-mora-ex-2017-pc",
+      "name": "Sine Mora EX",
+      "platform": "PC",
+      "size": "1 GB",
+      "hltb": "Main: 3, +Extra: 5",
+      "dev": "Grasshopper Manufacture",
+      "pub": "THQ Nordic",
+      "notes": "",
+      "release": "08.08.2017",
+      "ea_release": "",
+      "screenshot": "images/screenshots/sine-mora-ex-2017-pc.jpg",
+      "logo": "images/logos/sine-mora-ex-2017-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/606730",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Sine_Mora_EX",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "grasshoppermanufacture",
+      "series_status": null,
+      "series_note": null
+    },
+    "contact-2006-nds": {
+      "id": "contact-2006-nds",
+      "name": "Contact",
+      "platform": "NDS",
+      "size": "",
+      "hltb": "Main: 12, +Extra: 19",
+      "dev": "Grasshopper Manufacture",
+      "pub": "Atlus",
+      "notes": "",
+      "release": "30.03.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/contact-2006-nds.jpg",
+      "logo": "images/logos/contact-2006-nds.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "grasshoppermanufacture",
+      "series_status": null,
+      "series_note": null
+    },
+    "black-knight-sword-2012-ps3": {
+      "id": "black-knight-sword-2012-ps3",
+      "name": "Black Knight Sword",
+      "platform": "PS3",
+      "size": "",
+      "hltb": "Main: 7, +Extra: 14",
+      "dev": "Digital Reality, Grasshopper Manufacture",
+      "pub": "Digital Reality",
+      "notes": "",
+      "release": "11.12.2012",
+      "ea_release": "",
+      "screenshot": "images/screenshots/black-knight-sword-2012-ps3.jpg",
+      "logo": "images/logos/black-knight-sword-2012-ps3.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "grasshoppermanufacture",
+      "series_status": null,
+      "series_note": null
+    },
+    "liberation-maiden-2012-pc": {
+      "id": "liberation-maiden-2012-pc",
+      "name": "Liberation Maiden",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 2, +Extra: 3",
+      "dev": "Grasshopper Manufacture",
+      "pub": "Level-5",
+      "notes": "",
+      "release": "31.05.2012",
+      "ea_release": "",
+      "screenshot": "images/screenshots/liberation-maiden-2012-pc.jpg",
+      "logo": "images/logos/liberation-maiden-2012-pc.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "grasshoppermanufacture",
+      "series_status": null,
+      "series_note": null
+    },
+    "blood-one-night-kiss-2006-ps2": {
+      "id": "blood-one-night-kiss-2006-ps2",
+      "name": "Blood+: One Night Kiss",
+      "platform": "PS2",
+      "size": "",
+      "hltb": "Main: 10, +Extra: 12",
+      "dev": "Grasshopper Manufacture",
+      "pub": "Namco Bandai Games",
+      "notes": "",
+      "release": "30.08.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/blood-one-night-kiss-2006-ps2.jpg",
+      "logo": "images/logos/blood-one-night-kiss-2006-ps2.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "grasshoppermanufacture",
+      "series_status": null,
+      "series_note": null
+    },
+    "evangelion-shin-gekijouban-3nd-impact-2011-psp": {
+      "id": "evangelion-shin-gekijouban-3nd-impact-2011-psp",
+      "name": "Evangelion Shin Gekijouban: 3nd Impact",
+      "platform": "PSP",
+      "size": "",
+      "hltb": "Main: 2",
+      "dev": "Grasshopper Manufacture",
+      "pub": "Bandai",
+      "notes": "",
+      "release": "29.09.2011",
+      "ea_release": "",
+      "screenshot": "images/screenshots/rebuild-of-evangelion-sound-impact-2011-psp.jpg",
+      "logo": "images/logos/evangelion-shin-gekijouban-3nd-impact-2011-psp.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "grasshoppermanufacture",
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -46526,6 +47084,62 @@
           "display_release": "2013 *^_(2021)_^*"
         }
       }
+    },
+    "grasshoppermanufacture": {
+      "id": "grasshoppermanufacture",
+      "name": "Grasshopper Manufacture",
+      "logo": "images/series/grasshoppermanufacture.png",
+      "order": [
+        "the-silver-case-2016-pc",
+        "flower-sun-and-rain-murder-and-mystery-in-paradise-2008-nds",
+        "michigan-report-from-hell-2004-ps2",
+        "killer7-2018-pc",
+        "the-25th-ward-the-silver-case-2018-pc",
+        "samurai-champloo-sidetracked-2006-ps2",
+        "contact-2006-nds",
+        "blood-one-night-kiss-2006-ps2",
+        "shadows-of-the-damned-hella-remastered-2024-pc",
+        "evangelion-shin-gekijouban-3nd-impact-2011-psp",
+        "sine-mora-ex-2017-pc",
+        "liberation-maiden-2012-pc",
+        "lollipop-chainsaw-repop-2024-pc",
+        "black-knight-sword-2012-ps3",
+        "killer-is-dead-nightmare-edition-2014-pc",
+        "let-it-die-2018-pc",
+        "romeo-is-a-dead-man-2026-pc"
+      ],
+      "display": {
+        "the-silver-case-2016-pc": {
+          "display_release": "1999 *^_(2016)_^*"
+        },
+        "flower-sun-and-rain-murder-and-mystery-in-paradise-2008-nds": {
+          "display_release": "2001 *^_(2008)_^*"
+        },
+        "killer7-2018-pc": {
+          "display_release": "2005 *^_(2018)_^*"
+        },
+        "the-25th-ward-the-silver-case-2018-pc": {
+          "display_release": "2005 *^_(2018)_^*"
+        },
+        "shadows-of-the-damned-hella-remastered-2024-pc": {
+          "display_name": "Shadows of the Damned _(: Hella Remastered)_",
+          "display_release": "2011 *^_(2024)_^*"
+        },
+        "lollipop-chainsaw-repop-2024-pc": {
+          "display_name": "Lollipop Chainsaw _(RePOP)_",
+          "display_release": "2012 *^_(2024)_^*"
+        },
+        "killer-is-dead-nightmare-edition-2014-pc": {
+          "display_name": "Killer Is Dead _(Nightmare Edition)_",
+          "display_release": "2013 *^_(2014)_^*"
+        },
+        "let-it-die-2018-pc": {
+          "display_release": "2016 *^_(2018)_^*"
+        },
+        "sine-mora-ex-2017-pc": {
+          "display_release": "2012 *^_(2017)_^*"
+        }
+      }
     }
   },
   "series_order": [
@@ -46549,6 +47163,7 @@
     "ninjagaiden",
     "thehouseofthedead",
     "thelegendofzelda",
-    "supermario"
+    "supermario",
+    "grasshoppermanufacture"
   ]
 }

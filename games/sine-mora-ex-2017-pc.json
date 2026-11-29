@@ -1,0 +1,38 @@
+{
+  "id": "sine-mora-ex-2017-pc",
+  "name": "Sine Mora EX",
+  "platform": "PC",
+  "size": "1 GB",
+  "hltb": "Main: 3, +Extra: 5",
+  "dev": "Grasshopper Manufacture",
+  "pub": "THQ Nordic",
+  "notes": "",
+  "release": "08.08.2017",
+  "ea_release": "",
+  "screenshot": "images/screenshots/sine-mora-ex-2017-pc.jpg",
+  "logo": "images/logos/sine-mora-ex-2017-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/606730",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Sine_Mora_EX",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "grasshoppermanufacture",
+  "series_status": null,
+  "series_note": null
+}
