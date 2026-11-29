@@ -1,0 +1,38 @@
+{
+  "id": "ninja-gaiden-3-razor-s-edge-2021-pc",
+  "name": "Ninja Gaiden 3: Razor's Edge",
+  "platform": "PC",
+  "size": "20 GB",
+  "hltb": "Main: 8, +Extra: 13",
+  "dev": "Team Ninja",
+  "pub": "Koei Tecmo",
+  "notes": "",
+  "release": "09.06.2021",
+  "ea_release": "",
+  "screenshot": "images/screenshots/ninja-gaiden-3-razor-s-edge-2021-pc.jpg",
+  "logo": "images/logos/ninja-gaiden-3-razor-s-edge-2021-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1369760",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Ninja_Gaiden_3%3A_Razor's_Edge",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": true,
+    "gamepass": false
+  },
+  "series": "ninjagaiden",
+  "series_status": null,
+  "series_note": null
+}

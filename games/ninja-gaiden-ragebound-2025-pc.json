@@ -1,0 +1,38 @@
+{
+  "id": "ninja-gaiden-ragebound-2025-pc",
+  "name": "Ninja Gaiden: Ragebound",
+  "platform": "PC",
+  "size": "",
+  "hltb": "Main: 6, +Extra: 9",
+  "dev": "The Game Kitchen",
+  "pub": "DotEmu",
+  "notes": "",
+  "release": "31.07.2025",
+  "ea_release": "",
+  "screenshot": "images/screenshots/ninja-gaiden-ragebound-2025-pc.jpg",
+  "logo": "images/logos/ninja-gaiden-ragebound-2025-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2542120",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Ninja_Gaiden%3A_Ragebound",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "ninjagaiden",
+  "series_status": null,
+  "series_note": null
+}

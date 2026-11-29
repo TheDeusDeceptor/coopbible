@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-11-29T03:08:07Z",
+  "updated": "2026-11-29T03:38:40Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -43555,6 +43555,348 @@
       "series": "residentevil",
       "series_status": null,
       "series_note": null
+    },
+    "ninja-gaiden-black-2005-xbox": {
+      "id": "ninja-gaiden-black-2005-xbox",
+      "name": "Ninja Gaiden Black",
+      "platform": "XBOX",
+      "size": "",
+      "hltb": "Main: 16, +Extra: 25",
+      "dev": "Team Ninja",
+      "pub": "Tecmo",
+      "notes": "",
+      "release": "20.09.2005",
+      "ea_release": "",
+      "screenshot": "images/screenshots/ninja-gaiden-black-2005-xbox.jpg",
+      "logo": "images/logos/ninja-gaiden-black-2005-xbox.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "ninjagaiden",
+      "series_status": null,
+      "series_note": "*Based.*"
+    },
+    "ninja-gaiden-sigma-2021-pc": {
+      "id": "ninja-gaiden-sigma-2021-pc",
+      "name": "Ninja Gaiden Sigma",
+      "platform": "PC",
+      "size": "20 GB",
+      "hltb": "Main: 14, +Extra: 17",
+      "dev": "Team Ninja",
+      "pub": "Koei Tecmo",
+      "notes": "",
+      "release": "10.06.2021",
+      "ea_release": "",
+      "screenshot": "images/screenshots/ninja-gaiden-sigma-2021-pc.jpg",
+      "logo": "images/logos/ninja-gaiden-sigma-2021-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Ninja_Gaiden_%CE%A3",
+          "icon": "pcgw"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1580780",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": "ninjagaiden",
+      "series_status": null,
+      "series_note": "Optional, depends on *received brain damage* after beating NGB."
+    },
+    "ninja-gaiden-dragon-sword-2008-nds": {
+      "id": "ninja-gaiden-dragon-sword-2008-nds",
+      "name": "Ninja Gaiden: Dragon Sword",
+      "platform": "NDS",
+      "size": "",
+      "hltb": "Main: 6, +Extra: 7",
+      "dev": "Team Ninja",
+      "pub": "Ubisoft",
+      "notes": "",
+      "release": "20.03.2008",
+      "ea_release": "",
+      "screenshot": "images/screenshots/ninja-gaiden-dragon-sword-2008-nds.jpg",
+      "logo": "images/logos/ninja-gaiden-dragon-sword-2008-nds.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "ninjagaiden",
+      "series_status": null,
+      "series_note": null
+    },
+    "ninja-gaiden-ii-2008-x360": {
+      "id": "ninja-gaiden-ii-2008-x360",
+      "name": "Ninja Gaiden II",
+      "platform": "X360",
+      "size": "",
+      "hltb": "Main: 14, +Extra: 17",
+      "dev": "Team Ninja",
+      "pub": "Tecmo",
+      "notes": "",
+      "release": "03.06.2008",
+      "ea_release": "",
+      "screenshot": "images/screenshots/ninja-gaiden-ii-2008-x360.jpg",
+      "logo": "images/logos/ninja-gaiden-ii-2008-x360.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "ninjagaiden",
+      "series_status": null,
+      "series_note": "*\"Anus Explodius\".*"
+    },
+    "ninja-gaiden-sigma-2-2021-pc": {
+      "id": "ninja-gaiden-sigma-2-2021-pc",
+      "name": "Ninja Gaiden Sigma 2",
+      "platform": "PC",
+      "size": "20 GB",
+      "hltb": "Main: 11, +Extra: 15",
+      "dev": "Team Ninja",
+      "pub": "Koei Tecmo",
+      "notes": "",
+      "release": "09.06.2021",
+      "ea_release": "",
+      "screenshot": "images/screenshots/ninja-gaiden-sigma-2-2021-pc.jpg",
+      "logo": "images/logos/ninja-gaiden-sigma-2-2021-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1580790",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Ninja_Gaiden_%CE%A32",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": "ninjagaiden",
+      "series_status": null,
+      "series_note": "Optional, depends on *mental state* after (**if**) beating NGII."
+    },
+    "ninja-gaiden-3-razor-s-edge-2021-pc": {
+      "id": "ninja-gaiden-3-razor-s-edge-2021-pc",
+      "name": "Ninja Gaiden 3: Razor's Edge",
+      "platform": "PC",
+      "size": "20 GB",
+      "hltb": "Main: 8, +Extra: 13",
+      "dev": "Team Ninja",
+      "pub": "Koei Tecmo",
+      "notes": "",
+      "release": "09.06.2021",
+      "ea_release": "",
+      "screenshot": "images/screenshots/ninja-gaiden-3-razor-s-edge-2021-pc.jpg",
+      "logo": "images/logos/ninja-gaiden-3-razor-s-edge-2021-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1369760",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Ninja_Gaiden_3%3A_Razor's_Edge",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": "ninjagaiden",
+      "series_status": null,
+      "series_note": null
+    },
+    "yaiba-ninja-gaiden-z-2014-pc": {
+      "id": "yaiba-ninja-gaiden-z-2014-pc",
+      "name": "Yaiba: Ninja Gaiden Z",
+      "platform": "PC",
+      "size": "7 GB",
+      "hltb": "Main: 6, +Extra: 8",
+      "dev": "Spark Unlimited",
+      "pub": "Koei Tecmo",
+      "notes": "",
+      "release": "21.03.2014",
+      "ea_release": "",
+      "screenshot": "images/screenshots/yaiba-ninja-gaiden-z-2014-pc.jpg",
+      "logo": "images/logos/yaiba-ninja-gaiden-z-2014-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/252230",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Yaiba%3A_Ninja_Gaiden_Z",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "ninjagaiden",
+      "series_status": null,
+      "series_note": null
+    },
+    "ninja-gaiden-2-black-2025-pc": {
+      "id": "ninja-gaiden-2-black-2025-pc",
+      "name": "Ninja Gaiden 2 Black",
+      "platform": "PC",
+      "size": "85 GB",
+      "hltb": "Main: 10, +Extra: 13",
+      "dev": "",
+      "pub": "",
+      "notes": "",
+      "release": "23.01.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/ninja-gaiden-2-black-2025-pc.jpg",
+      "logo": "images/logos/ninja-gaiden-2-black-2025-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3287520",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "ninjagaiden",
+      "series_status": null,
+      "series_note": "*At this point I can only assume possibility of me playing this game.*"
+    },
+    "ninja-gaiden-ragebound-2025-pc": {
+      "id": "ninja-gaiden-ragebound-2025-pc",
+      "name": "Ninja Gaiden: Ragebound",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 6, +Extra: 9",
+      "dev": "The Game Kitchen",
+      "pub": "DotEmu",
+      "notes": "",
+      "release": "31.07.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/ninja-gaiden-ragebound-2025-pc.jpg",
+      "logo": "images/logos/ninja-gaiden-ragebound-2025-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2542120",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Ninja_Gaiden%3A_Ragebound",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "ninjagaiden",
+      "series_status": null,
+      "series_note": null
+    },
+    "ninja-gaiden-4-2025-pc": {
+      "id": "ninja-gaiden-4-2025-pc",
+      "name": "Ninja Gaiden 4",
+      "platform": "PC",
+      "size": "100 GB",
+      "hltb": "Main: 12, +Extra: 17",
+      "dev": "PlatinumGames, Team Ninja",
+      "pub": "Xbox Game Studios",
+      "notes": "",
+      "release": "21.10.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/ninja-gaiden-4-2025-pc.jpg",
+      "logo": "images/logos/ninja-gaiden-4-2025-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2627260",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Ninja_Gaiden_4",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "ninjagaiden",
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -45213,6 +45555,38 @@
           "display_release": "2012 *^_(2013)_^*"
         }
       }
+    },
+    "ninjagaiden": {
+      "id": "ninjagaiden",
+      "name": "Ninja Gaiden",
+      "logo": "images/series/ninjagaiden.png",
+      "order": [
+        "ninja-gaiden-black-2005-xbox",
+        "ninja-gaiden-sigma-2021-pc",
+        "ninja-gaiden-dragon-sword-2008-nds",
+        "ninja-gaiden-ii-2008-x360",
+        "ninja-gaiden-sigma-2-2021-pc",
+        "ninja-gaiden-3-razor-s-edge-2021-pc",
+        "yaiba-ninja-gaiden-z-2014-pc",
+        "ninja-gaiden-2-black-2025-pc",
+        "ninja-gaiden-ragebound-2025-pc",
+        "ninja-gaiden-4-2025-pc"
+      ],
+      "display": {
+        "ninja-gaiden-black-2005-xbox": {
+          "display_name": "Ninja Gaiden _(Black)_",
+          "display_release": "2004 *^_(2005)_^*"
+        },
+        "ninja-gaiden-sigma-2021-pc": {
+          "display_release": "2006 *^_(2021)_^*"
+        },
+        "ninja-gaiden-sigma-2-2021-pc": {
+          "display_release": "2009 *^_(2021)_^*"
+        },
+        "ninja-gaiden-3-razor-s-edge-2021-pc": {
+          "display_release": "2012 *^_(2021)_^*"
+        }
+      }
     }
   },
   "series_order": [
@@ -45232,6 +45606,7 @@
     "syphonfilter",
     "gearsofwar",
     "tomclancyssplintercell",
-    "residentevil"
+    "residentevil",
+    "ninjagaiden"
   ]
 }

@@ -1,0 +1,32 @@
+{
+  "id": "ninjagaiden",
+  "name": "Ninja Gaiden",
+  "logo": "images/series/ninjagaiden.png",
+  "order": [
+    "ninja-gaiden-black-2005-xbox",
+    "ninja-gaiden-sigma-2021-pc",
+    "ninja-gaiden-dragon-sword-2008-nds",
+    "ninja-gaiden-ii-2008-x360",
+    "ninja-gaiden-sigma-2-2021-pc",
+    "ninja-gaiden-3-razor-s-edge-2021-pc",
+    "yaiba-ninja-gaiden-z-2014-pc",
+    "ninja-gaiden-2-black-2025-pc",
+    "ninja-gaiden-ragebound-2025-pc",
+    "ninja-gaiden-4-2025-pc"
+  ],
+  "display": {
+    "ninja-gaiden-black-2005-xbox": {
+      "display_name": "Ninja Gaiden _(Black)_",
+      "display_release": "2004 *^_(2005)_^*"
+    },
+    "ninja-gaiden-sigma-2021-pc": {
+      "display_release": "2006 *^_(2021)_^*"
+    },
+    "ninja-gaiden-sigma-2-2021-pc": {
+      "display_release": "2009 *^_(2021)_^*"
+    },
+    "ninja-gaiden-3-razor-s-edge-2021-pc": {
+      "display_release": "2012 *^_(2021)_^*"
+    }
+  }
+}

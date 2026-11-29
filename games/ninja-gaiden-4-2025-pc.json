@@ -1,0 +1,38 @@
+{
+  "id": "ninja-gaiden-4-2025-pc",
+  "name": "Ninja Gaiden 4",
+  "platform": "PC",
+  "size": "100 GB",
+  "hltb": "Main: 12, +Extra: 17",
+  "dev": "PlatinumGames, Team Ninja",
+  "pub": "Xbox Game Studios",
+  "notes": "",
+  "release": "21.10.2025",
+  "ea_release": "",
+  "screenshot": "images/screenshots/ninja-gaiden-4-2025-pc.jpg",
+  "logo": "images/logos/ninja-gaiden-4-2025-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2627260",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Ninja_Gaiden_4",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "ninjagaiden",
+  "series_status": null,
+  "series_note": null
+}

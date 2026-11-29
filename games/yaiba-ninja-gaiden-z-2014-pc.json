@@ -1,0 +1,38 @@
+{
+  "id": "yaiba-ninja-gaiden-z-2014-pc",
+  "name": "Yaiba: Ninja Gaiden Z",
+  "platform": "PC",
+  "size": "7 GB",
+  "hltb": "Main: 6, +Extra: 8",
+  "dev": "Spark Unlimited",
+  "pub": "Koei Tecmo",
+  "notes": "",
+  "release": "21.03.2014",
+  "ea_release": "",
+  "screenshot": "images/screenshots/yaiba-ninja-gaiden-z-2014-pc.jpg",
+  "logo": "images/logos/yaiba-ninja-gaiden-z-2014-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/252230",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Yaiba%3A_Ninja_Gaiden_Z",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "ninjagaiden",
+  "series_status": null,
+  "series_note": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "ninja-gaiden-sigma-2021-pc",
+  "name": "Ninja Gaiden Sigma",
+  "platform": "PC",
+  "size": "20 GB",
+  "hltb": "Main: 14, +Extra: 17",
+  "dev": "Team Ninja",
+  "pub": "Koei Tecmo",
+  "notes": "",
+  "release": "10.06.2021",
+  "ea_release": "",
+  "screenshot": "images/screenshots/ninja-gaiden-sigma-2021-pc.jpg",
+  "logo": "images/logos/ninja-gaiden-sigma-2021-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Ninja_Gaiden_%CE%A3",
+      "icon": "pcgw"
+    },
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1580780",
+      "icon": "steam"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": true,
+    "gamepass": false
+  },
+  "series": "ninjagaiden",
+  "series_status": null,
+  "series_note": "Optional, depends on *received brain damage* after beating NGB."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ninja-gaiden-2-black-2025-pc",
+  "name": "Ninja Gaiden 2 Black",
+  "platform": "PC",
+  "size": "85 GB",
+  "hltb": "Main: 10, +Extra: 13",
+  "dev": "",
+  "pub": "",
+  "notes": "",
+  "release": "23.01.2025",
+  "ea_release": "",
+  "screenshot": "images/screenshots/ninja-gaiden-2-black-2025-pc.jpg",
+  "logo": "images/logos/ninja-gaiden-2-black-2025-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/3287520",
+      "icon": "steam"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "ninjagaiden",
+  "series_status": null,
+  "series_note": "*At this point I can only assume possibility of me playing this game.*"
+}
