@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-11-29T19:44:29Z",
+  "updated": "2026-11-29T19:55:39Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -45273,6 +45273,40 @@
       "series": "grasshoppermanufacture",
       "series_status": null,
       "series_note": null
+    },
+    "let-it-die-inferno-2025-pc": {
+      "id": "let-it-die-inferno-2025-pc",
+      "name": "Let It Die: Inferno",
+      "platform": "PC",
+      "size": "80 GB",
+      "hltb": "Main: 13",
+      "dev": "SUPERTRICK GAMES",
+      "pub": "GungHo Online Entertainment",
+      "notes": "",
+      "release": "03.12.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/let-it-die-inferno-2025-pc.jpg",
+      "logo": "images/logos/let-it-die-inferno-2025-pc.png",
+      "video": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2576150/extras/fb0866689aa3443f0e0971324aaf2f8f.webm",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2576150",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -45789,7 +45823,8 @@
       "lightyear-frontier-2026-pc",
       "moonshiner-simulator-2026-pc",
       "guinea-pig-runaway-together-2026-pc",
-      "no-asteroids-2026-pc"
+      "no-asteroids-2026-pc",
+      "let-it-die-inferno-2025-pc"
     ],
     "early-access": [
       "bellwright-2024-pc",
