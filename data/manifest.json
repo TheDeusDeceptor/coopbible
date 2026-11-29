@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-11-29T03:38:40Z",
+  "updated": "2026-11-29T03:46:49Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -45587,6 +45587,13 @@
           "display_release": "2012 *^_(2021)_^*"
         }
       }
+    },
+    "thehouseofthedead": {
+      "id": "thehouseofthedead",
+      "name": "The House of The Dead",
+      "logo": "images/series/thehouseofthedead.png",
+      "order": [],
+      "display": {}
     }
   },
   "series_order": [
@@ -45607,6 +45614,7 @@
     "gearsofwar",
     "tomclancyssplintercell",
     "residentevil",
-    "ninjagaiden"
+    "ninjagaiden",
+    "thehouseofthedead"
   ]
 }
