@@ -1,0 +1,40 @@
+{
+  "id": "supermario",
+  "name": "Super Mario",
+  "logo": "images/series/supermario.png",
+  "order": [
+    "super-mario-64-1996-n64",
+    "super-mario-sunshine-2002-gamecube",
+    "new-super-mario-bros-2006-nds",
+    "super-mario-galaxy-2025-switch",
+    "new-super-mario-bros-wii-2009-wii",
+    "super-mario-galaxy-2-2025-switch",
+    "super-mario-3d-land-2011-3ds",
+    "new-super-mario-bros-2-2012-3ds",
+    "new-super-mario-bros-u-deluxe-2019-switch",
+    "super-mario-3d-world-bowser-s-fury-2021-switch",
+    "super-mario-odyssey-2017-switch",
+    "super-mario-bros-wonder-2023-switch"
+  ],
+  "display": {
+    "super-mario-64-1996-n64": {
+      "display_name": "sm64ex _(Super Mario 64)_",
+      "display_release": "1996 *^_(2020)_^*",
+      "display_platform": "PC"
+    },
+    "super-mario-galaxy-2025-switch": {
+      "display_release": "2007 *^_(2025)_^*"
+    },
+    "super-mario-galaxy-2-2025-switch": {
+      "display_release": "2010 *^_(2025)_^*"
+    },
+    "new-super-mario-bros-u-deluxe-2019-switch": {
+      "display_name": "New Super Mario Bros. U _(Deluxe)_",
+      "display_release": "2012 *^_(2019)_^*"
+    },
+    "super-mario-3d-world-bowser-s-fury-2021-switch": {
+      "display_name": "Super Mario 3D World _(+ Bowser's Fury)_",
+      "display_release": "2013 *^_(2021)_^*"
+    }
+  }
+}

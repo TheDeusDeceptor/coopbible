@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-11-29T15:43:24Z",
+  "updated": "2026-11-29T16:16:15Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -41951,70 +41951,6 @@
       "series_status": null,
       "series_note": "Remaster of the original."
     },
-    "gears-of-war-2-hollow-2026-pc": {
-      "id": "gears-of-war-2-hollow-2026-pc",
-      "name": "Gears of War 2: Hollow",
-      "platform": "PC",
-      "size": "6.5 GB",
-      "hltb": "Main: 10, +Extra: 13",
-      "dev": "xHeliosx",
-      "pub": "",
-      "notes": "",
-      "release": "16.07.2026",
-      "ea_release": "",
-      "screenshot": "images/screenshots/gears-of-war-2-hollow-2026-pc.jpg",
-      "logo": "images/logos/gears-of-war-2-hollow-2026-pc.png",
-      "links": [
-        {
-          "label": "ModDB",
-          "url": "https://www.moddb.com/mods/gears-of-war-2-hollow"
-        }
-      ],
-      "alt_names": [],
-      "dlc": [
-        {
-          "name": "Road to Ruin",
-          "played": false
-        }
-      ],
-      "flags": {
-        "installed": false,
-        "localCoop": false,
-        "authRequired": false,
-        "ownedSteam": false,
-        "gamepass": false
-      },
-      "series": "gearsofwar",
-      "series_status": null,
-      "series_note": "Leaked 2008 PC build enhanced by modder."
-    },
-    "project-jacinto-2026-pc": {
-      "id": "project-jacinto-2026-pc",
-      "name": "Project Jacinto",
-      "platform": "PC",
-      "size": "32 GB",
-      "hltb": "Main: 10, +Extra: 13",
-      "dev": "xHeliosx",
-      "pub": "",
-      "notes": "",
-      "release": "20.097.2026",
-      "ea_release": "",
-      "screenshot": "images/screenshots/project-jacinto-2026-pc.jpg",
-      "logo": "images/logos/project-jacinto-2026-pc.png",
-      "links": [],
-      "alt_names": [],
-      "dlc": [],
-      "flags": {
-        "installed": false,
-        "localCoop": false,
-        "authRequired": false,
-        "ownedSteam": false,
-        "gamepass": false
-      },
-      "series": "gearsofwar",
-      "series_status": null,
-      "series_note": "Leaked 2011 PC build enhanced by modder."
-    },
     "gears-of-war-judgment-2013-x360": {
       "id": "gears-of-war-judgment-2013-x360",
       "name": "Gears of War: Judgment",
@@ -44396,6 +44332,389 @@
       "series": "thelegendofzelda",
       "series_status": null,
       "series_note": null
+    },
+    "super-mario-64-1996-n64": {
+      "id": "super-mario-64-1996-n64",
+      "name": "Super Mario 64",
+      "platform": "N64",
+      "size": "",
+      "hltb": "Main: 12, +Extra: 16",
+      "dev": "Nintendo",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "23.06.1996",
+      "ea_release": "",
+      "screenshot": "images/screenshots/super-mario-64-1996-n64.jpg",
+      "logo": "images/logos/super-mario-64-1996-n64.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "supermario",
+      "series_status": null,
+      "series_note": null
+    },
+    "gears-of-war-2-2008-x360": {
+      "id": "gears-of-war-2-2008-x360",
+      "name": "Gears of War 2",
+      "platform": "X360",
+      "size": "",
+      "hltb": "Main: 10, +Extra: 13",
+      "dev": "Epic Games",
+      "pub": "Microsoft Game Studios",
+      "notes": "",
+      "release": "07.11.2008",
+      "ea_release": "",
+      "screenshot": "images/screenshots/gears-of-war-2-hollow-2026-pc.jpg",
+      "logo": "images/logos/gears-of-war-2-2008-x360.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [
+        {
+          "name": "Road to Ruin",
+          "played": false
+        }
+      ],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "gearsofwar",
+      "series_status": null,
+      "series_note": "Leaked 2008 PC build enhanced by modder."
+    },
+    "gears-of-war-3-2011-x360": {
+      "id": "gears-of-war-3-2011-x360",
+      "name": "Gears of War 3",
+      "platform": "X360",
+      "size": "",
+      "hltb": "Main: 10, +Extra: 13",
+      "dev": "Epic Games",
+      "pub": "Microsoft Game Studios",
+      "notes": "",
+      "release": "20.09.2011",
+      "ea_release": "",
+      "screenshot": "images/screenshots/gears-of-war-3-2011-x360.jpg",
+      "logo": "images/logos/gears-of-war-3-2011-x360.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "gearsofwar",
+      "series_status": null,
+      "series_note": "Leaked 2011 PC build enhanced by modder."
+    },
+    "super-mario-sunshine-2002-gamecube": {
+      "id": "super-mario-sunshine-2002-gamecube",
+      "name": "Super Mario Sunshine",
+      "platform": "GameCube",
+      "size": "",
+      "hltb": "Main: 15, +Extra: 20",
+      "dev": "Nintendo",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "19.07.2002",
+      "ea_release": "",
+      "screenshot": "images/screenshots/super-mario-sunshine-2002-gamecube.jpg",
+      "logo": "images/logos/super-mario-sunshine-2002-gamecube.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "supermario",
+      "series_status": null,
+      "series_note": "**60** fps."
+    },
+    "new-super-mario-bros-2006-nds": {
+      "id": "new-super-mario-bros-2006-nds",
+      "name": "New Super Mario Bros.",
+      "platform": "NDS",
+      "size": "",
+      "hltb": "Main: 7, +Extra: 11",
+      "dev": "Nintendo",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "15.05.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/new-super-mario-bros-2006-nds.jpg",
+      "logo": "images/logos/new-super-mario-bros-2006-nds.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "supermario",
+      "series_status": null,
+      "series_note": null
+    },
+    "super-mario-galaxy-2025-switch": {
+      "id": "super-mario-galaxy-2025-switch",
+      "name": "Super Mario Galaxy",
+      "platform": "Switch",
+      "size": "",
+      "hltb": "Main: 13, +Extra: 20",
+      "dev": "Nintendo",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "02.10.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/super-mario-galaxy-2025-switch.jpg",
+      "logo": "images/logos/super-mario-galaxy-2025-switch.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "supermario",
+      "series_status": null,
+      "series_note": null
+    },
+    "new-super-mario-bros-wii-2009-wii": {
+      "id": "new-super-mario-bros-wii-2009-wii",
+      "name": "New Super Mario Bros. Wii",
+      "platform": "Wii",
+      "size": "",
+      "hltb": "Main: 9, +Extra: 14",
+      "dev": "Nintendo",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "12.11.2009",
+      "ea_release": "",
+      "screenshot": "images/screenshots/new-super-mario-bros-wii-2009-wii.jpg",
+      "logo": "images/logos/new-super-mario-bros-wii-2009-wii.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "supermario",
+      "series_status": null,
+      "series_note": null
+    },
+    "super-mario-galaxy-2-2025-switch": {
+      "id": "super-mario-galaxy-2-2025-switch",
+      "name": "Super Mario Galaxy 2",
+      "platform": "Switch",
+      "size": "",
+      "hltb": "Main: 13, +Extra: 20",
+      "dev": "Nintendo",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "02.10.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/super-mario-galaxy-2-2025-switch.jpg",
+      "logo": "images/logos/super-mario-galaxy-2-2025-switch.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "supermario",
+      "series_status": null,
+      "series_note": null
+    },
+    "super-mario-3d-land-2011-3ds": {
+      "id": "super-mario-3d-land-2011-3ds",
+      "name": "Super Mario 3D Land",
+      "platform": "3DS",
+      "size": "",
+      "hltb": "Main: 7, +Extra: 13",
+      "dev": "Nintendo",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "13.11.2011",
+      "ea_release": "",
+      "screenshot": "images/screenshots/super-mario-3d-land-2011-3ds.jpg",
+      "logo": "images/logos/super-mario-3d-land-2011-3ds.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "supermario",
+      "series_status": null,
+      "series_note": null
+    },
+    "new-super-mario-bros-2-2012-3ds": {
+      "id": "new-super-mario-bros-2-2012-3ds",
+      "name": "New Super Mario Bros. 2",
+      "platform": "3DS",
+      "size": "",
+      "hltb": "Main: 5, +Extra: 11",
+      "dev": "Nintendo",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "28.07.2012",
+      "ea_release": "",
+      "screenshot": "images/screenshots/new-super-mario-bros-2-2012-3ds.jpg",
+      "logo": "images/logos/new-super-mario-bros-2-2012-3ds.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "supermario",
+      "series_status": null,
+      "series_note": null
+    },
+    "new-super-mario-bros-u-deluxe-2019-switch": {
+      "id": "new-super-mario-bros-u-deluxe-2019-switch",
+      "name": "New Super Mario Bros. U Deluxe",
+      "platform": "Switch",
+      "size": "",
+      "hltb": "Main: 9, +Extra: 16",
+      "dev": "Nintendo",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "11.01.2019",
+      "ea_release": "",
+      "screenshot": "images/screenshots/new-super-mario-bros-u-deluxe-2019-switch.jpg",
+      "logo": "images/logos/new-super-mario-bros-u-deluxe-2019-switch.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "supermario",
+      "series_status": null,
+      "series_note": "^*Requires firmware 1.7.X.X.*^"
+    },
+    "super-mario-3d-world-bowser-s-fury-2021-switch": {
+      "id": "super-mario-3d-world-bowser-s-fury-2021-switch",
+      "name": "Super Mario 3D World + Bowser's Fury",
+      "platform": "Switch",
+      "size": "",
+      "hltb": "Main: 10, +Extra: 17",
+      "dev": "Nintendo",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "12.02.2021",
+      "ea_release": "",
+      "screenshot": "images/screenshots/super-mario-3d-world-bowser-s-fury-2021-switch.jpg",
+      "logo": "images/logos/super-mario-3d-world-bowser-s-fury-2021-switch.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "supermario",
+      "series_status": null,
+      "series_note": null
+    },
+    "super-mario-odyssey-2017-switch": {
+      "id": "super-mario-odyssey-2017-switch",
+      "name": "Super Mario Odyssey",
+      "platform": "Switch",
+      "size": "",
+      "hltb": "Main: 13, +Extra: 27",
+      "dev": "Nintendo",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "27.10.2017",
+      "ea_release": "",
+      "screenshot": "images/screenshots/super-mario-odyssey-2017-switch.jpg",
+      "logo": "images/logos/super-mario-odyssey-2017-switch.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "supermario",
+      "series_status": null,
+      "series_note": null
+    },
+    "super-mario-bros-wonder-2023-switch": {
+      "id": "super-mario-bros-wonder-2023-switch",
+      "name": "Super Mario Bros. Wonder",
+      "platform": "Switch",
+      "size": "",
+      "hltb": "Main: 10, +Extra: 14",
+      "dev": "Nintendo",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "20.10.2023",
+      "ea_release": "",
+      "screenshot": "images/screenshots/super-mario-bros-wonder-2023-switch.jpg",
+      "logo": "images/logos/super-mario-bros-wonder-2023-switch.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "supermario",
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -45352,8 +45671,8 @@
       "gears-5-2019-pc",
       "gears-of-war-4-2016-pc",
       "gears-of-war-judgment-2013-x360",
-      "project-jacinto-2026-pc",
-      "gears-of-war-2-hollow-2026-pc",
+      "gears-of-war-3-2011-x360",
+      "gears-of-war-2-2008-x360",
       "gears-of-war-ultimate-edition-2016-pc",
       "days-gone-2021-pc",
       "syphon-filter-logan-s-shadow-2007-ps2",
@@ -45922,8 +46241,8 @@
       "logo": "images/series/gearsofwar.png",
       "order": [
         "gears-of-war-ultimate-edition-2016-pc",
-        "gears-of-war-2-hollow-2026-pc",
-        "project-jacinto-2026-pc",
+        "gears-of-war-2-2008-x360",
+        "gears-of-war-3-2011-x360",
         "gears-of-war-judgment-2013-x360",
         "gears-of-war-4-2016-pc",
         "gears-5-2019-pc",
@@ -45931,15 +46250,16 @@
         "gears-of-war-e-day-2026-pc"
       ],
       "display": {
-        "gears-of-war-2-hollow-2026-pc": {
-          "display_name": "Gears of War 2 _(: Hollow)_",
-          "display_release": "2008 *^_(2026)_^*"
-        },
         "gears-of-war-ultimate-edition-2016-pc": {
           "display_name": "Gears of War _(: Ultimate Edition)_",
           "display_release": "2007 *^_(2016)_^*"
         },
-        "project-jacinto-2026-pc": {
+        "gears-of-war-2-2008-x360": {
+          "display_name": "Gears of War 2 _(: Hollow)_",
+          "display_release": "2008 *^_(2026)_^*",
+          "display_platform": "PC"
+        },
+        "gears-of-war-3-2011-x360": {
           "display_name": "Gears of War 3 _(Project Jacinto)_",
           "display_release": "2011 *^_(2026)_^*"
         }
@@ -46145,12 +46465,12 @@
         "the-legend-of-zelda-ocarina-of-time-1998-n64": {
           "display_name": "Zelda 64: Recompiled _(The Legend of Zelda: Ocarina of Time)_",
           "display_release": "1998 *^_(2027)_^*",
-          "display_platform": "PC ^_(N64)_^"
+          "display_platform": "PC"
         },
         "the-legend-of-zelda-majora-s-mask-2000-n64": {
           "display_name": "Zelda 64: Recompiled _(The Legend of Zelda: Majora's Mask)_",
           "display_release": "2000 *^_(2024)_^*",
-          "display_platform": "PC ^_(N64)_^"
+          "display_platform": "PC"
         },
         "the-legend-of-zelda-the-wind-waker-hd-2013-wiiu": {
           "display_name": "The Legend of Zelda: The Wind Waker _(HD)_",
@@ -46164,6 +46484,46 @@
         "the-legend-of-zelda-skyward-sword-hd-2021-switch": {
           "display_name": "The Legend of Zelda: Skyward Sword _(HD)_",
           "display_release": "2011 *^_(2021)_^*"
+        }
+      }
+    },
+    "supermario": {
+      "id": "supermario",
+      "name": "Super Mario",
+      "logo": "images/series/supermario.png",
+      "order": [
+        "super-mario-64-1996-n64",
+        "super-mario-sunshine-2002-gamecube",
+        "new-super-mario-bros-2006-nds",
+        "super-mario-galaxy-2025-switch",
+        "new-super-mario-bros-wii-2009-wii",
+        "super-mario-galaxy-2-2025-switch",
+        "super-mario-3d-land-2011-3ds",
+        "new-super-mario-bros-2-2012-3ds",
+        "new-super-mario-bros-u-deluxe-2019-switch",
+        "super-mario-3d-world-bowser-s-fury-2021-switch",
+        "super-mario-odyssey-2017-switch",
+        "super-mario-bros-wonder-2023-switch"
+      ],
+      "display": {
+        "super-mario-64-1996-n64": {
+          "display_name": "sm64ex _(Super Mario 64)_",
+          "display_release": "1996 *^_(2020)_^*",
+          "display_platform": "PC"
+        },
+        "super-mario-galaxy-2025-switch": {
+          "display_release": "2007 *^_(2025)_^*"
+        },
+        "super-mario-galaxy-2-2025-switch": {
+          "display_release": "2010 *^_(2025)_^*"
+        },
+        "new-super-mario-bros-u-deluxe-2019-switch": {
+          "display_name": "New Super Mario Bros. U _(Deluxe)_",
+          "display_release": "2012 *^_(2019)_^*"
+        },
+        "super-mario-3d-world-bowser-s-fury-2021-switch": {
+          "display_name": "Super Mario 3D World _(+ Bowser's Fury)_",
+          "display_release": "2013 *^_(2021)_^*"
         }
       }
     }
@@ -46188,6 +46548,7 @@
     "residentevil",
     "ninjagaiden",
     "thehouseofthedead",
-    "thelegendofzelda"
+    "thelegendofzelda",
+    "supermario"
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "id": "new-super-mario-bros-u-deluxe-2019-switch",
+  "name": "New Super Mario Bros. U Deluxe",
+  "platform": "Switch",
+  "size": "",
+  "hltb": "Main: 9, +Extra: 16",
+  "dev": "Nintendo",
+  "pub": "Nintendo",
+  "notes": "",
+  "release": "11.01.2019",
+  "ea_release": "",
+  "screenshot": "images/screenshots/new-super-mario-bros-u-deluxe-2019-switch.jpg",
+  "logo": "images/logos/new-super-mario-bros-u-deluxe-2019-switch.png",
+  "links": [],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "supermario",
+  "series_status": null,
+  "series_note": "^*Requires firmware 1.7.X.X.*^"
+}
