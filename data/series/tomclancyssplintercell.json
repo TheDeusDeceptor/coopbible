@@ -3,11 +3,39 @@
   "name": "Tom Clancy's Splinter Cell",
   "logo": "images/series/tomclancyssplintercell.png",
   "order": [
-    "tom-clancy-s-splinter-cell-2002-pc"
+    "tom-clancy-s-splinter-cell-2002-pc",
+    "tom-clancy-s-splinter-cell-pandora-tomorrow-2004-pc",
+    "tom-clancy-s-splinter-cell-chaos-theory-2005-pc",
+    "tom-clancy-s-splinter-cell-essentials-2006-psp",
+    "tom-clancy-s-splinter-cell-double-agent-2006-pc",
+    "tom-clancy-s-splinter-cell-double-agent-2006-xbox",
+    "tom-clancy-s-splinter-cell-conviction-2010-pc",
+    "tom-clancy-s-splinter-cell-blacklist-2013-pc"
   ],
   "display": {
     "tom-clancy-s-splinter-cell-2002-pc": {
       "display_name": "Splinter Cell"
+    },
+    "tom-clancy-s-splinter-cell-pandora-tomorrow-2004-pc": {
+      "display_name": "Splinter Cell: Pandora Tomorrow"
+    },
+    "tom-clancy-s-splinter-cell-chaos-theory-2005-pc": {
+      "display_name": "Splinter Cell: Chaos Theory"
+    },
+    "tom-clancy-s-splinter-cell-essentials-2006-psp": {
+      "display_name": "Splinter Cell: Essentials"
+    },
+    "tom-clancy-s-splinter-cell-double-agent-2006-pc": {
+      "display_name": "Splinter Cell: Double Agent"
+    },
+    "tom-clancy-s-splinter-cell-double-agent-2006-xbox": {
+      "display_name": "Splinter Cell: Double Agent"
+    },
+    "tom-clancy-s-splinter-cell-conviction-2010-pc": {
+      "display_name": "Splinter Cell: Conviction"
+    },
+    "tom-clancy-s-splinter-cell-blacklist-2013-pc": {
+      "display_name": "Splinter Cell: Blacklist"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-11-28T15:44:45Z",
+  "updated": "2026-11-29T01:35:43Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -653,7 +653,7 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
+      "series": "tomclancyssplintercell",
       "series_status": null,
       "series_note": null
     },
@@ -691,9 +691,9 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
+      "series": "tomclancyssplintercell",
       "series_status": null,
-      "series_note": null
+      "series_note": "Co-op-able to *some* degree."
     },
     "godfall-ultimate-edition-2020-pc": {
       "id": "godfall-ultimate-edition-2020-pc",
@@ -26358,9 +26358,9 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
+      "series": "tomclancyssplintercell",
       "series_status": null,
-      "series_note": null
+      "series_note": "Prolouge can be played in Co-op."
     },
     "sven-co-op-1999-pc": {
       "id": "sven-co-op-1999-pc",
@@ -42607,6 +42607,136 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "tom-clancy-s-splinter-cell-pandora-tomorrow-2004-pc": {
+      "id": "tom-clancy-s-splinter-cell-pandora-tomorrow-2004-pc",
+      "name": "Tom Clancy's Splinter Cell: Pandora Tomorrow",
+      "platform": "PC",
+      "size": "5 GB",
+      "hltb": "Main: 10, +Extra: 12",
+      "dev": "Ubisoft",
+      "pub": "Ubisoft",
+      "notes": "",
+      "release": "23.03.2004",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-splinter-cell-pandora-tomorrow-2004-pc.jpg",
+      "logo": "images/logos/tom-clancy-s-splinter-cell-pandora-tomorrow-2004-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3929740",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Splinter_Cell%3A_Pandora_Tomorrow",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "tomclancyssplintercell",
+      "series_status": null,
+      "series_note": null
+    },
+    "tom-clancy-s-splinter-cell-essentials-2006-psp": {
+      "id": "tom-clancy-s-splinter-cell-essentials-2006-psp",
+      "name": "Tom Clancy's Splinter Cell: Essentials",
+      "platform": "PSP",
+      "size": "",
+      "hltb": "Main: 8, +Extra: 10",
+      "dev": "Ubisoft Montreal",
+      "pub": "Ubisoft",
+      "notes": "",
+      "release": "21.03.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-splinter-cell-essentials-2006-psp.jpg",
+      "logo": "images/logos/tom-clancy-s-splinter-cell-essentials-2006-psp.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "tomclancyssplintercell",
+      "series_status": null,
+      "series_note": null
+    },
+    "tom-clancy-s-splinter-cell-double-agent-2006-pc": {
+      "id": "tom-clancy-s-splinter-cell-double-agent-2006-pc",
+      "name": "Tom Clancy's Splinter Cell: Double Agent",
+      "platform": "PC",
+      "size": "8 GB",
+      "hltb": "Main: 11, +Extra: 12",
+      "dev": "Ubisoft Shanghai",
+      "pub": "Ubisoft",
+      "notes": "",
+      "release": "07.11.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-splinter-cell-double-agent-2006-pc.jpg",
+      "logo": "images/logos/tom-clancy-s-splinter-cell-double-agent-2006-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/13580",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Splinter_Cell%3A_Double_Agent",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "tomclancyssplintercell",
+      "series_status": null,
+      "series_note": null
+    },
+    "tom-clancy-s-splinter-cell-double-agent-2006-xbox": {
+      "id": "tom-clancy-s-splinter-cell-double-agent-2006-xbox",
+      "name": "Tom Clancy's Splinter Cell: Double Agent",
+      "platform": "XBOX",
+      "size": "8 GB",
+      "hltb": "Main: 11, +Extra: 12",
+      "dev": "Ubisoft Montreal",
+      "pub": "Ubisoft",
+      "notes": "",
+      "release": "24.10.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-splinter-cell-double-agent-2006-xbox.jpg",
+      "logo": "images/logos/tom-clancy-s-splinter-cell-double-agent-2006-xbox.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "tomclancyssplintercell",
+      "series_status": null,
+      "series_note": "Recomp avalible. *Somehow this version considered better...*"
     }
   },
   "lists": {
@@ -44161,11 +44291,39 @@
       "name": "Tom Clancy's Splinter Cell",
       "logo": "images/series/tomclancyssplintercell.png",
       "order": [
-        "tom-clancy-s-splinter-cell-2002-pc"
+        "tom-clancy-s-splinter-cell-2002-pc",
+        "tom-clancy-s-splinter-cell-pandora-tomorrow-2004-pc",
+        "tom-clancy-s-splinter-cell-chaos-theory-2005-pc",
+        "tom-clancy-s-splinter-cell-essentials-2006-psp",
+        "tom-clancy-s-splinter-cell-double-agent-2006-pc",
+        "tom-clancy-s-splinter-cell-double-agent-2006-xbox",
+        "tom-clancy-s-splinter-cell-conviction-2010-pc",
+        "tom-clancy-s-splinter-cell-blacklist-2013-pc"
       ],
       "display": {
         "tom-clancy-s-splinter-cell-2002-pc": {
           "display_name": "Splinter Cell"
+        },
+        "tom-clancy-s-splinter-cell-pandora-tomorrow-2004-pc": {
+          "display_name": "Splinter Cell: Pandora Tomorrow"
+        },
+        "tom-clancy-s-splinter-cell-chaos-theory-2005-pc": {
+          "display_name": "Splinter Cell: Chaos Theory"
+        },
+        "tom-clancy-s-splinter-cell-essentials-2006-psp": {
+          "display_name": "Splinter Cell: Essentials"
+        },
+        "tom-clancy-s-splinter-cell-double-agent-2006-pc": {
+          "display_name": "Splinter Cell: Double Agent"
+        },
+        "tom-clancy-s-splinter-cell-double-agent-2006-xbox": {
+          "display_name": "Splinter Cell: Double Agent"
+        },
+        "tom-clancy-s-splinter-cell-conviction-2010-pc": {
+          "display_name": "Splinter Cell: Conviction"
+        },
+        "tom-clancy-s-splinter-cell-blacklist-2013-pc": {
+          "display_name": "Splinter Cell: Blacklist"
         }
       }
     }

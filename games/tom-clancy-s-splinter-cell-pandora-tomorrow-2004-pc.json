@@ -1,0 +1,38 @@
+{
+  "id": "tom-clancy-s-splinter-cell-pandora-tomorrow-2004-pc",
+  "name": "Tom Clancy's Splinter Cell: Pandora Tomorrow",
+  "platform": "PC",
+  "size": "5 GB",
+  "hltb": "Main: 10, +Extra: 12",
+  "dev": "Ubisoft",
+  "pub": "Ubisoft",
+  "notes": "",
+  "release": "23.03.2004",
+  "ea_release": "",
+  "screenshot": "images/screenshots/tom-clancy-s-splinter-cell-pandora-tomorrow-2004-pc.jpg",
+  "logo": "images/logos/tom-clancy-s-splinter-cell-pandora-tomorrow-2004-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/3929740",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Splinter_Cell%3A_Pandora_Tomorrow",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "tomclancyssplintercell",
+  "series_status": null,
+  "series_note": null
+}
