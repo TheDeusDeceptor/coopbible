@@ -1,0 +1,33 @@
+{
+  "id": "biohazard-2-2006-pc",
+  "name": "Biohazard 2",
+  "platform": "PC",
+  "size": "1.6 GB",
+  "hltb": "Main: 6, +Extra: 10",
+  "dev": "Capcom",
+  "pub": "Capcom",
+  "notes": "",
+  "release": "17.02.2006",
+  "ea_release": "",
+  "screenshot": "images/screenshots/biohazard-2-2006-pc.jpg",
+  "logo": "images/logos/biohazard-2-2006-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Biohazard_2_(Sourcenext)",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "residentevil",
+  "series_status": "done",
+  "series_note": "Resident Evil 2 (1998) on updated engine."
+}

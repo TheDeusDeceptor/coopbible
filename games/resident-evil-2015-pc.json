@@ -1,0 +1,38 @@
+{
+  "id": "resident-evil-2015-pc",
+  "name": "Resident Evil",
+  "platform": "PC",
+  "size": "20 GB",
+  "hltb": "Main: 7, +Extra: 9",
+  "dev": "Capcom",
+  "pub": "Capcom",
+  "notes": "",
+  "release": "19.01.2015",
+  "ea_release": "",
+  "screenshot": "images/screenshots/resident-evil-2015-pc.jpg",
+  "logo": "images/logos/resident-evil-2015-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_HD_Remaster",
+      "icon": "pcgw"
+    },
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/304240",
+      "icon": "steam"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "residentevil",
+  "series_status": "done",
+  "series_note": "HD remaster of HD remake of the first game, *duh*."
+}

@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-11-29T01:35:43Z",
+  "updated": "2026-11-29T02:32:45Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -32924,8 +32924,8 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
+      "series": "residentevil",
+      "series_status": "done",
       "series_note": null
     },
     "resident-evil-outbreak-2003-ps2": {
@@ -32951,8 +32951,8 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
+      "series": "residentevil",
+      "series_status": "done",
       "series_note": null
     },
     "hammerwatch-anniversary-edition-2023-pc": {
@@ -42737,6 +42737,363 @@
       "series": "tomclancyssplintercell",
       "series_status": null,
       "series_note": "Recomp avalible. *Somehow this version considered better...*"
+    },
+    "resident-evil-1996-pc": {
+      "id": "resident-evil-1996-pc",
+      "name": "Resident Evil",
+      "platform": "PC",
+      "size": "0.5 GB",
+      "hltb": "Main: 7, +Extra: 9",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "06.12.1996",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-1996-pc.jpg",
+      "logo": "images/logos/resident-evil-1996-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil",
+          "icon": "pcgw"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/4249100",
+          "icon": "steam"
+        },
+        {
+          "label": "Mod",
+          "url": "https://classicrebirth.com/index.php/downloads/resident-evil-classic-rebirth/"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": null
+    },
+    "biohazard-2-2006-pc": {
+      "id": "biohazard-2-2006-pc",
+      "name": "Biohazard 2",
+      "platform": "PC",
+      "size": "1.6 GB",
+      "hltb": "Main: 6, +Extra: 10",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "17.02.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/biohazard-2-2006-pc.jpg",
+      "logo": "images/logos/biohazard-2-2006-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Biohazard_2_(Sourcenext)",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": "Resident Evil 2 (1998) on updated engine."
+    },
+    "biohazard-3-last-escape-2006-pc": {
+      "id": "biohazard-3-last-escape-2006-pc",
+      "name": "Biohazard 3: Last Escape",
+      "platform": "PC",
+      "size": "2 GB",
+      "hltb": "Main: 7, +Extra: 8",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "28.04.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/biohazard-3-last-escape-2006-pc.jpg",
+      "logo": "images/logos/biohazard-3-last-escape-2006-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Biohazard_3%3A_Last_Escape_(Sourcenext)",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": "Resident Evil 3: Nemesis on updated engine."
+    },
+    "resident-evil-survivor-2000-psx": {
+      "id": "resident-evil-survivor-2000-psx",
+      "name": "Resident Evil Survivor",
+      "platform": "PSX",
+      "size": "",
+      "hltb": "Main: 2",
+      "dev": "Tose",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "27.01.2000",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-survivor-2000-psx.jpg",
+      "logo": "images/logos/resident-evil-survivor-2000-psx.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": "*PC version sucks.*"
+    },
+    "resident-evil-code-veronica-x-hd-2011-ps3": {
+      "id": "resident-evil-code-veronica-x-hd-2011-ps3",
+      "name": "Resident Evil Code: Veronica X HD",
+      "platform": "PS3",
+      "size": "",
+      "hltb": "Main: 12, +Extra: 14",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "27.09.2011",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-code-veronica-x-hd-2011-ps3.jpg",
+      "logo": "images/logos/resident-evil-code-veronica-x-hd-2011-ps3.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": "HD-version for 7th Gen."
+    },
+    "resident-evil-survivor-2-code-veronica-2001-ps2": {
+      "id": "resident-evil-survivor-2-code-veronica-2001-ps2",
+      "name": "Resident Evil Survivor 2 – Code: Veronica",
+      "platform": "PS2",
+      "size": "",
+      "hltb": "Main: 1, +Extra: 2",
+      "dev": "Namco",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "08.11.2001",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-survivor-2-code-veronica-2001-ps2.jpg",
+      "logo": "images/logos/resident-evil-survivor-2-code-veronica-2001-ps2.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": null
+    },
+    "resident-evil-2015-pc": {
+      "id": "resident-evil-2015-pc",
+      "name": "Resident Evil",
+      "platform": "PC",
+      "size": "20 GB",
+      "hltb": "Main: 7, +Extra: 9",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "19.01.2015",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-2015-pc.jpg",
+      "logo": "images/logos/resident-evil-2015-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_HD_Remaster",
+          "icon": "pcgw"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/304240",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": "HD remaster of HD remake of the first game, *duh*."
+    },
+    "resident-evil-0-2016-pc": {
+      "id": "resident-evil-0-2016-pc",
+      "name": "Resident Evil 0",
+      "platform": "PC",
+      "size": "23 GB",
+      "hltb": "Main: 11, +Extra: 13",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "19.01.2016",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-0-2016-pc.jpg",
+      "logo": "images/logos/resident-evil-0-2016-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_Zero_HD_Remaster",
+          "icon": "pcgw"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/339340",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": null
+    },
+    "resident-evil-dead-aim-2003-ps2": {
+      "id": "resident-evil-dead-aim-2003-ps2",
+      "name": "Resident Evil: Dead Aim",
+      "platform": "PS2",
+      "size": "",
+      "hltb": "Main: 3",
+      "dev": "Cavia",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "13.02.2003",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-dead-aim-2003-ps2.jpg",
+      "logo": "images/logos/resident-evil-dead-aim-2003-ps2.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": null
+    },
+    "resident-evil-4-ultimate-hd-edition-2014-pc": {
+      "id": "resident-evil-4-ultimate-hd-edition-2014-pc",
+      "name": "Resident Evil 4: Ultimate HD Edition",
+      "platform": "PC",
+      "size": "15 GB",
+      "hltb": "Main: 16, +Extra: 20",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "27.02.2014",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-4-ultimate-hd-edition-2014-pc.jpg",
+      "logo": "images/logos/resident-evil-4-ultimate-hd-edition-2014-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_4_Ultimate_HD_Edition",
+          "icon": "pcgw"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/254700",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": null
+    },
+    "resident-evil-deadly-silence-2006-nds": {
+      "id": "resident-evil-deadly-silence-2006-nds",
+      "name": "Resident Evil: Deadly Silence",
+      "platform": "NDS",
+      "size": "",
+      "hltb": "Main: 6, +Extra: 8",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "19.01.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-deadly-silence-2006-nds.jpg",
+      "logo": "images/logos/resident-evil-deadly-silence-2006-nds.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": "Enhanced version of original Resident Evil."
     }
   },
   "lists": {
@@ -44326,6 +44683,53 @@
           "display_name": "Splinter Cell: Blacklist"
         }
       }
+    },
+    "residentevil": {
+      "id": "residentevil",
+      "name": "Resident Evil",
+      "logo": "images/series/residentevil.png",
+      "order": [
+        "resident-evil-1996-pc",
+        "biohazard-2-2006-pc",
+        "biohazard-3-last-escape-2006-pc",
+        "resident-evil-survivor-2000-psx",
+        "resident-evil-code-veronica-x-hd-2011-ps3",
+        "resident-evil-survivor-2-code-veronica-2001-ps2",
+        "resident-evil-2015-pc",
+        "resident-evil-0-2016-pc",
+        "resident-evil-dead-aim-2003-ps2",
+        "resident-evil-outbreak-2003-ps2",
+        "resident-evil-outbreak-file-2-2004-ps2",
+        "resident-evil-4-ultimate-hd-edition-2014-pc",
+        "resident-evil-deadly-silence-2006-nds"
+      ],
+      "display": {
+        "biohazard-2-2006-pc": {
+          "display_name": "Biohazard 2 _(Sourcenext)_",
+          "display_release": "1998 *^_(2006)_^*"
+        },
+        "biohazard-3-last-escape-2006-pc": {
+          "display_name": "Biohazard 3: Last Escape _(Sourcenext)_",
+          "display_release": "1999 *^_(2006)_^*"
+        },
+        "resident-evil-code-veronica-x-hd-2011-ps3": {
+          "display_name": "Resident Evil – Code: Veronica _(X HD)_",
+          "display_release": "2000 *^_(2011)_^*",
+          "display_platform": "PS3"
+        },
+        "resident-evil-2015-pc": {
+          "display_name": "Resident Evil _(HD Remaster)_",
+          "display_release": "2002 *^_(2016)_^*"
+        },
+        "resident-evil-0-2016-pc": {
+          "display_name": "Resident Evil 0 _(HD Remaster)_",
+          "display_release": "2002 *^_(2016)_^*"
+        },
+        "resident-evil-4-ultimate-hd-edition-2014-pc": {
+          "display_name": "Resident Evil 4 _(Ultimate HD Edition)_",
+          "display_release": "2005 *^_(2014)_^*"
+        }
+      }
     }
   },
   "series_order": [
@@ -44344,6 +44748,7 @@
     "ai",
     "syphonfilter",
     "gearsofwar",
-    "tomclancyssplintercell"
+    "tomclancyssplintercell",
+    "residentevil"
   ]
 }

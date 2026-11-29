@@ -1,0 +1,38 @@
+{
+  "id": "resident-evil-4-ultimate-hd-edition-2014-pc",
+  "name": "Resident Evil 4: Ultimate HD Edition",
+  "platform": "PC",
+  "size": "15 GB",
+  "hltb": "Main: 16, +Extra: 20",
+  "dev": "Capcom",
+  "pub": "Capcom",
+  "notes": "",
+  "release": "27.02.2014",
+  "ea_release": "",
+  "screenshot": "images/screenshots/resident-evil-4-ultimate-hd-edition-2014-pc.jpg",
+  "logo": "images/logos/resident-evil-4-ultimate-hd-edition-2014-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_4_Ultimate_HD_Edition",
+      "icon": "pcgw"
+    },
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/254700",
+      "icon": "steam"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "residentevil",
+  "series_status": "done",
+  "series_note": null
+}

@@ -1,0 +1,33 @@
+{
+  "id": "biohazard-3-last-escape-2006-pc",
+  "name": "Biohazard 3: Last Escape",
+  "platform": "PC",
+  "size": "2 GB",
+  "hltb": "Main: 7, +Extra: 8",
+  "dev": "Capcom",
+  "pub": "Capcom",
+  "notes": "",
+  "release": "28.04.2006",
+  "ea_release": "",
+  "screenshot": "images/screenshots/biohazard-3-last-escape-2006-pc.jpg",
+  "logo": "images/logos/biohazard-3-last-escape-2006-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Biohazard_3%3A_Last_Escape_(Sourcenext)",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "residentevil",
+  "series_status": "done",
+  "series_note": "Resident Evil 3: Nemesis on updated engine."
+}

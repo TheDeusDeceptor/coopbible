@@ -1,0 +1,47 @@
+{
+  "id": "residentevil",
+  "name": "Resident Evil",
+  "logo": "images/series/residentevil.png",
+  "order": [
+    "resident-evil-1996-pc",
+    "biohazard-2-2006-pc",
+    "biohazard-3-last-escape-2006-pc",
+    "resident-evil-survivor-2000-psx",
+    "resident-evil-code-veronica-x-hd-2011-ps3",
+    "resident-evil-survivor-2-code-veronica-2001-ps2",
+    "resident-evil-2015-pc",
+    "resident-evil-0-2016-pc",
+    "resident-evil-dead-aim-2003-ps2",
+    "resident-evil-outbreak-2003-ps2",
+    "resident-evil-outbreak-file-2-2004-ps2",
+    "resident-evil-4-ultimate-hd-edition-2014-pc",
+    "resident-evil-deadly-silence-2006-nds"
+  ],
+  "display": {
+    "biohazard-2-2006-pc": {
+      "display_name": "Biohazard 2 _(Sourcenext)_",
+      "display_release": "1998 *^_(2006)_^*"
+    },
+    "biohazard-3-last-escape-2006-pc": {
+      "display_name": "Biohazard 3: Last Escape _(Sourcenext)_",
+      "display_release": "1999 *^_(2006)_^*"
+    },
+    "resident-evil-code-veronica-x-hd-2011-ps3": {
+      "display_name": "Resident Evil – Code: Veronica _(X HD)_",
+      "display_release": "2000 *^_(2011)_^*",
+      "display_platform": "PS3"
+    },
+    "resident-evil-2015-pc": {
+      "display_name": "Resident Evil _(HD Remaster)_",
+      "display_release": "2002 *^_(2016)_^*"
+    },
+    "resident-evil-0-2016-pc": {
+      "display_name": "Resident Evil 0 _(HD Remaster)_",
+      "display_release": "2002 *^_(2016)_^*"
+    },
+    "resident-evil-4-ultimate-hd-edition-2014-pc": {
+      "display_name": "Resident Evil 4 _(Ultimate HD Edition)_",
+      "display_release": "2005 *^_(2014)_^*"
+    }
+  }
+}

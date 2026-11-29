@@ -1,0 +1,42 @@
+{
+  "id": "resident-evil-1996-pc",
+  "name": "Resident Evil",
+  "platform": "PC",
+  "size": "0.5 GB",
+  "hltb": "Main: 7, +Extra: 9",
+  "dev": "Capcom",
+  "pub": "Capcom",
+  "notes": "",
+  "release": "06.12.1996",
+  "ea_release": "",
+  "screenshot": "images/screenshots/resident-evil-1996-pc.jpg",
+  "logo": "images/logos/resident-evil-1996-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil",
+      "icon": "pcgw"
+    },
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/4249100",
+      "icon": "steam"
+    },
+    {
+      "label": "Mod",
+      "url": "https://classicrebirth.com/index.php/downloads/resident-evil-classic-rebirth/"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "residentevil",
+  "series_status": "done",
+  "series_note": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "resident-evil-0-2016-pc",
+  "name": "Resident Evil 0",
+  "platform": "PC",
+  "size": "23 GB",
+  "hltb": "Main: 11, +Extra: 13",
+  "dev": "Capcom",
+  "pub": "Capcom",
+  "notes": "",
+  "release": "19.01.2016",
+  "ea_release": "",
+  "screenshot": "images/screenshots/resident-evil-0-2016-pc.jpg",
+  "logo": "images/logos/resident-evil-0-2016-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_Zero_HD_Remaster",
+      "icon": "pcgw"
+    },
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/339340",
+      "icon": "steam"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "residentevil",
+  "series_status": "done",
+  "series_note": null
+}
