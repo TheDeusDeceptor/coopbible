@@ -1,0 +1,38 @@
+{
+  "id": "resident-evil-4-2023-pc",
+  "name": "Resident Evil 4",
+  "platform": "PC",
+  "size": "19.3 GB",
+  "hltb": "Main: 16, +Extra: 22",
+  "dev": "Capcom",
+  "pub": "Capcom",
+  "notes": "",
+  "release": "23.03.2023",
+  "ea_release": "",
+  "screenshot": "images/screenshots/resident-evil-4-2023-pc.jpg",
+  "logo": "images/logos/resident-evil-4-2023-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2050650",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_4_(2023)",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "residentevil",
+  "series_status": "done",
+  "series_note": null
+}

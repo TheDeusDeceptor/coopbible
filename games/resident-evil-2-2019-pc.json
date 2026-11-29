@@ -1,0 +1,38 @@
+{
+  "id": "resident-evil-2-2019-pc",
+  "name": "Resident Evil 2",
+  "platform": "PC",
+  "size": "26 GB",
+  "hltb": "Main: 9, +Extra: 16",
+  "dev": "Capcom",
+  "pub": "Capcom",
+  "notes": "",
+  "release": "24.01.2019",
+  "ea_release": "",
+  "screenshot": "images/screenshots/resident-evil-2-2019-pc.jpg",
+  "logo": "images/logos/resident-evil-2-2019-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/883710",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_2_(2019)",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "residentevil",
+  "series_status": "done",
+  "series_note": null
+}

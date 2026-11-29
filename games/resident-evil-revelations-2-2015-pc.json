@@ -1,0 +1,38 @@
+{
+  "id": "resident-evil-revelations-2-2015-pc",
+  "name": "Resident Evil: Revelations 2",
+  "platform": "PC",
+  "size": "23 GB",
+  "hltb": "Main: 10, +Extra: 16",
+  "dev": "Capcom",
+  "pub": "Capcom",
+  "notes": "",
+  "release": "24.02.2015",
+  "ea_release": "",
+  "screenshot": "images/screenshots/resident-evil-revelations-2-2015-pc.jpg",
+  "logo": "images/logos/resident-evil-revelations-2-2015-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/287290",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_Revelations_2",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "residentevil",
+  "series_status": "done",
+  "series_note": null
+}

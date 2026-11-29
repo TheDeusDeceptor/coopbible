@@ -1,0 +1,38 @@
+{
+  "id": "umbrella-corps-2016-pc",
+  "name": "Umbrella Corps",
+  "platform": "PC",
+  "size": "13 GB",
+  "hltb": "Main: 4, +Extra: 8",
+  "dev": "Capcom",
+  "pub": "Capcom",
+  "notes": "",
+  "release": "21.06.2016",
+  "ea_release": "",
+  "screenshot": "images/screenshots/umbrella-corps-2016-pc.jpg",
+  "logo": "images/logos/umbrella-corps-2016-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/390340",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Umbrella_Corps",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "residentevil",
+  "series_status": null,
+  "series_note": "***Beware!***"
+}

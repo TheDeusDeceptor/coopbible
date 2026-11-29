@@ -1,0 +1,38 @@
+{
+  "id": "resident-evil-revelations-2013-pc",
+  "name": "Resident Evil: Revelations",
+  "platform": "PC",
+  "size": "8 GB",
+  "hltb": "Main: 8, +Extra: 13",
+  "dev": "Capcom",
+  "pub": "Capcom",
+  "notes": "",
+  "release": "20.05.2013",
+  "ea_release": "",
+  "screenshot": "images/screenshots/resident-evil-revelations-2013-pc.jpg",
+  "logo": "images/logos/resident-evil-revelations-2013-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/222480",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_Revelations",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "residentevil",
+  "series_status": "done",
+  "series_note": null
+}

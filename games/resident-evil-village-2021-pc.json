@@ -1,0 +1,38 @@
+{
+  "id": "resident-evil-village-2021-pc",
+  "name": "Resident Evil Village",
+  "platform": "PC",
+  "size": "27.4 GB",
+  "hltb": "Main: 10, +Extra: 13",
+  "dev": "Capcom",
+  "pub": "Capcom",
+  "notes": "",
+  "release": "06.05.2021",
+  "ea_release": "",
+  "screenshot": "images/screenshots/resident-evil-village-2021-pc.jpg",
+  "logo": "images/logos/resident-evil-village-2021-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1196590",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_Village",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "residentevil",
+  "series_status": "done",
+  "series_note": null
+}

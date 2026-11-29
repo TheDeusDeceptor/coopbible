@@ -1,0 +1,38 @@
+{
+  "id": "resident-evil-7-biohazard-2017-pc",
+  "name": "Resident Evil 7: Biohazard",
+  "platform": "PC",
+  "size": "24 GB",
+  "hltb": "Main: 9, +Extra: 12",
+  "dev": "Capcom",
+  "pub": "Capcom",
+  "notes": "",
+  "release": "23.01.2017",
+  "ea_release": "",
+  "screenshot": "images/screenshots/resident-evil-7-biohazard-2017-pc.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/bd4a6d0563e0604510989eb8f9ff71f5.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/418370",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_7%3A_Biohazard",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "residentevil",
+  "series_status": "done",
+  "series_note": null
+}

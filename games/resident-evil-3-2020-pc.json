@@ -1,0 +1,38 @@
+{
+  "id": "resident-evil-3-2020-pc",
+  "name": "Resident Evil 3",
+  "platform": "PC",
+  "size": "45 GB",
+  "hltb": "Main: 6, +Extra: 8",
+  "dev": "Capcom",
+  "pub": "Capcom",
+  "notes": "",
+  "release": "02.04.2020",
+  "ea_release": "",
+  "screenshot": "images/screenshots/resident-evil-3-unreleased-pc.jpg",
+  "logo": "images/logos/resident-evil-3-unreleased-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/952060",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_3_(2020)",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "residentevil",
+  "series_status": "done",
+  "series_note": null
+}

@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-11-29T02:32:45Z",
+  "updated": "2026-11-29T03:08:07Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -12747,8 +12747,8 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
+      "series": "residentevil",
+      "series_status": "done",
       "series_note": null
     },
     "last-resort-2021-pc": {
@@ -25694,8 +25694,8 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
+      "series": "residentevil",
+      "series_status": "done",
       "series_note": null
     },
     "resident-evil-6-2013-pc": {
@@ -25732,8 +25732,8 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
+      "series": "residentevil",
+      "series_status": "done",
       "series_note": null
     },
     "minecraft-java-edition-2011-pc": {
@@ -43094,6 +43094,467 @@
       "series": "residentevil",
       "series_status": "done",
       "series_note": "Enhanced version of original Resident Evil."
+    },
+    "resident-evil-the-umbrella-chronicles-2007-wii": {
+      "id": "resident-evil-the-umbrella-chronicles-2007-wii",
+      "name": "Resident Evil: The Umbrella Chronicles",
+      "platform": "Wii",
+      "size": "",
+      "hltb": "Main: 8, +Extra: 11",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "13.11.2007",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-the-umbrella-chronicles-2007-wii.jpg",
+      "logo": "images/logos/resident-evil-the-umbrella-chronicles-2007-wii.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": null
+    },
+    "resident-evil-the-darkside-chronicles-2009-wii": {
+      "id": "resident-evil-the-darkside-chronicles-2009-wii",
+      "name": "Resident Evil: The Darkside Chronicles",
+      "platform": "Wii",
+      "size": "",
+      "hltb": "Main: 8, +Extra: 11",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "17.11.2009",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-the-darkside-chronicles-2009-wii.jpg",
+      "logo": "images/logos/resident-evil-the-darkside-chronicles-2009-wii.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": null
+    },
+    "resident-evil-the-mercenaries-3d-2011-3ds": {
+      "id": "resident-evil-the-mercenaries-3d-2011-3ds",
+      "name": "Resident Evil: The Mercenaries 3D",
+      "platform": "3DS",
+      "size": "",
+      "hltb": "Main: 5, +Extra: 24",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "02.06.2011",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-the-mercenaries-3d-2011-3ds.jpg",
+      "logo": "https://cdn2.steamgriddb.com/logo/cb3cd2deba84fc12c04b45861ca17ef2.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": null,
+      "series_note": null
+    },
+    "resident-evil-revelations-2013-pc": {
+      "id": "resident-evil-revelations-2013-pc",
+      "name": "Resident Evil: Revelations",
+      "platform": "PC",
+      "size": "8 GB",
+      "hltb": "Main: 8, +Extra: 13",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "20.05.2013",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-revelations-2013-pc.jpg",
+      "logo": "images/logos/resident-evil-revelations-2013-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/222480",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_Revelations",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": null
+    },
+    "resident-evil-revelations-2-2015-pc": {
+      "id": "resident-evil-revelations-2-2015-pc",
+      "name": "Resident Evil: Revelations 2",
+      "platform": "PC",
+      "size": "23 GB",
+      "hltb": "Main: 10, +Extra: 16",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "24.02.2015",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-revelations-2-2015-pc.jpg",
+      "logo": "images/logos/resident-evil-revelations-2-2015-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/287290",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_Revelations_2",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": null
+    },
+    "umbrella-corps-2016-pc": {
+      "id": "umbrella-corps-2016-pc",
+      "name": "Umbrella Corps",
+      "platform": "PC",
+      "size": "13 GB",
+      "hltb": "Main: 4, +Extra: 8",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "21.06.2016",
+      "ea_release": "",
+      "screenshot": "images/screenshots/umbrella-corps-2016-pc.jpg",
+      "logo": "images/logos/umbrella-corps-2016-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/390340",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Umbrella_Corps",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": null,
+      "series_note": "***Beware!***"
+    },
+    "resident-evil-7-biohazard-2017-pc": {
+      "id": "resident-evil-7-biohazard-2017-pc",
+      "name": "Resident Evil 7: Biohazard",
+      "platform": "PC",
+      "size": "24 GB",
+      "hltb": "Main: 9, +Extra: 12",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "23.01.2017",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-7-biohazard-2017-pc.jpg",
+      "logo": "https://cdn2.steamgriddb.com/logo/bd4a6d0563e0604510989eb8f9ff71f5.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/418370",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_7%3A_Biohazard",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": null
+    },
+    "resident-evil-2-2019-pc": {
+      "id": "resident-evil-2-2019-pc",
+      "name": "Resident Evil 2",
+      "platform": "PC",
+      "size": "26 GB",
+      "hltb": "Main: 9, +Extra: 16",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "24.01.2019",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-2-2019-pc.jpg",
+      "logo": "images/logos/resident-evil-2-2019-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/883710",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_2_(2019)",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": null
+    },
+    "resident-evil-3-2020-pc": {
+      "id": "resident-evil-3-2020-pc",
+      "name": "Resident Evil 3",
+      "platform": "PC",
+      "size": "45 GB",
+      "hltb": "Main: 6, +Extra: 8",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "02.04.2020",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-3-unreleased-pc.jpg",
+      "logo": "images/logos/resident-evil-3-unreleased-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/952060",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_3_(2020)",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": null
+    },
+    "resident-evil-village-2021-pc": {
+      "id": "resident-evil-village-2021-pc",
+      "name": "Resident Evil Village",
+      "platform": "PC",
+      "size": "27.4 GB",
+      "hltb": "Main: 10, +Extra: 13",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "06.05.2021",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-village-2021-pc.jpg",
+      "logo": "images/logos/resident-evil-village-2021-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1196590",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_Village",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": null
+    },
+    "resident-evil-4-2023-pc": {
+      "id": "resident-evil-4-2023-pc",
+      "name": "Resident Evil 4",
+      "platform": "PC",
+      "size": "19.3 GB",
+      "hltb": "Main: 16, +Extra: 22",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "23.03.2023",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-4-2023-pc.jpg",
+      "logo": "images/logos/resident-evil-4-2023-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2050650",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_4_(2023)",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": null
+    },
+    "resident-evil-requiem-2026-pc": {
+      "id": "resident-evil-requiem-2026-pc",
+      "name": "Resident Evil Requiem",
+      "platform": "PC",
+      "size": "73.5 GB",
+      "hltb": "Main: 11, +Extra: 14",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "26.02.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-requiem-2026-pc.jpg",
+      "logo": "images/logos/resident-evil-requiem-2026-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3764200",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_Requiem",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": "done",
+      "series_note": null
+    },
+    "resident-evil-veronica-2027-pc": {
+      "id": "resident-evil-veronica-2027-pc",
+      "name": "Resident Evil Veronica",
+      "platform": "PC",
+      "size": "",
+      "hltb": "—",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "2027",
+      "ea_release": "",
+      "screenshot": "images/screenshots/resident-evil-veronica-2027-pc.jpg",
+      "logo": "images/logos/resident-evil-veronica-2027-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/4824610",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_Veronica",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "residentevil",
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -44701,7 +45162,23 @@
         "resident-evil-outbreak-2003-ps2",
         "resident-evil-outbreak-file-2-2004-ps2",
         "resident-evil-4-ultimate-hd-edition-2014-pc",
-        "resident-evil-deadly-silence-2006-nds"
+        "resident-evil-deadly-silence-2006-nds",
+        "resident-evil-the-umbrella-chronicles-2007-wii",
+        "resident-evil-5-2009-pc",
+        "resident-evil-the-darkside-chronicles-2009-wii",
+        "resident-evil-the-mercenaries-3d-2011-3ds",
+        "resident-evil-revelations-2013-pc",
+        "resident-evil-operation-raccoon-city-2012-pc",
+        "resident-evil-6-2013-pc",
+        "resident-evil-revelations-2-2015-pc",
+        "umbrella-corps-2016-pc",
+        "resident-evil-7-biohazard-2017-pc",
+        "resident-evil-2-2019-pc",
+        "resident-evil-3-2020-pc",
+        "resident-evil-village-2021-pc",
+        "resident-evil-4-2023-pc",
+        "resident-evil-requiem-2026-pc",
+        "resident-evil-veronica-2027-pc"
       ],
       "display": {
         "biohazard-2-2006-pc": {
@@ -44728,6 +45205,12 @@
         "resident-evil-4-ultimate-hd-edition-2014-pc": {
           "display_name": "Resident Evil 4 _(Ultimate HD Edition)_",
           "display_release": "2005 *^_(2014)_^*"
+        },
+        "resident-evil-revelations-2013-pc": {
+          "display_release": "2012 *^_(2013)_^*"
+        },
+        "resident-evil-6-2013-pc": {
+          "display_release": "2012 *^_(2013)_^*"
         }
       }
     }

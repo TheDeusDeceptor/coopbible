@@ -15,7 +15,23 @@
     "resident-evil-outbreak-2003-ps2",
     "resident-evil-outbreak-file-2-2004-ps2",
     "resident-evil-4-ultimate-hd-edition-2014-pc",
-    "resident-evil-deadly-silence-2006-nds"
+    "resident-evil-deadly-silence-2006-nds",
+    "resident-evil-the-umbrella-chronicles-2007-wii",
+    "resident-evil-5-2009-pc",
+    "resident-evil-the-darkside-chronicles-2009-wii",
+    "resident-evil-the-mercenaries-3d-2011-3ds",
+    "resident-evil-revelations-2013-pc",
+    "resident-evil-operation-raccoon-city-2012-pc",
+    "resident-evil-6-2013-pc",
+    "resident-evil-revelations-2-2015-pc",
+    "umbrella-corps-2016-pc",
+    "resident-evil-7-biohazard-2017-pc",
+    "resident-evil-2-2019-pc",
+    "resident-evil-3-2020-pc",
+    "resident-evil-village-2021-pc",
+    "resident-evil-4-2023-pc",
+    "resident-evil-requiem-2026-pc",
+    "resident-evil-veronica-2027-pc"
   ],
   "display": {
     "biohazard-2-2006-pc": {
@@ -42,6 +58,12 @@
     "resident-evil-4-ultimate-hd-edition-2014-pc": {
       "display_name": "Resident Evil 4 _(Ultimate HD Edition)_",
       "display_release": "2005 *^_(2014)_^*"
+    },
+    "resident-evil-revelations-2013-pc": {
+      "display_release": "2012 *^_(2013)_^*"
+    },
+    "resident-evil-6-2013-pc": {
+      "display_release": "2012 *^_(2013)_^*"
     }
   }
 }
