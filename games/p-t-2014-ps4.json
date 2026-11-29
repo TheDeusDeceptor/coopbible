@@ -1,0 +1,32 @@
+{
+  "id": "p-t-2014-ps4",
+  "name": "P.T.",
+  "platform": "PS4",
+  "size": "",
+  "hltb": "Main: 1, +Extra: 3",
+  "dev": "Kojima Productions",
+  "pub": "Konami",
+  "notes": "",
+  "release": "12.08.2014",
+  "ea_release": "",
+  "screenshot": "images/screenshots/p-t-2014-ps4.jpg",
+  "logo": "images/logos/p-t-2014-ps4.png",
+  "links": [
+    {
+      "label": "PC port",
+      "url": "https://github.com/LoreanXavier/pt-pc"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "silenthill",
+  "series_status": null,
+  "series_note": "*Really good PC port avalible.*"
+}

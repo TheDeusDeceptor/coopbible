@@ -1,0 +1,31 @@
+{
+  "id": "silenthill",
+  "name": "Silent Hill",
+  "logo": "images/series/silenthill.png",
+  "order": [
+    "silent-hill-1999-psx",
+    "play-novel-silent-hill-2001-gba",
+    "silent-hill-2-2002-pc",
+    "silent-hill-3-2003-pc",
+    "silent-hill-4-the-room-2004-pc",
+    "silent-hill-the-arcade-2007-arcade",
+    "silent-hill-origins-2007-psp",
+    "silent-hill-homecoming-2008-pc",
+    "silent-hill-shattered-memories-2010-ps2",
+    "silent-hill-downpour-2012-ps3",
+    "silent-hill-book-of-memories-2012-psvita",
+    "p-t-2014-ps4",
+    "silent-hill-2-2024-pc",
+    "silent-hill-f-2025-pc",
+    "silent-hill-townfall-2026-pc"
+  ],
+  "display": {
+    "silent-hill-2-2002-pc": {
+      "display_name": "Silent Hill 2 _(Enhanced Edition)_",
+      "display_release": "2001 *_^(2002)^_*"
+    },
+    "silent-hill-shattered-memories-2010-ps2": {
+      "display_release": "2009 *^_(2010)_^*"
+    }
+  }
+}

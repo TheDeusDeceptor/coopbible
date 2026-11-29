@@ -1,0 +1,38 @@
+{
+  "id": "silent-hill-townfall-2026-pc",
+  "name": "Silent Hill: Townfall",
+  "platform": "PC",
+  "size": "75 GB",
+  "hltb": "Main: 13, +Extra: 16",
+  "dev": "Screen Burn",
+  "pub": "Konami",
+  "notes": "",
+  "release": "23.09.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/silent-hill-townfall-2026-pc.jpg",
+  "logo": "images/logos/silent-hill-townfall-2026-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1636440",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Silent_Hill%3A_Townfall",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "silenthill",
+  "series_status": null,
+  "series_note": null
+}

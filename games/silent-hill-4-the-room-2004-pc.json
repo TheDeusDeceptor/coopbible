@@ -1,0 +1,33 @@
+{
+  "id": "silent-hill-4-the-room-2004-pc",
+  "name": "Silent Hill 4: The Room",
+  "platform": "PC",
+  "size": "3 GB",
+  "hltb": "Main: 9, +Extra: 10",
+  "dev": "Team Silent",
+  "pub": "Konami",
+  "notes": "",
+  "release": "06.09.2004",
+  "ea_release": "",
+  "screenshot": "images/screenshots/silent-hill-4-the-room-2004-pc.jpg",
+  "logo": "images/logos/silent-hill-4-the-room-2004-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Silent_Hill_4%3A_The_Room",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "silenthill",
+  "series_status": "done",
+  "series_note": null
+}

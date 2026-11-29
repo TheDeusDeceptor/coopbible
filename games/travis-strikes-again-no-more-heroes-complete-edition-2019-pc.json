@@ -1,0 +1,38 @@
+{
+  "id": "travis-strikes-again-no-more-heroes-complete-edition-2019-pc",
+  "name": "Travis Strikes Again: No More Heroes Complete Edition",
+  "platform": "PC",
+  "size": "8.1 GB",
+  "hltb": "Main: 10, +Extra: 14",
+  "dev": "Grasshopper Manufacture",
+  "pub": "Marvelous",
+  "notes": "",
+  "release": "17.10.2019",
+  "ea_release": "",
+  "screenshot": "images/screenshots/travis-strikes-again-no-more-heroes-complete-edition-2019-pc.jpg",
+  "logo": "images/logos/travis-strikes-again-no-more-heroes-complete-edition-2019-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/961490",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Travis_Strikes_Again%3A_No_More_Heroes",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "nomoreheroes",
+  "series_status": null,
+  "series_note": null
+}

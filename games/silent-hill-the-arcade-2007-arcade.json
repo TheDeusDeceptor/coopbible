@@ -1,0 +1,33 @@
+{
+  "id": "silent-hill-the-arcade-2007-arcade",
+  "name": "Silent Hill: The Arcade",
+  "platform": "Arcade",
+  "size": "",
+  "hltb": "Main: 1",
+  "dev": "Konami",
+  "pub": "Konami",
+  "notes": "",
+  "release": "25.08.2007",
+  "ea_release": "",
+  "screenshot": "images/screenshots/silent-hill-the-arcade-2007-arcade.jpg",
+  "logo": "images/logos/silent-hill-the-arcade-2007-arcade.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Silent_Hill%3A_The_Arcade",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "silenthill",
+  "series_status": null,
+  "series_note": null
+}

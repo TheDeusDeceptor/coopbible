@@ -1,0 +1,33 @@
+{
+  "id": "silent-hill-3-2003-pc",
+  "name": "Silent Hill 3",
+  "platform": "PC",
+  "size": "4.7 GB",
+  "hltb": "Main: 6, +Extra: 8",
+  "dev": "Team Silent",
+  "pub": "Konami",
+  "notes": "",
+  "release": "31.10.2003",
+  "ea_release": "",
+  "screenshot": "images/screenshots/silent-hill-3-2003-pc.jpg",
+  "logo": "images/logos/silent-hill-3-2003-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Silent_Hill_3",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "silenthill",
+  "series_status": "done",
+  "series_note": null
+}

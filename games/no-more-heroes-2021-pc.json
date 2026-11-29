@@ -1,0 +1,38 @@
+{
+  "id": "no-more-heroes-2021-pc",
+  "name": "No More Heroes",
+  "platform": "PC",
+  "size": "4 GB",
+  "hltb": "Main: 11, +Extra: 14",
+  "dev": "Grasshopper Manufacture",
+  "pub": "XSEED Games, Marvelous",
+  "notes": "",
+  "release": "09.06.2021",
+  "ea_release": "",
+  "screenshot": "images/screenshots/no-more-heroes-2021-pc.jpg",
+  "logo": "images/logos/no-more-heroes-2021-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1420290",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/No_More_Heroes",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "nomoreheroes",
+  "series_status": null,
+  "series_note": "*^Original Wii version may offer better experience beacause of control methods.^*"
+}

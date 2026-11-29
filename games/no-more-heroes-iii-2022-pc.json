@@ -1,0 +1,38 @@
+{
+  "id": "no-more-heroes-iii-2022-pc",
+  "name": "No More Heroes III",
+  "platform": "PC",
+  "size": "25 GB",
+  "hltb": "Main: 12, +Extra: 16",
+  "dev": "Grasshopper Manufacture",
+  "pub": "XSEED Games, Marvelous",
+  "notes": "",
+  "release": "11.10.2022",
+  "ea_release": "",
+  "screenshot": "images/screenshots/no-more-heroes-iii-2022-pc.jpg",
+  "logo": "images/logos/no-more-heroes-iii-2022-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1744330",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/No_More_Heroes_III",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "nomoreheroes",
+  "series_status": null,
+  "series_note": null
+}

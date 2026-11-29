@@ -1,0 +1,38 @@
+{
+  "id": "silent-hill-f-2025-pc",
+  "name": "Silent Hill f",
+  "platform": "PC",
+  "size": "50 GB",
+  "hltb": "Main: 11, +Extra: 17",
+  "dev": "NeoBards",
+  "pub": "Konami",
+  "notes": "",
+  "release": "24.09.2025",
+  "ea_release": "",
+  "screenshot": "images/screenshots/silent-hill-f-2025-pc.jpg",
+  "logo": "images/logos/silent-hill-f-2025-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2947440",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Silent_Hill_f",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "silenthill",
+  "series_status": null,
+  "series_note": null
+}

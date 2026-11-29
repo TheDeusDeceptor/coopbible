@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-11-29T19:55:39Z",
+  "updated": "2026-11-29T20:43:14Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -45307,6 +45307,652 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "no-more-heroes-2021-pc": {
+      "id": "no-more-heroes-2021-pc",
+      "name": "No More Heroes",
+      "platform": "PC",
+      "size": "4 GB",
+      "hltb": "Main: 11, +Extra: 14",
+      "dev": "Grasshopper Manufacture",
+      "pub": "XSEED Games, Marvelous",
+      "notes": "",
+      "release": "09.06.2021",
+      "ea_release": "",
+      "screenshot": "images/screenshots/no-more-heroes-2021-pc.jpg",
+      "logo": "images/logos/no-more-heroes-2021-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1420290",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/No_More_Heroes",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "nomoreheroes",
+      "series_status": null,
+      "series_note": "*^Original Wii version may offer better experience beacause of control methods.^*"
+    },
+    "no-more-heroes-2-desperate-struggle-2021-pc": {
+      "id": "no-more-heroes-2-desperate-struggle-2021-pc",
+      "name": "No More Heroes 2: Desperate Struggle",
+      "platform": "PC",
+      "size": "4 GB",
+      "hltb": "Main: 8, +Extra: 10",
+      "dev": "Grasshopper Manufacture",
+      "pub": "XSEED Games, Marvelous",
+      "notes": "",
+      "release": "09.06.2021",
+      "ea_release": "",
+      "screenshot": "images/screenshots/no-more-heroes-2-desperate-struggle-2021-pc.jpg",
+      "logo": "images/logos/no-more-heroes-2-desperate-struggle-2021-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1420300",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/No_More_Heroes_2%3A_Desperate_Struggle",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "nomoreheroes",
+      "series_status": null,
+      "series_note": null
+    },
+    "travis-strikes-again-no-more-heroes-complete-edition-2019-pc": {
+      "id": "travis-strikes-again-no-more-heroes-complete-edition-2019-pc",
+      "name": "Travis Strikes Again: No More Heroes Complete Edition",
+      "platform": "PC",
+      "size": "8.1 GB",
+      "hltb": "Main: 10, +Extra: 14",
+      "dev": "Grasshopper Manufacture",
+      "pub": "Marvelous",
+      "notes": "",
+      "release": "17.10.2019",
+      "ea_release": "",
+      "screenshot": "images/screenshots/travis-strikes-again-no-more-heroes-complete-edition-2019-pc.jpg",
+      "logo": "images/logos/travis-strikes-again-no-more-heroes-complete-edition-2019-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/961490",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Travis_Strikes_Again%3A_No_More_Heroes",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "nomoreheroes",
+      "series_status": null,
+      "series_note": null
+    },
+    "no-more-heroes-iii-2022-pc": {
+      "id": "no-more-heroes-iii-2022-pc",
+      "name": "No More Heroes III",
+      "platform": "PC",
+      "size": "25 GB",
+      "hltb": "Main: 12, +Extra: 16",
+      "dev": "Grasshopper Manufacture",
+      "pub": "XSEED Games, Marvelous",
+      "notes": "",
+      "release": "11.10.2022",
+      "ea_release": "",
+      "screenshot": "images/screenshots/no-more-heroes-iii-2022-pc.jpg",
+      "logo": "images/logos/no-more-heroes-iii-2022-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1744330",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/No_More_Heroes_III",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "nomoreheroes",
+      "series_status": null,
+      "series_note": null
+    },
+    "silent-hill-1999-psx": {
+      "id": "silent-hill-1999-psx",
+      "name": "Silent Hill",
+      "platform": "PSX",
+      "size": "50 GB",
+      "hltb": "Main: 7, +Extra: 8",
+      "dev": "Team Silent",
+      "pub": "Konami",
+      "notes": "",
+      "release": "23.02.1999",
+      "ea_release": "",
+      "screenshot": "images/screenshots/silent-hill-1999-psx.jpg",
+      "logo": "images/logos/silent-hill-1999-psx.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2124490",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Silent_Hill",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "silenthill",
+      "series_status": "done",
+      "series_note": null
+    },
+    "play-novel-silent-hill-2001-gba": {
+      "id": "play-novel-silent-hill-2001-gba",
+      "name": "Play Novel: Silent Hill",
+      "platform": "GBA",
+      "size": "",
+      "hltb": "Main: 2, +Extra: 3",
+      "dev": "Konami Computer Entertainment Tokyo",
+      "pub": "Konami",
+      "notes": "",
+      "release": "21.03.2001",
+      "ea_release": "",
+      "screenshot": "images/screenshots/play-novel-silent-hill-2001-gba.jpg",
+      "logo": "images/logos/play-novel-silent-hill-2001-gba.png",
+      "links": [
+        {
+          "label": "PC Fan Game",
+          "url": "https://giromancy.itch.io/silent-hill-play-novel-pc-port?ac=Q8uS8a4hVvG"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "silenthill",
+      "series_status": null,
+      "series_note": "PC fan game *^(port?)^* avalible."
+    },
+    "silent-hill-2-2002-pc": {
+      "id": "silent-hill-2-2002-pc",
+      "name": "Silent Hill 2",
+      "platform": "PC",
+      "size": "10 GB",
+      "hltb": "Main: 8, +Extra: 10",
+      "dev": "Team Silent",
+      "pub": "Konami",
+      "notes": "",
+      "release": "02.12.2002",
+      "ea_release": "",
+      "screenshot": "images/screenshots/silent-hill-2-2002-pc.jpg",
+      "logo": "images/logos/silent-hill-2-2002-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Silent_Hill_2%3A_Director's_Cut",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "silenthill",
+      "series_status": "done",
+      "series_note": "*Enhanced Edition, my beloved...*"
+    },
+    "silent-hill-3-2003-pc": {
+      "id": "silent-hill-3-2003-pc",
+      "name": "Silent Hill 3",
+      "platform": "PC",
+      "size": "4.7 GB",
+      "hltb": "Main: 6, +Extra: 8",
+      "dev": "Team Silent",
+      "pub": "Konami",
+      "notes": "",
+      "release": "31.10.2003",
+      "ea_release": "",
+      "screenshot": "images/screenshots/silent-hill-3-2003-pc.jpg",
+      "logo": "images/logos/silent-hill-3-2003-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Silent_Hill_3",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "silenthill",
+      "series_status": "done",
+      "series_note": null
+    },
+    "silent-hill-4-the-room-2004-pc": {
+      "id": "silent-hill-4-the-room-2004-pc",
+      "name": "Silent Hill 4: The Room",
+      "platform": "PC",
+      "size": "3 GB",
+      "hltb": "Main: 9, +Extra: 10",
+      "dev": "Team Silent",
+      "pub": "Konami",
+      "notes": "",
+      "release": "06.09.2004",
+      "ea_release": "",
+      "screenshot": "images/screenshots/silent-hill-4-the-room-2004-pc.jpg",
+      "logo": "images/logos/silent-hill-4-the-room-2004-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Silent_Hill_4%3A_The_Room",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "silenthill",
+      "series_status": "done",
+      "series_note": null
+    },
+    "silent-hill-the-arcade-2007-arcade": {
+      "id": "silent-hill-the-arcade-2007-arcade",
+      "name": "Silent Hill: The Arcade",
+      "platform": "Arcade",
+      "size": "",
+      "hltb": "Main: 1",
+      "dev": "Konami",
+      "pub": "Konami",
+      "notes": "",
+      "release": "25.08.2007",
+      "ea_release": "",
+      "screenshot": "images/screenshots/silent-hill-the-arcade-2007-arcade.jpg",
+      "logo": "images/logos/silent-hill-the-arcade-2007-arcade.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Silent_Hill%3A_The_Arcade",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "silenthill",
+      "series_status": null,
+      "series_note": null
+    },
+    "silent-hill-origins-2007-psp": {
+      "id": "silent-hill-origins-2007-psp",
+      "name": "Silent Hill: Origins",
+      "platform": "PSP",
+      "size": "",
+      "hltb": "Main: 6, +Extra: 7",
+      "dev": "Climax Solent",
+      "pub": "Konami",
+      "notes": "",
+      "release": "06.11.2007",
+      "ea_release": "",
+      "screenshot": "images/screenshots/silent-hill-origins-2007-psp.jpg",
+      "logo": "images/logos/silent-hill-origins-2007-psp.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "silenthill",
+      "series_status": "done",
+      "series_note": null
+    },
+    "silent-hill-homecoming-2008-pc": {
+      "id": "silent-hill-homecoming-2008-pc",
+      "name": "Silent Hill: Homecoming",
+      "platform": "PC",
+      "size": "10 GB",
+      "hltb": "Main: 10, +Extra: 11",
+      "dev": "Double Helix Games",
+      "pub": "Konami",
+      "notes": "",
+      "release": "06.11.2008",
+      "ea_release": "",
+      "screenshot": "images/screenshots/silent-hill-homecoming-2008-pc.jpg",
+      "logo": "images/logos/silent-hill-homecoming-2008-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Silent_Hill_Homecoming",
+          "icon": "pcgw"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/19000",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "silenthill",
+      "series_status": "done",
+      "series_note": null
+    },
+    "silent-hill-shattered-memories-2010-ps2": {
+      "id": "silent-hill-shattered-memories-2010-ps2",
+      "name": "Silent Hill: Shattered Memories",
+      "platform": "PS2",
+      "size": "",
+      "hltb": "Main: 7",
+      "dev": "Climax Studios",
+      "pub": "Konami",
+      "notes": "",
+      "release": "19.01.2010",
+      "ea_release": "",
+      "screenshot": "images/screenshots/silent-hill-shattered-memories-2010-ps2.jpg",
+      "logo": "images/logos/silent-hill-shattered-memories-2010-ps2.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "silenthill",
+      "series_status": "done",
+      "series_note": null
+    },
+    "silent-hill-downpour-2012-ps3": {
+      "id": "silent-hill-downpour-2012-ps3",
+      "name": "Silent Hill: Downpour",
+      "platform": "PS3",
+      "size": "",
+      "hltb": "Main: 9, +Extra: 12",
+      "dev": "Vatra",
+      "pub": "Konami",
+      "notes": "",
+      "release": "13.03.2012",
+      "ea_release": "",
+      "screenshot": "images/screenshots/silent-hill-downpour-2012-ps3.jpg",
+      "logo": "images/logos/silent-hill-downpour-2012-ps3.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "silenthill",
+      "series_status": null,
+      "series_note": "Both recomp of Xbox 360 version and separate PC port exist *(latter haven't released yet)*."
+    },
+    "silent-hill-book-of-memories-2012-psvita": {
+      "id": "silent-hill-book-of-memories-2012-psvita",
+      "name": "Silent Hill: Book of Memories",
+      "platform": "PSVita",
+      "size": "",
+      "hltb": "Main: 18, +Extra: 60",
+      "dev": "WayForward",
+      "pub": "Konami",
+      "notes": "",
+      "release": "16.10.2012",
+      "ea_release": "",
+      "screenshot": "images/screenshots/silent-hill-book-of-memories-2012-psvita.jpg",
+      "logo": "images/logos/silent-hill-book-of-memories-2012-psvita.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "silenthill",
+      "series_status": null,
+      "series_note": null
+    },
+    "p-t-2014-ps4": {
+      "id": "p-t-2014-ps4",
+      "name": "P.T.",
+      "platform": "PS4",
+      "size": "",
+      "hltb": "Main: 1, +Extra: 3",
+      "dev": "Kojima Productions",
+      "pub": "Konami",
+      "notes": "",
+      "release": "12.08.2014",
+      "ea_release": "",
+      "screenshot": "images/screenshots/p-t-2014-ps4.jpg",
+      "logo": "images/logos/p-t-2014-ps4.png",
+      "links": [
+        {
+          "label": "PC port",
+          "url": "https://github.com/LoreanXavier/pt-pc"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "silenthill",
+      "series_status": null,
+      "series_note": "*Really good PC port avalible.*"
+    },
+    "silent-hill-2-2024-pc": {
+      "id": "silent-hill-2-2024-pc",
+      "name": "Silent Hill 2",
+      "platform": "PC",
+      "size": "50 GB",
+      "hltb": "Main: 16, +Extra: 19",
+      "dev": "Bloober Team",
+      "pub": "Konami",
+      "notes": "",
+      "release": "07.10.2024",
+      "ea_release": "",
+      "screenshot": "images/screenshots/silent-hill-2-2024-pc.jpg",
+      "logo": "images/logos/silent-hill-2-2024-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2124490",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Silent_Hill_2",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "silenthill",
+      "series_status": null,
+      "series_note": null
+    },
+    "silent-hill-f-2025-pc": {
+      "id": "silent-hill-f-2025-pc",
+      "name": "Silent Hill f",
+      "platform": "PC",
+      "size": "50 GB",
+      "hltb": "Main: 11, +Extra: 17",
+      "dev": "NeoBards",
+      "pub": "Konami",
+      "notes": "",
+      "release": "24.09.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/silent-hill-f-2025-pc.jpg",
+      "logo": "images/logos/silent-hill-f-2025-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2947440",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Silent_Hill_f",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "silenthill",
+      "series_status": null,
+      "series_note": null
+    },
+    "silent-hill-townfall-2026-pc": {
+      "id": "silent-hill-townfall-2026-pc",
+      "name": "Silent Hill: Townfall",
+      "platform": "PC",
+      "size": "75 GB",
+      "hltb": "Main: 13, +Extra: 16",
+      "dev": "Screen Burn",
+      "pub": "Konami",
+      "notes": "",
+      "release": "23.09.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/silent-hill-townfall-2026-pc.jpg",
+      "logo": "images/logos/silent-hill-townfall-2026-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1636440",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Silent_Hill%3A_Townfall",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "silenthill",
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -47175,6 +47821,62 @@
           "display_release": "2012 *^_(2017)_^*"
         }
       }
+    },
+    "nomoreheroes": {
+      "id": "nomoreheroes",
+      "name": "No More Heroes",
+      "logo": "images/series/nomoreheroes.png",
+      "order": [
+        "no-more-heroes-2021-pc",
+        "no-more-heroes-2-desperate-struggle-2021-pc",
+        "travis-strikes-again-no-more-heroes-complete-edition-2019-pc",
+        "no-more-heroes-iii-2022-pc"
+      ],
+      "display": {
+        "no-more-heroes-2021-pc": {
+          "display_release": "2007 *^_(2021)_^*"
+        },
+        "no-more-heroes-2-desperate-struggle-2021-pc": {
+          "display_release": "2010 *^_(2021)_^*"
+        },
+        "travis-strikes-again-no-more-heroes-complete-edition-2019-pc": {
+          "display_name": "Travis Strikes Again: No More Heroes _(Complete Edition)_"
+        },
+        "no-more-heroes-iii-2022-pc": {
+          "display_release": "2021 *^_(2022)_^*"
+        }
+      }
+    },
+    "silenthill": {
+      "id": "silenthill",
+      "name": "Silent Hill",
+      "logo": "images/series/silenthill.png",
+      "order": [
+        "silent-hill-1999-psx",
+        "play-novel-silent-hill-2001-gba",
+        "silent-hill-2-2002-pc",
+        "silent-hill-3-2003-pc",
+        "silent-hill-4-the-room-2004-pc",
+        "silent-hill-the-arcade-2007-arcade",
+        "silent-hill-origins-2007-psp",
+        "silent-hill-homecoming-2008-pc",
+        "silent-hill-shattered-memories-2010-ps2",
+        "silent-hill-downpour-2012-ps3",
+        "silent-hill-book-of-memories-2012-psvita",
+        "p-t-2014-ps4",
+        "silent-hill-2-2024-pc",
+        "silent-hill-f-2025-pc",
+        "silent-hill-townfall-2026-pc"
+      ],
+      "display": {
+        "silent-hill-2-2002-pc": {
+          "display_name": "Silent Hill 2 _(Enhanced Edition)_",
+          "display_release": "2001 *_^(2002)^_*"
+        },
+        "silent-hill-shattered-memories-2010-ps2": {
+          "display_release": "2009 *^_(2010)_^*"
+        }
+      }
     }
   },
   "series_order": [
@@ -47199,6 +47901,8 @@
     "thehouseofthedead",
     "thelegendofzelda",
     "supermario",
-    "grasshoppermanufacture"
+    "grasshoppermanufacture",
+    "nomoreheroes",
+    "silenthill"
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "id": "nomoreheroes",
+  "name": "No More Heroes",
+  "logo": "images/series/nomoreheroes.png",
+  "order": [
+    "no-more-heroes-2021-pc",
+    "no-more-heroes-2-desperate-struggle-2021-pc",
+    "travis-strikes-again-no-more-heroes-complete-edition-2019-pc",
+    "no-more-heroes-iii-2022-pc"
+  ],
+  "display": {
+    "no-more-heroes-2021-pc": {
+      "display_release": "2007 *^_(2021)_^*"
+    },
+    "no-more-heroes-2-desperate-struggle-2021-pc": {
+      "display_release": "2010 *^_(2021)_^*"
+    },
+    "travis-strikes-again-no-more-heroes-complete-edition-2019-pc": {
+      "display_name": "Travis Strikes Again: No More Heroes _(Complete Edition)_"
+    },
+    "no-more-heroes-iii-2022-pc": {
+      "display_release": "2021 *^_(2022)_^*"
+    }
+  }
+}

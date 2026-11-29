@@ -1,0 +1,38 @@
+{
+  "id": "silent-hill-homecoming-2008-pc",
+  "name": "Silent Hill: Homecoming",
+  "platform": "PC",
+  "size": "10 GB",
+  "hltb": "Main: 10, +Extra: 11",
+  "dev": "Double Helix Games",
+  "pub": "Konami",
+  "notes": "",
+  "release": "06.11.2008",
+  "ea_release": "",
+  "screenshot": "images/screenshots/silent-hill-homecoming-2008-pc.jpg",
+  "logo": "images/logos/silent-hill-homecoming-2008-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Silent_Hill_Homecoming",
+      "icon": "pcgw"
+    },
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/19000",
+      "icon": "steam"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "silenthill",
+  "series_status": "done",
+  "series_note": null
+}

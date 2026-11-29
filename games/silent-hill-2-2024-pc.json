@@ -1,0 +1,38 @@
+{
+  "id": "silent-hill-2-2024-pc",
+  "name": "Silent Hill 2",
+  "platform": "PC",
+  "size": "50 GB",
+  "hltb": "Main: 16, +Extra: 19",
+  "dev": "Bloober Team",
+  "pub": "Konami",
+  "notes": "",
+  "release": "07.10.2024",
+  "ea_release": "",
+  "screenshot": "images/screenshots/silent-hill-2-2024-pc.jpg",
+  "logo": "images/logos/silent-hill-2-2024-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2124490",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Silent_Hill_2",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "silenthill",
+  "series_status": null,
+  "series_note": null
+}

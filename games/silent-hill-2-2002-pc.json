@@ -1,0 +1,33 @@
+{
+  "id": "silent-hill-2-2002-pc",
+  "name": "Silent Hill 2",
+  "platform": "PC",
+  "size": "10 GB",
+  "hltb": "Main: 8, +Extra: 10",
+  "dev": "Team Silent",
+  "pub": "Konami",
+  "notes": "",
+  "release": "02.12.2002",
+  "ea_release": "",
+  "screenshot": "images/screenshots/silent-hill-2-2002-pc.jpg",
+  "logo": "images/logos/silent-hill-2-2002-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Silent_Hill_2%3A_Director's_Cut",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "silenthill",
+  "series_status": "done",
+  "series_note": "*Enhanced Edition, my beloved...*"
+}

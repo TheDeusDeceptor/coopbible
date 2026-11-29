@@ -1,0 +1,32 @@
+{
+  "id": "play-novel-silent-hill-2001-gba",
+  "name": "Play Novel: Silent Hill",
+  "platform": "GBA",
+  "size": "",
+  "hltb": "Main: 2, +Extra: 3",
+  "dev": "Konami Computer Entertainment Tokyo",
+  "pub": "Konami",
+  "notes": "",
+  "release": "21.03.2001",
+  "ea_release": "",
+  "screenshot": "images/screenshots/play-novel-silent-hill-2001-gba.jpg",
+  "logo": "images/logos/play-novel-silent-hill-2001-gba.png",
+  "links": [
+    {
+      "label": "PC Fan Game",
+      "url": "https://giromancy.itch.io/silent-hill-play-novel-pc-port?ac=Q8uS8a4hVvG"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "silenthill",
+  "series_status": null,
+  "series_note": "PC fan game *^(port?)^* avalible."
+}
