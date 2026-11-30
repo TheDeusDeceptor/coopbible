@@ -301,7 +301,7 @@
   .series-add-block{max-width:1400px;margin:1.25rem auto 0;display:flex;justify-content:center;}
   .series-add-block button{padding:.8rem 1.6rem;font-family:var(--font-head);font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;border:1px dashed var(--border);border-radius:10px;background:transparent;color:var(--muted);cursor:pointer;transition:all .16s ease;}
   .series-add-block button:hover{color:var(--accent);border-color:var(--accent-line);background:var(--accent-soft);}
-  .backdrop{position:fixed;inset:0;z-index:200;background:rgba(4,5,8,.85);display:none;align-items:center;justify-content:center;padding:1.5rem;overflow-y:auto;}
+  .backdrop{position:fixed;inset:0;z-index:200;background:rgba(4,5,8,.85);display:none;align-items:center;justify-content:center;padding:1.5rem;overflow-y:auto;overscroll-behavior:contain;}
   .backdrop.open{display:flex}
   .backdrop.modal-above-overlay{z-index:500;}
   #modal-slot{display:flex;align-items:center;justify-content:center;width:100%;max-width:100%;max-height:100%;margin:auto;pointer-events:none;}
@@ -373,7 +373,7 @@
   .picker-list button:hover{border-color:var(--accent-line);background:rgba(56,189,248,.06)}
   .picker-list .pk-name{font-weight:600;font-size:.92rem;}
   .picker-list .pk-meta{font-size:.75rem;color:var(--muted);}
-  .admin-modal{background:var(--card);border:1px solid var(--border);border-radius:12px;width:100%;max-width:1000px;max-height:92vh;overflow-y:auto;position:relative;}
+  .admin-modal{background:var(--card);border:1px solid var(--border);border-radius:12px;width:100%;max-width:1000px;max-height:92vh;overflow-y:auto;overscroll-behavior:contain;position:relative;}
   .admin-modal::-webkit-scrollbar{width:10px}
   .admin-modal::-webkit-scrollbar-thumb{background:var(--border);border-radius:8px;}
   .admin-modal::-webkit-scrollbar-thumb:hover{background:var(--accent);}
@@ -581,7 +581,7 @@
   .status-btn.on{color:var(--green);border-color:rgba(74,222,128,.5);background:rgba(74,222,128,.08);}
   .status-btn.on.rerun{color:var(--amber);border-color:rgba(245,158,11,.5);background:rgba(245,158,11,.08);}
   .status-btn.on.optional{color:var(--muted);border-color:rgba(125,135,152,.5);background:rgba(125,135,152,.1);}
-  .tools-modal{background:var(--card);border:1px solid var(--border);border-radius:12px;width:100%;max-width:820px;max-height:92vh;overflow-y:auto;position:relative;}
+  .tools-modal{background:var(--card);border:1px solid var(--border);border-radius:12px;width:100%;max-width:820px;max-height:92vh;overflow-y:auto;overscroll-behavior:contain;position:relative;}
   .tools-modal::-webkit-scrollbar{width:10px}
   .tools-modal::-webkit-scrollbar-thumb{background:var(--border);border-radius:8px;}
   .tools-tabs{display:flex;gap:.3rem;padding:0 1.4rem;border-bottom:1px solid var(--border);background:linear-gradient(180deg,#0d1219 0%,#0b1016 100%);flex-wrap:wrap;}
@@ -852,7 +852,7 @@
   }
   .gtg-overlay.open{display:block;}
   .gtg-overlay *{box-sizing:border-box;}
-  .gtg-view{display:none;min-height:100vh;padding:2rem 1rem;align-items:flex-start;justify-content:center;}
+  .gtg-view{display:none;min-height:100vh;min-height:100dvh;padding:2rem 1rem;align-items:flex-start;justify-content:center;}
   .gtg-view.on{display:flex;}
   .gtg-splash-inner{width:100%;max-width:780px;margin:auto;display:flex;flex-direction:column;align-items:center;gap:1.85rem;text-align:center;animation:gtgSplashIn .4s cubic-bezier(.2,.7,.3,1);}
   @keyframes gtgSplashIn{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:none}}
@@ -963,7 +963,7 @@
   }
   .drift-overlay.open{display:block;}
   .drift-overlay *{box-sizing:border-box;}
-  .drift-view{display:none;min-height:100vh;padding:2rem 1rem;align-items:flex-start;justify-content:center;}
+  .drift-view{display:none;min-height:100vh;min-height:100dvh;padding:2rem 1rem;align-items:flex-start;justify-content:center;}
   .drift-view.on{display:flex;}
   .drift-splash-inner{width:100%;max-width:780px;margin:auto;display:flex;flex-direction:column;align-items:center;gap:1.85rem;text-align:center;animation:gtgSplashIn .4s cubic-bezier(.2,.7,.3,1);}
   .drift-splash-emojis{display:flex;align-items:center;justify-content:center;gap:clamp(.5rem,1.5vw,1rem);font-size:clamp(4rem,11vw,7.5rem);line-height:1;filter:drop-shadow(0 0 36px rgba(34,211,238,.22));}
@@ -1421,18 +1421,22 @@ let PROJECTS = { version: 1, updated: '', projects: [] };
 let PROJECTS_ORIGINAL = { version: 1, updated: '', projects: [] };
 let manifestLoaded = false, platformsLoaded = false, bsidesLoaded = false, projectsLoaded = false;
 let sortKey = 'natural', sortDir = 'asc', searchTerm = '';
-let filterSet = (() => {
-  try{
-    const saved = JSON.parse(localStorage.getItem('view_filter') || 'null');
-    if(Array.isArray(saved)) return new Set(saved);
-  }catch(e){}
-  return new Set(['all']);
-})();
 const FILTER_LABELS = {
   all:'All', installed:'Installed', localCoop:'Local Co-op',
   authRequired:'AUTH', ownedSteam:'Steam', gamepass:'GamePass'
 };
 const FILTER_KEYS = ['all','installed','localCoop','authRequired','ownedSteam','gamepass'];
+let filterSet = (() => {
+  try{
+    const saved = JSON.parse(localStorage.getItem('view_filter') || 'null');
+    if(Array.isArray(saved)){
+      const valid = saved.filter(k => FILTER_KEYS.includes(k));
+      if(saved.length > 0 && valid.length === 0) return new Set(['all']);
+      return new Set(valid);
+    }
+  }catch(e){}
+  return new Set(['all']);
+})();
 function filterSummary(){
   if(filterSet.has('all')) return 'All';
   if(filterSet.size === 0) return 'None';
@@ -1522,9 +1526,12 @@ function toast(msg, kind){
   toast._t = setTimeout(() => { toastEl.classList.remove('show'); }, 3500);
 }
 function esc(s){ return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function deburr(s){
+  return String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+}
 function slugify(name){
   if(!name) return '';
-  const s = String(name).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  const s = deburr(name).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
   if(s) return s;
   let h = 0;
   const str = String(name);
@@ -1532,12 +1539,12 @@ function slugify(name){
   return 'game-' + (Math.abs(h) >>> 0).toString(36);
 }
 function seriesSlugify(name){
-  return String(name || '').toLowerCase().replace(/[^a-z0-9]+/g, '');
+  return deburr(name).toLowerCase().replace(/[^a-z0-9]+/g, '');
 }
 const ROMAN_MAP = { i:1, ii:2, iii:3, iv:4, v:5, vi:6, vii:7, viii:8, ix:9, x:10, xi:11, xii:12, xiii:13, xiv:14, xv:15 };
 function normalizeName(name){
   if(!name) return '';
-  let s = String(name).toLowerCase();
+  let s = deburr(name).toLowerCase();
   s = s.replace(/\b(xiii|xii|xi|xiv|xv|viii|vii|iii|ii|vi|ix|iv|x|v|i)\b/g, m => ROMAN_MAP[m] || m);
   s = s.replace(/^the\s+/, '');
   s = s.replace(/[^a-z0-9\s]/g, ' ');
@@ -1940,7 +1947,7 @@ function applySortForTab(tabId){
   sortKey = s.key; sortDir = s.dir;
 }
 function saveLastTab(){
-  localStorage.setItem('view_last_tab', JSON.stringify({ group, tab }));
+  try{ localStorage.setItem('view_last_tab', JSON.stringify({ group, tab })); }catch(e){}
 }
 async function loadManifest(){
   try{
@@ -2213,14 +2220,23 @@ function recalcGameSeriesField(gameId){
   if(!newSlug){ gc.series_status = null; gc.series_note = null; }
   pendingGameWrites.set(gameId, gc);
 }
-function getToken(){ return localStorage.getItem('gh_admin_token') || ''; }
-function setToken(t){ localStorage.setItem('gh_admin_token', t); }
-function clearToken(){ localStorage.removeItem('gh_admin_token'); }
+function getToken(){ try{ return localStorage.getItem('gh_admin_token') || ''; }catch(e){ return ''; } }
+function setToken(t){ try{ localStorage.setItem('gh_admin_token', t); }catch(e){} }
+function clearToken(){ try{ localStorage.removeItem('gh_admin_token'); }catch(e){} }
+async function fetchWithTimeout(url, opts = {}, ms = 15000){
+  const ac = new AbortController();
+  const timer = setTimeout(() => ac.abort(), ms);
+  try{
+    return await fetch(url, { ...opts, signal: ac.signal });
+  }finally{
+    clearTimeout(timer);
+  }
+}
 async function verifyToken(token){
   try{
-    const res = await fetch('https://api.github.com/user', {
+    const res = await fetchWithTimeout('https://api.github.com/user', {
       headers: { 'Authorization': 'Bearer ' + token, 'Accept': 'application/vnd.github+json' }
-    });
+    }, 10000);
     if(res.status === 200){ const data = await res.json(); return { ok:true, login: data.login }; }
     if(res.status === 401) return { ok:false, err:'Invalid or expired token', authFail: true };
     if(res.status === 403) return { ok:false, err:'Rate limited — try again shortly' };
@@ -2500,7 +2516,9 @@ function regenerateManifest(){
   const now = new Date().toISOString().replace(/\.\d+Z$/, 'Z');
   return { version: 4, updated: now, games, lists, series, series_order: order };
 }
+let commitInFlight = false;
 async function commitPending(){
+  if(commitInFlight) return;
   const total = totalPendingCount();
   if(total === 0){ toast('Nothing to commit', 'bad'); return; }
   if(!manifestLoaded){ toast('Manifest failed to load — reload before committing', 'bad'); return; }
@@ -2508,6 +2526,7 @@ async function commitPending(){
   if(pendingFileWrites.has(PROJECTS_FILE) && !projectsLoaded){ toast('Projects failed to load — reload before committing', 'bad'); return; }
   if(pendingFileWrites.has(PLATFORMS_FILE) && !platformsLoaded){ toast('Platforms failed to load — reload before committing', 'bad'); return; }
   if(!getToken()){ showTokenPrompt(); return; }
+  commitInFlight = true;
   const stripCommit = pendingStrip.querySelector('.commit');
   const stripDisc = pendingStrip.querySelector('.discard');
   if(stripCommit){ stripCommit.disabled = true; stripCommit.textContent = '…Committing'; }
@@ -2619,7 +2638,7 @@ async function commitPending(){
     console.error('commit failed', e);
     toast('Commit failed: ' + e.message, 'bad');
     updatePendingStrip();
-  }
+  }finally{ commitInFlight = false; }
 }
 function openPendingModal(){
   const total = totalPendingCount();
@@ -3862,7 +3881,7 @@ toolsBtn.addEventListener('click', () => {
 });
 renderToolsBtn();
 async function igdbSearch(name){
-  const res = await fetch(PROXY_URL + '?action=igdb&q=' + encodeURIComponent(name));
+  const res = await fetchWithTimeout(PROXY_URL + '?action=igdb&q=' + encodeURIComponent(name));
   if(!res.ok) throw new Error('IGDB proxy HTTP ' + res.status);
   const data = await res.json();
   if(data && data.error) throw new Error(data.error);
@@ -3898,7 +3917,7 @@ function igdbMapToFields(hit){
 function igdbPlatformString(hit){ return (hit.platforms || []).map(p => p.name).join(', '); }
 function igdbReleaseYear(hit){ return hit.first_release_date ? String(new Date(hit.first_release_date * 1000).getFullYear()) : ''; }
 async function steamSearch(name){
-  const res = await fetch(PROXY_URL + '?action=steam&q=' + encodeURIComponent(name));
+  const res = await fetchWithTimeout(PROXY_URL + '?action=steam&q=' + encodeURIComponent(name));
   if(!res.ok) throw new Error('Steam proxy HTTP ' + res.status);
   const data = await res.json();
   if(data && data.error) throw new Error(data.error);
@@ -3924,14 +3943,14 @@ function steamMapToFields(data){
 }
 async function hltbSearch(name){
   const hltbClean = String(name || '').replace(/[\u2018\u2019]/g, "'").replace(/[^\w\s']/gi, ' ').replace(/\s+/g, ' ').trim();
-  const res = await fetch(PROXY_URL + '?action=hltb&q=' + encodeURIComponent(hltbClean));
+  const res = await fetchWithTimeout(PROXY_URL + '?action=hltb&q=' + encodeURIComponent(hltbClean));
   if(!res.ok) throw new Error('HLTB proxy HTTP ' + res.status);
   const data = await res.json();
   if(data && data.error) throw new Error(data.error);
   return data;
 }
 async function hltbSearchBySteam(appId){
-  const res = await fetch(PROXY_URL + '?action=hltb_steam&q=' + encodeURIComponent(appId));
+  const res = await fetchWithTimeout(PROXY_URL + '?action=hltb_steam&q=' + encodeURIComponent(appId));
   if(!res.ok) throw new Error('HLTB(steam) proxy HTTP ' + res.status);
   const data = await res.json();
   if(data && data.error) throw new Error(data.error);
@@ -3950,22 +3969,29 @@ function hltbMapToFields(d){
   return hltb ? { hltb } : {};
 }
 async function sgdbSearch(name){
-  const res = await fetch(PROXY_URL + '?action=sgdb&q=' + encodeURIComponent(name));
+  const res = await fetchWithTimeout(PROXY_URL + '?action=sgdb&q=' + encodeURIComponent(name));
   if(!res.ok) throw new Error('SGDB proxy HTTP ' + res.status);
   const data = await res.json();
   if(data && data.error) throw new Error(data.error);
   return data;
 }
+function corsfixFetchTimed(target, ms = 15000){
+  if(typeof corsfix === 'undefined') throw new Error('corsfix failed to load');
+  return Promise.race([
+    corsfix.fetch(target),
+    new Promise((_, rej) => setTimeout(() => rej(new Error('PCGW timeout')), ms))
+  ]);
+}
 async function pcgwSearch(name){
   const target = 'https://www.pcgamingwiki.com/w/api.php?action=query&list=search&srsearch=' + encodeURIComponent(name) + '&srlimit=5&format=json';
-  const res = await corsfix.fetch(target);
+  const res = await corsfixFetchTimed(target);
   if(!res.ok) throw new Error('search HTTP ' + res.status);
   const data = await res.json();
   return (data.query && data.query.search) || [];
 }
 async function pcgwGetWikitext(pageTitle){
   const target = 'https://www.pcgamingwiki.com/w/api.php?action=parse&page=' + encodeURIComponent(pageTitle) + '&prop=wikitext&format=json';
-  const res = await corsfix.fetch(target);
+  const res = await corsfixFetchTimed(target);
   if(!res.ok) throw new Error('page HTTP ' + res.status);
   const data = await res.json();
   return (data.parse && data.parse.wikitext && data.parse.wikitext['*']) || '';
@@ -3985,25 +4011,57 @@ function pcgwExtractDates(wikitext){
   while((m = re.exec(wikitext)) !== null){
     const raw = m[2].trim();
     const dm = /^(\d{4})-(\d{2})-(\d{2})$/.exec(raw);
-    const d = dm ? new Date(+dm[1], +dm[2] - 1, +dm[3]) : new Date(raw);
-    if(isNaN(d.getTime())) continue;
-    out.push(String(d.getDate()).padStart(2,'0') + '.' + String(d.getMonth()+1).padStart(2,'0') + '.' + d.getFullYear());
+    if(dm){
+      out.push(dm[3] + '.' + dm[2] + '.' + dm[1]);
+      continue;
+    }
+    const ymOnly = /^(?:[A-Za-z]+\s+)?(\d{4})$/.exec(raw) || /^(\d{4})-\d{2}$/.exec(raw);
+    if(ymOnly){
+      out.push(ymOnly[1]);
+      continue;
+    }
+    if(/\b\d{1,2}\b/.test(raw) && /\b\d{4}\b/.test(raw)){
+      const d = new Date(raw);
+      if(!isNaN(d.getTime())){
+        out.push(String(d.getDate()).padStart(2,'0') + '.' + String(d.getMonth()+1).padStart(2,'0') + '.' + d.getFullYear());
+      }
+    }
   }
   return out;
 }
-function pcgwExtractSize(wikitext){
-  const re = /\|minHD\s*=\s*([^\|\}\n]+)/gi;
-  let m, best = '';
-  while((m = re.exec(wikitext)) !== null){
-    const v = m[1].trim();
-    if(v && (!best || v.length < best.length)) best = v;
-  }
-  const sz = best.match(/(\d+(?:[.,]\d+)?)\s*(GB|MB|TB)/i);
+function pcgwParseSizeStr(raw){
+  const sz = String(raw || '').match(/(\d+(?:[.,]\d+)?)\s*(GB|MB|TB)\b/i);
   if(!sz) return '';
   let num = parseFloat(sz[1].replace(',', '.'));
   let unit = sz[2].toUpperCase();
-  if(unit === 'MB'){ num = num / 1024; unit = 'GB'; }
+  if(unit === 'MB' && num >= 100){ num = num / 1024; unit = 'GB'; }
   return (Math.round(num * 10) / 10) + ' ' + unit;
+}
+function pcgwExtractSizes(wikitext){
+  const out = [];
+  const addFromRe = (re) => {
+    let m;
+    while((m = re.exec(wikitext)) !== null){
+      const parsed = pcgwParseSizeStr(m[1].trim());
+      if(parsed){
+        if(!out.some(x => x.toLowerCase() === parsed.toLowerCase())) out.push(parsed);
+        break;
+      }
+    }
+  };
+  addFromRe(/\|minHD\s*=\s*([^\|\}\n]+)/gi);
+  addFromRe(/\|recHD\s*=\s*([^\|\}\n]+)/gi);
+  return out;
+}
+function pcgwExtractSize(wikitext){
+  return pcgwExtractSizes(wikitext)[0] || '';
+}
+function pcgwExtractSteamId(wikitext){
+  const m1 = /^\|\s*steam\s+appid\s*=\s*(\d+)/im.exec(wikitext || '');
+  if(m1) return m1[1];
+  const m2 = /\{\{\s*Availability\/row\s*\|\s*Steam\s*\|\s*(\d+)/i.exec(wikitext || '');
+  if(m2) return m2[1];
+  return '';
 }
 function pcgwMapToFields(wikitext){
   const out = {};
@@ -4013,13 +4071,13 @@ function pcgwMapToFields(wikitext){
   if(pubs.length) out.pub = pubs.join(', ');
   const dates = pcgwExtractDates(wikitext);
   if(dates.length) out.release = dates[0];
-  const size = pcgwExtractSize(wikitext);
-  if(size) out.size = size;
+  const sizes = pcgwExtractSizes(wikitext);
+  if(sizes.length) out.size = sizes[0];
   return out;
 }
 let LBDB_INDEX = null, LBDB_LOADING = null;
 function normKey(s){
-  return String(s || '').toLowerCase()
+  return deburr(s).toLowerCase()
     .replace(/\.[a-z0-9]+$/i, '')
     .replace(/[\[\]\(\)]/g, ' ')
     .replace(/[:_\-–—.,!®™'’]/g, ' ')
@@ -4148,7 +4206,7 @@ function scoreCandidate(cName, cPlatform, cRelease, fName, fPlatform, fRelease){
         const rm = resolveRawPlatform(raw);
         return (rm ? rm.key : raw).toLowerCase().trim();
       });
-      if(norms.some(cp => cp === fp || cp.includes(fp) || fp.includes(cp))) score += 0.5;
+      if(norms.some(cp => cp === fp)) score += 0.5;
       else score -= 0.4;
     }
   }
@@ -4662,21 +4720,22 @@ function passesFilter(g){
 }
 function passesSearch(g){
   if(!searchTerm) return true;
-  const q = searchTerm.toLowerCase().trim();
+  const q = deburr(searchTerm).toLowerCase().trim();
   if(!q) return true;
-  const name = String(g.name||'').toLowerCase();
-  const alts = (g.alt_names || []).map(s => String(s).toLowerCase());
-  const dev  = String(g.dev ||'').toLowerCase();
-  const pub  = String(g.pub ||'').toLowerCase();
+  const name = deburr(g.name||'').toLowerCase();
+  const alts = (g.alt_names || []).map(s => deburr(s).toLowerCase());
+  const dev  = deburr(g.dev ||'').toLowerCase();
+  const pub  = deburr(g.pub ||'').toLowerCase();
   if(searchFields.name && (name.includes(q) || alts.some(a => a.includes(q)))) return true;
   if(searchFields.dev  && dev.includes(q))  return true;
   if(searchFields.pub  && pub.includes(q))  return true;
   return false;
 }
 function passesAll(g){ return passesFilter(g) && passesSearch(g); }
+const NAME_COLLATOR = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
 function getComparator(){
   switch(sortKey){
-    case 'name':    return (a,b)=> nameKey(a.name).localeCompare(nameKey(b.name));
+    case 'name':    return (a,b)=> NAME_COLLATOR.compare(a.name || '', b.name || '');
     case 'size':    return (a,b)=> sizeKey(a.size) - sizeKey(b.size);
     case 'release': return (a,b)=> releaseKey(a.release || a.ea_release) - releaseKey(b.release || b.ea_release);
     case 'main':    return (a,b)=> hltbMainKey(a.hltb) - hltbMainKey(b.hltb);
@@ -4752,7 +4811,7 @@ function renderToolbar(){
     </div>
     ${tab === 'mods' ? `
 <div style="flex:1; display:flex; justify-content:center; padding:0 1rem;">
-        <div class="mega-btn" onclick="event.preventDefault(); const img = this.querySelector('.demon-icon'); if(img.dataset.booming) return; img.dataset.booming='true'; img.src='https://megalist.neocities.org/pk_boom.gif'; window.open('https://megalist.neocities.org/mpm', '_blank'); setTimeout(() => { img.src='https://megalist.neocities.org/pk_idle.gif'; delete img.dataset.booming; }, 3000);">
+        <div class="mega-btn" onclick="event.preventDefault(); const img = this.querySelector('.demon-icon'); if(img.dataset.booming) return; img.dataset.booming='true'; img.src='https://megalist.neocities.org/pk_boom.gif'; window.open('https://megalist.neocities.org/mpm', '_blank', 'noopener'); setTimeout(() => { img.src='https://megalist.neocities.org/pk_idle.gif'; delete img.dataset.booming; }, 3000);">
           <span class="tooltip">MEGA LIST</span>
           <span class="reveal left">MΞGA</span>
           <img src="https://megalist.neocities.org/pk_idle.gif" class="demon-icon">
@@ -6096,11 +6155,16 @@ function openEditor(g, opts){
             </div>
             <div class="field span-2">
               <label>Video (mp4, played on cards &amp; modal)</label>
-              <input type="text" id="f-video" value="${esc(draft.video||'')}" placeholder="videos/…mp4">
-              <div class="pills" data-field="video"></div>
-              <div class="media-btn-row">
-                <button type="button" class="media-btn steam" id="steam-video">🔍 Steam</button>
-                <button type="button" class="media-btn steamdb" id="steamdb-btn">🎬 SteamDB</button>
+              <div class="img-input">
+                <div class="preview shot-preview" id="video-preview">${draft.video ? `<video src="${esc(resolveImgUrl(draft.video))}" muted loop autoplay playsinline style="width:100%;height:100%;object-fit:cover;display:block;"></video>` : ''}</div>
+                <div class="controls">
+                  <input type="text" id="f-video" value="${esc(draft.video||'')}" placeholder="videos/…mp4">
+                  <div class="pills" data-field="video"></div>
+                  <div class="media-btn-row">
+                    <button type="button" class="media-btn steam" id="steam-video">🔍 Steam</button>
+                    <button type="button" class="media-btn steamdb" id="steamdb-btn">🎬 SteamDB</button>
+                  </div>
+                </div>
               </div>
             </div>
             <div class="field span-2">
@@ -6185,6 +6249,10 @@ function openEditor(g, opts){
   }
   if(qpSteam) qpSteam.addEventListener('input', updateLinkedHighlight);
   if(qpPcgw)  qpPcgw.addEventListener('input', updateLinkedHighlight);
+  const onQpEnter = e => { if(e.key === 'Enter'){ e.preventDefault(); runParse(); } };
+  if(qpSteam) qpSteam.addEventListener('keydown', onQpEnter);
+  if(qpPcgw)  qpPcgw.addEventListener('keydown', onQpEnter);
+  nameInput.addEventListener('keydown', onQpEnter);
   function refreshIdDerived(){
     if(userEditedId) return;
     const d = deriveGameId(nameInput.value, releaseInput.value, eaInput.value, platformInput.value);
@@ -6193,7 +6261,7 @@ function openEditor(g, opts){
   function refreshMatches(){
     const curId = (idInput.value || '').trim();
     const nm = (nameInput.value || '').trim();
-    const exists = !!(MANIFEST.games[curId] || pendingGameWrites.has(curId)) && (curId !== (draft.id || ''));
+    const exists = !!((MANIFEST.games[curId] && !pendingGameDeletes.has(curId)) || pendingGameWrites.has(curId)) && (curId !== (draft.id || ''));
     const matches = findMatches(curId, nm);
     const filtered = isNew
       ? matches.filter(m => m.kind === 'exact' || m.id !== curId)
@@ -6268,6 +6336,7 @@ function openEditor(g, opts){
     $('#f-hltb-raw').value = numeric2 ? '' : (g.hltb || '');
     $('#f-screenshot').dispatchEvent(new Event('input', { bubbles: true }));
     $('#f-logo').dispatchEvent(new Event('input', { bubbles: true }));
+    $('#f-video').dispatchEvent(new Event('input', { bubbles: true }));
     const sv = g.series_status || '';
     $$('#status-row .status-btn').forEach(b => {
       b.classList.remove('on','rerun','optional');
@@ -6397,6 +6466,10 @@ function openEditor(g, opts){
     $('#logo-preview').innerHTML = v ? `<img src="${esc(logoSrc(v))}" alt="">` : '';
     $('#save-logo-local').classList.remove('saved');
   });
+  $('#f-video').addEventListener('input', e => {
+    const v = e.target.value.trim();
+    $('#video-preview').innerHTML = v ? `<video src="${esc(resolveImgUrl(v))}" muted loop autoplay playsinline style="width:100%;height:100%;object-fit:cover;display:block;"></video>` : '';
+  });
   $$('.lock-toggle').forEach(btn => {
     btn.addEventListener('click', e => {
       e.stopPropagation();
@@ -6417,7 +6490,7 @@ function openEditor(g, opts){
     const btn = $('#lbdb-shot'); const orig = btn.innerHTML;
     btn.disabled = true; btn.innerHTML = '…Loading';
     try{
-      const entries = await lbdbSearchShots(nameVal);
+      const entries = await lbdbSearchShots(nameVal); if(!isAlive()) return;
       const items = entries.map(e => ({ url: 'https://images.launchbox-app.com/' + e.screenshot, thumb: 'https://images.launchbox-app.com/' + e.screenshot, label: (e.n || '') + (e.p ? ' · ' + e.p : '') + (e.rel ? ' · ' + e.rel : '') }));
       showLogoPicker('LBDB Shots — ' + nameVal, items, picked => {
         $('#f-screenshot').value = picked.url;
@@ -6430,12 +6503,12 @@ function openEditor(g, opts){
           return { title: 'LBDB Shots — ' + q, items: ents.map(e => ({ url: 'https://images.launchbox-app.com/' + e.screenshot, thumb: 'https://images.launchbox-app.com/' + e.screenshot, label: (e.n || '') + (e.p ? ' · ' + e.p : '') + (e.rel ? ' · ' + e.rel : '') })) };
         }
       });
-    }catch(err){ toast('LBDB: ' + err.message, 'bad'); }
-    finally{ btn.disabled = false; btn.innerHTML = orig; }
+    }catch(err){ if(isAlive()) toast('LBDB: ' + err.message, 'bad'); }
+    finally{ if(isAlive()){ btn.disabled = false; btn.innerHTML = orig; } }
   });
   const openSteamVideoPickerFor = (clips, gameTitle, searchVal) => {
     showVideoPicker('Steam Microtrailers — ' + (gameTitle || searchVal), (clips || []).map(c => ({ url: c.mp4, thumb: c.thumb, label: c.name })), picked => {
-      $('#f-video').value = picked.url;
+      $('#f-video').value = picked.url; $('#f-video').dispatchEvent(new Event('input', { bubbles: true }));
       toast('Microtrailer selected');
     }, {
       searchable: true,
@@ -6464,12 +6537,12 @@ function openEditor(g, opts){
     const btn = $('#steam-video'); const orig = btn.innerHTML;
     btn.disabled = true; btn.innerHTML = '…Loading';
     try{
-      const data = await steamSearch(query);
+      const data = await steamSearch(query); if(!isAlive()) return;
       const list = Array.isArray(data.microtrailers) ? data.microtrailers : [];
       if(!list.length) toast('No microtrailers found on Steam', 'bad');
       openSteamVideoPickerFor(list, data.name || nameVal || query, nameVal || query);
-    }catch(err){ toast('Steam: ' + err.message, 'bad'); }
-    finally{ btn.disabled = false; btn.innerHTML = orig; }
+    }catch(err){ if(isAlive()) toast('Steam: ' + err.message, 'bad'); }
+    finally{ if(isAlive()){ btn.disabled = false; btn.innerHTML = orig; } }
   });
   $('#steamdb-btn').addEventListener('click', () => {
     let appid = parseSteamInput($('#qp-steam')?.value || '');
@@ -6532,7 +6605,7 @@ function openEditor(g, opts){
     const btn = $('#sgdb-logo'); const orig = btn.innerHTML;
     btn.disabled = true; btn.innerHTML = '…Loading';
     try{
-      const data = await sgdbSearch(nameVal);
+      const data = await sgdbSearch(nameVal); if(!isAlive()) return;
       const items = (data.logos || []).map(l => ({ url: l.url, thumb: l.thumb || l.url, label: (l.style || 'logo') + ' · ' + l.width + '×' + l.height }));
       showLogoPicker('SGDB — ' + data.gameName, items, picked => {
         $('#f-logo').value = picked.url;
@@ -6545,8 +6618,8 @@ function openEditor(g, opts){
           return { title: 'SGDB — ' + (d.gameName || q), items: (d.logos || []).map(l => ({ url: l.url, thumb: l.thumb || l.url, label: (l.style || 'logo') + ' · ' + l.width + '×' + l.height })) };
         }
       });
-    }catch(err){ toast('SGDB: ' + err.message, 'bad'); }
-    finally{ btn.disabled = false; btn.innerHTML = orig; }
+    }catch(err){ if(isAlive()) toast('SGDB: ' + err.message, 'bad'); }
+    finally{ if(isAlive()){ btn.disabled = false; btn.innerHTML = orig; } }
   });
   $('#lbdb-logo').addEventListener('click', async () => {
     const nameVal = (nameInput.value || '').trim();
@@ -6554,7 +6627,7 @@ function openEditor(g, opts){
     const btn = $('#lbdb-logo'); const orig = btn.innerHTML;
     btn.disabled = true; btn.innerHTML = '…Loading';
     try{
-      const entries = await lbdbSearchLogos(nameVal);
+      const entries = await lbdbSearchLogos(nameVal); if(!isAlive()) return;
       const items = entries.map(e => ({ url: 'https://images.launchbox-app.com/' + e.logo, thumb: 'https://images.launchbox-app.com/' + e.logo, label: (e.n || '') + (e.p ? ' · ' + e.p : '') + (e.rel ? ' · ' + e.rel : '') }));
       showLogoPicker('LBDB — ' + nameVal, items, picked => {
         $('#f-logo').value = picked.url;
@@ -6567,8 +6640,8 @@ function openEditor(g, opts){
           return { title: 'LBDB — ' + q, items: ents.map(e => ({ url: 'https://images.launchbox-app.com/' + e.logo, thumb: 'https://images.launchbox-app.com/' + e.logo, label: (e.n || '') + (e.p ? ' · ' + e.p : '') + (e.rel ? ' · ' + e.rel : '') })) };
         }
       });
-    }catch(err){ toast('LBDB: ' + err.message, 'bad'); }
-    finally{ btn.disabled = false; btn.innerHTML = orig; }
+    }catch(err){ if(isAlive()) toast('LBDB: ' + err.message, 'bad'); }
+    finally{ if(isAlive()){ btn.disabled = false; btn.innerHTML = orig; } }
   });
   $('#hltb-lookup').addEventListener('click', async () => {
     const steamAppId = parseSteamInput($('#qp-steam')?.value || '');
@@ -6579,6 +6652,7 @@ function openEditor(g, opts){
       btn.disabled = true; btn.innerHTML = '…';
       try {
         const data = await hltbSearchBySteam(steamAppId);
+        if(!isAlive()) return;
         if(data && (data.story || data.extras || data.completionist)) {
            applyHltbData(data);
            toast('HLTB filled by Steam AppID');
@@ -6586,6 +6660,7 @@ function openEditor(g, opts){
            return;
         }
       } catch(e) {}
+      if(!isAlive()) return;
       btn.disabled = false; btn.innerHTML = orig;
     }
 
@@ -6663,7 +6738,7 @@ function openEditor(g, opts){
     if(!id){ toast('ID is required', 'bad'); return; }
     if(!/^[a-z0-9\-]+$/.test(id)){ toast('ID must be lowercase letters, digits, hyphens', 'bad'); return; }
     if(!isAttach && id !== (draft.id || '')){
-      const exists = MANIFEST.games[id] || pendingGameWrites.has(id);
+      const exists = (MANIFEST.games[id] && !pendingGameDeletes.has(id)) || pendingGameWrites.has(id);
       if(exists){ toast('ID already exists — pick it above or change the ID', 'bad'); return; }
     }
     const checkedLists = new Set(
@@ -6832,6 +6907,7 @@ function openEditor(g, opts){
       for(const [slug, s] of pendingSeriesWrites){
         if(s && s.order && s.order.includes(oldId)){
           s.order = s.order.map(x => x === oldId ? id : x);
+          if(s.display && s.display[oldId]){ s.display[id] = s.display[oldId]; delete s.display[oldId]; }
         }
       }
       for(const slug of BSIDES.order){
@@ -6855,6 +6931,7 @@ function openEditor(g, opts){
       }
     }
     {
+      pendingGameDeletes.delete(id); pendingGameDeleteSnapshots.delete(id);
       const prev = MANIFEST.games[id];
       if(!prev) pendingGameWrites.set(id, out);
       else if(jsonEqual(prev, out)) pendingGameWrites.delete(id);
@@ -6955,6 +7032,7 @@ function openEditor(g, opts){
     $('#f-hltb-raw').value = storedDraft.hltbRaw ?? '';
     $('#f-screenshot').dispatchEvent(new Event('input', { bubbles: true }));
     $('#f-logo').dispatchEvent(new Event('input', { bubbles: true }));
+    $('#f-video').dispatchEvent(new Event('input', { bubbles: true }));
     if(storedDraft.flags){
       for(const [k, v] of Object.entries(storedDraft.flags)){
         const b = $('#flag-row').querySelector(`.flag-btn[data-flag="${k}"]`);
@@ -7007,7 +7085,7 @@ function openEditor(g, opts){
     }
     modalSlot._attachId = storedDraft.attachId || null;
     const derivedNow = deriveGameId(nameInput.value, releaseInput.value, eaInput.value, platformInput.value);
-    userEditedId = (idInput.value !== derivedNow);
+    userEditedId = !isNew || (idInput.value !== derivedNow);
     refreshMatches();
     updateLinkedHighlight();
   } else {
@@ -7180,6 +7258,25 @@ function setSrcDot(btn, state){
 function renderVariantPills(results){
   modalSlot._parseResults = results;
   const isEaTarget = modalSlot._targetList === 'early-access';
+  const groupedTextPills = (pairs, destField) => {
+    const grouped = new Map();
+    for(const { src, val } of pairs){
+      const clean = String(val).trim().replace(/\s+/g, ' ');
+      if(!clean) continue;
+      const k = clean.toLowerCase();
+      if(!grouped.has(k)) grouped.set(k, { val: String(val).trim(), display: clean.slice(0, 120), sources: [] });
+      const g = grouped.get(k);
+      if(!g.sources.includes(src)) g.sources.push(src);
+    }
+    return [...grouped.values()].map(g => {
+      if(g.sources.length === 1){
+        const s = g.sources[0];
+        return `<button type="button" class="pill src-${s}" data-field="${destField}" data-value="${esc(g.val)}"><span class="p-src">${s}</span>${esc(g.display)}</button>`;
+      }
+      const badges = g.sources.map(s => `<span class="p-src src-${s}">${s}</span>`).join('');
+      return `<button type="button" class="pill" data-field="${destField}" data-value="${esc(g.val)}">${badges}${esc(g.display)}</button>`;
+    }).join('');
+  };
   const fieldMap = { name:'#f-name', release:'#f-release', platform:'#f-platform', size:'#f-size', dev:'#f-dev', pub:'#f-pub', screenshot:'#f-screenshot', logo:'#f-logo' };
   for(const [field, sel] of Object.entries(fieldMap)){
     const input = modalSlot.querySelector(sel);
@@ -7214,63 +7311,78 @@ function renderVariantPills(results){
       pillsHost.innerHTML = pHtml;
       continue;
     }
-    const pills = [];
+    if(field === 'screenshot' || field === 'logo'){
+      const pills = [];
+      const textFallback = [];
+      for(const src of PARSE_SOURCES){
+        const r = results[src];
+        if(!r || !r.fields) continue;
+        if(field === 'screenshot'){
+          if(src === 'igdb' && r.screenshots && r.screenshots.length){
+            pills.push(`<button type="button" class="pill src-igdb picker" data-field="screenshot" data-picker="igdb-shot"><span class="p-src">igdb</span>${r.screenshots.length} shot${r.screenshots.length===1?'':'s'}</button>`);
+            continue;
+          }
+          if(src === 'steam' && r.screenshots && r.screenshots.length){
+            pills.push(`<button type="button" class="pill src-steam picker" data-field="screenshot" data-picker="steam-shot"><span class="p-src">steam</span>${r.screenshots.length} shot${r.screenshots.length===1?'':'s'}</button>`);
+            continue;
+          }
+          if(src === 'lbdb' && r.entries){
+            const withShots = r.entries.filter(e => e.screenshot);
+            if(withShots.length){
+              pills.push(`<button type="button" class="pill src-lbdb picker" data-field="screenshot" data-picker="lbdb-shot"><span class="p-src">lbdb</span>${withShots.length} shot${withShots.length===1?'':'s'}</button>`);
+              continue;
+            }
+          }
+        }
+        if(field === 'logo'){
+          if(src === 'sgdb' && r.logos && r.logos.length){
+            pills.push(`<button type="button" class="pill src-sgdb picker" data-field="logo" data-picker="sgdb"><span class="p-src">sgdb</span>${r.logos.length} logos</button>`);
+            continue;
+          }
+          if(src === 'lbdb' && r.entries){
+            const withLogos = r.entries.filter(e => e.logo);
+            if(withLogos.length){
+              pills.push(`<button type="button" class="pill src-lbdb picker" data-field="logo" data-picker="lbdb"><span class="p-src">lbdb</span>${withLogos.length} logos</button>`);
+              continue;
+            }
+          }
+        }
+        const val = r.fields[field];
+        if(val !== null && val !== undefined && val !== '') textFallback.push({ src, val });
+      }
+      pillsHost.innerHTML = pills.join('') + groupedTextPills(textFallback, destField);
+      continue;
+    }
+    const pairs = [];
     for(const src of PARSE_SOURCES){
       const r = results[src];
-      if(!r || !r.fields) continue;
-      if(field === 'screenshot'){
-        if(src === 'igdb' && r.screenshots && r.screenshots.length){
-          pills.push(`<button type="button" class="pill src-igdb picker" data-field="screenshot" data-picker="igdb-shot"><span class="p-src">igdb</span>${r.screenshots.length} shot${r.screenshots.length===1?'':'s'}</button>`);
-          continue;
-        }
-        if(src === 'steam' && r.screenshots && r.screenshots.length){
-          pills.push(`<button type="button" class="pill src-steam picker" data-field="screenshot" data-picker="steam-shot"><span class="p-src">steam</span>${r.screenshots.length} shot${r.screenshots.length===1?'':'s'}</button>`);
-          continue;
-        }
-        if(src === 'lbdb' && r.entries){
-          const withShots = r.entries.filter(e => e.screenshot);
-          if(withShots.length){
-            pills.push(`<button type="button" class="pill src-lbdb picker" data-field="screenshot" data-picker="lbdb-shot"><span class="p-src">lbdb</span>${withShots.length} shot${withShots.length===1?'':'s'}</button>`);
-            continue;
-          }
-        }
+      if(!r) continue;
+      if(field === 'size' && Array.isArray(r.sizes) && r.sizes.length){
+        for(const sz of r.sizes) if(sz) pairs.push({ src, val: sz });
+        continue;
       }
-      if(field === 'logo'){
-        if(src === 'sgdb' && r.logos && r.logos.length){
-          pills.push(`<button type="button" class="pill src-sgdb picker" data-field="logo" data-picker="sgdb"><span class="p-src">sgdb</span>${r.logos.length} logos</button>`);
-          continue;
-        }
-        if(src === 'lbdb' && r.entries){
-          const withLogos = r.entries.filter(e => e.logo);
-          if(withLogos.length){
-            pills.push(`<button type="button" class="pill src-lbdb picker" data-field="logo" data-picker="lbdb"><span class="p-src">lbdb</span>${withLogos.length} logos</button>`);
-            continue;
-          }
-        }
-      }
-      if(r.fields[field] === undefined) continue;
+      if(!r.fields || r.fields[field] === undefined) continue;
       const val = r.fields[field];
       if(val === null || val === undefined || val === '') continue;
-      const short = String(val).replace(/\s+/g,' ').slice(0, 120);
-      pills.push(`<button type="button" class="pill src-${src}" data-field="${destField}" data-value="${esc(val)}"><span class="p-src">${src}</span>${esc(short)}</button>`);
+      pairs.push({ src, val });
     }
-    pillsHost.innerHTML = pills.join('');
+    pillsHost.innerHTML = groupedTextPills(pairs, destField);
   }
   const hltbHost = modalSlot.querySelector('.pills[data-field="hltb"]');
   if(hltbHost){
-    const pills = [];
+    const pairs = [];
     for(const src of PARSE_SOURCES){
       const r = results[src];
       if(!r || !r.fields || r.fields.hltb === undefined) continue;
       const val = r.fields.hltb;
-      if(!val) continue;
-      pills.push(`<button type="button" class="pill src-${src}" data-field="hltb" data-value="${esc(val)}"><span class="p-src">${src}</span>${esc(String(val).slice(0, 80))}</button>`);
+      if(val) pairs.push({ src, val });
     }
+    let html = groupedTextPills(pairs, 'hltb');
     if(results.hltb && Array.isArray(results.hltb.hits) && results.hltb.hits.length){
       const n = results.hltb.hits.length;
-      pills.push(`<button type="button" class="pill src-hltb picker" data-field="hltb" data-picker="hltb"><span class="p-src">hltb</span>${n} match${n === 1 ? '' : 'es'}</button>`);
+      html += `<button type="button" class="pill src-hltb picker" data-field="hltb" data-picker="hltb"><span class="p-src">hltb</span>${n} match${n === 1 ? '' : 'es'}</button>`;
     }
-    hltbHost.innerHTML = pills.join('');
+    hltbHost.innerHTML = html;
   }
   const videoHost = modalSlot.querySelector('.pills[data-field="video"]');
   if(videoHost){
@@ -7413,18 +7525,96 @@ async function runParse(){
   const parseSession = modalSlot._sessionId;
   const results = { igdb:null, steam:null, pcgw:null, lbdb:null, hltb:null, sgdb:null };
   locked.forEach(s => { results[s] = prevResults[s] || { fields:{} }; });
-  const tasks = [];
-  if(hasName && !locked.has('igdb')) tasks.push((async () => {
+  let ranSteam = false, ranPcgw = false;
+
+  const runPcgw = async (qName) => {
+    ranPcgw = true;
     try{
-      const hits = await igdbSearch(name);
+      const linked = parsePcgwInput(modalSlot.querySelector('#qp-pcgw')?.value || '');
+      let pageTitle;
+      if(linked){ pageTitle = linked; }
+      else {
+        const hits = await pcgwSearch(qName);
+        if(modalSlot._sessionId !== parseSession) return;
+        if(!hits || !hits.length){ results.pcgw = { fields:{} }; setSrcDot(dots.pcgw, 'notfound'); return; }
+        let best = hits[0], bestScore = -Infinity;
+        for(const h of hits){
+          const s = scoreCandidate(h.title, '', '', qName, formPlatform, formRelease);
+          if(s > bestScore){ bestScore = s; best = h; }
+        }
+        pageTitle = best.title;
+      }
+      const wt = await pcgwGetWikitext(pageTitle);
+      if(modalSlot._sessionId !== parseSession) return;
+      results.pcgw = { fields: pcgwMapToFields(wt), sizes: pcgwExtractSizes(wt), page: pageTitle };
+      setSrcDot(dots.pcgw, 'found');
+      if(pageTitle && nameInput && !nameInput.value.trim()){
+        nameInput.value = pageTitle.replace(/_/g, ' ');
+        nameInput.dispatchEvent(new Event('input', { bubbles: true }));
+      }
+      const pcgwSteamId = pcgwExtractSteamId(wt);
+      const qpSteamEl = modalSlot.querySelector('#qp-steam');
+      if(pcgwSteamId && qpSteamEl && !parseSteamInput(qpSteamEl.value)){
+        qpSteamEl.value = pcgwSteamId;
+        qpSteamEl.classList.add('linked');
+        if(dots.steam && !locked.has('steam')) dots.steam.classList.add('linked');
+      }
+    }catch(e){ if(modalSlot._sessionId === parseSession){ results.pcgw = { error: e.message }; setSrcDot(dots.pcgw, 'error'); } }
+  };
+
+  const runSteam = async (steamIdArg, qName) => {
+    ranSteam = true;
+    try{
+      let data;
+      if(steamIdArg){
+        data = await steamSearch(steamIdArg);
+        if(!data.storeUrl) data.storeUrl = 'https://store.steampowered.com/app/' + steamIdArg + '/';
+      } else { data = await steamSearch(qName); }
+      if(modalSlot._sessionId !== parseSession) return;
+      const steamFields = steamMapToFields(data);
+      const sizes = Array.isArray(data.sizes) && data.sizes.length ? data.sizes : (steamFields.size ? [steamFields.size] : []);
+      results.steam = {
+        fields: steamFields,
+        sizes,
+        appId: data.appId || '',
+        name: data.name || '',
+        query: steamIdArg || qName,
+        storeUrl: data.storeUrl || '',
+        screenshots: Array.isArray(data.screenshots) ? data.screenshots : [],
+        microtrailers: Array.isArray(data.microtrailers) ? data.microtrailers : []
+      };
+      setSrcDot(dots.steam, 'found');
+      if(steamFields.name && nameInput && !nameInput.value.trim()){
+        nameInput.value = steamFields.name;
+        nameInput.dispatchEvent(new Event('input', { bubbles: true }));
+      }
+    }catch(e){ if(modalSlot._sessionId === parseSession){ results.steam = { error: e.message }; setSrcDot(dots.steam, 'error'); } }
+  };
+
+  const preTasks = [];
+  if(linkedPcgwPre && !locked.has('pcgw') && (!hasName || !linkedSteamPre)) preTasks.push(runPcgw(name));
+  if(linkedSteamPre && !hasName && !locked.has('steam')) preTasks.push(runSteam(linkedSteamPre, name));
+  if(preTasks.length){
+    await Promise.all(preTasks);
+    if(modalSlot._sessionId !== parseSession) return;
+  }
+
+  const curName = (nameInput?.value || '').trim();
+  const hasCurName = !!curName;
+  const curSteamId = parseSteamInput(modalSlot.querySelector('#qp-steam')?.value || '');
+  const tasks = [];
+
+  if(hasCurName && !locked.has('igdb')) tasks.push((async () => {
+    try{
+      const hits = await igdbSearch(curName);
       if(modalSlot._sessionId !== parseSession) return;
       if(!hits || !hits.length){ results.igdb = { fields:{} }; setSrcDot(dots.igdb, 'notfound'); return; }
       let best = hits[0], bestScore = -Infinity;
       for(const h of hits){
-        const s = scoreCandidate(h.name, igdbPlatformString(h), igdbReleaseYear(h), name, formPlatform, formRelease);
+        const s = scoreCandidate(h.name, igdbPlatformString(h), igdbReleaseYear(h), curName, formPlatform, formRelease);
         if(s > bestScore){ bestScore = s; best = h; }
       }
-      const nameMismatch = levSimilarity(best.name || '', name) < 0.95;
+      const nameMismatch = levSimilarity(best.name || '', curName) < 0.95;
       const bestYear = igdbReleaseYear(best);
       const wantYear = extractYear(formRelease);
       const yearMismatch = wantYear && bestYear && bestYear !== wantYear;
@@ -7441,87 +7631,37 @@ async function runParse(){
       setSrcDot(dots.igdb, 'found');
     }catch(e){ if(modalSlot._sessionId === parseSession){ results.igdb = { error: e.message }; setSrcDot(dots.igdb, 'error'); } }
   })());
-  if((hasName || linkedSteamPre) && !locked.has('steam')) tasks.push((async () => {
+  if(!ranSteam && (hasCurName || curSteamId) && !locked.has('steam')) tasks.push(runSteam(curSteamId, curName));
+  if(!ranPcgw && (hasCurName || linkedPcgwPre) && !locked.has('pcgw')) tasks.push(runPcgw(curName));
+  if(hasCurName && !locked.has('lbdb')) tasks.push((async () => {
     try{
-      const appidLinked = parseSteamInput(modalSlot.querySelector('#qp-steam')?.value || '');
-      let data;
-      if(appidLinked){
-        data = await steamSearch(appidLinked);
-        if(!data.storeUrl) data.storeUrl = 'https://store.steampowered.com/app/' + appidLinked + '/';
-      } else { data = await steamSearch(name); }
-      if(modalSlot._sessionId !== parseSession) return;
-      const steamFields = steamMapToFields(data);
-      results.steam = {
-        fields: steamFields,
-        appId: data.appId || '',
-        name: data.name || '',
-        query: appidLinked || name,
-        storeUrl: data.storeUrl || '',
-        screenshots: Array.isArray(data.screenshots) ? data.screenshots : [],
-        microtrailers: Array.isArray(data.microtrailers) ? data.microtrailers : []
-      };
-      setSrcDot(dots.steam, 'found');
-      if(!name && steamFields.name && nameInput && !nameInput.value.trim()){
-        nameInput.value = steamFields.name;
-        nameInput.dispatchEvent(new Event('input', { bubbles: true }));
-      }
-    }catch(e){ if(modalSlot._sessionId === parseSession){ results.steam = { error: e.message }; setSrcDot(dots.steam, 'error'); } }
-  })());
-  if((hasName || linkedPcgwPre) && !locked.has('pcgw')) tasks.push((async () => {
-    try{
-      const linked = parsePcgwInput(modalSlot.querySelector('#qp-pcgw')?.value || '');
-      let pageTitle;
-      if(linked){ pageTitle = linked; }
-      else {
-        const hits = await pcgwSearch(name);
-        if(modalSlot._sessionId !== parseSession) return;
-        if(!hits || !hits.length){ results.pcgw = { fields:{} }; setSrcDot(dots.pcgw, 'notfound'); return; }
-        let best = hits[0], bestScore = -Infinity;
-        for(const h of hits){
-          const s = scoreCandidate(h.title, '', '', name, formPlatform, formRelease);
-          if(s > bestScore){ bestScore = s; best = h; }
-        }
-        pageTitle = best.title;
-      }
-      const wt = await pcgwGetWikitext(pageTitle);
-      if(modalSlot._sessionId !== parseSession) return;
-      results.pcgw = { fields: pcgwMapToFields(wt), page: pageTitle };
-      setSrcDot(dots.pcgw, 'found');
-      if(!name && pageTitle && nameInput && !nameInput.value.trim()){
-        nameInput.value = pageTitle.replace(/_/g, ' ');
-        nameInput.dispatchEvent(new Event('input', { bubbles: true }));
-      }
-    }catch(e){ if(modalSlot._sessionId === parseSession){ results.pcgw = { error: e.message }; setSrcDot(dots.pcgw, 'error'); } }
-  })());
-  if(hasName && !locked.has('lbdb')) tasks.push((async () => {
-    try{
-      const entries = await lbdbLookup(name);
+      const entries = await lbdbLookup(curName);
       if(modalSlot._sessionId !== parseSession) return;
       if(!entries || !entries.length){ results.lbdb = { fields:{} }; setSrcDot(dots.lbdb, 'notfound'); return; }
       let best = entries[0], bestScore = -Infinity;
       for(const e of entries){
-        const s = scoreCandidate(e.n || e.name, e.p || '', e.rel || '', name, formPlatform, formRelease);
+        const s = scoreCandidate(e.n || e.name, e.p || '', e.rel || '', curName, formPlatform, formRelease);
         if(s > bestScore){ bestScore = s; best = e; }
       }
       results.lbdb = { fields: lbdbMapToFields(best), entries };
       setSrcDot(dots.lbdb, 'found');
     }catch(e){ if(modalSlot._sessionId === parseSession){ results.lbdb = { error: e.message }; setSrcDot(dots.lbdb, 'error'); } }
   })());
-  if((hasName || linkedSteamPre) && !locked.has('hltb')) tasks.push((async () => {
+  if((hasCurName || curSteamId) && !locked.has('hltb')) tasks.push((async () => {
     try{
-      if(linkedSteamPre){
+      if(curSteamId){
         try{
-          const data = await hltbSearchBySteam(linkedSteamPre);
+          const data = await hltbSearchBySteam(curSteamId);
           if(modalSlot._sessionId !== parseSession) return;
           const fields = hltbMapToFields(data);
           if(fields.hltb){
-            results.hltb = { fields, hits: null, query: name };
+            results.hltb = { fields, hits: null, query: curName };
             setSrcDot(dots.hltb, 'found');
             return;
           }
         }catch(_){}
       }
-      const qName = (nameInput?.value || name || '').trim();
+      const qName = (nameInput?.value || curName || '').trim();
       if(!qName){ if(modalSlot._sessionId === parseSession){ results.hltb = { fields:{} }; setSrcDot(dots.hltb, 'notfound'); } return; }
       const raw = await hltbSearch(qName);
       if(modalSlot._sessionId !== parseSession) return;
@@ -7533,17 +7673,18 @@ async function runParse(){
       setSrcDot(dots.hltb, 'found');
     }catch(e){ if(modalSlot._sessionId === parseSession){ results.hltb = { error: e.message }; setSrcDot(dots.hltb, 'error'); } }
   })());
-  if(hasName && !locked.has('sgdb')) tasks.push((async () => {
+  if(hasCurName && !locked.has('sgdb')) tasks.push((async () => {
     try{
-      const data = await sgdbSearch(name);
+      const data = await sgdbSearch(curName);
       if(modalSlot._sessionId !== parseSession) return;
       if(!data.logos || !data.logos.length){ results.sgdb = { fields:{} }; setSrcDot(dots.sgdb, 'notfound'); return; }
       results.sgdb = { fields:{}, logos: data.logos, gameName: data.gameName };
       setSrcDot(dots.sgdb, 'found');
     }catch(e){ if(modalSlot._sessionId === parseSession){ results.sgdb = { error: e.message }; setSrcDot(dots.sgdb, 'error'); } }
   })());
-  await Promise.all(tasks);
+  if(tasks.length) await Promise.all(tasks);
   if(modalSlot._sessionId !== parseSession) return;
+  PARSE_SOURCES.forEach(s => { if(!locked.has(s)) dots[s]?.classList.remove('loading'); });
   renderVariantPills(results);
   autoAddLinksFromParse(results);
   goBtn.disabled = false;
@@ -7691,8 +7832,8 @@ function openSeriesGamePicker(slug){
   const allGames = [...allIds].filter(id => !pendingGameDeletes.has(id)).map(viewGame).filter(Boolean)
     .sort((a,b) => (a.name||'').localeCompare(b.name||''));
   const renderList = (q) => {
-    const ql = (q||'').toLowerCase().trim();
-    return allGames.filter(g => !ql || String(g.name||'').toLowerCase().includes(ql) || (g.alt_names||[]).some(a => String(a).toLowerCase().includes(ql)));
+    const ql = deburr(q).toLowerCase().trim();
+    return allGames.filter(g => !ql || deburr(g.name||'').toLowerCase().includes(ql) || (g.alt_names||[]).some(a => deburr(a).toLowerCase().includes(ql)));
   };
   seriesSlot._slug = slug;
   seriesSlot.innerHTML = `
@@ -8083,8 +8224,8 @@ function openBsidesGamePicker(slug){
   const allIds = new Set([...Object.keys(MANIFEST.games), ...pendingGameWrites.keys()]);
   const allGames = [...allIds].filter(id => !pendingGameDeletes.has(id)).map(viewGame).filter(Boolean).sort((a,b) => (a.name||'').localeCompare(b.name||''));
   const renderList = (q) => {
-    const ql = (q||'').toLowerCase().trim();
-    return allGames.filter(g => !ql || String(g.name||'').toLowerCase().includes(ql));
+    const ql = deburr(q).toLowerCase().trim();
+    return allGames.filter(g => !ql || deburr(g.name||'').toLowerCase().includes(ql));
   };
   seriesSlot._bslug = slug;
   seriesSlot.innerHTML = `
@@ -8750,7 +8891,9 @@ toolbarEl.addEventListener('click', e => {
 toolbarEl.addEventListener('input', e => {
   if(e.target.id !== 'searchInput') return;
   searchTerm = e.target.value || '';
-  refreshGrid();
+  clearTimeout(toolbarEl._searchTimer);
+  if(!searchTerm.trim()){ refreshGrid(); return; }
+  toolbarEl._searchTimer = setTimeout(refreshGrid, 150);
 });
 document.addEventListener('click', e => {
   if(!e.target.closest('.dd') && !e.target.closest('.toolbar')) closeAllDropdowns();
@@ -9347,6 +9490,7 @@ function gtgPullbackMult(tSec){
   return 1.0;
 }
 function gtgZoomAt(tSec){ const t = Math.min(tSec / 6, 1); return 0.6 + (1.0 - 0.6) * t; }
+let gtgRunToken = 0;
 const gtgState = { diff:'medium', score:0, heartsLeft:3, busy:false, over:false, winner:null, picks:[], locked:false, streak:0, seenIds:new Set(), pullback:{ rafId:null, multiplier:1.0 } };
 function gtgPad4(n){ return String(Math.max(0, n|0)).padStart(4, '0'); }
 function gtgGet(k, fb){ try{ const v = localStorage.getItem(k); return v ? parseInt(v,10)||0 : (fb||0);}catch(e){ return fb||0; } }
@@ -9401,6 +9545,8 @@ function gtgPickSmartDecoys(winner, count, mode, pool){
     const s = gtgSoftConnection(winner, g);
     if(s > 0){ soft.push({ g, tier: s }); }
   }
+  gtgShuffle(hard);
+  gtgShuffle(soft);
   hard.sort((a,b) => a.tier - b.tier);
   soft.sort((a,b) => a.tier - b.tier);
   const picks = [];
@@ -9584,6 +9730,7 @@ function gtgHandlePick(tile){
   if(gtgState.locked || gtgState.over || gtgState.busy) return;
   gtgState.locked = true;
   gtgStopPullback();
+  const myRun = gtgRunToken;
   const pickedId = tile.dataset.gtgId;
   const isCorrect = pickedId === gtgState.winner.id;
   if(isCorrect){
@@ -9601,21 +9748,25 @@ function gtgHandlePick(tile){
     tile.classList.add('gtg-correct');
     gtgSpawnFloatPlus(tile, points);
     setTimeout(() => {
-      if(!gtgBuildRound()) return;
+      if(myRun !== gtgRunToken) return;
+      if(!gtgBuildRound()){ gtgState.locked = false; return; }
       const nextUrl = gtgPickShotUrl(gtgState.winner);
       gtgDoStaticThen(nextUrl, () => gtgRenderTiles());
     }, 600);
   } else {
     tile.classList.add('gtg-wrong');
+    const rightTile = gtgTilesEl.querySelector(`.gtg-tile[data-gtg-id="${CSS.escape(gtgState.winner.id)}"]`);
+    if(rightTile) rightTile.classList.add('gtg-correct');
     gtgFrameEl.classList.add('gtg-shake');
     setTimeout(() => gtgFrameEl.classList.remove('gtg-shake'), 450);
     gtgState.streak = 0; gtgRenderStreak();
     gtgState.heartsLeft--; gtgRenderHearts();
     const isDead = gtgState.heartsLeft <= 0;
     setTimeout(() => {
+      if(myRun !== gtgRunToken) return;
       if(isDead) gtgEndGame();
       else {
-        if(!gtgBuildRound()) return;
+        if(!gtgBuildRound()){ gtgState.locked = false; return; }
         const nextUrl = gtgPickShotUrl(gtgState.winner);
         gtgDoStaticThen(nextUrl, () => gtgRenderTiles());
       }
@@ -9634,6 +9785,7 @@ function gtgEndGame(){
   gtgRefreshScoreboard();
 }
 function gtgStart(diff){
+  gtgRunToken++;
   gtgState.diff = diff;
   gtgState.score = 0;
   gtgState.heartsLeft = GTG_DIFF[diff].hearts;
@@ -9645,11 +9797,17 @@ function gtgStart(diff){
   if(!gtgBuildRound()){ return; }
   gtgShowView('game');
   gtgRenderScore(); gtgRenderHearts(); gtgRenderStreak();
+  const shH = gtgShotEl.clientHeight || 420;
+  const shW = Math.min(gtgShotEl.clientWidth - 12 || 740, Math.round((shH - 12) * 16 / 9));
+  gtgShotFrameEl.style.width = (shW + 4) + 'px';
+  gtgShotFrameEl.style.height = (shH - 8) + 'px';
   const firstUrl = gtgPickShotUrl(gtgState.winner);
   gtgHideShot();
-  gtgRunStatic(400, () => { gtgRenderTiles(); gtgApplyShot(firstUrl); });
+  const myRun = gtgRunToken;
+  gtgRunStatic(400, () => { if(myRun !== gtgRunToken) return; gtgRenderTiles(); gtgApplyShot(firstUrl); });
 }
 function gtgBackToSplash(){
+  gtgRunToken++;
   gtgState.over = false;
   gtgStopPullback();
   gtgGameoverEl.style.display = 'none';
@@ -9657,7 +9815,7 @@ function gtgBackToSplash(){
   gtgRefreshScoreboard();
 }
 function openGTG(){ gtgOverlay.classList.add('open'); document.body.style.overflow = 'hidden'; refreshScrollJumpVisibility(); gtgRefreshScoreboard(); gtgShowView('splash'); }
-function closeGTG(){ gtgOverlay.classList.remove('open'); document.body.style.overflow = ''; gtgStopPullback(); gtgGameoverEl.style.display = 'none'; refreshScrollJumpVisibility(); }
+function closeGTG(){ gtgRunToken++; gtgOverlay.classList.remove('open'); document.body.style.overflow = ''; gtgStopPullback(); gtgGameoverEl.style.display = 'none'; refreshScrollJumpVisibility(); }
 gtgClose.addEventListener('click', closeGTG);
 gtgOverlay.querySelectorAll('[data-gtg-diff]').forEach(b => b.addEventListener('click', () => gtgStart(b.dataset.gtgDiff)));
 gtgOverlay.querySelectorAll('[data-gtg-play-again]').forEach(b => b.addEventListener('click', () => gtgStart(gtgState.diff)));
@@ -9703,6 +9861,7 @@ const DRIFT_QUESTIONS = [
     getValue: g => { const y = extractYear(g.release || g.ea_release); return y ? parseInt(y, 10) : null; },
     bands: { easy:[8, Infinity], medium:[3, 8], hard:[1, 2] } }
 ];
+let driftRunToken = 0;
 const driftState = { bandIndex:0, hpLeft:3, score:0, busy:false, over:false, current:null, lastWinnerId:null, lastQuestionKey:null, correctStreak:0, duosPlayed:0, peekAvailable:false, peekUsedThisRound:false };
 function driftGet(k, fb){ try{ const v = localStorage.getItem(k); return v ? parseInt(v,10)||0 : (fb||0);}catch(e){ return fb||0; } }
 function driftSet(k, v){ try{ localStorage.setItem(k, String(v)); }catch(e){} }
@@ -9894,8 +10053,10 @@ function driftAnswer(side){
   }
   driftState.duosPlayed++;
   if(driftState.duosPlayed % DRIFT_PEEK_EVERY === 0 && !driftState.peekAvailable){ driftState.peekAvailable = true; }
+  const myDriftRun = driftRunToken;
   const delay = band === 'hard' ? 700 : 1100;
   setTimeout(() => {
+    if(myDriftRun !== driftRunToken) return;
     if(driftState.hpLeft <= 0){ driftEndGame(); return; }
     driftNextRound();
   }, delay);
@@ -9926,7 +10087,7 @@ function driftEndGame(){
   driftRefreshScoreboard();
   driftShowView('summary');
 }
-function driftStart(){
+function driftStart(){ driftRunToken++;
   driftState.bandIndex = 0;
   driftState.hpLeft = DRIFT_HP;
   driftState.score = 0;
@@ -9943,9 +10104,9 @@ function driftStart(){
   driftRenderHearts(); driftRenderScore(); driftRenderTier(); driftUpdatePeekButton();
   driftNextRound();
 }
-function driftBackToSplash(){ driftState.over = false; driftRefreshScoreboard(); driftShowView('splash'); }
+function driftBackToSplash(){ driftRunToken++; driftState.over = false; driftRefreshScoreboard(); driftShowView('splash'); }
 function openDRIFT(){ driftOverlay.classList.add('open'); document.body.style.overflow = 'hidden'; refreshScrollJumpVisibility(); driftRefreshScoreboard(); driftShowView('splash'); }
-function closeDRIFT(){ driftOverlay.classList.remove('open'); document.body.style.overflow = ''; refreshScrollJumpVisibility(); }
+function closeDRIFT(){ driftRunToken++; driftOverlay.classList.remove('open'); document.body.style.overflow = ''; refreshScrollJumpVisibility(); }
 driftClose.addEventListener('click', closeDRIFT);
 driftOverlay.querySelectorAll('[data-drift-start]').forEach(b => b.addEventListener('click', driftStart));
 driftOverlay.querySelectorAll('[data-drift-play-again]').forEach(b => b.addEventListener('click', driftStart));
@@ -9977,8 +10138,8 @@ function seriesJumpActiveNow(){
   return best ? (best.getAttribute(attr) || '') : '';
 }
 function renderSeriesJumpGrid(){
-  const q = (seriesJumpSearch.value || '').toLowerCase().trim();
-  const list = seriesJumpItems().filter(s => !q || String(s.name || s.id).toLowerCase().includes(q));
+  const q = deburr(seriesJumpSearch.value).toLowerCase().trim();
+  const list = seriesJumpItems().filter(s => !q || deburr(s.name || s.id).toLowerCase().includes(q));
   if(!list.length){ seriesJumpGrid.innerHTML = `<div class="jump-empty">No matches</div>`; return; }
   seriesJumpGrid.innerHTML = list.map(s => `
     <button class="jump-tile${s.id === seriesJumpActiveSlug ? ' active' : ''}" data-slug="${esc(s.id)}" type="button" title="${esc(s.name || s.id)}">
@@ -10075,10 +10236,7 @@ window.addEventListener('beforeunload', e => {
 document.getElementById('guessBtn').addEventListener('click', openGTG);
 document.getElementById('driftBtn').addEventListener('click', openDRIFT);
 (async function boot(){
-  await loadPlatforms();
-  await loadBsides();
-  await loadProjects();
-  await loadManifest();
+  await Promise.all([loadPlatforms(), loadBsides(), loadProjects(), loadManifest()]);
   if(!manifestLoaded) toast('Failed to load manifest.json — read-only mode', 'bad');
   else restorePendingFromStorage();
   (function restoreLastTab(){
