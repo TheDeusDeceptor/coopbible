@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-11-29T22:06:00Z",
+  "updated": "2026-11-30T00:53:43Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -36125,7 +36125,7 @@
         "installed": false,
         "localCoop": false,
         "authRequired": false,
-        "ownedSteam": false,
+        "ownedSteam": true,
         "gamepass": false
       },
       "series": null,
