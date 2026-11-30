@@ -1,0 +1,38 @@
+{
+  "id": "the-surge-2-2019-pc",
+  "name": "The Surge 2",
+  "platform": "PC",
+  "size": "20 GB",
+  "hltb": "Main: 20, +Extra: 28",
+  "dev": "Deck13",
+  "pub": "Focus Entertainment",
+  "notes": "",
+  "release": "23.09.2019",
+  "ea_release": "",
+  "screenshot": "images/screenshots/the-surge-2-2019-pc.jpg",
+  "logo": "images/logos/the-surge-2-2019-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/644830",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/The_Surge_2",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": true,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

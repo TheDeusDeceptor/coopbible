@@ -1,0 +1,38 @@
+{
+  "id": "ghostrunner-ii-2023-pc",
+  "name": "Ghostrunner II",
+  "platform": "PC",
+  "size": "",
+  "hltb": "Main: 8, +Extra: 11",
+  "dev": "One More Level",
+  "pub": "505 Games",
+  "notes": "",
+  "release": "26.10.2023",
+  "ea_release": "",
+  "screenshot": "images/screenshots/ghostrunner-ii-2023-pc.jpg",
+  "logo": "images/logos/ghostrunner-ii-2023-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2144740",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Ghostrunner_2",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": true,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "collapse-2008-pc",
+  "name": "Collapse",
+  "platform": "PC",
+  "size": "5 GB",
+  "hltb": "Main: 9, +Extra: 11",
+  "dev": "Creoteam",
+  "pub": "Buka",
+  "notes": "",
+  "release": "25.09.2008",
+  "ea_release": "",
+  "screenshot": "https://wkduffy.wordpress.com/wp-content/uploads/2011/04/4fb1.jpg",
+  "logo": "images/logos/collapse-2008-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Collapse",
+      "icon": "pcgw"
+    },
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/289620",
+      "icon": "steam"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": true,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

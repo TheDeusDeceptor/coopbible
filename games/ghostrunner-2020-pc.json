@@ -1,0 +1,38 @@
+{
+  "id": "ghostrunner-2020-pc",
+  "name": "Ghostrunner",
+  "platform": "PC",
+  "size": "22 GB",
+  "hltb": "Main: 7, +Extra: 9",
+  "dev": "One More Level",
+  "pub": "505 Games",
+  "notes": "",
+  "release": "27.10.2020",
+  "ea_release": "",
+  "screenshot": "images/screenshots/ghostrunner-2020-pc.jpg",
+  "logo": "images/logos/ghostrunner-2020-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1139900",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Ghostrunner",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": true,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "alien-isolation-2014-pc",
+  "name": "Alien: Isolation",
+  "platform": "PC",
+  "size": "35 GB",
+  "hltb": "Main: 18, +Extra: 23",
+  "dev": "Creative Assembly",
+  "pub": "SEGA",
+  "notes": "",
+  "release": "06.10.2014",
+  "ea_release": "",
+  "screenshot": "images/screenshots/alien-isolation-2014-pc.jpg",
+  "logo": "images/logos/alien-isolation-2014-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/214490",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Alien_Isolation",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "nosferatu-the-wrath-of-malachi-2003-pc",
+  "name": "Nosferatu: The Wrath of Malachi",
+  "platform": "PC",
+  "size": "0.3 GB",
+  "hltb": "Main: 4, +Extra: 5",
+  "dev": "Idol FX",
+  "pub": "Funbox Media",
+  "notes": "",
+  "release": "21.10.2003",
+  "ea_release": "",
+  "screenshot": "images/screenshots/nosferatu-the-wrath-of-malachi-2003-pc.jpg",
+  "logo": "images/logos/nosferatu-the-wrath-of-malachi-2003-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Nosferatu%3A_The_Wrath_of_Malachi",
+      "icon": "pcgw"
+    },
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/283290",
+      "icon": "steam"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": true,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

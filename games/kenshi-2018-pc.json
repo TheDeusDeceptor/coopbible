@@ -1,0 +1,38 @@
+{
+  "id": "kenshi-2018-pc",
+  "name": "Kenshi",
+  "platform": "PC",
+  "size": "14 GB",
+  "hltb": "Main: 86, +Extra: 134",
+  "dev": "Lo-Fi Games",
+  "pub": "Lo-Fi Games",
+  "notes": "",
+  "release": "06.12.2018",
+  "ea_release": "",
+  "screenshot": "images/screenshots/kenshi-2018-pc.jpg",
+  "logo": "images/logos/kenshi-2018-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/233860",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Kenshi",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": true,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

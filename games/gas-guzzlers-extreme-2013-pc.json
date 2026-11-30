@@ -1,0 +1,38 @@
+{
+  "id": "gas-guzzlers-extreme-2013-pc",
+  "name": "Gas Guzzlers Extreme",
+  "platform": "PC",
+  "size": "12 GB",
+  "hltb": "Main: 10",
+  "dev": "Gamepires",
+  "pub": "Gamepires",
+  "notes": "",
+  "release": "08.10.2013",
+  "ea_release": "",
+  "screenshot": "images/screenshots/gas-guzzlers-extreme-2013-pc.jpg",
+  "logo": "images/logos/gas-guzzlers-extreme-2013-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/243800",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Gas_Guzzlers_Extreme",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": true,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

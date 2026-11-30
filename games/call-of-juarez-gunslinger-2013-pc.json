@@ -1,0 +1,38 @@
+{
+  "id": "call-of-juarez-gunslinger-2013-pc",
+  "name": "Call of Juarez: Gunslinger",
+  "platform": "PC",
+  "size": "5 GB",
+  "hltb": "Main: 5, +Extra: 7",
+  "dev": "Techland",
+  "pub": "Techland",
+  "notes": "",
+  "release": "22.05.2013",
+  "ea_release": "",
+  "screenshot": "images/screenshots/call-of-juarez-gunslinger-2013-pc.jpg",
+  "logo": "images/logos/call-of-juarez-gunslinger-2013-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/204450",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Call_of_Juarez_Gunslinger",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": true,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

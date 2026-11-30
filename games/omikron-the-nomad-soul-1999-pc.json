@@ -1,0 +1,38 @@
+{
+  "id": "omikron-the-nomad-soul-1999-pc",
+  "name": "Omikron: The Nomad Soul",
+  "platform": "PC",
+  "size": "0.3 GB",
+  "hltb": "Main: 14, +Extra: 19",
+  "dev": "Quantic Dream",
+  "pub": "",
+  "notes": "",
+  "release": "29.10.1999",
+  "ea_release": "",
+  "screenshot": "images/screenshots/omikron-the-nomad-soul-1999-pc.jpg",
+  "logo": "images/logos/omikron-the-nomad-soul-1999-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/243000",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Omikron%3A_The_Nomad_Soul",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "grid-legends-2022-pc",
+  "name": "GRID Legends",
+  "platform": "PC",
+  "size": "50 GB",
+  "hltb": "Main: 6, +Extra: 24",
+  "dev": "Codemasters",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "24.02.2022",
+  "ea_release": "",
+  "screenshot": "images/screenshots/grid-legends-2022-pc.jpg",
+  "logo": "images/logos/grid-legends-2022-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1307710",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/GRID_Legends",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

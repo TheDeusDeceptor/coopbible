@@ -1,0 +1,38 @@
+{
+  "id": "necrovision-lost-company-2010-pc",
+  "name": "NecroVisioN: Lost Company",
+  "platform": "PC",
+  "size": "8.5 GB",
+  "hltb": "Main: 5, +Extra: 6",
+  "dev": "The Farm 51",
+  "pub": "Fulqrum Publishing",
+  "notes": "",
+  "release": "19.02.2010",
+  "ea_release": "",
+  "screenshot": "images/screenshots/necrovision-lost-company-2010-pc.jpg",
+  "logo": "images/logos/necrovision-lost-company-2010-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/NecroVisioN%3A_Lost_Company",
+      "icon": "pcgw"
+    },
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/46250",
+      "icon": "steam"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": true,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

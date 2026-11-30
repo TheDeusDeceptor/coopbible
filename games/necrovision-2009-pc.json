@@ -1,0 +1,38 @@
+{
+  "id": "necrovision-2009-pc",
+  "name": "NecroVisioN",
+  "platform": "PC",
+  "size": "8.5 GB",
+  "hltb": "Main: 9, +Extra: 13",
+  "dev": "The Farm 51",
+  "pub": "Fulqrum Publishing",
+  "notes": "",
+  "release": "27.02.2009",
+  "ea_release": "",
+  "screenshot": "images/screenshots/necrovision-2009-pc.jpg",
+  "logo": "images/logos/necrovision-2009-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/NecroVisioN",
+      "icon": "pcgw"
+    },
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/7860",
+      "icon": "steam"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": true,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "nier-replicant-ver-1-22474487139-2021-pc",
+  "name": "NieR Replicant ver.1.22474487139...",
+  "platform": "PC",
+  "size": "26 GB",
+  "hltb": "Main: 20, +Extra: 41",
+  "dev": "Square Enix",
+  "pub": "Square Enix",
+  "notes": "",
+  "release": "23.04.2021",
+  "ea_release": "",
+  "screenshot": "images/screenshots/nier-replicant-ver-1-22474487139-2021-pc.jpg",
+  "logo": "images/logos/nier-replicant-ver-1-22474487139-2021-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/NieR_Replicant",
+      "icon": "pcgw"
+    },
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1113560",
+      "icon": "steam"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": true,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-11-30T00:55:20Z",
+  "updated": "2026-11-30T02:14:26Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -45986,6 +45986,761 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "alpha-protocol-2010-pc": {
+      "id": "alpha-protocol-2010-pc",
+      "name": "Alpha Protocol",
+      "platform": "PC",
+      "size": "12 GB",
+      "hltb": "Main: 13, +Extra: 17",
+      "dev": "Obsidian Entertainment",
+      "pub": "SEGA",
+      "notes": "",
+      "release": "28.05.2010",
+      "ea_release": "",
+      "screenshot": "images/screenshots/alpha-protocol-2010-pc.jpg",
+      "logo": "images/logos/alpha-protocol-2010-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/34010",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Alpha_Protocol",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "alien-isolation-2014-pc": {
+      "id": "alien-isolation-2014-pc",
+      "name": "Alien: Isolation",
+      "platform": "PC",
+      "size": "35 GB",
+      "hltb": "Main: 18, +Extra: 23",
+      "dev": "Creative Assembly",
+      "pub": "SEGA",
+      "notes": "",
+      "release": "06.10.2014",
+      "ea_release": "",
+      "screenshot": "images/screenshots/alien-isolation-2014-pc.jpg",
+      "logo": "images/logos/alien-isolation-2014-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/214490",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Alien_Isolation",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "call-of-juarez-2006-pc": {
+      "id": "call-of-juarez-2006-pc",
+      "name": "Call of Juarez",
+      "platform": "PC",
+      "size": "2 GB",
+      "hltb": "Main: 8, +Extra: 10",
+      "dev": "Techland",
+      "pub": "Techland",
+      "notes": "",
+      "release": "05.09.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-juarez-2006-pc.jpg",
+      "logo": "images/logos/call-of-juarez-2006-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3020",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Juarez",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "call-of-juarez-bound-in-blood-2009-pc": {
+      "id": "call-of-juarez-bound-in-blood-2009-pc",
+      "name": "Call of Juarez: Bound in Blood",
+      "platform": "PC",
+      "size": "4 GB",
+      "hltb": "Main: 7, +Extra: 8",
+      "dev": "Techland",
+      "pub": "Techland",
+      "notes": "",
+      "release": "30.06.2009",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-juarez-bound-in-blood-2009-pc.jpg",
+      "logo": "images/logos/call-of-juarez-bound-in-blood-2009-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/21980",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Juarez%3A_Bound_in_Blood",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "call-of-juarez-gunslinger-2013-pc": {
+      "id": "call-of-juarez-gunslinger-2013-pc",
+      "name": "Call of Juarez: Gunslinger",
+      "platform": "PC",
+      "size": "5 GB",
+      "hltb": "Main: 5, +Extra: 7",
+      "dev": "Techland",
+      "pub": "Techland",
+      "notes": "",
+      "release": "22.05.2013",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-juarez-gunslinger-2013-pc.jpg",
+      "logo": "images/logos/call-of-juarez-gunslinger-2013-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/204450",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Juarez_Gunslinger",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "collapse-2008-pc": {
+      "id": "collapse-2008-pc",
+      "name": "Collapse",
+      "platform": "PC",
+      "size": "5 GB",
+      "hltb": "Main: 9, +Extra: 11",
+      "dev": "Creoteam",
+      "pub": "Buka",
+      "notes": "",
+      "release": "25.09.2008",
+      "ea_release": "",
+      "screenshot": "https://wkduffy.wordpress.com/wp-content/uploads/2011/04/4fb1.jpg",
+      "logo": "images/logos/collapse-2008-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Collapse",
+          "icon": "pcgw"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/289620",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "collapse-the-rage-2010-pc": {
+      "id": "collapse-the-rage-2010-pc",
+      "name": "Collapse: The Rage",
+      "platform": "PC",
+      "size": "3 GB",
+      "hltb": "Main: 4",
+      "dev": "Creoteam",
+      "pub": "Buka",
+      "notes": "",
+      "release": "13.05.2010",
+      "ea_release": "",
+      "screenshot": "images/screenshots/collapse-the-rage-2010-pc.jpg",
+      "logo": "images/logos/collapse-the-rage-2010-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Collapse%3A_The_Rage",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "gas-guzzlers-extreme-2013-pc": {
+      "id": "gas-guzzlers-extreme-2013-pc",
+      "name": "Gas Guzzlers Extreme",
+      "platform": "PC",
+      "size": "12 GB",
+      "hltb": "Main: 10",
+      "dev": "Gamepires",
+      "pub": "Gamepires",
+      "notes": "",
+      "release": "08.10.2013",
+      "ea_release": "",
+      "screenshot": "images/screenshots/gas-guzzlers-extreme-2013-pc.jpg",
+      "logo": "images/logos/gas-guzzlers-extreme-2013-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/243800",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Gas_Guzzlers_Extreme",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "grid-legends-2022-pc": {
+      "id": "grid-legends-2022-pc",
+      "name": "GRID Legends",
+      "platform": "PC",
+      "size": "50 GB",
+      "hltb": "Main: 6, +Extra: 24",
+      "dev": "Codemasters",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "24.02.2022",
+      "ea_release": "",
+      "screenshot": "images/screenshots/grid-legends-2022-pc.jpg",
+      "logo": "images/logos/grid-legends-2022-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1307710",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/GRID_Legends",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "necrovision-2009-pc": {
+      "id": "necrovision-2009-pc",
+      "name": "NecroVisioN",
+      "platform": "PC",
+      "size": "8.5 GB",
+      "hltb": "Main: 9, +Extra: 13",
+      "dev": "The Farm 51",
+      "pub": "Fulqrum Publishing",
+      "notes": "",
+      "release": "27.02.2009",
+      "ea_release": "",
+      "screenshot": "images/screenshots/necrovision-2009-pc.jpg",
+      "logo": "images/logos/necrovision-2009-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/NecroVisioN",
+          "icon": "pcgw"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/7860",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "necrovision-lost-company-2010-pc": {
+      "id": "necrovision-lost-company-2010-pc",
+      "name": "NecroVisioN: Lost Company",
+      "platform": "PC",
+      "size": "8.5 GB",
+      "hltb": "Main: 5, +Extra: 6",
+      "dev": "The Farm 51",
+      "pub": "Fulqrum Publishing",
+      "notes": "",
+      "release": "19.02.2010",
+      "ea_release": "",
+      "screenshot": "images/screenshots/necrovision-lost-company-2010-pc.jpg",
+      "logo": "images/logos/necrovision-lost-company-2010-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/NecroVisioN%3A_Lost_Company",
+          "icon": "pcgw"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/46250",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "nosferatu-the-wrath-of-malachi-2003-pc": {
+      "id": "nosferatu-the-wrath-of-malachi-2003-pc",
+      "name": "Nosferatu: The Wrath of Malachi",
+      "platform": "PC",
+      "size": "0.3 GB",
+      "hltb": "Main: 4, +Extra: 5",
+      "dev": "Idol FX",
+      "pub": "Funbox Media",
+      "notes": "",
+      "release": "21.10.2003",
+      "ea_release": "",
+      "screenshot": "images/screenshots/nosferatu-the-wrath-of-malachi-2003-pc.jpg",
+      "logo": "images/logos/nosferatu-the-wrath-of-malachi-2003-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Nosferatu%3A_The_Wrath_of_Malachi",
+          "icon": "pcgw"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/283290",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "omikron-the-nomad-soul-1999-pc": {
+      "id": "omikron-the-nomad-soul-1999-pc",
+      "name": "Omikron: The Nomad Soul",
+      "platform": "PC",
+      "size": "0.3 GB",
+      "hltb": "Main: 14, +Extra: 19",
+      "dev": "Quantic Dream",
+      "pub": "",
+      "notes": "",
+      "release": "29.10.1999",
+      "ea_release": "",
+      "screenshot": "images/screenshots/omikron-the-nomad-soul-1999-pc.jpg",
+      "logo": "images/logos/omikron-the-nomad-soul-1999-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/243000",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Omikron%3A_The_Nomad_Soul",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "the-surge-2017-pc": {
+      "id": "the-surge-2017-pc",
+      "name": "The Surge",
+      "platform": "PC",
+      "size": "15 GB",
+      "hltb": "Main: 21, +Extra: 29",
+      "dev": "Deck13",
+      "pub": "Focus Entertainment",
+      "notes": "",
+      "release": "15.05.2017",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-surge-2017-pc.jpg",
+      "logo": "images/logos/the-surge-2017-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/378540",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/The_Surge",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "the-surge-2-2019-pc": {
+      "id": "the-surge-2-2019-pc",
+      "name": "The Surge 2",
+      "platform": "PC",
+      "size": "20 GB",
+      "hltb": "Main: 20, +Extra: 28",
+      "dev": "Deck13",
+      "pub": "Focus Entertainment",
+      "notes": "",
+      "release": "23.09.2019",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-surge-2-2019-pc.jpg",
+      "logo": "images/logos/the-surge-2-2019-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/644830",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/The_Surge_2",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "ghostrunner-2020-pc": {
+      "id": "ghostrunner-2020-pc",
+      "name": "Ghostrunner",
+      "platform": "PC",
+      "size": "22 GB",
+      "hltb": "Main: 7, +Extra: 9",
+      "dev": "One More Level",
+      "pub": "505 Games",
+      "notes": "",
+      "release": "27.10.2020",
+      "ea_release": "",
+      "screenshot": "images/screenshots/ghostrunner-2020-pc.jpg",
+      "logo": "images/logos/ghostrunner-2020-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1139900",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Ghostrunner",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "ghostrunner-ii-2023-pc": {
+      "id": "ghostrunner-ii-2023-pc",
+      "name": "Ghostrunner II",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 8, +Extra: 11",
+      "dev": "One More Level",
+      "pub": "505 Games",
+      "notes": "",
+      "release": "26.10.2023",
+      "ea_release": "",
+      "screenshot": "images/screenshots/ghostrunner-ii-2023-pc.jpg",
+      "logo": "images/logos/ghostrunner-ii-2023-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2144740",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Ghostrunner_2",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "kenshi-2018-pc": {
+      "id": "kenshi-2018-pc",
+      "name": "Kenshi",
+      "platform": "PC",
+      "size": "14 GB",
+      "hltb": "Main: 86, +Extra: 134",
+      "dev": "Lo-Fi Games",
+      "pub": "Lo-Fi Games",
+      "notes": "",
+      "release": "06.12.2018",
+      "ea_release": "",
+      "screenshot": "images/screenshots/kenshi-2018-pc.jpg",
+      "logo": "images/logos/kenshi-2018-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/233860",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Kenshi",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "nier-replicant-ver-1-22474487139-2021-pc": {
+      "id": "nier-replicant-ver-1-22474487139-2021-pc",
+      "name": "NieR Replicant ver.1.22474487139...",
+      "platform": "PC",
+      "size": "26 GB",
+      "hltb": "Main: 20, +Extra: 41",
+      "dev": "Square Enix",
+      "pub": "Square Enix",
+      "notes": "",
+      "release": "23.04.2021",
+      "ea_release": "",
+      "screenshot": "images/screenshots/nier-replicant-ver-1-22474487139-2021-pc.jpg",
+      "logo": "images/logos/nier-replicant-ver-1-22474487139-2021-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/NieR_Replicant",
+          "icon": "pcgw"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1113560",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": true,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "nier-automata-2017-pc": {
+      "id": "nier-automata-2017-pc",
+      "name": "NieR: Automata",
+      "platform": "PC",
+      "size": "50 GB",
+      "hltb": "Main: 21, +Extra: 38",
+      "dev": "PlatinumGames",
+      "pub": "Square Enix",
+      "notes": "",
+      "release": "17.03.2017",
+      "ea_release": "",
+      "screenshot": "images/screenshots/nier-automata-2017-pc.jpg",
+      "logo": "images/logos/nier-automata-2017-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/NieR%3A_Automata",
+          "icon": "pcgw"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/524220",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -46935,6 +47690,26 @@
       "portal-2-2011-pc"
     ],
     "backlog": [
+      "nier-automata-2017-pc",
+      "nier-replicant-ver-1-22474487139-2021-pc",
+      "kenshi-2018-pc",
+      "ghostrunner-ii-2023-pc",
+      "ghostrunner-2020-pc",
+      "the-surge-2-2019-pc",
+      "the-surge-2017-pc",
+      "omikron-the-nomad-soul-1999-pc",
+      "nosferatu-the-wrath-of-malachi-2003-pc",
+      "necrovision-lost-company-2010-pc",
+      "necrovision-2009-pc",
+      "grid-legends-2022-pc",
+      "gas-guzzlers-extreme-2013-pc",
+      "collapse-the-rage-2010-pc",
+      "collapse-2008-pc",
+      "call-of-juarez-gunslinger-2013-pc",
+      "call-of-juarez-bound-in-blood-2009-pc",
+      "call-of-juarez-2006-pc",
+      "alien-isolation-2014-pc",
+      "alpha-protocol-2010-pc",
       "the-neverhood-1996-pc",
       "blood-ii-the-chosen-1998-pc",
       "blood-refreshed-supply-2025-pc",

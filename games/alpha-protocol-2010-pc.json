@@ -1,0 +1,38 @@
+{
+  "id": "alpha-protocol-2010-pc",
+  "name": "Alpha Protocol",
+  "platform": "PC",
+  "size": "12 GB",
+  "hltb": "Main: 13, +Extra: 17",
+  "dev": "Obsidian Entertainment",
+  "pub": "SEGA",
+  "notes": "",
+  "release": "28.05.2010",
+  "ea_release": "",
+  "screenshot": "images/screenshots/alpha-protocol-2010-pc.jpg",
+  "logo": "images/logos/alpha-protocol-2010-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/34010",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Alpha_Protocol",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": true,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}
