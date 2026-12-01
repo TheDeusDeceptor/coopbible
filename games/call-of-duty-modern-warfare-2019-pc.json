@@ -1,0 +1,38 @@
+{
+  "id": "call-of-duty-modern-warfare-2019-pc",
+  "name": "Call of Duty: Modern Warfare",
+  "platform": "PC",
+  "size": "175 GB",
+  "hltb": "Main: 6, +Extra: 9",
+  "dev": "Infinity Ward",
+  "pub": "Activision",
+  "notes": "",
+  "release": "25.10.2019",
+  "ea_release": "",
+  "screenshot": "images/screenshots/call-of-duty-modern-warfare-2019-pc.jpg",
+  "logo": "images/logos/call-of-duty-modern-warfare-2019-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2000950",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Modern_Warfare",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "callofduty",
+  "series_status": "done",
+  "series_note": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "call-of-duty-black-ops-2010-pc",
+  "name": "Call of Duty: Black Ops",
+  "platform": "PC",
+  "size": "12 GB",
+  "hltb": "Main: 7, +Extra: 13",
+  "dev": "Treyarch",
+  "pub": "Activision",
+  "notes": "",
+  "release": "09.11.2010",
+  "ea_release": "",
+  "screenshot": "images/screenshots/call-of-duty-black-ops-2010-pc.jpg",
+  "logo": "images/logos/call-of-duty-black-ops-2010-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/42700",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Black_Ops",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "callofduty",
+  "series_status": "done",
+  "series_note": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "call-of-duty-modern-warfare-ii-2022-pc",
+  "name": "Call of Duty: Modern Warfare II",
+  "platform": "PC",
+  "size": "125 GB",
+  "hltb": "Main: 8, +Extra: 12",
+  "dev": "Infinity Ward",
+  "pub": "Activision",
+  "notes": "",
+  "release": "22.10.2022",
+  "ea_release": "",
+  "screenshot": "images/screenshots/call-of-duty-modern-warfare-ii-2022-pc.jpg",
+  "logo": "images/logos/call-of-duty-modern-warfare-ii-2022-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/3595230",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Modern_Warfare_II",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "callofduty",
+  "series_status": "done",
+  "series_note": null
+}

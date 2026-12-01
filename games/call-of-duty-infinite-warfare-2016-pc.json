@@ -1,0 +1,38 @@
+{
+  "id": "call-of-duty-infinite-warfare-2016-pc",
+  "name": "Call of Duty: Infinite Warfare",
+  "platform": "PC",
+  "size": "70 GB",
+  "hltb": "Main: 7, +Extra: 10",
+  "dev": "Infinity Ward",
+  "pub": "Activision",
+  "notes": "",
+  "release": "04.11.2016",
+  "ea_release": "",
+  "screenshot": "images/screenshots/call-of-duty-infinite-warfare-2016-pc.jpg",
+  "logo": "images/logos/call-of-duty-infinite-warfare-2016-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/292730",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Infinite_Warfare",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "callofduty",
+  "series_status": "done",
+  "series_note": null
+}

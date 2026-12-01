@@ -1,0 +1,38 @@
+{
+  "id": "call-of-duty-modern-warfare-4-2026-pc",
+  "name": "Call of Duty: Modern Warfare 4",
+  "platform": "PC",
+  "size": "115 GB",
+  "hltb": "Main: 8, +Extra: 10",
+  "dev": "Infinity Ward",
+  "pub": "Activision",
+  "notes": "",
+  "release": "22.10.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/call-of-duty-modern-warfare-4-2026-pc.jpg",
+  "logo": "images/logos/call-of-duty-modern-warfare-4-2026-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/4435490",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Modern_Warfare_4",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "callofduty",
+  "series_status": "done",
+  "series_note": null
+}

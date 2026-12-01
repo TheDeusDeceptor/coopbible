@@ -1,0 +1,38 @@
+{
+  "id": "call-of-duty-black-ops-cold-war-2020-pc",
+  "name": "Call of Duty: Black Ops Cold War",
+  "platform": "PC",
+  "size": "175 GB",
+  "hltb": "Main: 6, +Extra: 7",
+  "dev": "Treyarch",
+  "pub": "Activision",
+  "notes": "",
+  "release": "13.11.2020",
+  "ea_release": "",
+  "screenshot": "images/screenshots/call-of-duty-black-ops-cold-war-2020-pc.jpg",
+  "logo": "images/logos/call-of-duty-black-ops-cold-war-2020-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1985810",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty_Black_Ops_Cold_War",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "callofduty",
+  "series_status": "done",
+  "series_note": null
+}

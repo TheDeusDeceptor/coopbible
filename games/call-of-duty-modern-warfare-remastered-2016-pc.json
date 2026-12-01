@@ -1,0 +1,38 @@
+{
+  "id": "call-of-duty-modern-warfare-remastered-2016-pc",
+  "name": "Call of Duty: Modern Warfare Remastered",
+  "platform": "PC",
+  "size": "83 GB",
+  "hltb": "Main: 6, +Extra: 8",
+  "dev": "Raven Software, Beenox",
+  "pub": "Activision",
+  "notes": "",
+  "release": "04.11.2016",
+  "ea_release": "",
+  "screenshot": "images/screenshots/call-of-duty-modern-warfare-remastered-2016-pc.jpg",
+  "logo": "images/logos/call-of-duty-modern-warfare-remastered-2016-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/393080",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Modern_Warfare_Remastered",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "callofduty",
+  "series_status": "done",
+  "series_note": null
+}

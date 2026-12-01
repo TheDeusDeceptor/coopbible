@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-01T23:04:39Z",
+  "updated": "2026-12-01T23:49:46Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -26206,8 +26206,8 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
+      "series": "callofduty",
+      "series_status": "done",
       "series_note": null
     },
     "call-of-duty-modern-warfare-3-2011-pc": {
@@ -26244,8 +26244,8 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
+      "series": "callofduty",
+      "series_status": "done",
       "series_note": null
     },
     "call-of-duty-world-at-war-2008-pc": {
@@ -26282,8 +26282,8 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
+      "series": "callofduty",
+      "series_status": "done",
       "series_note": null
     },
     "saints-row-the-third-2011-pc": {
@@ -48044,6 +48044,739 @@
       "series": "callofduty",
       "series_status": "done",
       "series_note": null
+    },
+    "call-of-duty-world-at-war-final-fronts-2008-ps2": {
+      "id": "call-of-duty-world-at-war-final-fronts-2008-ps2",
+      "name": "Call of Duty: World at War Final Fronts",
+      "platform": "PS2",
+      "size": "",
+      "hltb": "Main: 5, +Extra: 7",
+      "dev": "Rebellion Developments",
+      "pub": "Activision",
+      "notes": "",
+      "release": "10.11.2008",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-world-at-war-final-fronts-2008-ps2.jpg",
+      "logo": "images/logos/call-of-duty-world-at-war-final-fronts-2008-ps2.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": null,
+      "series_note": null
+    },
+    "call-of-duty-black-ops-2010-pc": {
+      "id": "call-of-duty-black-ops-2010-pc",
+      "name": "Call of Duty: Black Ops",
+      "platform": "PC",
+      "size": "12 GB",
+      "hltb": "Main: 7, +Extra: 13",
+      "dev": "Treyarch",
+      "pub": "Activision",
+      "notes": "",
+      "release": "09.11.2010",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-black-ops-2010-pc.jpg",
+      "logo": "images/logos/call-of-duty-black-ops-2010-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/42700",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Black_Ops",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": "done",
+      "series_note": null
+    },
+    "call-of-duty-black-ops-ii-2012-pc": {
+      "id": "call-of-duty-black-ops-ii-2012-pc",
+      "name": "Call of Duty: Black Ops II",
+      "platform": "PC",
+      "size": "16 GB",
+      "hltb": "Main: 7, +Extra: 11",
+      "dev": "Treyarch",
+      "pub": "Activision",
+      "notes": "",
+      "release": "12.11.2012",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-black-ops-ii-2012-pc.jpg",
+      "logo": "images/logos/call-of-duty-black-ops-ii-2012-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/202970",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Black_Ops_II",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": "done",
+      "series_note": null
+    },
+    "call-of-duty-black-ops-declassified-2012-psvita": {
+      "id": "call-of-duty-black-ops-declassified-2012-psvita",
+      "name": "Call of Duty: Black Ops Declassified",
+      "platform": "PSVita",
+      "size": "",
+      "hltb": "Main: 2, +Extra: 4",
+      "dev": "nStigate Games",
+      "pub": "Activision",
+      "notes": "",
+      "release": "13.11.2012",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-black-ops-declassified-2012-psvita.jpg",
+      "logo": "images/logos/call-of-duty-black-ops-declassified-2012-psvita.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": null,
+      "series_note": null
+    },
+    "call-of-duty-ghosts-2013-pc": {
+      "id": "call-of-duty-ghosts-2013-pc",
+      "name": "Call of Duty: Ghosts",
+      "platform": "PC",
+      "size": "40 GB",
+      "hltb": "Main: 6, +Extra: 8",
+      "dev": "Infinity Ward",
+      "pub": "Activision",
+      "notes": "",
+      "release": "05.11.2013",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-ghosts-2013-pc.jpg",
+      "logo": "images/logos/call-of-duty-ghosts-2013-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/209160",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Ghosts",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": "done",
+      "series_note": null
+    },
+    "call-of-duty-advanced-warfare-2014-pc": {
+      "id": "call-of-duty-advanced-warfare-2014-pc",
+      "name": "Call of Duty: Advanced Warfare",
+      "platform": "PC",
+      "size": "55 GB",
+      "hltb": "Main: 7, +Extra: 11",
+      "dev": "Sledgehammer Games",
+      "pub": "Activision",
+      "notes": "",
+      "release": "04.11.2014",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-advanced-warfare-2014-pc.jpg",
+      "logo": "images/logos/call-of-duty-advanced-warfare-2014-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/318791",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Advanced_Warfare",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": "done",
+      "series_note": null
+    },
+    "call-of-duty-black-ops-iii-2015-pc": {
+      "id": "call-of-duty-black-ops-iii-2015-pc",
+      "name": "Call of Duty: Black Ops III",
+      "platform": "PC",
+      "size": "100 GB",
+      "hltb": "Main: 9, +Extra: 15",
+      "dev": "Treyarch",
+      "pub": "Activision",
+      "notes": "",
+      "release": "05.11.2015",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-black-ops-iii-2015-pc.jpg",
+      "logo": "images/logos/call-of-duty-black-ops-iii-2015-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/311210",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Black_Ops_III",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": "done",
+      "series_note": null
+    },
+    "call-of-duty-infinite-warfare-2016-pc": {
+      "id": "call-of-duty-infinite-warfare-2016-pc",
+      "name": "Call of Duty: Infinite Warfare",
+      "platform": "PC",
+      "size": "70 GB",
+      "hltb": "Main: 7, +Extra: 10",
+      "dev": "Infinity Ward",
+      "pub": "Activision",
+      "notes": "",
+      "release": "04.11.2016",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-infinite-warfare-2016-pc.jpg",
+      "logo": "images/logos/call-of-duty-infinite-warfare-2016-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/292730",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Infinite_Warfare",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": "done",
+      "series_note": null
+    },
+    "call-of-duty-modern-warfare-remastered-2016-pc": {
+      "id": "call-of-duty-modern-warfare-remastered-2016-pc",
+      "name": "Call of Duty: Modern Warfare Remastered",
+      "platform": "PC",
+      "size": "83 GB",
+      "hltb": "Main: 6, +Extra: 8",
+      "dev": "Raven Software, Beenox",
+      "pub": "Activision",
+      "notes": "",
+      "release": "04.11.2016",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-modern-warfare-remastered-2016-pc.jpg",
+      "logo": "images/logos/call-of-duty-modern-warfare-remastered-2016-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/393080",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Modern_Warfare_Remastered",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": "done",
+      "series_note": null
+    },
+    "call-of-duty-wwii-2017-pc": {
+      "id": "call-of-duty-wwii-2017-pc",
+      "name": "Call of Duty: WWII",
+      "platform": "PC",
+      "size": "163 GB",
+      "hltb": "Main: 7, +Extra: 10",
+      "dev": "Sledgehammer Games, Raven Software",
+      "pub": "Activision",
+      "notes": "",
+      "release": "02.11.2017",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-wwii-2017-pc.jpg",
+      "logo": "images/logos/call-of-duty-wwii-2017-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/476600",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_WWII",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": "done",
+      "series_note": null
+    },
+    "call-of-duty-black-ops-iiii-2018-pc": {
+      "id": "call-of-duty-black-ops-iiii-2018-pc",
+      "name": "Call of Duty: Black Ops IIII",
+      "platform": "PC",
+      "size": "163 GB",
+      "hltb": "Main: 5, +Extra: 17",
+      "dev": "Treyarch",
+      "pub": "Activision",
+      "notes": "",
+      "release": "12.10.2018",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-black-ops-iiii-2018-pc.jpg",
+      "logo": "images/logos/call-of-duty-black-ops-iiii-2018-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Black_Ops_4",
+          "icon": "pcgw"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Black_Ops_IIII",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": null,
+      "series_note": "No single-player campaign."
+    },
+    "call-of-duty-modern-warfare-2019-pc": {
+      "id": "call-of-duty-modern-warfare-2019-pc",
+      "name": "Call of Duty: Modern Warfare",
+      "platform": "PC",
+      "size": "175 GB",
+      "hltb": "Main: 6, +Extra: 9",
+      "dev": "Infinity Ward",
+      "pub": "Activision",
+      "notes": "",
+      "release": "25.10.2019",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-modern-warfare-2019-pc.jpg",
+      "logo": "images/logos/call-of-duty-modern-warfare-2019-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2000950",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Modern_Warfare",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": "done",
+      "series_note": null
+    },
+    "call-of-duty-modern-warfare-2-campaign-remastered-2020-pc": {
+      "id": "call-of-duty-modern-warfare-2-campaign-remastered-2020-pc",
+      "name": "Call of Duty: Modern Warfare 2 Campaign Remastered",
+      "platform": "PC",
+      "size": "80 GB",
+      "hltb": "Main: 6, +Extra: 8",
+      "dev": "Beenox, Infinity Ward",
+      "pub": "Activision",
+      "notes": "",
+      "release": "30.04.2020",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-modern-warfare-2-campaign-remastered-2020-pc.jpg",
+      "logo": "images/logos/call-of-duty-modern-warfare-2-campaign-remastered-2020-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Modern_Warfare_2_Campaign_Remastered",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": "done",
+      "series_note": null
+    },
+    "call-of-duty-black-ops-cold-war-2020-pc": {
+      "id": "call-of-duty-black-ops-cold-war-2020-pc",
+      "name": "Call of Duty: Black Ops Cold War",
+      "platform": "PC",
+      "size": "175 GB",
+      "hltb": "Main: 6, +Extra: 7",
+      "dev": "Treyarch",
+      "pub": "Activision",
+      "notes": "",
+      "release": "13.11.2020",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-black-ops-cold-war-2020-pc.jpg",
+      "logo": "images/logos/call-of-duty-black-ops-cold-war-2020-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1985810",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty_Black_Ops_Cold_War",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": "done",
+      "series_note": null
+    },
+    "call-of-duty-vanguard-2021-pc": {
+      "id": "call-of-duty-vanguard-2021-pc",
+      "name": "Call of Duty: Vanguard",
+      "platform": "PC",
+      "size": "177 GB",
+      "hltb": "Main: 6, +Extra: 9",
+      "dev": "Sledgehammer Games",
+      "pub": "Activision",
+      "notes": "",
+      "release": "05.11.2021",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-vanguard-2021-pc.jpg",
+      "logo": "images/logos/call-of-duty-vanguard-2021-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1985820",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Vanguard",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": "done",
+      "series_note": null
+    },
+    "call-of-duty-modern-warfare-ii-2022-pc": {
+      "id": "call-of-duty-modern-warfare-ii-2022-pc",
+      "name": "Call of Duty: Modern Warfare II",
+      "platform": "PC",
+      "size": "125 GB",
+      "hltb": "Main: 8, +Extra: 12",
+      "dev": "Infinity Ward",
+      "pub": "Activision",
+      "notes": "",
+      "release": "22.10.2022",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-modern-warfare-ii-2022-pc.jpg",
+      "logo": "images/logos/call-of-duty-modern-warfare-ii-2022-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3595230",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Modern_Warfare_II",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": "done",
+      "series_note": null
+    },
+    "call-of-duty-modern-warfare-iii-2023-pc": {
+      "id": "call-of-duty-modern-warfare-iii-2023-pc",
+      "name": "Call of Duty: Modern Warfare III",
+      "platform": "PC",
+      "size": "149 GB",
+      "hltb": "Main: 6, +Extra: 8",
+      "dev": "Sledgehammer Games",
+      "pub": "Activision",
+      "notes": "",
+      "release": "10.11.2023",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-modern-warfare-iii-2023-pc.jpg",
+      "logo": "images/logos/call-of-duty-modern-warfare-iii-2023-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3595270",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Modern_Warfare_III",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": "done",
+      "series_note": null
+    },
+    "call-of-duty-black-ops-6-2024-pc": {
+      "id": "call-of-duty-black-ops-6-2024-pc",
+      "name": "Call of Duty: Black Ops 6",
+      "platform": "PC",
+      "size": "128 GB",
+      "hltb": "Main: 9, +Extra: 11",
+      "dev": "Treyarch",
+      "pub": "Activision",
+      "notes": "",
+      "release": "24.10.2024",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-black-ops-6-2024-pc.jpg",
+      "logo": "images/logos/call-of-duty-black-ops-6-2024-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/4384550",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Black_Ops_6",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": "done",
+      "series_note": null
+    },
+    "call-of-duty-black-ops-7-2025-pc": {
+      "id": "call-of-duty-black-ops-7-2025-pc",
+      "name": "Call of Duty: Black Ops 7",
+      "platform": "PC",
+      "size": "116 GB",
+      "hltb": "Main: 5, +Extra: 27",
+      "dev": "Treyarch",
+      "pub": "Activision",
+      "notes": "",
+      "release": "14.11.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-black-ops-7-2025-pc.jpg",
+      "logo": "images/logos/call-of-duty-black-ops-7-2025-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3606480",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Black_Ops_7",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": null,
+      "series_note": null
+    },
+    "call-of-duty-modern-warfare-4-2026-pc": {
+      "id": "call-of-duty-modern-warfare-4-2026-pc",
+      "name": "Call of Duty: Modern Warfare 4",
+      "platform": "PC",
+      "size": "115 GB",
+      "hltb": "Main: 8, +Extra: 10",
+      "dev": "Infinity Ward",
+      "pub": "Activision",
+      "notes": "",
+      "release": "22.10.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-modern-warfare-4-2026-pc.jpg",
+      "logo": "images/logos/call-of-duty-modern-warfare-4-2026-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/4435490",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Modern_Warfare_4",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": "done",
+      "series_note": null
     }
   },
   "lists": {
@@ -50077,7 +50810,30 @@
         "call-of-duty-2-big-red-one-2005-ps2",
         "call-of-duty-3-2006-x360",
         "call-of-duty-roads-to-victory-2007-psp",
-        "call-of-duty-4-modern-warfare-2007-pc"
+        "call-of-duty-4-modern-warfare-2007-pc",
+        "call-of-duty-world-at-war-2008-pc",
+        "call-of-duty-world-at-war-final-fronts-2008-ps2",
+        "call-of-duty-modern-warfare-2-2009-pc",
+        "call-of-duty-black-ops-2010-pc",
+        "call-of-duty-modern-warfare-3-2011-pc",
+        "call-of-duty-black-ops-ii-2012-pc",
+        "call-of-duty-black-ops-declassified-2012-psvita",
+        "call-of-duty-ghosts-2013-pc",
+        "call-of-duty-advanced-warfare-2014-pc",
+        "call-of-duty-black-ops-iii-2015-pc",
+        "call-of-duty-infinite-warfare-2016-pc",
+        "call-of-duty-modern-warfare-remastered-2016-pc",
+        "call-of-duty-wwii-2017-pc",
+        "call-of-duty-black-ops-iiii-2018-pc",
+        "call-of-duty-modern-warfare-2019-pc",
+        "call-of-duty-modern-warfare-2-campaign-remastered-2020-pc",
+        "call-of-duty-black-ops-cold-war-2020-pc",
+        "call-of-duty-vanguard-2021-pc",
+        "call-of-duty-modern-warfare-ii-2022-pc",
+        "call-of-duty-modern-warfare-iii-2023-pc",
+        "call-of-duty-black-ops-6-2024-pc",
+        "call-of-duty-black-ops-7-2025-pc",
+        "call-of-duty-modern-warfare-4-2026-pc"
       ],
       "display": {}
     }

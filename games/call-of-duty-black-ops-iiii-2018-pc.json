@@ -1,0 +1,38 @@
+{
+  "id": "call-of-duty-black-ops-iiii-2018-pc",
+  "name": "Call of Duty: Black Ops IIII",
+  "platform": "PC",
+  "size": "163 GB",
+  "hltb": "Main: 5, +Extra: 17",
+  "dev": "Treyarch",
+  "pub": "Activision",
+  "notes": "",
+  "release": "12.10.2018",
+  "ea_release": "",
+  "screenshot": "images/screenshots/call-of-duty-black-ops-iiii-2018-pc.jpg",
+  "logo": "images/logos/call-of-duty-black-ops-iiii-2018-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Black_Ops_4",
+      "icon": "pcgw"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Black_Ops_IIII",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "callofduty",
+  "series_status": null,
+  "series_note": "No single-player campaign."
+}

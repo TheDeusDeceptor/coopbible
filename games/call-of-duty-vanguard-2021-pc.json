@@ -1,0 +1,38 @@
+{
+  "id": "call-of-duty-vanguard-2021-pc",
+  "name": "Call of Duty: Vanguard",
+  "platform": "PC",
+  "size": "177 GB",
+  "hltb": "Main: 6, +Extra: 9",
+  "dev": "Sledgehammer Games",
+  "pub": "Activision",
+  "notes": "",
+  "release": "05.11.2021",
+  "ea_release": "",
+  "screenshot": "images/screenshots/call-of-duty-vanguard-2021-pc.jpg",
+  "logo": "images/logos/call-of-duty-vanguard-2021-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1985820",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Vanguard",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "callofduty",
+  "series_status": "done",
+  "series_note": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "call-of-duty-black-ops-iii-2015-pc",
+  "name": "Call of Duty: Black Ops III",
+  "platform": "PC",
+  "size": "100 GB",
+  "hltb": "Main: 9, +Extra: 15",
+  "dev": "Treyarch",
+  "pub": "Activision",
+  "notes": "",
+  "release": "05.11.2015",
+  "ea_release": "",
+  "screenshot": "images/screenshots/call-of-duty-black-ops-iii-2015-pc.jpg",
+  "logo": "images/logos/call-of-duty-black-ops-iii-2015-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/311210",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Black_Ops_III",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "callofduty",
+  "series_status": "done",
+  "series_note": null
+}
