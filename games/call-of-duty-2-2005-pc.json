@@ -1,0 +1,38 @@
+{
+  "id": "call-of-duty-2-2005-pc",
+  "name": "Call of Duty 2",
+  "platform": "PC",
+  "size": "4.6 GB",
+  "hltb": "Main: 8, +Extra: 10",
+  "dev": "Infinity Ward",
+  "pub": "Activision",
+  "notes": "",
+  "release": "25.10.2005",
+  "ea_release": "",
+  "screenshot": "images/screenshots/call-of-duty-2-2005-pc.jpg",
+  "logo": "images/logos/call-of-duty-2-2005-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2630",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty_2",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "callofduty",
+  "series_status": "rerun",
+  "series_note": null
+}

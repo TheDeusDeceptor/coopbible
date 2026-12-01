@@ -1,0 +1,38 @@
+{
+  "id": "call-of-duty-united-offensive-2004-pc",
+  "name": "Call of Duty: United Offensive",
+  "platform": "PC",
+  "size": "2.5 GB",
+  "hltb": "Main: 6, +Extra: 7",
+  "dev": "Gray Matter Studios",
+  "pub": "Activision",
+  "notes": "",
+  "release": "14.09.2004",
+  "ea_release": "",
+  "screenshot": "images/screenshots/call-of-duty-united-offensive-2004-pc.jpg",
+  "logo": "images/logos/call-of-duty-united-offensive-2004-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2640",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_United_Offensive",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "callofduty",
+  "series_status": null,
+  "series_note": null
+}

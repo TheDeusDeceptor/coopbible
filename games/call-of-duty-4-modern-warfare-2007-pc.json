@@ -1,0 +1,33 @@
+{
+  "id": "call-of-duty-4-modern-warfare-2007-pc",
+  "name": "Call of Duty 4: Modern Warfare",
+  "platform": "PC",
+  "size": "8 GB",
+  "hltb": "Main: 7, +Extra: 9",
+  "dev": "Infinity Ward",
+  "pub": "Activision",
+  "notes": "",
+  "release": "05.11.2007",
+  "ea_release": "",
+  "screenshot": "images/screenshots/call-of-duty-4-modern-warfare-2007-pc.jpg",
+  "logo": "images/logos/call-of-duty-4-modern-warfare-2007-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty_4%3A_Modern_Warfare",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "callofduty",
+  "series_status": "done",
+  "series_note": null
+}

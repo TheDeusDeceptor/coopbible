@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-01T08:29:00Z",
+  "updated": "2026-12-01T23:04:39Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -47794,6 +47794,256 @@
       "series": "onimusha",
       "series_status": "done",
       "series_note": null
+    },
+    "call-of-duty-2003-pc": {
+      "id": "call-of-duty-2003-pc",
+      "name": "Call of Duty",
+      "platform": "PC",
+      "size": "1.8 GB",
+      "hltb": "Main: 7, +Extra: 9",
+      "dev": "Infinity Ward",
+      "pub": "Activision",
+      "notes": "",
+      "release": "29.10.2003",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-2003-pc.jpg",
+      "logo": "images/logos/call-of-duty-2003-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": "rerun",
+      "series_note": null
+    },
+    "call-of-duty-united-offensive-2004-pc": {
+      "id": "call-of-duty-united-offensive-2004-pc",
+      "name": "Call of Duty: United Offensive",
+      "platform": "PC",
+      "size": "2.5 GB",
+      "hltb": "Main: 6, +Extra: 7",
+      "dev": "Gray Matter Studios",
+      "pub": "Activision",
+      "notes": "",
+      "release": "14.09.2004",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-united-offensive-2004-pc.jpg",
+      "logo": "images/logos/call-of-duty-united-offensive-2004-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2640",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_United_Offensive",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": null,
+      "series_note": null
+    },
+    "call-of-duty-finest-hour-2004-ps2": {
+      "id": "call-of-duty-finest-hour-2004-ps2",
+      "name": "Call of Duty: Finest Hour",
+      "platform": "PS2",
+      "size": "",
+      "hltb": "Main: 7",
+      "dev": "Spark Unlimited",
+      "pub": "Activision",
+      "notes": "",
+      "release": "16.11.2004",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-finest-hour-2004-ps2.jpg",
+      "logo": "images/logos/call-of-duty-finest-hour-2004-ps2.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": null,
+      "series_note": null
+    },
+    "call-of-duty-2-2005-pc": {
+      "id": "call-of-duty-2-2005-pc",
+      "name": "Call of Duty 2",
+      "platform": "PC",
+      "size": "4.6 GB",
+      "hltb": "Main: 8, +Extra: 10",
+      "dev": "Infinity Ward",
+      "pub": "Activision",
+      "notes": "",
+      "release": "25.10.2005",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-2-2005-pc.jpg",
+      "logo": "images/logos/call-of-duty-2-2005-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2630",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty_2",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": "rerun",
+      "series_note": null
+    },
+    "call-of-duty-2-big-red-one-2005-ps2": {
+      "id": "call-of-duty-2-big-red-one-2005-ps2",
+      "name": "Call of Duty 2: Big Red One",
+      "platform": "PS2",
+      "size": "",
+      "hltb": "Main: 7, +Extra: 8",
+      "dev": "Treyarch",
+      "pub": "Activision",
+      "notes": "",
+      "release": "01.11.2005",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-2-big-red-one-2005-pc.jpg",
+      "logo": "images/logos/call-of-duty-2-big-red-one-2005-pc.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": null,
+      "series_note": null
+    },
+    "call-of-duty-3-2006-x360": {
+      "id": "call-of-duty-3-2006-x360",
+      "name": "Call of Duty 3",
+      "platform": "X360",
+      "size": "",
+      "hltb": "Main: 8, +Extra: 10",
+      "dev": "Treyarch",
+      "pub": "Activision",
+      "notes": "",
+      "release": "07.11.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-3-2006-x360.jpg",
+      "logo": "images/logos/call-of-duty-3-2006-x360.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": null,
+      "series_note": null
+    },
+    "call-of-duty-roads-to-victory-2007-psp": {
+      "id": "call-of-duty-roads-to-victory-2007-psp",
+      "name": "Call of Duty: Roads to Victory",
+      "platform": "PSP",
+      "size": "",
+      "hltb": "Main: 4, +Extra: 5",
+      "dev": "Amaze Entertainment",
+      "pub": "Activision",
+      "notes": "",
+      "release": "13.03.2007",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-roads-to-victory-2007-psp.jpg",
+      "logo": "images/logos/call-of-duty-roads-to-victory-2007-psp.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": null,
+      "series_note": null
+    },
+    "call-of-duty-4-modern-warfare-2007-pc": {
+      "id": "call-of-duty-4-modern-warfare-2007-pc",
+      "name": "Call of Duty 4: Modern Warfare",
+      "platform": "PC",
+      "size": "8 GB",
+      "hltb": "Main: 7, +Extra: 9",
+      "dev": "Infinity Ward",
+      "pub": "Activision",
+      "notes": "",
+      "release": "05.11.2007",
+      "ea_release": "",
+      "screenshot": "images/screenshots/call-of-duty-4-modern-warfare-2007-pc.jpg",
+      "logo": "images/logos/call-of-duty-4-modern-warfare-2007-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty_4%3A_Modern_Warfare",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "callofduty",
+      "series_status": "done",
+      "series_note": null
     }
   },
   "lists": {
@@ -49814,6 +50064,22 @@
           "display_release": "2002 *^_(2025)_^*"
         }
       }
+    },
+    "callofduty": {
+      "id": "callofduty",
+      "name": "Call of Duty",
+      "logo": "images/series/callofduty.png",
+      "order": [
+        "call-of-duty-2003-pc",
+        "call-of-duty-united-offensive-2004-pc",
+        "call-of-duty-finest-hour-2004-ps2",
+        "call-of-duty-2-2005-pc",
+        "call-of-duty-2-big-red-one-2005-ps2",
+        "call-of-duty-3-2006-x360",
+        "call-of-duty-roads-to-victory-2007-psp",
+        "call-of-duty-4-modern-warfare-2007-pc"
+      ],
+      "display": {}
     }
   },
   "series_order": [
@@ -49844,6 +50110,7 @@
     "medalofhonor",
     "deck13",
     "spiders",
-    "onimusha"
+    "onimusha",
+    "callofduty"
   ]
 }
