@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-01T08:20:38Z",
+  "updated": "2026-12-01T08:25:24Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -47638,44 +47638,6 @@
       "series_status": null,
       "series_note": null
     },
-    "onimusha-2-samurai-s-destiny-2025-pc": {
-      "id": "onimusha-2-samurai-s-destiny-2025-pc",
-      "name": "Onimusha 2: Samurai's Destiny",
-      "platform": "PC",
-      "size": "25 GB",
-      "hltb": "Main: 9, +Extra: 11",
-      "dev": "Capcom",
-      "pub": "Capcom",
-      "notes": "",
-      "release": "22.05.2025",
-      "ea_release": "",
-      "screenshot": "images/screenshots/onimusha-2-samurai-s-destiny-remaster-2025-pc.jpg",
-      "logo": "images/logos/onimusha-2-samurai-s-destiny-remaster-2025-pc.png",
-      "links": [
-        {
-          "label": "Steam",
-          "url": "https://store.steampowered.com/app/3046600",
-          "icon": "steam"
-        },
-        {
-          "label": "PCGW",
-          "url": "https://www.pcgamingwiki.com/wiki/Onimusha_2%3A_Samurai's_Destiny",
-          "icon": "pcgw"
-        }
-      ],
-      "alt_names": [],
-      "dlc": [],
-      "flags": {
-        "installed": false,
-        "localCoop": false,
-        "authRequired": false,
-        "ownedSteam": false,
-        "gamepass": false
-      },
-      "series": "onimusha",
-      "series_status": "done",
-      "series_note": null
-    },
     "onimusha-blade-warriors-2003-ps2": {
       "id": "onimusha-blade-warriors-2003-ps2",
       "name": "Onimusha: Blade Warriors",
@@ -47793,6 +47755,44 @@
       },
       "series": "onimusha",
       "series_status": null,
+      "series_note": null
+    },
+    "onimusha-2-samurai-s-destiny-2025-switch": {
+      "id": "onimusha-2-samurai-s-destiny-2025-switch",
+      "name": "Onimusha 2: Samurai's Destiny",
+      "platform": "Switch",
+      "size": "25 GB",
+      "hltb": "Main: 9, +Extra: 11",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "22.05.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/onimusha-2-samurai-s-destiny-remaster-2025-pc.jpg",
+      "logo": "images/logos/onimusha-2-samurai-s-destiny-remaster-2025-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3046600",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Onimusha_2%3A_Samurai's_Destiny",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "onimusha",
+      "series_status": "done",
       "series_note": null
     }
   },
@@ -49800,7 +49800,7 @@
       "order": [
         "onimusha-warlords-2019-pc",
         "genma-onimusha-2002-xbox",
-        "onimusha-2-samurai-s-destiny-2025-pc",
+        "onimusha-2-samurai-s-destiny-2025-switch",
         "onimusha-blade-warriors-2003-ps2",
         "onimusha-3-demon-siege-2004-ps2",
         "onimusha-dawn-of-dreams-2006-ps2",
@@ -49810,7 +49810,7 @@
         "onimusha-warlords-2019-pc": {
           "display_release": "2001 *^_(2019)_^*"
         },
-        "onimusha-2-samurai-s-destiny-2025-pc": {
+        "onimusha-2-samurai-s-destiny-2025-switch": {
           "display_release": "2002 *^_(2025)_^*"
         }
       }
