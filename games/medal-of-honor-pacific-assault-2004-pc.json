@@ -1,0 +1,33 @@
+{
+  "id": "medal-of-honor-pacific-assault-2004-pc",
+  "name": "Medal of Honor: Pacific Assault",
+  "platform": "PC",
+  "size": "",
+  "hltb": "Main: 9, +Extra: 11",
+  "dev": "Electronic Arts Los Angeles",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "02.11.2004",
+  "ea_release": "",
+  "screenshot": "images/screenshots/medal-of-honor-pacific-assault-2004-pc.jpg",
+  "logo": "images/logos/medal-of-honor-pacific-assault-2004-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Medal_of_Honor_Pacific_Assault",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "medalofhonor",
+  "series_status": "done",
+  "series_note": null
+}

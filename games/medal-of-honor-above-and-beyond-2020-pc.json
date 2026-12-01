@@ -1,0 +1,38 @@
+{
+  "id": "medal-of-honor-above-and-beyond-2020-pc",
+  "name": "Medal of Honor: Above and Beyond",
+  "platform": "PC",
+  "size": "180 GB",
+  "hltb": "Main: 10, +Extra: 16",
+  "dev": "Respawn Entertainment",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "10.12.2020",
+  "ea_release": "",
+  "screenshot": "images/screenshots/medal-of-honor-above-and-beyond-2020-pc.jpg",
+  "logo": "images/logos/medal-of-honor-above-and-beyond-2020-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1402320",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Medal_of_Honor%3A_Above_and_Beyond",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "medalofhonor",
+  "series_status": null,
+  "series_note": "VR title."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "medal-of-honor-airborne-2007-pc",
+  "name": "Medal of Honor: Airborne",
+  "platform": "PC",
+  "size": "9 GB",
+  "hltb": "Main: 6, +Extra: 8",
+  "dev": "Electronic Arts Los Angeles",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "04.09.2007",
+  "ea_release": "",
+  "screenshot": "images/screenshots/medal-of-honor-airborne-2007-pc.jpg",
+  "logo": "images/logos/medal-of-honor-airborne-2007-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Medal_of_Honor%3A_Airborne",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "medalofhonor",
+  "series_status": "done",
+  "series_note": null
+}

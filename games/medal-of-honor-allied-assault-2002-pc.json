@@ -3,7 +3,7 @@
   "name": "Medal of Honor: Allied Assault",
   "platform": "PC",
   "size": "1.2 GB",
-  "hltb": "Main: 9, +Extra: 12",
+  "hltb": "Main: 17, +Extra: 21",
   "dev": "2015",
   "pub": "Electronic Arts",
   "notes": "via OpenMoHAA + HaZardModding Coop",
@@ -22,11 +22,11 @@
   "dlc": [
     {
       "name": "Spearhead",
-      "played": false
+      "played": true
     },
     {
       "name": "Breakthrough",
-      "played": false
+      "played": true
     }
   ],
   "flags": {
@@ -36,7 +36,7 @@
     "ownedSteam": false,
     "gamepass": false
   },
-  "series": null,
-  "series_status": null,
-  "series_note": null
+  "series": "medalofhonor",
+  "series_status": "done",
+  "series_note": "**Spearhead** and **Breakthrough** expansions included."
 }

@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-11-30T02:14:26Z",
+  "updated": "2026-12-01T07:45:40Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -27453,7 +27453,7 @@
       "name": "Medal of Honor: Allied Assault",
       "platform": "PC",
       "size": "1.2 GB",
-      "hltb": "Main: 9, +Extra: 12",
+      "hltb": "Main: 17, +Extra: 21",
       "dev": "2015",
       "pub": "Electronic Arts",
       "notes": "via OpenMoHAA + HaZardModding Coop",
@@ -27472,11 +27472,11 @@
       "dlc": [
         {
           "name": "Spearhead",
-          "played": false
+          "played": true
         },
         {
           "name": "Breakthrough",
-          "played": false
+          "played": true
         }
       ],
       "flags": {
@@ -27486,9 +27486,9 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
-      "series_note": null
+      "series": "medalofhonor",
+      "series_status": "done",
+      "series_note": "**Spearhead** and **Breakthrough** expansions included."
     },
     "the-incredible-adventures-of-van-helsing-final-cut-2015-pc": {
       "id": "the-incredible-adventures-of-van-helsing-final-cut-2015-pc",
@@ -46741,6 +46741,424 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "medal-of-honor-1999-psx": {
+      "id": "medal-of-honor-1999-psx",
+      "name": "Medal of Honor",
+      "platform": "PSX",
+      "size": "",
+      "hltb": "Main: 8",
+      "dev": "Dreamworks Interactive",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "31.10.1999",
+      "ea_release": "",
+      "screenshot": "images/screenshots/medal-of-honor-1999-psx.jpg",
+      "logo": "images/logos/medal-of-honor-1999-psx.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "medalofhonor",
+      "series_status": "done",
+      "series_note": null
+    },
+    "medal-of-honor-underground-2000-psx": {
+      "id": "medal-of-honor-underground-2000-psx",
+      "name": "Medal of Honor: Underground",
+      "platform": "PSX",
+      "size": "",
+      "hltb": "Main: 10, +Extra: 11",
+      "dev": "Dreamworks Interactive",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "23.10.2000",
+      "ea_release": "",
+      "screenshot": "images/screenshots/medal-of-honor-underground-2000-psx.jpg",
+      "logo": "images/logos/medal-of-honor-underground-2000-psx.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "medalofhonor",
+      "series_status": "done",
+      "series_note": null
+    },
+    "medal-of-honor-frontline-2002-ps2": {
+      "id": "medal-of-honor-frontline-2002-ps2",
+      "name": "Medal of Honor: Frontline",
+      "platform": "PS2",
+      "size": "",
+      "hltb": "Main: 9, +Extra: 10",
+      "dev": "Electronic Arts Los Angeles",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "28.05.2002",
+      "ea_release": "",
+      "screenshot": "images/screenshots/medal-of-honor-frontline-2002-ps2.jpg",
+      "logo": "images/logos/medal-of-honor-frontline-2002-ps2.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "medalofhonor",
+      "series_status": "done",
+      "series_note": null
+    },
+    "medal-of-honor-rising-sun-2003-ps2": {
+      "id": "medal-of-honor-rising-sun-2003-ps2",
+      "name": "Medal of Honor: Rising Sun",
+      "platform": "PS2",
+      "size": "",
+      "hltb": "Main: 8, +Extra: 9",
+      "dev": "Electronic Arts Los Angeles",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "11.11.2003",
+      "ea_release": "",
+      "screenshot": "images/screenshots/medal-of-honor-rising-sun-2003-ps2.jpg",
+      "logo": "images/logos/medal-of-honor-rising-sun-2003-ps2.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "medalofhonor",
+      "series_status": "done",
+      "series_note": null
+    },
+    "medal-of-honor-infiltrator-2003-gba": {
+      "id": "medal-of-honor-infiltrator-2003-gba",
+      "name": "Medal of Honor: Infiltrator",
+      "platform": "GBA",
+      "size": "",
+      "hltb": "Main: 3, +Extra: 4",
+      "dev": "Netherock",
+      "pub": "Electronic Arts",
+      "notes": "Fuck you.",
+      "release": "17.11.2003",
+      "ea_release": "",
+      "screenshot": "images/screenshots/medal-of-honor-infiltrator-2003-gba.jpg",
+      "logo": "images/logos/medal-of-honor-infiltrator-2003-gba.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "medalofhonor",
+      "series_status": null,
+      "series_note": "*Fuck you.*"
+    },
+    "medal-of-honor-pacific-assault-2004-pc": {
+      "id": "medal-of-honor-pacific-assault-2004-pc",
+      "name": "Medal of Honor: Pacific Assault",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 9, +Extra: 11",
+      "dev": "Electronic Arts Los Angeles",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "02.11.2004",
+      "ea_release": "",
+      "screenshot": "images/screenshots/medal-of-honor-pacific-assault-2004-pc.jpg",
+      "logo": "images/logos/medal-of-honor-pacific-assault-2004-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Medal_of_Honor_Pacific_Assault",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "medalofhonor",
+      "series_status": "done",
+      "series_note": null
+    },
+    "medal-of-honor-european-assault-2005-ps2": {
+      "id": "medal-of-honor-european-assault-2005-ps2",
+      "name": "Medal of Honor: European Assault",
+      "platform": "PS2",
+      "size": "",
+      "hltb": "Main: 6, +Extra: 7",
+      "dev": "Electronic Arts Los Angeles",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "07.06.2005",
+      "ea_release": "",
+      "screenshot": "images/screenshots/medal-of-honor-european-assault-2005-ps2.jpg",
+      "logo": "images/logos/medal-of-honor-european-assault-2005-ps2.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "medalofhonor",
+      "series_status": "done",
+      "series_note": "PAL for **25** FPS, NTSC-U for **20** FPS *smh smh*..."
+    },
+    "medal-of-honor-heroes-2006-psp": {
+      "id": "medal-of-honor-heroes-2006-psp",
+      "name": "Medal of Honor: Heroes",
+      "platform": "PSP",
+      "size": "",
+      "hltb": "Main: 3",
+      "dev": "Team Fusion",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "20.10.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/medal-of-honor-heroes-2006-psp.jpg",
+      "logo": "images/logos/medal-of-honor-heroes-2006-psp.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "medalofhonor",
+      "series_status": "done",
+      "series_note": null
+    },
+    "medal-of-honor-vanguard-2007-ps2": {
+      "id": "medal-of-honor-vanguard-2007-ps2",
+      "name": "Medal of Honor: Vanguard",
+      "platform": "PS2",
+      "size": "",
+      "hltb": "Main: 4, +Extra: 7",
+      "dev": "Electronic Arts Los Angeles",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "25.03.2007",
+      "ea_release": "",
+      "screenshot": "images/screenshots/medal-of-honor-vanguard-2007-ps2.jpg",
+      "logo": "images/logos/medal-of-honor-vanguard-2007-ps2.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "medalofhonor",
+      "series_status": "done",
+      "series_note": null
+    },
+    "medal-of-honor-airborne-2007-pc": {
+      "id": "medal-of-honor-airborne-2007-pc",
+      "name": "Medal of Honor: Airborne",
+      "platform": "PC",
+      "size": "9 GB",
+      "hltb": "Main: 6, +Extra: 8",
+      "dev": "Electronic Arts Los Angeles",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "04.09.2007",
+      "ea_release": "",
+      "screenshot": "images/screenshots/medal-of-honor-airborne-2007-pc.jpg",
+      "logo": "images/logos/medal-of-honor-airborne-2007-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Medal_of_Honor%3A_Airborne",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "medalofhonor",
+      "series_status": "done",
+      "series_note": null
+    },
+    "medal-of-honor-heroes-2-2007-psp": {
+      "id": "medal-of-honor-heroes-2-2007-psp",
+      "name": "Medal of Honor: Heroes 2",
+      "platform": "PSP",
+      "size": "",
+      "hltb": "Main: 4, +Extra: 5",
+      "dev": "Electronic Arts Canada",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "13.11.2007",
+      "ea_release": "",
+      "screenshot": "images/screenshots/medal-of-honor-heroes-2-2007-psp.jpg",
+      "logo": "images/logos/medal-of-honor-heroes-2-2007-psp.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "medalofhonor",
+      "series_status": "done",
+      "series_note": null
+    },
+    "medal-of-honor-2010-pc": {
+      "id": "medal-of-honor-2010-pc",
+      "name": "Medal of Honor",
+      "platform": "PC",
+      "size": "9 GB",
+      "hltb": "Main: 5, +Extra: 6",
+      "dev": "Danger Close Games, DICE",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "12.10.2010",
+      "ea_release": "",
+      "screenshot": "images/screenshots/medal-of-honor-2010-pc.jpg",
+      "logo": "images/logos/medal-of-honor-2010-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/47790",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Medal_of_Honor_(2010)",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "medalofhonor",
+      "series_status": "done",
+      "series_note": null
+    },
+    "medal-of-honor-warfighter-2012-pc": {
+      "id": "medal-of-honor-warfighter-2012-pc",
+      "name": "Medal of Honor: Warfighter",
+      "platform": "PC",
+      "size": "20 GB",
+      "hltb": "Main: 6",
+      "dev": "Danger Close Games",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "23.10.2012",
+      "ea_release": "",
+      "screenshot": "images/screenshots/medal-of-honor-warfighter-2012-pc.jpg",
+      "logo": "images/logos/medal-of-honor-warfighter-2012-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Medal_of_Honor%3A_Warfighter",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "medalofhonor",
+      "series_status": "done",
+      "series_note": null
+    },
+    "medal-of-honor-above-and-beyond-2020-pc": {
+      "id": "medal-of-honor-above-and-beyond-2020-pc",
+      "name": "Medal of Honor: Above and Beyond",
+      "platform": "PC",
+      "size": "180 GB",
+      "hltb": "Main: 10, +Extra: 16",
+      "dev": "Respawn Entertainment",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "10.12.2020",
+      "ea_release": "",
+      "screenshot": "images/screenshots/medal-of-honor-above-and-beyond-2020-pc.jpg",
+      "logo": "images/logos/medal-of-honor-above-and-beyond-2020-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1402320",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Medal_of_Honor%3A_Above_and_Beyond",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "medalofhonor",
+      "series_status": null,
+      "series_note": "VR title."
     }
   },
   "lists": {
@@ -48686,6 +49104,29 @@
           "display_release": "2009 *^_(2010)_^*"
         }
       }
+    },
+    "medalofhonor": {
+      "id": "medalofhonor",
+      "name": "Medal of Honor",
+      "logo": "images/series/medalofhonor.png",
+      "order": [
+        "medal-of-honor-1999-psx",
+        "medal-of-honor-underground-2000-psx",
+        "medal-of-honor-allied-assault-2002-pc",
+        "medal-of-honor-frontline-2002-ps2",
+        "medal-of-honor-rising-sun-2003-ps2",
+        "medal-of-honor-infiltrator-2003-gba",
+        "medal-of-honor-pacific-assault-2004-pc",
+        "medal-of-honor-european-assault-2005-ps2",
+        "medal-of-honor-heroes-2006-psp",
+        "medal-of-honor-vanguard-2007-ps2",
+        "medal-of-honor-airborne-2007-pc",
+        "medal-of-honor-heroes-2-2007-psp",
+        "medal-of-honor-2010-pc",
+        "medal-of-honor-warfighter-2012-pc",
+        "medal-of-honor-above-and-beyond-2020-pc"
+      ],
+      "display": {}
     }
   },
   "series_order": [
@@ -48712,6 +49153,7 @@
     "supermario",
     "grasshoppermanufacture",
     "nomoreheroes",
-    "silenthill"
+    "silenthill",
+    "medalofhonor"
   ]
 }
