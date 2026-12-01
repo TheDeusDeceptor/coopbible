@@ -1,0 +1,38 @@
+{
+  "id": "steelrising-2022-pc",
+  "name": "Steelrising",
+  "platform": "PC",
+  "size": "67 GB",
+  "hltb": "Main: 15, +Extra: 22",
+  "dev": "Spiders",
+  "pub": "Nacon",
+  "notes": "",
+  "release": "08.09.2022",
+  "ea_release": "",
+  "screenshot": "images/screenshots/steelrising-2022-pc.jpg",
+  "logo": "images/logos/steelrising-2022-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1283400",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Steelrising",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "spiders",
+  "series_status": null,
+  "series_note": null
+}

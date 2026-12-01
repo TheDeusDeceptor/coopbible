@@ -1,0 +1,38 @@
+{
+  "id": "faery-legends-of-avalon-2011-pc",
+  "name": "Faery: Legends of Avalon",
+  "platform": "PC",
+  "size": "1 GB",
+  "hltb": "Main: 6, +Extra: 8",
+  "dev": "Spiders",
+  "pub": "Focus Entertainment",
+  "notes": "",
+  "release": "06.05.2011",
+  "ea_release": "",
+  "screenshot": "images/screenshots/faery-legends-of-avalon-2011-pc.jpg",
+  "logo": "images/logos/faery-legends-of-avalon-2011-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/303790",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Faery%3A_Legends_of_Avalon",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "spiders",
+  "series_status": null,
+  "series_note": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "greedfall-the-dying-world-2026-pc",
+  "name": "GreedFall: The Dying World",
+  "platform": "PC",
+  "size": "30 GB",
+  "hltb": "Main: 40, +Extra: 55",
+  "dev": "Spiders",
+  "pub": "Nacon",
+  "notes": "",
+  "release": "10.03.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/greedfall-the-dying-world-2026-pc.jpg",
+  "logo": "images/logos/greedfall-the-dying-world-2026-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1997660",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/GreedFall%3A_The_Dying_World",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "spiders",
+  "series_status": null,
+  "series_note": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "blood-knights-2013-pc",
+  "name": "Blood Knights",
+  "platform": "PC",
+  "size": "3 GB",
+  "hltb": "Main: 4, +Extra: 5",
+  "dev": "Deck 13",
+  "pub": "Kalypso Media",
+  "notes": "",
+  "release": "13.11.2013",
+  "ea_release": "",
+  "screenshot": "images/screenshots/blood-knights-2013-pc.jpg",
+  "logo": "images/logos/blood-knights-2013-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/258220",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Blood_Knights",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "deck13",
+  "series_status": null,
+  "series_note": null
+}

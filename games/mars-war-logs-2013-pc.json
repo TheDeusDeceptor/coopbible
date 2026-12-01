@@ -1,0 +1,38 @@
+{
+  "id": "mars-war-logs-2013-pc",
+  "name": "Mars: War Logs",
+  "platform": "PC",
+  "size": "3 GB",
+  "hltb": "Main: 9, +Extra: 13",
+  "dev": "Spiders",
+  "pub": "Focus Entertainment",
+  "notes": "",
+  "release": "26.04.2013",
+  "ea_release": "",
+  "screenshot": "images/screenshots/mars-war-logs-2013-pc.jpg",
+  "logo": "images/logos/mars-war-logs-2013-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/232750",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Mars_War_Logs",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "spiders",
+  "series_status": null,
+  "series_note": null
+}

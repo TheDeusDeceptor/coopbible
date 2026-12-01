@@ -1,0 +1,38 @@
+{
+  "id": "of-orcs-and-men-2012-pc",
+  "name": "Of Orcs and Men",
+  "platform": "PC",
+  "size": "6 GB",
+  "hltb": "Main: 12, +Extra: 15",
+  "dev": "Spiders, Cyanide Studio",
+  "pub": "Focus Entertainment",
+  "notes": "",
+  "release": "11.10.2012",
+  "ea_release": "",
+  "screenshot": "images/screenshots/of-orcs-and-men-2012-pc.jpg",
+  "logo": "images/logos/of-orcs-and-men-2012-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/216910",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Of_Orcs_and_Men",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "spiders",
+  "series_status": null,
+  "series_note": null
+}

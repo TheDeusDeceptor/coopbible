@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-01T07:45:40Z",
+  "updated": "2026-12-01T08:20:38Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -33060,8 +33060,8 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
+      "series": "deck13",
+      "series_status": "done",
       "series_note": null
     },
     "mercenary-kings-reloaded-edition-2014-pc": {
@@ -46510,7 +46510,7 @@
         "ownedSteam": true,
         "gamepass": false
       },
-      "series": null,
+      "series": "deck13",
       "series_status": null,
       "series_note": null
     },
@@ -46548,7 +46548,7 @@
         "ownedSteam": true,
         "gamepass": false
       },
-      "series": null,
+      "series": "deck13",
       "series_status": null,
       "series_note": null
     },
@@ -47082,7 +47082,7 @@
         "installed": false,
         "localCoop": false,
         "authRequired": false,
-        "ownedSteam": false,
+        "ownedSteam": true,
         "gamepass": false
       },
       "series": "medalofhonor",
@@ -47159,6 +47159,641 @@
       "series": "medalofhonor",
       "series_status": null,
       "series_note": "VR title."
+    },
+    "venetica-2009-pc": {
+      "id": "venetica-2009-pc",
+      "name": "Venetica",
+      "platform": "PC",
+      "size": "16 GB",
+      "hltb": "Main: 19, +Extra: 22",
+      "dev": "Deck 13",
+      "pub": "DTP Entertainment",
+      "notes": "",
+      "release": "04.09.2009",
+      "ea_release": "",
+      "screenshot": "https://images.launchbox-app.com/b5a76d1c-4e85-4998-90fe-d07e43c9cce4.jpg",
+      "logo": "https://cdn2.steamgriddb.com/logo/997d65ebbfe1de2c45d3f44fca0504d7.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Venetica",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "deck13",
+      "series_status": null,
+      "series_note": null
+    },
+    "blood-knights-2013-pc": {
+      "id": "blood-knights-2013-pc",
+      "name": "Blood Knights",
+      "platform": "PC",
+      "size": "3 GB",
+      "hltb": "Main: 4, +Extra: 5",
+      "dev": "Deck 13",
+      "pub": "Kalypso Media",
+      "notes": "",
+      "release": "13.11.2013",
+      "ea_release": "",
+      "screenshot": "images/screenshots/blood-knights-2013-pc.jpg",
+      "logo": "images/logos/blood-knights-2013-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/258220",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Blood_Knights",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "deck13",
+      "series_status": null,
+      "series_note": null
+    },
+    "lords-of-the-fallen-2014-pc": {
+      "id": "lords-of-the-fallen-2014-pc",
+      "name": "Lords of the Fallen",
+      "platform": "PC",
+      "size": "25 GB",
+      "hltb": "Main: 15, +Extra: 21",
+      "dev": "CI Games, Deck 13",
+      "pub": "CI Games",
+      "notes": "",
+      "release": "28.10.2014",
+      "ea_release": "",
+      "screenshot": "images/screenshots/lords-of-the-fallen-2014-pc.jpg",
+      "logo": "images/logos/lords-of-the-fallen-2014-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/265300",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Lords_of_the_Fallen",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": "deck13",
+      "series_status": "done",
+      "series_note": null
+    },
+    "faery-legends-of-avalon-2011-pc": {
+      "id": "faery-legends-of-avalon-2011-pc",
+      "name": "Faery: Legends of Avalon",
+      "platform": "PC",
+      "size": "1 GB",
+      "hltb": "Main: 6, +Extra: 8",
+      "dev": "Spiders",
+      "pub": "Focus Entertainment",
+      "notes": "",
+      "release": "06.05.2011",
+      "ea_release": "",
+      "screenshot": "images/screenshots/faery-legends-of-avalon-2011-pc.jpg",
+      "logo": "images/logos/faery-legends-of-avalon-2011-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/303790",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Faery%3A_Legends_of_Avalon",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "spiders",
+      "series_status": null,
+      "series_note": null
+    },
+    "of-orcs-and-men-2012-pc": {
+      "id": "of-orcs-and-men-2012-pc",
+      "name": "Of Orcs and Men",
+      "platform": "PC",
+      "size": "6 GB",
+      "hltb": "Main: 12, +Extra: 15",
+      "dev": "Spiders, Cyanide Studio",
+      "pub": "Focus Entertainment",
+      "notes": "",
+      "release": "11.10.2012",
+      "ea_release": "",
+      "screenshot": "images/screenshots/of-orcs-and-men-2012-pc.jpg",
+      "logo": "images/logos/of-orcs-and-men-2012-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/216910",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Of_Orcs_and_Men",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "spiders",
+      "series_status": null,
+      "series_note": null
+    },
+    "mars-war-logs-2013-pc": {
+      "id": "mars-war-logs-2013-pc",
+      "name": "Mars: War Logs",
+      "platform": "PC",
+      "size": "3 GB",
+      "hltb": "Main: 9, +Extra: 13",
+      "dev": "Spiders",
+      "pub": "Focus Entertainment",
+      "notes": "",
+      "release": "26.04.2013",
+      "ea_release": "",
+      "screenshot": "images/screenshots/mars-war-logs-2013-pc.jpg",
+      "logo": "images/logos/mars-war-logs-2013-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/232750",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Mars_War_Logs",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "spiders",
+      "series_status": null,
+      "series_note": null
+    },
+    "bound-by-flame-2014-pc": {
+      "id": "bound-by-flame-2014-pc",
+      "name": "Bound By Flame",
+      "platform": "PC",
+      "size": "6 GB",
+      "hltb": "Main: 13, +Extra: 17",
+      "dev": "Spiders",
+      "pub": "Focus Entertainment",
+      "notes": "",
+      "release": "08.05.2014",
+      "ea_release": "",
+      "screenshot": "images/screenshots/bound-by-flame-2014-pc.jpg",
+      "logo": "images/logos/bound-by-flame-2014-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/243930",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Bound_by_Flame",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "spiders",
+      "series_status": null,
+      "series_note": null
+    },
+    "the-technomancer-2016-pc": {
+      "id": "the-technomancer-2016-pc",
+      "name": "The Technomancer",
+      "platform": "PC",
+      "size": "11 GB",
+      "hltb": "Main: 19, +Extra: 27",
+      "dev": "Spiders",
+      "pub": "Focus Entertainment",
+      "notes": "",
+      "release": "28.06.2016",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-technomancer-2016-pc.jpg",
+      "logo": "images/logos/the-technomancer-2016-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/338390",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/The_Technomancer",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "spiders",
+      "series_status": null,
+      "series_note": null
+    },
+    "greedfall-2019-pc": {
+      "id": "greedfall-2019-pc",
+      "name": "GreedFall",
+      "platform": "PC",
+      "size": "25 GB",
+      "hltb": "Main: 23, +Extra: 41",
+      "dev": "Spiders",
+      "pub": "Focus Entertainment",
+      "notes": "",
+      "release": "09.09.2019",
+      "ea_release": "",
+      "screenshot": "images/screenshots/greedfall-2019-pc.jpg",
+      "logo": "images/logos/greedfall-2019-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/606880",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Greedfall",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "spiders",
+      "series_status": null,
+      "series_note": null
+    },
+    "steelrising-2022-pc": {
+      "id": "steelrising-2022-pc",
+      "name": "Steelrising",
+      "platform": "PC",
+      "size": "67 GB",
+      "hltb": "Main: 15, +Extra: 22",
+      "dev": "Spiders",
+      "pub": "Nacon",
+      "notes": "",
+      "release": "08.09.2022",
+      "ea_release": "",
+      "screenshot": "images/screenshots/steelrising-2022-pc.jpg",
+      "logo": "images/logos/steelrising-2022-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1283400",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Steelrising",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "spiders",
+      "series_status": null,
+      "series_note": null
+    },
+    "greedfall-the-dying-world-2026-pc": {
+      "id": "greedfall-the-dying-world-2026-pc",
+      "name": "GreedFall: The Dying World",
+      "platform": "PC",
+      "size": "30 GB",
+      "hltb": "Main: 40, +Extra: 55",
+      "dev": "Spiders",
+      "pub": "Nacon",
+      "notes": "",
+      "release": "10.03.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/greedfall-the-dying-world-2026-pc.jpg",
+      "logo": "images/logos/greedfall-the-dying-world-2026-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1997660",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/GreedFall%3A_The_Dying_World",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "spiders",
+      "series_status": null,
+      "series_note": null
+    },
+    "onimusha-warlords-2019-pc": {
+      "id": "onimusha-warlords-2019-pc",
+      "name": "Onimusha: Warlords",
+      "platform": "PC",
+      "size": "14 GB",
+      "hltb": "Main: 5, +Extra: 6",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "15.01.2019",
+      "ea_release": "",
+      "screenshot": "images/screenshots/onimusha-warlords-2019-pc.jpg",
+      "logo": "images/logos/onimusha-warlords-2019-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/761600",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Onimusha%3A_Warlords_HD",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "onimusha",
+      "series_status": "done",
+      "series_note": null
+    },
+    "genma-onimusha-2002-xbox": {
+      "id": "genma-onimusha-2002-xbox",
+      "name": "Genma Onimusha",
+      "platform": "XBOX",
+      "size": "",
+      "hltb": "Main: 5, +Extra: 6",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "28.01.2002",
+      "ea_release": "",
+      "screenshot": "images/screenshots/genma-onimusha-2002-xbox.jpg",
+      "logo": "images/logos/genma-onimusha-2002-xbox.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "onimusha",
+      "series_status": null,
+      "series_note": null
+    },
+    "onimusha-2-samurai-s-destiny-2025-pc": {
+      "id": "onimusha-2-samurai-s-destiny-2025-pc",
+      "name": "Onimusha 2: Samurai's Destiny",
+      "platform": "PC",
+      "size": "25 GB",
+      "hltb": "Main: 9, +Extra: 11",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "22.05.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/onimusha-2-samurai-s-destiny-remaster-2025-pc.jpg",
+      "logo": "images/logos/onimusha-2-samurai-s-destiny-remaster-2025-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3046600",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Onimusha_2%3A_Samurai's_Destiny",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "onimusha",
+      "series_status": "done",
+      "series_note": null
+    },
+    "onimusha-blade-warriors-2003-ps2": {
+      "id": "onimusha-blade-warriors-2003-ps2",
+      "name": "Onimusha: Blade Warriors",
+      "platform": "PS2",
+      "size": "",
+      "hltb": "Main: 1, +Extra: 5",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "27.11.2003",
+      "ea_release": "",
+      "screenshot": "images/screenshots/onimusha-blade-warriors-2003-ps2.jpg",
+      "logo": "images/logos/onimusha-blade-warriors-2003-ps2.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "onimusha",
+      "series_status": null,
+      "series_note": null
+    },
+    "onimusha-3-demon-siege-2004-ps2": {
+      "id": "onimusha-3-demon-siege-2004-ps2",
+      "name": "Onimusha 3: Demon Siege",
+      "platform": "PS2",
+      "size": "",
+      "hltb": "Main: 12, +Extra: 13",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "26.02.2004",
+      "ea_release": "",
+      "screenshot": "images/screenshots/onimusha-3-demon-siege-2004-ps2.jpg",
+      "logo": "images/logos/onimusha-3-demon-siege-2004-ps2.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "onimusha",
+      "series_status": "done",
+      "series_note": null
+    },
+    "onimusha-dawn-of-dreams-2006-ps2": {
+      "id": "onimusha-dawn-of-dreams-2006-ps2",
+      "name": "Onimusha: Dawn of Dreams",
+      "platform": "PS2",
+      "size": "",
+      "hltb": "Main: 19, +Extra: 24",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "26.01.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/onimusha-dawn-of-dreams-2006-ps2.jpg",
+      "logo": "images/logos/onimusha-dawn-of-dreams-2006-ps2.png",
+      "links": [],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "onimusha",
+      "series_status": "done",
+      "series_note": null
+    },
+    "onimusha-way-of-the-sword-2026-pc": {
+      "id": "onimusha-way-of-the-sword-2026-pc",
+      "name": "Onimusha: Way of the Sword",
+      "platform": "PC",
+      "size": "50 GB",
+      "hltb": "Main: 23, +Extra: 30",
+      "dev": "Capcom",
+      "pub": "Capcom",
+      "notes": "",
+      "release": "03.09.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/onimusha-way-of-the-sword-2026-pc.jpg",
+      "logo": "images/logos/onimusha-way-of-the-sword-2026-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2638890",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Onimusha%3A_Way_of_the_Sword",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "onimusha",
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -49127,6 +49762,58 @@
         "medal-of-honor-above-and-beyond-2020-pc"
       ],
       "display": {}
+    },
+    "deck13": {
+      "id": "deck13",
+      "name": "Deck 13",
+      "logo": "images/series/deck13.png",
+      "order": [
+        "venetica-2009-pc",
+        "blood-knights-2013-pc",
+        "lords-of-the-fallen-2014-pc",
+        "the-surge-2017-pc",
+        "the-surge-2-2019-pc",
+        "atlas-fallen-reign-of-sand-2023-pc"
+      ],
+      "display": {}
+    },
+    "spiders": {
+      "id": "spiders",
+      "name": "Spiders",
+      "logo": "images/series/spiders.png",
+      "order": [
+        "faery-legends-of-avalon-2011-pc",
+        "of-orcs-and-men-2012-pc",
+        "mars-war-logs-2013-pc",
+        "bound-by-flame-2014-pc",
+        "the-technomancer-2016-pc",
+        "greedfall-2019-pc",
+        "steelrising-2022-pc",
+        "greedfall-the-dying-world-2026-pc"
+      ],
+      "display": {}
+    },
+    "onimusha": {
+      "id": "onimusha",
+      "name": "Onimusha",
+      "logo": "images/series/onimusha.png",
+      "order": [
+        "onimusha-warlords-2019-pc",
+        "genma-onimusha-2002-xbox",
+        "onimusha-2-samurai-s-destiny-2025-pc",
+        "onimusha-blade-warriors-2003-ps2",
+        "onimusha-3-demon-siege-2004-ps2",
+        "onimusha-dawn-of-dreams-2006-ps2",
+        "onimusha-way-of-the-sword-2026-pc"
+      ],
+      "display": {
+        "onimusha-warlords-2019-pc": {
+          "display_release": "2001 *^_(2019)_^*"
+        },
+        "onimusha-2-samurai-s-destiny-2025-pc": {
+          "display_release": "2002 *^_(2025)_^*"
+        }
+      }
     }
   },
   "series_order": [
@@ -49154,6 +49841,9 @@
     "grasshoppermanufacture",
     "nomoreheroes",
     "silenthill",
-    "medalofhonor"
+    "medalofhonor",
+    "deck13",
+    "spiders",
+    "onimusha"
   ]
 }

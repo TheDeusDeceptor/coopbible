@@ -1,0 +1,38 @@
+{
+  "id": "onimusha-way-of-the-sword-2026-pc",
+  "name": "Onimusha: Way of the Sword",
+  "platform": "PC",
+  "size": "50 GB",
+  "hltb": "Main: 23, +Extra: 30",
+  "dev": "Capcom",
+  "pub": "Capcom",
+  "notes": "",
+  "release": "03.09.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/onimusha-way-of-the-sword-2026-pc.jpg",
+  "logo": "images/logos/onimusha-way-of-the-sword-2026-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2638890",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Onimusha%3A_Way_of_the_Sword",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "onimusha",
+  "series_status": null,
+  "series_note": null
+}

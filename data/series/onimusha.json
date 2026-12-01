@@ -1,0 +1,22 @@
+{
+  "id": "onimusha",
+  "name": "Onimusha",
+  "logo": "images/series/onimusha.png",
+  "order": [
+    "onimusha-warlords-2019-pc",
+    "genma-onimusha-2002-xbox",
+    "onimusha-2-samurai-s-destiny-2025-pc",
+    "onimusha-blade-warriors-2003-ps2",
+    "onimusha-3-demon-siege-2004-ps2",
+    "onimusha-dawn-of-dreams-2006-ps2",
+    "onimusha-way-of-the-sword-2026-pc"
+  ],
+  "display": {
+    "onimusha-warlords-2019-pc": {
+      "display_release": "2001 *^_(2019)_^*"
+    },
+    "onimusha-2-samurai-s-destiny-2025-pc": {
+      "display_release": "2002 *^_(2025)_^*"
+    }
+  }
+}

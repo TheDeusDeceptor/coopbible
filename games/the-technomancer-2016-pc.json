@@ -1,0 +1,38 @@
+{
+  "id": "the-technomancer-2016-pc",
+  "name": "The Technomancer",
+  "platform": "PC",
+  "size": "11 GB",
+  "hltb": "Main: 19, +Extra: 27",
+  "dev": "Spiders",
+  "pub": "Focus Entertainment",
+  "notes": "",
+  "release": "28.06.2016",
+  "ea_release": "",
+  "screenshot": "images/screenshots/the-technomancer-2016-pc.jpg",
+  "logo": "images/logos/the-technomancer-2016-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/338390",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/The_Technomancer",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "spiders",
+  "series_status": null,
+  "series_note": null
+}

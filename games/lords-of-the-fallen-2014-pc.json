@@ -1,0 +1,38 @@
+{
+  "id": "lords-of-the-fallen-2014-pc",
+  "name": "Lords of the Fallen",
+  "platform": "PC",
+  "size": "25 GB",
+  "hltb": "Main: 15, +Extra: 21",
+  "dev": "CI Games, Deck 13",
+  "pub": "CI Games",
+  "notes": "",
+  "release": "28.10.2014",
+  "ea_release": "",
+  "screenshot": "images/screenshots/lords-of-the-fallen-2014-pc.jpg",
+  "logo": "images/logos/lords-of-the-fallen-2014-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/265300",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Lords_of_the_Fallen",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": true,
+    "gamepass": false
+  },
+  "series": "deck13",
+  "series_status": "done",
+  "series_note": null
+}
