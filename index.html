@@ -373,7 +373,22 @@
   .picker-list button:hover{border-color:var(--accent-line);background:rgba(56,189,248,.06)}
   .picker-list .pk-name{font-weight:600;font-size:.92rem;}
   .picker-list .pk-meta{font-size:.75rem;color:var(--muted);}
-  .admin-modal{background:var(--card);border:1px solid var(--border);border-radius:12px;width:100%;max-width:1000px;max-height:92vh;overflow-y:auto;overscroll-behavior:contain;position:relative;}
+  .admin-modal{background:var(--card);border:1px solid var(--border);border-radius:12px;width:100%;max-width:1360px;max-height:94vh;overflow-y:auto;overscroll-behavior:contain;position:relative;}
+  .ed-parse-wrap{display:flex;flex-direction:column;gap:.55rem;padding:.75rem .95rem;background:linear-gradient(180deg,rgba(56,189,248,.045) 0%,transparent 100%);border:1px solid rgba(56,189,248,.22);border-radius:9px;margin-bottom:1rem;}
+  .ed-parse-wrap .parse-bar{padding:0;background:transparent;border:0;margin:0;width:100%;}
+  .ed-parse-wrap .quick-parse-bar{display:grid;grid-template-columns:1fr 1fr;gap:.55rem;margin:0;width:100%;}
+  .ed-cols{display:grid;grid-template-columns:1.18fr 1fr;gap:1rem;align-items:start;}
+  .ed-col{display:flex;flex-direction:column;gap:.9rem;min-width:0;}
+  .ed-box{background:rgba(255,255,255,.018);border:1px solid rgba(30,40,54,.85);border-radius:10px;padding:.95rem 1.05rem;}
+  .ed-box .sec-title{font-family:var(--font-head);font-size:.6rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:.75rem;}
+  .ed-box .field input,.ed-box .field select,.ed-box .field textarea{font-size:.86rem;padding:.5rem .68rem;}
+  .ed-box .img-input{gap:.75rem;}
+  .ed-box .img-input .preview.shot-preview{width:136px;height:77px;}
+  .ed-box .img-input .preview{width:77px;height:77px;}
+  .ed-box .flag-btn{padding:.45rem .72rem;font-size:.58rem;letter-spacing:.1em;border-radius:7px;}
+  .ed-box .link-row{grid-template-columns:115px 1fr 30px;gap:.45rem;}
+  .ed-sub-sep{margin-top:.85rem;padding-top:.85rem;border-top:1px solid rgba(30,40,54,.75);}
+  @media (max-width:960px){.ed-cols{grid-template-columns:1fr;}.ed-parse-wrap .quick-parse-bar{grid-template-columns:1fr;}}
   .admin-modal::-webkit-scrollbar{width:10px}
   .admin-modal::-webkit-scrollbar-thumb{background:var(--border);border-radius:8px;}
   .admin-modal::-webkit-scrollbar-thumb:hover{background:var(--accent);}
@@ -5946,7 +5961,7 @@ function openEditor(g, opts){
     ? { id:'', name:'', platform:'PC', size:'', hltb:'', dev:'', pub:'', notes:'',
         release:'', ea_release:'', screenshot:'', logo:'', video:'', links:[], alt_names: [], dlc: [],
         flags:{ installed:false, ownedSteam:false, localCoop:false, authRequired:false, gamepass:false },
-        series:null, series_status:null, series_note:null, archive_section:null }
+        series: opts.presetSeries || null, series_status:null, series_note:null, archive_section:null }
     : JSON.parse(JSON.stringify(g));
   draft.flags = Object.assign({ installed:false, ownedSteam:false, localCoop:false, authRequired:false, gamepass:false }, draft.flags || {});
   draft.links = Array.isArray(draft.links) ? draft.links.slice() : [];
@@ -6010,199 +6025,202 @@ function openEditor(g, opts){
         <button class="close-x" data-close>✕</button>
       </div>
       <div class="admin-body">
-        <div class="parse-bar">
-          <span class="src-btn" data-src-dot="igdb"><span class="dot"></span>IGDB<button type="button" class="lock-toggle" data-lock="igdb">🔓</button></span>
-          <span class="src-btn" data-src-dot="steam"><span class="dot"></span>Steam<button type="button" class="lock-toggle" data-lock="steam">🔓</button></span>
-          <span class="src-btn" data-src-dot="pcgw"><span class="dot"></span>PCGW<button type="button" class="lock-toggle" data-lock="pcgw">🔓</button></span>
-          <span class="src-btn" data-src-dot="lbdb"><span class="dot"></span>LBDB<button type="button" class="lock-toggle" data-lock="lbdb">🔓</button></span>
-          <span class="src-btn" data-src-dot="hltb"><span class="dot"></span>HLTB<button type="button" class="lock-toggle" data-lock="hltb">🔓</button></span>
-          <span class="src-btn" data-src-dot="sgdb"><span class="dot"></span>SGDB<button type="button" class="lock-toggle" data-lock="sgdb">🔓</button></span>
-          <button type="button" class="go-btn" id="parse-go">GO</button>
-        </div>
-        <div class="quick-parse-bar">
-          <input type="text" id="qp-steam" placeholder="Steam URL or App ID…" autocomplete="off" spellcheck="false">
-          <input type="text" id="qp-pcgw"  placeholder="PCGW URL or page name…" autocomplete="off" spellcheck="false">
-        </div>
-        <div class="form-section">
-          <div class="sec-title">Identity</div>
-          <div class="form-grid">
-            <div class="field span-2">
-              <label>ID</label>
-              <div class="id-wrap">
-                <input type="text" id="f-id" class="id-input" value="${esc(derivedId)}">
-                ${isNew ? `<button type="button" class="reset-id-btn" id="reset-id">Reset</button>` : ''}
-              </div>
-            </div>
-            <div class="field span-2">
-              <label>Name</label>
-              <input type="text" id="f-name" value="${esc(draft.name||'')}">
-              <div class="pills" data-field="name"></div>
-            </div>
-            <div class="field">
-              <label>Release</label>
-              <input type="text" id="f-release" value="${esc(draft.release||'')}">
-              <div class="pills" data-field="release"></div>
-            </div>
-            <div class="field">
-              <label>Early Release</label>
-              <input type="text" id="f-ea-release" value="${esc(draft.ea_release||'')}">
-              <div class="pills" data-field="ea-release"></div>
-            </div>
-            <div class="field">
-              <label>Platform</label>
-              <input type="text" id="f-platform" value="${esc(draft.platform||'')}">
-              <div class="pills" data-field="platform"></div>
-            </div>
-            <div class="field">
-              <label>Alt names (comma-separated)</label>
-              <input type="text" id="f-alt" value="${esc((draft.alt_names||[]).join(', '))}">
-            </div>
-            <div class="field span-2">
-              <div class="matches-box empty" id="matches-box"></div>
-            </div>
+        <div class="ed-parse-wrap">
+          <div class="parse-bar">
+            <span class="src-btn" data-src-dot="igdb"><span class="dot"></span>IGDB<button type="button" class="lock-toggle" data-lock="igdb">🔓</button></span>
+            <span class="src-btn" data-src-dot="steam"><span class="dot"></span>Steam<button type="button" class="lock-toggle" data-lock="steam">🔓</button></span>
+            <span class="src-btn" data-src-dot="pcgw"><span class="dot"></span>PCGW<button type="button" class="lock-toggle" data-lock="pcgw">🔓</button></span>
+            <span class="src-btn" data-src-dot="lbdb"><span class="dot"></span>LBDB<button type="button" class="lock-toggle" data-lock="lbdb">🔓</button></span>
+            <span class="src-btn" data-src-dot="hltb"><span class="dot"></span>HLTB<button type="button" class="lock-toggle" data-lock="hltb">🔓</button></span>
+            <span class="src-btn" data-src-dot="sgdb"><span class="dot"></span>SGDB<button type="button" class="lock-toggle" data-lock="sgdb">🔓</button></span>
+            <button type="button" class="go-btn" id="parse-go">GO</button>
+          </div>
+          <div class="quick-parse-bar">
+            <input type="text" id="qp-steam" placeholder="Steam URL or App ID…" autocomplete="off" spellcheck="false">
+            <input type="text" id="qp-pcgw"  placeholder="PCGW URL or page name…" autocomplete="off" spellcheck="false">
           </div>
         </div>
-        <div class="form-section">
-          <div class="sec-title">Lists</div>
-          <div class="list-grid" id="list-grid">${membershipHTML}</div>
-        </div>
-        <div class="form-section" id="archive-section" style="display:none">
-          <div class="sec-title">TVPC Archive</div>
-          <div class="plat-hint">Only relevant for TVPC games. Leave unset to show in PC · Unassigned.</div>
-          <div class="status-row" id="archive-status">
-            <button type="button" class="status-btn ${(archVal==='purgatory')?'on rerun':''}" data-archive="purgatory">Purgatory</button>
-            <button type="button" class="status-btn ${(archVal==='archive')?'on':''}" data-archive="archive">Archive</button>
-            <button type="button" class="status-btn ${(!archVal)?'on optional':''}" data-archive="">Unset</button>
-          </div>
-        </div>
-        <div class="form-section">
-          <div class="sec-title">Info</div>
-          <div class="form-grid">
-            <div class="field span-2">
-              <label>Size</label>
-              <input type="text" id="f-size" value="${esc(draft.size||'')}" maxlength="10">
-              <div class="pills" data-field="size"></div>
-            </div>
-            <div class="field span-2">
-              <div style="display:flex;justify-content:space-between;align-items:center;gap:.6rem;">
-                <span class="hltb-lbl">HLTB <button type="button" class="media-btn hltb" id="hltb-lookup" style="padding:.25rem .5rem;font-size:.55rem;">🔍 Lookup</button></span>
-                <div class="radio-row" id="f-hltb-type" style="margin:0">
-                  <label><input type="radio" name="fhltb" value="numeric" ${numericHltb?'checked':''}> Numeric</label>
-                  <label><input type="radio" name="fhltb" value="text" ${!numericHltb?'checked':''}> Text</label>
+        <div class="ed-cols">
+          <div class="ed-col">
+            <div class="ed-box">
+              <div class="sec-title">Identity</div>
+              <div class="form-grid">
+                <div class="field span-2">
+                  <label>ID</label>
+                  <div class="id-wrap">
+                    <input type="text" id="f-id" class="id-input" value="${esc(derivedId)}">
+                    ${isNew ? `<button type="button" class="reset-id-btn" id="reset-id">Reset</button>` : ''}
+                  </div>
+                </div>
+                <div class="field span-2">
+                  <label>Name</label>
+                  <input type="text" id="f-name" value="${esc(draft.name||'')}">
+                  <div class="pills" data-field="name"></div>
+                </div>
+                <div class="field">
+                  <label>Release</label>
+                  <input type="text" id="f-release" value="${esc(draft.release||'')}">
+                  <div class="pills" data-field="release"></div>
+                </div>
+                <div class="field">
+                  <label>Early Release</label>
+                  <input type="text" id="f-ea-release" value="${esc(draft.ea_release||'')}">
+                  <div class="pills" data-field="ea-release"></div>
+                </div>
+                <div class="field">
+                  <label>Platform</label>
+                  <input type="text" id="f-platform" value="${esc(draft.platform||'')}">
+                  <div class="pills" data-field="platform"></div>
+                </div>
+                <div class="field">
+                  <label>Alt names (comma-separated)</label>
+                  <input type="text" id="f-alt" value="${esc((draft.alt_names||[]).join(', '))}">
+                </div>
+                <div class="field span-2">
+                  <div class="matches-box empty" id="matches-box"></div>
                 </div>
               </div>
-              <div id="hltb-numeric" style="${numericHltb?'':'display:none'}">
-                <div style="display:grid;grid-template-columns:1fr 1fr;gap:.6rem">
-                  <input type="number" id="f-hltb-main" value="${esc(hp.main)}" min="0" max="9999">
-                  <input type="number" id="f-hltb-extra" value="${esc(hp.extra)}" min="0" max="9999">
+            </div>
+            <div class="ed-box">
+              <div class="sec-title">Info &amp; Series</div>
+              <div class="form-grid">
+                <div class="field span-2">
+                  <label>Size</label>
+                  <input type="text" id="f-size" value="${esc(draft.size||'')}" maxlength="10">
+                  <div class="pills" data-field="size"></div>
                 </div>
-              </div>
-              <div id="hltb-text" style="${numericHltb?'display:none':''}">
-                <input type="text" id="f-hltb-raw" value="${!numericHltb ? esc(draft.hltb||'') : ''}" maxlength="60">
-              </div>
-              <div class="pills" data-field="hltb"></div>
-            </div>
-            <div class="field">
-              <label>Developer</label>
-              <input type="text" id="f-dev" value="${esc(draft.dev||'')}">
-              <div class="pills" data-field="dev"></div>
-            </div>
-            <div class="field">
-              <label>Publisher</label>
-              <input type="text" id="f-pub" value="${esc(draft.pub||'')}">
-              <div class="pills" data-field="pub"></div>
-            </div>
-          </div>
-        </div>
-        <div class="form-section">
-          <div class="sec-title">Series</div>
-          <div class="form-grid">
-            <div class="field span-2">
-              <label>Series slug</label>
-              <input type="text" id="f-series" value="${esc(draft.series||'')}">
-            </div>
-            <div class="field span-2">
-              <label>Status</label>
-              <div class="status-row" id="status-row">
-                <button type="button" class="status-btn ${statusVal==='done'?'on':''}" data-status="done">Done</button>
-                <button type="button" class="status-btn ${statusVal==='rerun'?'on rerun':''}" data-status="rerun">Rerun</button>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="form-section">
-          <div class="sec-title">DLC</div>
-          <div class="dlc-editor-list" id="dlc-editor-list">${dlcHTML}</div>
-          <button type="button" class="add-link-btn" id="add-dlc-btn"><span class="icon icon-plus"></span>Add DLC</button>
-        </div>
-        <div class="form-section">
-          <div class="sec-title">Media</div>
-          <div class="form-grid">
-            <div class="field span-2">
-              <label>Screenshot</label>
-              <div class="img-input">
-                <div class="preview shot-preview" id="shot-preview">${draft.screenshot ? `<img src="${esc(screenshotSrc(draft.screenshot))}" alt="">` : ''}</div>
-                <div class="controls">
-                  <input type="text" id="f-screenshot" value="${esc(draft.screenshot||'')}">
-                  <div class="pills" data-field="screenshot"></div>
-                  <div class="media-btn-row">
-                    <button type="button" class="media-btn save" id="save-screenshot-local">↓ Save locally</button>
-                    <button type="button" class="media-btn google" id="google-screenshot">🔍 Google</button>
-                    <button type="button" class="media-btn lbdb" id="lbdb-shot">🔍 LBDB</button>
+                <div class="field span-2">
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:.6rem;">
+                    <span class="hltb-lbl">HLTB <button type="button" class="media-btn hltb" id="hltb-lookup" style="padding:.25rem .5rem;font-size:.55rem;">🔍 Lookup</button></span>
+                    <div class="radio-row" id="f-hltb-type" style="margin:0">
+                      <label><input type="radio" name="fhltb" value="numeric" ${numericHltb?'checked':''}> Numeric</label>
+                      <label><input type="radio" name="fhltb" value="text" ${!numericHltb?'checked':''}> Text</label>
+                    </div>
+                  </div>
+                  <div id="hltb-numeric" style="${numericHltb?'':'display:none'}">
+                    <div style="display:grid;grid-template-columns:1fr 1fr;gap:.6rem">
+                      <input type="number" id="f-hltb-main" value="${esc(hp.main)}" min="0" max="9999">
+                      <input type="number" id="f-hltb-extra" value="${esc(hp.extra)}" min="0" max="9999">
+                    </div>
+                  </div>
+                  <div id="hltb-text" style="${numericHltb?'display:none':''}">
+                    <input type="text" id="f-hltb-raw" value="${!numericHltb ? esc(draft.hltb||'') : ''}" maxlength="60">
+                  </div>
+                  <div class="pills" data-field="hltb"></div>
+                </div>
+                <div class="field">
+                  <label>Developer</label>
+                  <input type="text" id="f-dev" value="${esc(draft.dev||'')}">
+                  <div class="pills" data-field="dev"></div>
+                </div>
+                <div class="field">
+                  <label>Publisher</label>
+                  <input type="text" id="f-pub" value="${esc(draft.pub||'')}">
+                  <div class="pills" data-field="pub"></div>
+                </div>
+                <div class="field">
+                  <label>Series slug</label>
+                  <input type="text" id="f-series" value="${esc(draft.series||'')}">
+                </div>
+                <div class="field">
+                  <label>Series status</label>
+                  <div class="status-row" id="status-row">
+                    <button type="button" class="status-btn ${statusVal==='done'?'on':''}" data-status="done">Done</button>
+                    <button type="button" class="status-btn ${statusVal==='rerun'?'on rerun':''}" data-status="rerun">Rerun</button>
                   </div>
                 </div>
               </div>
             </div>
-            <div class="field span-2">
-              <label>Video (mp4, played on cards &amp; modal)</label>
-              <div class="img-input">
-                <div class="preview shot-preview" id="video-preview">${draft.video ? `<video src="${esc(resolveImgUrl(draft.video))}" muted loop autoplay playsinline style="width:100%;height:100%;object-fit:cover;display:block;"></video>` : ''}</div>
-                <div class="controls">
-                  <input type="text" id="f-video" value="${esc(draft.video||'')}" placeholder="videos/…mp4">
-                  <div class="pills" data-field="video"></div>
-                  <div class="media-btn-row">
-                    <button type="button" class="media-btn steam" id="steam-video">🔍 Steam</button>
-                    <button type="button" class="media-btn steamdb" id="steamdb-btn">🎬 SteamDB</button>
+            <div class="ed-box">
+              <div class="sec-title">Notes</div>
+              <div class="field">
+                <textarea id="f-notes">${esc(draft.notes||'')}</textarea>
+              </div>
+            </div>
+          </div>
+          <div class="ed-col">
+            <div class="ed-box">
+              <div class="sec-title">Media</div>
+              <div class="form-grid">
+                <div class="field span-2">
+                  <label>Screenshot</label>
+                  <div class="img-input">
+                    <div class="preview shot-preview" id="shot-preview">${draft.screenshot ? `<img src="${esc(screenshotSrc(draft.screenshot))}" alt="">` : ''}</div>
+                    <div class="controls">
+                      <input type="text" id="f-screenshot" value="${esc(draft.screenshot||'')}">
+                      <div class="pills" data-field="screenshot"></div>
+                      <div class="media-btn-row">
+                        <button type="button" class="media-btn save" id="save-screenshot-local">↓ Save locally</button>
+                        <button type="button" class="media-btn google" id="google-screenshot">🔍 Google</button>
+                        <button type="button" class="media-btn lbdb" id="lbdb-shot">🔍 LBDB</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="field span-2">
+                  <label>Video (mp4, played on cards &amp; modal)</label>
+                  <div class="img-input">
+                    <div class="preview shot-preview" id="video-preview">${draft.video ? `<video src="${esc(resolveImgUrl(draft.video))}" muted loop autoplay playsinline style="width:100%;height:100%;object-fit:cover;display:block;"></video>` : ''}</div>
+                    <div class="controls">
+                      <input type="text" id="f-video" value="${esc(draft.video||'')}" placeholder="videos/…mp4">
+                      <div class="pills" data-field="video"></div>
+                      <div class="media-btn-row">
+                        <button type="button" class="media-btn steam" id="steam-video">🔍 Steam</button>
+                        <button type="button" class="media-btn steamdb" id="steamdb-btn">🎬 SteamDB</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="field span-2">
+                  <label>Logo</label>
+                  <div class="img-input">
+                    <div class="preview" id="logo-preview">${draft.logo ? `<img src="${esc(logoSrc(draft.logo))}" alt="">` : ''}</div>
+                    <div class="controls">
+                      <input type="text" id="f-logo" value="${esc(draft.logo||'')}">
+                      <div class="pills" data-field="logo"></div>
+                      <div class="media-btn-row">
+                        <button type="button" class="media-btn save" id="save-logo-local">↓ Save locally</button>
+                        <button type="button" class="media-btn sgdb" id="sgdb-logo">🔍 SGDB</button>
+                        <button type="button" class="media-btn lbdb" id="lbdb-logo">🔍 LBDB</button>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
-            <div class="field span-2">
-              <label>Logo</label>
-              <div class="img-input">
-                <div class="preview" id="logo-preview">${draft.logo ? `<img src="${esc(logoSrc(draft.logo))}" alt="">` : ''}</div>
-                <div class="controls">
-                  <input type="text" id="f-logo" value="${esc(draft.logo||'')}">
-                  <div class="pills" data-field="logo"></div>
-                  <div class="media-btn-row">
-                    <button type="button" class="media-btn save" id="save-logo-local">↓ Save locally</button>
-                    <button type="button" class="media-btn sgdb" id="sgdb-logo">🔍 SGDB</button>
-                    <button type="button" class="media-btn lbdb" id="lbdb-logo">🔍 LBDB</button>
-                  </div>
+            <div class="ed-box">
+              <div class="sec-title">Lists</div>
+              <div class="list-grid" id="list-grid">${membershipHTML}</div>
+              <div class="ed-sub-sep" id="archive-section" style="display:none">
+                <div class="sec-title">TVPC Archive</div>
+                <div class="plat-hint">Only relevant for TVPC games. Leave unset to show in PC · Unassigned.</div>
+                <div class="status-row" id="archive-status">
+                  <button type="button" class="status-btn ${(archVal==='purgatory')?'on rerun':''}" data-archive="purgatory">Purgatory</button>
+                  <button type="button" class="status-btn ${(archVal==='archive')?'on':''}" data-archive="archive">Archive</button>
+                  <button type="button" class="status-btn ${(!archVal)?'on optional':''}" data-archive="">Unset</button>
+                </div>
+              </div>
+              <div class="ed-sub-sep">
+                <div class="sec-title">Flags</div>
+                <div class="flag-row" id="flag-row">
+                  <button type="button" class="flag-btn ${draft.flags.installed?'on':''}" data-flag="installed"><span class="lamp"></span>Installed</button>
+                  <button type="button" class="flag-btn ${draft.flags.localCoop?'on':''}" data-flag="localCoop"><span class="lamp"></span>Local Co-op</button>
+                  <button type="button" class="flag-btn ${draft.flags.authRequired?'on':''}" data-flag="authRequired"><span class="lamp"></span>AUTH</button>
+                  <button type="button" class="flag-btn ${draft.flags.ownedSteam?'on':''}" data-flag="ownedSteam"><span class="lamp"></span>Steam</button>
+                  <button type="button" class="flag-btn ${draft.flags.gamepass?'on':''}" data-flag="gamepass"><span class="lamp"></span>GamePass</button>
                 </div>
               </div>
             </div>
-          </div>
-        </div>
-        <div class="form-section">
-          <div class="sec-title">Links</div>
-          <div class="links-list" id="links-list">${linksHTML}</div>
-          <button type="button" class="add-link-btn" id="add-link-btn"><span class="icon icon-plus"></span>Add link</button>
-        </div>
-        <div class="form-section">
-          <div class="sec-title">Flags</div>
-          <div class="flag-row" id="flag-row">
-            <button type="button" class="flag-btn ${draft.flags.installed?'on':''}" data-flag="installed"><span class="lamp"></span>Installed</button>
-            <button type="button" class="flag-btn ${draft.flags.localCoop?'on':''}" data-flag="localCoop"><span class="lamp"></span>Local Co-op</button>
-            <button type="button" class="flag-btn ${draft.flags.authRequired?'on':''}" data-flag="authRequired"><span class="lamp"></span>AUTH</button>
-            <button type="button" class="flag-btn ${draft.flags.ownedSteam?'on':''}" data-flag="ownedSteam"><span class="lamp"></span>Steam</button>
-            <button type="button" class="flag-btn ${draft.flags.gamepass?'on':''}" data-flag="gamepass"><span class="lamp"></span>GamePass</button>
-          </div>
-        </div>
-        <div class="form-section">
-          <div class="sec-title">Notes</div>
-          <div class="field">
-            <textarea id="f-notes">${esc(draft.notes||'')}</textarea>
+            <div class="ed-box">
+              <div class="sec-title">DLC</div>
+              <div class="dlc-editor-list" id="dlc-editor-list">${dlcHTML}</div>
+              <button type="button" class="add-link-btn" id="add-dlc-btn"><span class="icon icon-plus"></span>Add DLC</button>
+            </div>
+            <div class="ed-box">
+              <div class="sec-title">Links</div>
+              <div class="links-list" id="links-list">${linksHTML}</div>
+              <button type="button" class="add-link-btn" id="add-link-btn"><span class="icon icon-plus"></span>Add link</button>
+            </div>
           </div>
         </div>
       </div>
@@ -7015,7 +7033,7 @@ function openEditor(g, opts){
     $('#f-size').value = storedDraft.size ?? '';
     $('#f-dev').value = storedDraft.dev ?? '';
     $('#f-pub').value = storedDraft.pub ?? '';
-    $('#f-series').value = storedDraft.series ?? '';
+    $('#f-series').value = opts.presetSeries || (storedDraft.series ?? '');
     if($('#f-series-note')) $('#f-series-note').value = storedDraft.seriesNote ?? '';
     $('#f-screenshot').value = storedDraft.screenshot ?? '';
     $('#f-logo').value = storedDraft.logo ?? '';
@@ -7815,86 +7833,7 @@ function openSeriesHeaderModal(slug){
     renderContent();
   };
 }
-function openSeriesGamePicker(slug){
-  const s = viewSeries(slug);
-  if(!s) return;
-  const inThis = new Set(s.order || []);
-  const otherSeries = new Map();
-  for(const sl of seriesOrderLive()){
-    if(sl === slug) continue;
-    const os = viewSeries(sl);
-    if(!os) continue;
-    for(const id of (os.order || [])){
-      if(!otherSeries.has(id)) otherSeries.set(id, os.name || sl);
-    }
-  }
-  const allIds = new Set([...Object.keys(MANIFEST.games), ...pendingGameWrites.keys()]);
-  const allGames = [...allIds].filter(id => !pendingGameDeletes.has(id)).map(viewGame).filter(Boolean)
-    .sort((a,b) => (a.name||'').localeCompare(b.name||''));
-  const renderList = (q) => {
-    const ql = deburr(q).toLowerCase().trim();
-    return allGames.filter(g => !ql || deburr(g.name||'').toLowerCase().includes(ql) || (g.alt_names||[]).some(a => deburr(a).toLowerCase().includes(ql)));
-  };
-  seriesSlot._slug = slug;
-  seriesSlot.innerHTML = `
-    <div class="picker-modal" style="max-width:640px">
-      <button class="modal-close" data-close>✕</button>
-      <h2>Add game to ${esc(s.name || slug)}</h2>
-      <div class="logo-picker-search">
-        <input type="text" id="sgp-search" placeholder="Search existing games…" autocomplete="off" spellcheck="false">
-      </div>
-      <div class="picker-list" id="sgp-list" style="max-height:55vh"></div>
-      <button type="button" class="btn primary" id="sgp-create-new" style="width:100%;justify-content:center;">+ Create new game</button>
-    </div>`;
-  seriesBackdrop.classList.add('open');
-  refreshScrollJumpVisibility();
-  const listEl = seriesSlot.querySelector('#sgp-list');
-  const searchEl = seriesSlot.querySelector('#sgp-search');
-  const rerender = () => {
-    const games = renderList(searchEl.value);
-    listEl.innerHTML = games.slice(0, 200).map(g => {
-      const here = inThis.has(g.id);
-      const other = !here && (otherSeries.get(g.id) || (g.series && g.series !== slug ? g.series : ''));
-      const tag = here ? ' · already in series' : (other ? ' · in ' + other : '');
-      return `<button type="button" data-gid="${esc(g.id)}" ${(here || other) ? 'style="opacity:.4;pointer-events:none;"' : ''}>
-        <span class="pk-name">${esc(g.name||g.id)}${esc(tag)}</span>
-        <span class="pk-meta">${esc(extractYear(g.release||g.ea_release))}${g.platform ? ' · ' + esc(g.platform) : ''}</span>
-      </button>`;
-    }).join('');
-  };
-  rerender();
-  searchEl.addEventListener('input', rerender);
-  setTimeout(() => searchEl.focus(), 40);
-  seriesSlot.querySelectorAll('[data-close]').forEach(el => el.onclick = closeSeriesHeaderModal);
-  seriesSlot.querySelector('#sgp-create-new').onclick = () => {
-    closeSeriesHeaderModal();
-    openEditor(null, { presetSeries: slug });
-    const f = modalSlot.querySelector('#f-series');
-    if(f) f.value = slug;
-  };
-  listEl.addEventListener('click', e => {
-    const btn = e.target.closest('button[data-gid]');
-    if(!btn) return;
-    const gid = btn.dataset.gid;
-    const cur = viewSeries(slug);
-    const copy = pendingSeriesWrites.get(slug) || JSON.parse(JSON.stringify(cur));
-    copy.order = (copy.order || []).slice();
-    if(!copy.order.includes(gid)) copy.order.push(gid);
-    pendingSeriesWrites.set(slug, copy);
-    const g = viewGame(gid);
-    if(g && g.series !== slug){
-      const gc = JSON.parse(JSON.stringify(g));
-      gc.series = slug;
-      if(MANIFEST.games[gid] && jsonEqual(MANIFEST.games[gid], gc)) pendingGameWrites.delete(gid);
-      else pendingGameWrites.set(gid, gc);
-    }
-    closeSeriesHeaderModal();
-    invalidateAllPanes();
-    updatePendingStrip();
-    renderContent();
-    toast('Added to series');
-  });
-}
+
 function closeSeriesHeaderModal(){
   seriesBackdrop.classList.remove('open');
   seriesSlot.innerHTML = '';
@@ -8974,7 +8913,7 @@ contentEl.addEventListener('click', e => {
   const sar = e.target.closest('[data-act="series-add-row"]');
   if(sar){
     e.stopPropagation();
-    openSeriesGamePicker(sar.dataset.slug);
+    openEditor(null, { presetSeries: sar.dataset.slug });
     return;
   }
   const seg = e.target.closest('[data-act="series-edit-game"]');
