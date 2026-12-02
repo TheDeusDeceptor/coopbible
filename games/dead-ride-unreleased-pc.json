@@ -1,0 +1,34 @@
+{
+  "id": "dead-ride-unreleased-pc",
+  "name": "Dead Ride",
+  "platform": "PC",
+  "size": "16 GB",
+  "hltb": "—",
+  "dev": "Glass Satchel Games",
+  "pub": "Glass Satchel Games",
+  "notes": "",
+  "release": "Soon",
+  "ea_release": "",
+  "screenshot": "images/screenshots/dead-ride-unreleased-pc.jpg",
+  "logo": "images/logos/dead-ride-unreleased-pc.png",
+  "video": "https://video.akamai.steamstatic.com/store_trailers/5609230/885596354/356a03a6ea3f8bf3a28cb99b64d37c90dcec9a3b/1794819714/microtrailer.mp4?t=1796121416",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/5609230",
+      "icon": "steam"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

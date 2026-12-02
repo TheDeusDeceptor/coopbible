@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-01T23:49:46Z",
+  "updated": "2026-12-02T02:29:03Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -48777,6 +48777,113 @@
       "series": "callofduty",
       "series_status": "done",
       "series_note": null
+    },
+    "dead-ride-unreleased-pc": {
+      "id": "dead-ride-unreleased-pc",
+      "name": "Dead Ride",
+      "platform": "PC",
+      "size": "16 GB",
+      "hltb": "—",
+      "dev": "Glass Satchel Games",
+      "pub": "Glass Satchel Games",
+      "notes": "",
+      "release": "Soon",
+      "ea_release": "",
+      "screenshot": "images/screenshots/dead-ride-unreleased-pc.jpg",
+      "logo": "images/logos/dead-ride-unreleased-pc.png",
+      "video": "https://video.akamai.steamstatic.com/store_trailers/5609230/885596354/356a03a6ea3f8bf3a28cb99b64d37c90dcec9a3b/1794819714/microtrailer.mp4?t=1796121416",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/5609230",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "hela-of-mice-magic-2026-pc": {
+      "id": "hela-of-mice-magic-2026-pc",
+      "name": "Hela: Of Mice & Magic",
+      "platform": "PC",
+      "size": "15 GB",
+      "hltb": "—",
+      "dev": "Windup",
+      "pub": "Knights Peak",
+      "notes": "",
+      "release": "01.12.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/hela-of-mice-magic-2026-pc.jpg",
+      "logo": "images/logos/hela-of-mice-magic-2026-pc.png",
+      "video": "https://video.akamai.steamstatic.com/store_trailers/3161310/1044343073/329bd3e3c4a7427a0609d90ca90c3813095e0887/1767866166/microtrailer.mp4?t=1767867050",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3161310",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Hela%3A_Of_Mice_%26_Magic",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "farmer-s-diary-2026-pc": {
+      "id": "farmer-s-diary-2026-pc",
+      "name": "Farmer's Diary",
+      "platform": "PC",
+      "size": "8 GB",
+      "hltb": "—",
+      "dev": "FiftyEight Studios",
+      "pub": "FiftyEight Studios",
+      "notes": "",
+      "release": "",
+      "ea_release": "26.11.2026",
+      "screenshot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715880/2f2206eb7bac2669e59880dd245cf561ac534315/ss_2f2206eb7bac2669e59880dd245cf561ac534315.1920x1080.jpg?t=1795811743",
+      "logo": "images/logos/farmer-s-diary-2026-pc.png",
+      "video": "https://video.akamai.steamstatic.com/store_trailers/2715880/787630819/4455fb66c9fd679f0ee3ea6365fcb899e54825cb/1795675807/microtrailer.mp4?t=1795694017",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2715880",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -49410,7 +49517,9 @@
       "stonewards-2026-pc",
       "hytale-2026-pc",
       "good-heavens-2026-pc",
-      "drive-with-friends-2026-pc"
+      "drive-with-friends-2026-pc",
+      "hela-of-mice-magic-2026-pc",
+      "farmer-s-diary-2026-pc"
     ],
     "unreleased": [
       "paddle-cats-2026-pc",
@@ -49489,7 +49598,8 @@
       "kemuri-2027-pc",
       "never-alone-2-unreleased-pc",
       "evilbane-unreleased-pc",
-      "wo-long-2-wings-of-ember-2027-pc"
+      "wo-long-2-wings-of-ember-2027-pc",
+      "dead-ride-unreleased-pc"
     ],
     "mods": [
       "devil-may-cry-3-crimson-2026-pcmod",
