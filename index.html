@@ -3661,37 +3661,40 @@ function openToolsModal(){
       else if(status === 'edited'){ badge.classList.add('edited'); badge.textContent = 'EDITED'; }
       else { badge.classList.add('empty'); badge.textContent = ' '; }
     };
+    const commitPlatKeyRename = (inp) => {
+      const item = inp.closest('.plat-item');
+      if(!item) return;
+      const key = item.dataset.key;
+      if(!platDraft[key]) return;
+      const newKey = inp.value.trim().replace(/\s+/g,'_');
+      if(!newKey || newKey === key){ inp.value = key; return; }
+      const clash = Object.keys(platDraft).some(x => x !== key && x.toLowerCase() === newKey.toLowerCase());
+      if(clash){
+        toast('Key "' + newKey + '" already exists', 'bad');
+        inp.value = key;
+        return;
+      }
+      const entry = platDraft[key];
+      delete platDraft[key];
+      platDraft[newKey] = entry;
+      const origKey = platKeyOrigin.get(key);
+      platKeyOrigin.delete(key);
+      if(origKey !== undefined) platKeyOrigin.set(newKey, origKey);
+      if(platOpenSet.has(key)){ platOpenSet.delete(key); platOpenSet.add(newKey); }
+      renderPlatformRows();
+    };
     rowsHost.addEventListener('input', e => {
       const item = e.target.closest('.plat-item');
       if(!item) return;
       const key = item.dataset.key;
       const field = e.target.dataset.field;
       if(!field || !platDraft[key]) return;
-      if(field === 'key'){
-        const newKey = e.target.value.trim().replace(/\s+/g,'_');
-        if(!newKey || newKey === key) return;
-        const clash = Object.keys(platDraft).some(x => x !== key && x.toLowerCase() === newKey.toLowerCase());
-        if(clash){
-          toast('Key "' + newKey + '" already exists', 'bad');
-          e.target.value = key;
-          return;
-        }
-        const entry = platDraft[key];
-        delete platDraft[key];
-        platDraft[newKey] = entry;
-        const origKey = platKeyOrigin.get(key);
-        platKeyOrigin.delete(key);
-        if(origKey !== undefined) platKeyOrigin.set(newKey, origKey);
-        if(platOpenSet.has(key)){ platOpenSet.delete(key); platOpenSet.add(newKey); }
-        item.dataset.key = newKey;
-        updateBadge(item, newKey);
-      } else {
-        platDraft[key][field] = e.target.value;
-        updateBadge(item, key);
-      }
+      if(field === 'key') return;
+      platDraft[key][field] = e.target.value;
+      updateBadge(item, key);
     });
     rowsHost.addEventListener('blur', e => {
-      if(e.target.dataset && e.target.dataset.field === 'key'){ renderPlatformRows(); return; }
+      if(e.target.dataset && e.target.dataset.field === 'key'){ commitPlatKeyRename(e.target); return; }
       if(e.target.dataset && e.target.dataset.addAlias){
         const val = e.target.value.trim();
         if(!val) return;
@@ -3704,6 +3707,7 @@ function openToolsModal(){
       }
     }, true);
     rowsHost.addEventListener('keydown', e => {
+      if(e.key === 'Enter' && e.target.dataset && e.target.dataset.field === 'key'){ e.preventDefault(); e.target.blur(); return; }
       if(e.key === 'Enter' && e.target.dataset && e.target.dataset.addAlias){
         e.preventDefault();
         const k = e.target.dataset.addAlias;
@@ -3783,6 +3787,8 @@ function openToolsModal(){
   };
   const platSave = toolsSlot.querySelector('#plat-save');
   if(platSave) platSave.onclick = () => {
+    const focusedPlat = rowsHost?.querySelector('input:focus');
+    if(focusedPlat) focusedPlat.blur();
     if(!platformsLoaded){ toast('Platforms failed to load — reload first', 'bad'); return; }
     const cleaned = {};
     const renames = [];
@@ -4035,6 +4041,8 @@ function pcgwExtractDates(wikitext){
       out.push(ymOnly[1]);
       continue;
     }
+    const qYr = !/(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i.test(raw) && /\b(19\d{2}|20\d{2}|2100)\b/.exec(raw);
+    if(qYr){ out.push(qYr[1]); continue; }
     if(/\b\d{1,2}\b/.test(raw) && /\b\d{4}\b/.test(raw)){
       const d = new Date(raw);
       if(!isNaN(d.getTime())){
@@ -4415,9 +4423,11 @@ function showLogoPicker(title, items, onPick, opts){
       goBtn.disabled = true; goBtn.textContent = '…';
       try{
         const res = await onSearch(q);
+        if(!logopickerBackdrop.classList.contains('open')) return;
         if(!res || !res.items || !res.items.length){ toast('No results for that query', 'bad'); goBtn.disabled = false; goBtn.textContent = 'Search'; return; }
         showLogoPicker(res.title, res.items, onPick, { searchable: true, searchValue: q, onSearch, wide: isWide });
       } catch(e){
+        if(!logopickerBackdrop.classList.contains('open')) return;
         toast(e.message || 'Search failed', 'bad');
         goBtn.disabled = false; goBtn.textContent = 'Search';
       }
@@ -4523,13 +4533,14 @@ function showVideoPicker(title, items, onPick, opts){
       goBtn.disabled = true; goBtn.textContent = '…';
       try{
         const res = await onSearch(q);
-        if(!res || !res.items || !res.items.length){
+        if(!logopickerBackdrop.classList.contains('open')) return; if(!res || !res.items || !res.items.length){
           toast('No microtrailers found for that query', 'bad');
           goBtn.disabled = false; goBtn.textContent = 'Search';
           return;
         }
         showVideoPicker(res.title, res.items, onPick, { searchable: true, searchValue: q, onSearch });
       }catch(e){
+        if(!logopickerBackdrop.classList.contains('open')) return;
         toast(e.message || 'Search failed', 'bad');
         goBtn.disabled = false; goBtn.textContent = 'Search';
       }
@@ -5913,19 +5924,20 @@ function linkIconGuess(label){
 function autoAddLinksFromParse(results){
   const linksList = modalSlot.querySelector('#links-list');
   if(!linksList) return;
+  const normUrl = u => String(u || '').trim().replace(/\/+$/, '').toLowerCase();
   const existingUrls = new Set();
   linksList.querySelectorAll('.link-row').forEach(row => {
     const u = row.querySelector('.link-url').value.trim();
-    if(u) existingUrls.add(u);
+    if(u) existingUrls.add(normUrl(u));
   });
   const toAdd = [];
-  if(results.steam && results.steam.storeUrl && !existingUrls.has(results.steam.storeUrl)){
+  if(results.steam && results.steam.storeUrl && !existingUrls.has(normUrl(results.steam.storeUrl))){
     toAdd.push({ label: 'Steam', url: results.steam.storeUrl, icon: 'steam' });
   }
   if(results.pcgw && results.pcgw.page){
     const title = String(results.pcgw.page).replace(/\s+/g, '_');
     const url = 'https://www.pcgamingwiki.com/wiki/' + encodeURIComponent(title).replace(/%2F/g, '/');
-    if(!existingUrls.has(url)){ toAdd.push({ label: 'PCGW', url, icon: 'pcgw' }); }
+    if(!existingUrls.has(normUrl(url))){ toAdd.push({ label: 'PCGW', url, icon: 'pcgw' }); }
   }
   toAdd.forEach(l => {
     const row = document.createElement('div');
@@ -6941,7 +6953,7 @@ function openEditor(g, opts){
         }
       }
       bsidesStage();
-      pendingGameDeletes.add(oldId);
+      if(MANIFEST.games[oldId]) pendingGameDeletes.add(oldId);
       pendingGameWrites.delete(oldId);
       for(const [listId, list] of pendingListWrites){
         const filtered = list.filter(x => x !== oldId);
@@ -6956,7 +6968,7 @@ function openEditor(g, opts){
       else pendingGameWrites.set(id, out);
     }
     {
-      const oldSeriesSlug = draft.series || null;
+      const oldSeriesSlug = isNew ? null : (draft.series || null);
       const newSeriesSlug = out.series || null;
       if(oldSeriesSlug && oldSeriesSlug !== newSeriesSlug){
         const s = viewSeries(oldSeriesSlug);
@@ -6998,16 +7010,6 @@ function openEditor(g, opts){
           addToListOrdered(listId, list, id);
           pendingListWrites.set(listId, list);
         }
-      }
-    }
-    const presetSlug = modalSlot._presetSeriesSlug;
-    if(presetSlug && isNew){
-      const s = viewSeries(presetSlug);
-      if(s){
-        const copy = pendingSeriesWrites.get(presetSlug) || JSON.parse(JSON.stringify(s));
-        copy.order = (copy.order || []).slice();
-        if(!copy.order.includes(id)) copy.order.push(id);
-        pendingSeriesWrites.set(presetSlug, copy);
       }
     }
     editorDrafts.delete(modalSlot._editorKey);
@@ -8675,7 +8677,8 @@ function calRender(){
       const d = +cell.dataset.day;
       const games = calGamesOn(calViewM, d);
       if(games.length === 1){
-        openModalAboveOverlay(games[0].g, tab === 'series' || tab === 'bsides' || tab === 'radar' ? tab : tab, { listOverride: [games[0].g] });
+        const gTab = pageTagsOf(games[0].g).find(t => calendarPages.has(t)) || pageTagsOf(games[0].g)[0] || 'released';
+        openModalAboveOverlay(games[0].g, gTab, { listOverride: [games[0].g] });
       } else {
         calOpenDayModal(d);
       }
@@ -8703,7 +8706,10 @@ function calOpenDayModal(d){
       const gid = row.dataset.id;
       const g = viewGame(gid);
       calCloseDayModal();
-      if(g) openModalAboveOverlay(g, tab === 'series' || tab === 'bsides' || tab === 'radar' ? tab : tab, { listOverride: gamesForNav });
+      if(g){
+        const gTab = pageTagsOf(g).find(t => calendarPages.has(t)) || pageTagsOf(g)[0] || 'released';
+        openModalAboveOverlay(g, gTab, { listOverride: gamesForNav });
+      }
     });
   });
   calDayBackdrop.classList.add('open');
@@ -9737,7 +9743,7 @@ function gtgStart(diff){
   gtgShowView('game');
   gtgRenderScore(); gtgRenderHearts(); gtgRenderStreak();
   const shH = gtgShotEl.clientHeight || 420;
-  const shW = Math.min(gtgShotEl.clientWidth - 12 || 740, Math.round((shH - 12) * 16 / 9));
+  const shW = Math.min(gtgShotEl.clientWidth ? gtgShotEl.clientWidth - 12 : 740, Math.round((shH - 12) * 16 / 9));
   gtgShotFrameEl.style.width = (shW + 4) + 'px';
   gtgShotFrameEl.style.height = (shH - 8) + 'px';
   const firstUrl = gtgPickShotUrl(gtgState.winner);
