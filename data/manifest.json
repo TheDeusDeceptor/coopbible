@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-02T02:34:12Z",
+  "updated": "2026-12-04T11:33:55Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -48884,6 +48884,40 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "dumpster-gang-2026-pc": {
+      "id": "dumpster-gang-2026-pc",
+      "name": "Dumpster Gang",
+      "platform": "PC",
+      "size": "",
+      "hltb": "—",
+      "dev": "Coyote House Games",
+      "pub": "Curve Games",
+      "notes": "",
+      "release": "03.12.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/dumpster-gang-2026-pc.jpg",
+      "logo": "images/logos/dumpster-gang-2026-pc.png",
+      "video": "https://video.akamai.steamstatic.com/store_trailers/2870790/1831754242/73f9e8b23454fb278e82f4df03749a3ede6b74a9/1796138336/microtrailer.mp4?t=1796320779",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2870790",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -49402,7 +49436,8 @@
       "guinea-pig-runaway-together-2026-pc",
       "no-asteroids-2026-pc",
       "let-it-die-inferno-2025-pc",
-      "hela-of-mice-magic-2026-pc"
+      "hela-of-mice-magic-2026-pc",
+      "dumpster-gang-2026-pc"
     ],
     "early-access": [
       "bellwright-2024-pc",
