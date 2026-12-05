@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-04T11:33:55Z",
+  "updated": "2026-12-05T01:45:09Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -48918,6 +48918,39 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "witcher-online-2026-pcmod": {
+      "id": "witcher-online-2026-pcmod",
+      "name": "Witcher Online",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 57, +Extra: 124",
+      "dev": "rejuvenate7",
+      "pub": "",
+      "notes": "",
+      "release": "10.01.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/witcher-online-2026-pcmod.jpg",
+      "logo": "images/logos/witcher-online-2026-pcmod.png",
+      "links": [
+        {
+          "label": "Nexus",
+          "url": "https://www.nexusmods.com/witcher3/mods/11590",
+          "icon": "nexus"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -49668,7 +49701,8 @@
       "crysis-co-op-2026-pcmod",
       "nfs-mw-together-2026-pcmod",
       "nightcoop-2026-pcmod",
-      "kingdom-come-together-2026-pcmod"
+      "kingdom-come-together-2026-pcmod",
+      "witcher-online-2026-pcmod"
     ],
     "lan-fun": [],
     "coop-beaten": [
