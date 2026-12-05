@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-05T01:45:09Z",
+  "updated": "2026-12-05T01:54:10Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -42457,7 +42457,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/kingdom-come-together-2026-pcmod.jpg",
       "logo": "images/logos/kingdom-come-together-2026-pcmod.png",
-      "links": [],
+      "links": [
+        {
+          "label": "Nexus",
+          "url": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3757",
+          "icon": "nexus"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -48951,6 +48957,42 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "bet-on-soldier-co-op-2026-pcmod": {
+      "id": "bet-on-soldier-co-op-2026-pcmod",
+      "name": "Bet On Soldier Co-op",
+      "platform": "PC",
+      "size": "2 GB",
+      "hltb": "Main: 8, +Extra: 11",
+      "dev": "RedScarlet28",
+      "pub": "",
+      "notes": "",
+      "release": "29.11.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/bet-on-soldier-co-op-2026-pc.jpg",
+      "logo": "images/logos/bet-on-soldier-co-op-2026-pcmod.png",
+      "links": [
+        {
+          "label": "ModDB",
+          "url": "https://www.moddb.com/mods/bet-on-soldier-co-op"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RedScarlet28/BOS-Coop-Mod"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -49702,7 +49744,8 @@
       "nfs-mw-together-2026-pcmod",
       "nightcoop-2026-pcmod",
       "kingdom-come-together-2026-pcmod",
-      "witcher-online-2026-pcmod"
+      "witcher-online-2026-pcmod",
+      "bet-on-soldier-co-op-2026-pcmod"
     ],
     "lan-fun": [],
     "coop-beaten": [

@@ -1,0 +1,36 @@
+{
+  "id": "bet-on-soldier-co-op-2026-pcmod",
+  "name": "Bet On Soldier Co-op",
+  "platform": "PC",
+  "size": "2 GB",
+  "hltb": "Main: 8, +Extra: 11",
+  "dev": "RedScarlet28",
+  "pub": "",
+  "notes": "",
+  "release": "29.11.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/bet-on-soldier-co-op-2026-pc.jpg",
+  "logo": "images/logos/bet-on-soldier-co-op-2026-pcmod.png",
+  "links": [
+    {
+      "label": "ModDB",
+      "url": "https://www.moddb.com/mods/bet-on-soldier-co-op"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/RedScarlet28/BOS-Coop-Mod"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

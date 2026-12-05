@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/kingdom-come-together-2026-pcmod.jpg",
   "logo": "images/logos/kingdom-come-together-2026-pcmod.png",
-  "links": [],
+  "links": [
+    {
+      "label": "Nexus",
+      "url": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3757",
+      "icon": "nexus"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {
