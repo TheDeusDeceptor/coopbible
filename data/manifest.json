@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-07T18:34:50Z",
+  "updated": "2026-12-07T19:38:10Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -49057,6 +49057,39 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "trollheim-gnomes-2026-pc": {
+      "id": "trollheim-gnomes-2026-pc",
+      "name": "Trollheim: Gnomes",
+      "platform": "PC",
+      "size": "15 GB",
+      "hltb": "—",
+      "dev": "Trollheim",
+      "pub": "Trollheim",
+      "notes": "",
+      "release": "",
+      "ea_release": "07.12.2026",
+      "screenshot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/ec9c08b2e7435e1f7e3df68bd214896199cacdf1/ss_ec9c08b2e7435e1f7e3df68bd214896199cacdf1.1920x1080.jpg?t=1796652202",
+      "logo": "",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/4139890",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -49693,7 +49726,8 @@
       "hytale-2026-pc",
       "good-heavens-2026-pc",
       "drive-with-friends-2026-pc",
-      "farmer-s-diary-2026-pc"
+      "farmer-s-diary-2026-pc",
+      "trollheim-gnomes-2026-pc"
     ],
     "unreleased": [
       "paddle-cats-2026-pc",
