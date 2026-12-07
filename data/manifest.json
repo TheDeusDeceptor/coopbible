@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-05T01:54:10Z",
+  "updated": "2026-12-07T18:34:50Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -48993,6 +48993,70 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "village-coop-2026-pcmod": {
+      "id": "village-coop-2026-pcmod",
+      "name": "Village Coop",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 10, +Extra: 13",
+      "dev": "xXCroissantXx",
+      "pub": "",
+      "notes": "",
+      "release": "28.11.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/village-coop-2026-pc.jpg",
+      "logo": "images/logos/village-coop-2026-pc.png",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xXCroissantXx/RE8-coop"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "molded-together-2026-pcmod": {
+      "id": "molded-together-2026-pcmod",
+      "name": "Molded Together",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 9, +Extra: 12",
+      "dev": "xXCroissantXx",
+      "pub": "",
+      "notes": "",
+      "release": "30.10.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/molded-together-2026-pcmod.jpg",
+      "logo": "images/logos/molded-together-2026-pcmod.png",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xXCroissantXx/Re7-MoldedTogether"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -49745,7 +49809,9 @@
       "nightcoop-2026-pcmod",
       "kingdom-come-together-2026-pcmod",
       "witcher-online-2026-pcmod",
-      "bet-on-soldier-co-op-2026-pcmod"
+      "bet-on-soldier-co-op-2026-pcmod",
+      "village-coop-2026-pcmod",
+      "molded-together-2026-pcmod"
     ],
     "lan-fun": [],
     "coop-beaten": [
