@@ -1,0 +1,33 @@
+{
+  "id": "pariah-2005-pc",
+  "name": "Pariah",
+  "platform": "PC",
+  "size": "3 GB",
+  "hltb": "Main: 5, +Extra: 7",
+  "dev": "Digital Extremes",
+  "pub": "Groove Games",
+  "notes": "",
+  "release": "03.05.2005",
+  "ea_release": "",
+  "screenshot": "images/screenshots/pariah-2005-pc.jpg",
+  "logo": "images/logos/pariah-2005-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Pariah",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}
