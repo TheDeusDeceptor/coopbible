@@ -1548,7 +1548,7 @@ const SORT_LABELS = { natural:'Date Added', name:'Name', size:'Size', release:'R
 let group = 'coop', tab = 'released';
 let adminMode = false, adminBusy = false;
 let viewCols = (() => { try { return localStorage.getItem('view_cols') || 'auto'; } catch(e){ return 'auto'; } })();
-let modalNavList = [], modalNavIdx = -1;
+let modalNavList = [], modalNavIdx = -1, modalTab = '';
 let openDD = null;
 let voidMode = false;
 let videoMode = (() => { try { return localStorage.getItem('view_video') || 'on'; } catch(e){ return 'on'; } })();
@@ -1561,6 +1561,7 @@ const pendingListWrites = new Map();
 const pendingFileWrites = new Map();
 const pendingFileDeletes = new Set();
 const pendingFileRenames = new Map();
+const pendingGameRenames = new Map();
 const pendingSeriesWrites = new Map();
 const pendingSeriesDeletes = new Set();
 let pendingSeriesOrder = null;
@@ -1875,8 +1876,11 @@ function matchPlatformsQuery(q){
   return out;
 }
 function isPlatformPC(key){
-  if(!key) return true;
-  return String(key).trim().toLowerCase() === 'pc';
+  const k = String(key || '').trim().toLowerCase();
+  if(!k) return true;
+  if(k === 'pc' || k === 'windows' || k === 'win' || k.startsWith('pc (')) return true;
+  const resolved = resolveRawPlatform(key);
+  return !!(resolved && resolved.key.toLowerCase() === 'pc');
 }
 function extractYear(raw){
   if(raw == null) return '';
@@ -2110,6 +2114,7 @@ async function loadPlatforms(){
     platformsLoaded = true;
   }catch(e){
     console.warn('platforms.json load failed:', e);
+    toast('Failed to load platforms.json', 'bad');
     platformsLoaded = false;
     PLATFORMS = {}; PLATFORMS_ORIGINAL = {};
   }
@@ -2135,6 +2140,7 @@ async function loadBsides(){
     bsidesLoaded = true;
   }catch(e){
     console.warn('bsides.json load failed:', e);
+    toast('Failed to load bsides.json', 'bad');
     bsidesLoaded = false;
     BSIDES = { version: 1, updated: '', order: [], data: {} };
     BSIDES_ORIGINAL = JSON.parse(JSON.stringify(BSIDES));
@@ -2160,6 +2166,7 @@ async function loadProjects(){
     projectsLoaded = true;
   }catch(e){
     console.warn('projects.json load failed:', e);
+    toast('Failed to load projects.json', 'bad');
     projectsLoaded = false;
     PROJECTS = { version: 1, updated: '', projects: [] };
     PROJECTS_ORIGINAL = JSON.parse(JSON.stringify(PROJECTS));
@@ -2239,6 +2246,7 @@ function gamesWithNoList(){
   const seen = new Set();
   for(const id of Object.keys(MANIFEST.games)){
     if(pendingGameDeletes.has(id)) continue;
+    if(isInAnySeries(id)) continue;
     const mem = membershipsOf(id);
     if(mem.size === 0 && !seen.has(id)){ out.push(viewGame(id)); seen.add(id); }
   }
@@ -2246,6 +2254,7 @@ function gamesWithNoList(){
     if(seen.has(id)) continue;
     if(pendingGameDeletes.has(id)) continue;
     if(MANIFEST.games[id]) continue;
+    if(isInAnySeries(id)) continue;
     const mem = membershipsOf(id);
     if(mem.size === 0){ out.push(viewGame(id)); seen.add(id); }
   }
@@ -2601,6 +2610,7 @@ function clearAllPending(){
   pendingFileWrites.clear();
   pendingFileDeletes.clear();
   pendingFileRenames.clear();
+  pendingGameRenames.clear();
   pendingSeriesWrites.clear();
   pendingSeriesDeletes.clear();
   pendingSeriesOrder = null;
@@ -2739,9 +2749,9 @@ async function commitPending(){
     await ghUpdateRef(newCommit);
     for(const id of pendingGameDeletes) delete MANIFEST.games[id];
     for(const [id, g] of pendingGameWrites) MANIFEST.games[id] = g;
-    for(const [tabId, ids] of pendingListWrites) MANIFEST.lists[tabId] = ids.slice();
+    for(const [tabId] of pendingListWrites) MANIFEST.lists[tabId] = (manifest.lists[tabId] || []).slice();
     for(const slug of pendingSeriesDeletes) delete MANIFEST.series[slug];
-    for(const [slug, s] of pendingSeriesWrites) MANIFEST.series[slug] = s;
+    for(const [slug] of pendingSeriesWrites){ if(manifest.series[slug]) MANIFEST.series[slug] = manifest.series[slug]; }
     MANIFEST.series_order = manifest.series_order;
     MANIFEST.version = 4;
     MANIFEST.updated = manifest.updated;
@@ -2831,16 +2841,72 @@ function openPendingModal(){
   pendingBackdrop.classList.add('open');
   refreshScrollJumpVisibility();
   pendingSlot.querySelectorAll('[data-close]').forEach(el => el.onclick = closePendingModal);
+  function reconcilePendingAfterDiscard(){
+    const hasLiveGame = gid => !pendingGameDeletes.has(gid) && !!(pendingGameWrites.get(gid) || MANIFEST.games[gid]);
+    for(const [listId, list] of pendingListWrites){
+      const orig = MANIFEST.lists[listId] || [];
+      let next = list.filter(x => hasLiveGame(x));
+      if(next.length === orig.length && next.every((v, i) => v === orig[i])) pendingListWrites.delete(listId);
+      else if(next.length !== list.length) pendingListWrites.set(listId, next);
+    }
+    for(const [slug, s] of pendingSeriesWrites){
+      const nextOrder = (s.order || []).filter(x => hasLiveGame(x));
+      const origS = MANIFEST.series[slug];
+      s.order = nextOrder;
+      if(origS && jsonEqual(origS, s)) pendingSeriesWrites.delete(slug);
+    }
+  }
   pendingSlot.querySelectorAll('.pr-discard').forEach(btn => btn.onclick = () => {
     const key = btn.closest('.pending-row').dataset.key;
     if(key.startsWith('game:')){
       const gid = key.slice(5);
       pendingGameWrites.delete(gid);
-      for(const [listId, list] of pendingListWrites){
+      const renamedFrom = pendingGameRenames.get(gid);
+      if(renamedFrom){
+        pendingGameRenames.delete(gid);
+        pendingGameDeletes.delete(renamedFrom);
+        for(const listId of REAL_LISTS){
+          const orig = MANIFEST.lists[listId] || [];
+          const cur = (pendingListWrites.get(listId) || orig).slice();
+          const idx = cur.indexOf(gid);
+          if(idx >= 0){ cur[idx] = renamedFrom; pendingListWrites.set(listId, cur); }
+          else if(orig.includes(renamedFrom) && !cur.includes(renamedFrom)){ cur.push(renamedFrom); pendingListWrites.set(listId, cur); }
+        }
+        for(const slug of new Set([...Object.keys(MANIFEST.series), ...pendingSeriesWrites.keys()])){
+          const s = viewSeries(slug);
+          if(!s) continue;
+          const copy = pendingSeriesWrites.get(slug) || JSON.parse(JSON.stringify(s));
+          if((copy.order || []).includes(gid)){
+            copy.order = copy.order.map(x => x === gid ? renamedFrom : x);
+            if(copy.display && copy.display[gid]){ copy.display[renamedFrom] = copy.display[gid]; delete copy.display[gid]; }
+            pendingSeriesWrites.set(slug, copy);
+          }
+        }
+        for(const slug of BSIDES.order){
+          const block = BSIDES.data[slug];
+          if(!block || !block.entries) continue;
+          let changed = false;
+          for(const en of block.entries){ if(en.type === 'game' && en.id === gid){ en.id = renamedFrom; changed = true; } }
+          if(changed && block.display && block.display[gid]){ block.display[renamedFrom] = block.display[gid]; delete block.display[gid]; }
+        }
+        bsidesStage();
+      }
+      for(const listId of REAL_LISTS){
         const orig = MANIFEST.lists[listId] || [];
-        if(!orig.includes(gid)){
-          const filtered = list.filter(x => x !== gid);
-          if(filtered.length !== list.length) pendingListWrites.set(listId, filtered);
+        const hasPendingList = pendingListWrites.has(listId);
+        const cur = (hasPendingList ? pendingListWrites.get(listId) : orig).slice();
+        if(!orig.includes(gid) && cur.includes(gid)){
+          pendingListWrites.set(listId, cur.filter(x => x !== gid));
+        } else if(!renamedFrom && orig.includes(gid) && hasPendingList && !cur.includes(gid)){
+          cur.splice(Math.min(orig.indexOf(gid), cur.length), 0, gid);
+          pendingListWrites.set(listId, cur);
+        }
+      }
+      for(const [slug, s] of pendingSeriesWrites){
+        const origOrder = (MANIFEST.series[slug] && MANIFEST.series[slug].order) || [];
+        if(!origOrder.includes(gid) && (s.order || []).includes(gid)){
+          s.order = s.order.filter(x => x !== gid);
+          if(s.display) delete s.display[gid];
         }
       }
     }
@@ -2943,8 +3009,19 @@ function openPendingModal(){
       const p = key.slice(5);
       if(p === BSIDES_FILE) BSIDES = JSON.parse(JSON.stringify(BSIDES_ORIGINAL));
       if(p === PROJECTS_FILE) PROJECTS = JSON.parse(JSON.stringify(PROJECTS_ORIGINAL));
-      if(p === PLATFORMS_FILE) PLATFORMS = JSON.parse(JSON.stringify(PLATFORMS_ORIGINAL));
+      if(p === PLATFORMS_FILE){
+        PLATFORMS = JSON.parse(JSON.stringify(PLATFORMS_ORIGINAL));
+        for(const [gid, gw] of pendingGameWrites){
+          const orig = MANIFEST.games[gid];
+          if(!orig || !gw) continue;
+          if(gw.platform && !lookupPlatform(gw.platform) && orig.platform && lookupPlatform(orig.platform)){
+            gw.platform = orig.platform;
+            if(jsonEqual(orig, gw)) pendingGameWrites.delete(gid);
+          }
+        }
+      }
     }
+    reconcilePendingAfterDiscard();
     updatePendingStrip();
     invalidateAllPanes();
     renderContent();
@@ -2971,6 +3048,7 @@ let videoScanResults = [];
 let videoScanRunning = false;
 let videoScanToken = 0;
 let mediaRenameResults = [];
+let mediaTreeTruncated = false;
 function renderVideoList(){
   const host = toolsSlot.querySelector('#video-list');
   const summary = toolsSlot.querySelector('#video-summary');
@@ -3165,7 +3243,7 @@ async function checkLbdbStatus(){
     if(run.status === 'completed'){
       clearInterval(lbdbPollTimer); lbdbPollTimer = null;
       clearTimeout(lbdbTimeoutTimer); lbdbTimeoutTimer = null;
-      if(run.conclusion === 'success'){ setLbdbState('done', 'Up to date'); toast('LBDB updated'); }
+      if(run.conclusion === 'success'){ LBDB_INDEX = null; LBDB_LOADING = null; setLbdbState('done', 'Up to date'); toast('LBDB updated'); }
       else { setLbdbState('error', 'Failed: ' + run.conclusion); toast('LBDB update failed: ' + run.conclusion, 'bad'); }
       setTimeout(() => { if(lbdbState === 'done' || lbdbState === 'error') setLbdbState('idle', ''); }, 8000);
     }
@@ -3470,9 +3548,11 @@ async function runMediaRenameScan(){
     const res = await ghFetch(`https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/git/trees/main?recursive=1`);
     if(!res.ok) throw new Error('tree HTTP ' + res.status);
     const data = await res.json();
-    if(data.truncated) toast('Tree truncated — results may be incomplete', 'bad');
+    mediaTreeTruncated = !!data.truncated;
+    if(mediaTreeTruncated) toast('Tree truncated — staging disabled to protect existing files', 'bad');
     const tree = data.tree || [];
     const treeByPath = new Map(tree.map(t => [t.path, t]));
+    const seenOldPaths = new Set();
     const results = [];
     for(const id of Object.keys(MANIFEST.games)){
       const g = MANIFEST.games[id];
@@ -3485,8 +3565,9 @@ async function runMediaRenameScan(){
           const oldPath = folder + oldBasename + ext[1];
           const newPath = folder + id + ext[1];
           const file = treeByPath.get(oldPath);
-          const targetExists = treeByPath.has(newPath);
-          results.push({ gameId: id, kind: 'screenshot', oldPath, newPath, sha: file ? file.sha : '', size: file ? (file.size || 0) : 0, conflict: targetExists });
+          const conflict = treeByPath.has(newPath) || seenOldPaths.has(oldPath);
+          seenOldPaths.add(oldPath);
+          results.push({ gameId: id, kind: 'screenshot', oldPath, newPath, sha: file ? file.sha : '', size: file ? (file.size || 0) : 0, conflict });
         }
       }
       if(g.logo && /^images\/logos\//.test(g.logo)){
@@ -3498,8 +3579,9 @@ async function runMediaRenameScan(){
           const oldPath = folder + oldBasename + ext[1];
           const newPath = folder + id + ext[1];
           const file = treeByPath.get(oldPath);
-          const targetExists = treeByPath.has(newPath);
-          results.push({ gameId: id, kind: 'logo', oldPath, newPath, sha: file ? file.sha : '', size: file ? (file.size || 0) : 0, conflict: targetExists });
+          const conflict = treeByPath.has(newPath) || seenOldPaths.has(oldPath);
+          seenOldPaths.add(oldPath);
+          results.push({ gameId: id, kind: 'logo', oldPath, newPath, sha: file ? file.sha : '', size: file ? (file.size || 0) : 0, conflict });
         }
       }
     }
@@ -3515,6 +3597,7 @@ async function runMediaRenameScan(){
   }
 }
 function stageMediaRenames(){
+  if(mediaTreeTruncated){ toast('Git tree was truncated — cannot stage renames safely', 'bad'); return; }
   const host = toolsSlot.querySelector('#media-list');
   if(!host) return;
   const cbs = [...host.querySelectorAll('.media-cb:checked')].filter(cb => !cb.disabled);
@@ -3691,6 +3774,20 @@ function scanSeriesIntegrity(){
       }
     }
   }
+  for(const id of allIds){
+    if(pendingGameDeletes.has(id)) continue;
+    if(!/(?:^|-)unreleased(?:$|-)/i.test(id)) continue;
+    const mem = membershipsOf(id);
+    if(!mem.has('unreleased')){
+      const g = viewGame(id);
+      issues.push({
+        kind: 'mismatch',
+        gameId: id,
+        name: (g && g.name) || id,
+        detail: `ID contains "unreleased" (${id}), but not in Unreleased tab (in: ${[...mem].join(', ') || 'none'})`
+      });
+    }
+  }
   integrityIssues = issues;
   return issues;
 }
@@ -3853,6 +3950,13 @@ function openToolsModal(){
       const del = e.target.closest('.plat-del');
       if(del){
         e.stopPropagation();
+        const allPlatIds = new Set([...Object.keys(MANIFEST.games), ...pendingGameWrites.keys()]);
+        const usedCount = [...allPlatIds].filter(gid => {
+          if(pendingGameDeletes.has(gid)) return false;
+          const g = viewGame(gid);
+          return g && g.platform && String(g.platform).trim().toLowerCase() === key.toLowerCase();
+        }).length;
+        if(usedCount > 0 && !confirm('Platform "' + key + '" is used by ' + usedCount + ' game' + (usedCount === 1 ? '' : 's') + '. Delete anyway?')) return;
         delete platDraft[key];
         platOpenSet.delete(key);
         platKeyOrigin.delete(key);
@@ -3914,13 +4018,22 @@ function openToolsModal(){
     if(!platformsLoaded){ toast('Platforms failed to load — reload first', 'bad'); return; }
     const cleaned = {};
     const renames = [];
+    const seenAliases = new Map();
     for(const k of Object.keys(platDraft)){
       const v = platDraft[k] || {};
       const key = String(k).trim();
       const label = String(v.label || '').trim();
-      if(!key && !label) continue;
-      const icon = platNormIconVal(key, v.icon);
       const aliases = Array.isArray(v.aliases) ? v.aliases.map(s => String(s).trim()).filter(Boolean) : [];
+      if((!key && !label) || (/^NEW(?:_\d+)?$/.test(key) && !label && !aliases.length)) continue;
+      for(const al of aliases){
+        const ak = al.toLowerCase();
+        if(seenAliases.has(ak)){
+          toast('Duplicate alias "' + al + '" on ' + key + ' and ' + seenAliases.get(ak), 'bad');
+          return;
+        }
+        seenAliases.set(ak, key);
+      }
+      const icon = platNormIconVal(key, v.icon);
       cleaned[key] = { label: label || key, icon, aliases };
       const origKey = platKeyOrigin.get(k);
       if(origKey && origKey !== key) renames.push({ from: origKey, to: key });
@@ -6225,10 +6338,11 @@ function shotMediaHTML(g, autoplay){
     return `<div class="ph"></div>`;
   };
   if(!g.video) return noVideo();
+  const remoteMime = /\.webm(\?|$)/i.test(g.video) ? 'video/webm' : 'video/mp4';
   const sources = [
     `<source src="videos/${esc(g.id)}.mp4" type="video/mp4">`,
     `<source src="videos/${esc(g.id)}.webm" type="video/webm">`,
-    `<source src="${esc(resolveImgUrl(g.video))}" type="video/mp4">`
+    `<source src="${esc(resolveImgUrl(g.video))}" type="${remoteMime}">`
   ].join('');
   const posterAttr = g.screenshot ? ` poster="${esc(screenshotSrc(g.screenshot))}"` : '';
   if(videoMode === 'on'){
@@ -6331,19 +6445,28 @@ function statusBadgeFromStatus(status){
 }
 function stripSeriesFmt(raw){
   return String(raw || '')
+    .replace(/\\([*~^_])/g, '$1')
+    .replace(/\*\*\*([\s\S]+?)\*\*\*/g, '$1')
     .replace(/\*\*([\s\S]+?)\*\*/g, '$1')
     .replace(/~~([\s\S]+?)~~/g, '$1')
-    .replace(/\*([^*]+?)\*/g, '$1')
+    .replace(/\*(?=\S)([^*]+?)(?<=\S)\*/g, '$1')
     .replace(/\^([^^]+?)\^/g, '$1')
     .replace(/(?<![A-Za-z0-9])_([^_]+?)_(?![A-Za-z0-9])/g, '$1');
 }
 function fmtSeriesText(raw){
-  let s = esc(raw || '');
+  const ph = [];
+  let s = String(raw || '').replace(/\\([*~^_])/g, (_, ch) => {
+    const idx = ph.push(esc(ch)) - 1;
+    return '\u0000ESC' + idx + '\u0000';
+  });
+  s = esc(s);
+  s = s.replace(/\*\*\*([\s\S]+?)\*\*\*/g, '<strong><em>$1</em></strong>');
   s = s.replace(/\*\*([\s\S]+?)\*\*/g, '<strong>$1</strong>');
   s = s.replace(/~~([\s\S]+?)~~/g, '<span class="fmt-strike">$1</span>');
   s = s.replace(/\*(?=\S)([^*]+?)(?<=\S)\*/g, '<em>$1</em>');
   s = s.replace(/\^([^^]+?)\^/g, '<span class="fmt-small">$1</span>');
   s = s.replace(/(?<![A-Za-z0-9])_([^_]+?)_(?![A-Za-z0-9])/g, '<span class="fmt-muted">$1</span>');
+  s = s.replace(/\u0000ESC(\d+)\u0000/g, (_, i) => ph[+i] || '');
   return s;
 }
 function bindFormatButtons(host, defaultSel){
@@ -6722,13 +6845,7 @@ function buildBsidesPane(pane){
   }
   pane.el.innerHTML = `<div class="series-blocks">${slugs.map(bsidesBlockHTML).join('')}</div>${bsidesAddBlockHTML()}`;
 }
-function isPCPlatform(key){
-  const k = String(key||'').trim().toLowerCase();
-  if(!k) return true;
-  if(k === 'pc' || k === 'windows' || k === 'win') return true;
-  if(k.startsWith('pc (')) return true;   // IGDB: "PC (Microsoft Windows)"
-  return false;
-}
+function isPCPlatform(key){ return isPlatformPC(key); }
 
 function sectionGroupsFor(listId, splitArchive){
   const all = gamesOfTab(listId).filter(passesAll);
@@ -6934,7 +7051,7 @@ function renderLinks(links){
     if(l.icon === 'hltb'){
       return `<a class="link-btn" href="${safeUrl}" target="_blank" rel="noopener"><img class="link-icon-img" src="${HLTB_ICON}" alt="" decoding="async" onerror="this.style.display='none'">${safeLabel}</a>`;
     }
-    const iconClass = l.icon ? `icon-${l.icon}` : 'icon-generic';
+    const iconClass = l.icon ? ('icon-' + esc(l.icon)) : 'icon-generic';
     return `<a class="link-btn" href="${safeUrl}" target="_blank" rel="noopener"><span class="icon ${iconClass}"></span>${safeLabel}</a>`;
   }).join('');
 }
@@ -6981,10 +7098,11 @@ function heroMediaHTML(g){
     if(g.screenshot) return `<img src="${esc(screenshotSrc(g.screenshot))}" alt="" class="hero-img" data-hero-img>`;
     return `<div class="ph"></div>`;
   }
+  const hRemoteMime = /\.webm(\?|$)/i.test(g.video) ? 'video/webm' : 'video/mp4';
   const sources = [
     `<source src="videos/${esc(g.id)}.mp4" type="video/mp4">`,
     `<source src="videos/${esc(g.id)}.webm" type="video/webm">`,
-    `<source src="${esc(resolveImgUrl(g.video))}" type="video/mp4">`
+    `<source src="${esc(resolveImgUrl(g.video))}" type="${hRemoteMime}">`
   ].join('');
   const posterAttr = g.screenshot ? ` poster="${esc(screenshotSrc(g.screenshot))}"` : '';
   if(videoMode === 'on' || videoMode === 'smart'){
@@ -7061,6 +7179,7 @@ function openModalAboveOverlay(g, t, opts){
 }
 function openModal(g, t, opts){
   opts = opts || {};
+  modalTab = t;
   let list = [];
   if(opts.listOverride && Array.isArray(opts.listOverride)){
     list = opts.listOverride;
@@ -7146,7 +7265,7 @@ function navigateModal(delta){
   if(modalNavList.length < 2) return;
   modalNavIdx = (modalNavIdx + delta + modalNavList.length) % modalNavList.length;
   const next = modalNavList[modalNavIdx];
-  renderModal(next, tab);
+  renderModal(next, modalTab || tab);
   const m = modalSlot.querySelector('.modal');
   if(m) m.scrollTop = 0;
   const ahead = modalNavList[(modalNavIdx + delta + modalNavList.length) % modalNavList.length];
@@ -7178,7 +7297,7 @@ function closeModal(){
   backdrop.classList.remove('modal-above-overlay');
   modalSlot.innerHTML = '';
   modalNavList = [];
-  modalNavIdx = -1;
+  modalNavIdx = -1; modalTab = '';
   refreshScrollJumpVisibility();
 }
 let mdBackdropTarget = null;
@@ -7201,7 +7320,8 @@ function findMatches(currentId, name){
     if(seen.has(id)) continue;
     const g = viewGame(id);
     if(!g) continue;
-    const nameScore = nameSimilarity(g.name, name);
+    const altScore = (g.alt_names || []).reduce((mx, a) => Math.max(mx, nameSimilarity(a, name)), 0);
+    const nameScore = Math.max(nameSimilarity(g.name, name), altScore);
     let kind = null;
     if(currentId && id === currentId) kind = 'exact';
     else if(nameScore >= 0.8) kind = 'similar';
@@ -8287,7 +8407,7 @@ function openEditor(g, opts){
         }
       }
       bsidesStage();
-      if(MANIFEST.games[oldId]) pendingGameDeletes.add(oldId);
+      if(MANIFEST.games[oldId]){ pendingGameDeletes.add(oldId); pendingGameRenames.set(id, oldId); }
       pendingGameWrites.delete(oldId);
       for(const [listId, list] of pendingListWrites){
         const filtered = list.filter(x => x !== oldId);
@@ -8492,8 +8612,10 @@ function openConfirmDelete(g){
       }
       if(block.display && block.display[id]) snapshot.bsidesDisplay[slug] = JSON.parse(JSON.stringify(block.display[id]));
     }
-    pendingGameDeleteSnapshots.set(id, snapshot);
-    pendingGameDeletes.add(id);
+    if(MANIFEST.games[id]){
+      pendingGameDeleteSnapshots.set(id, snapshot);
+      pendingGameDeletes.add(id);
+    }
     pendingGameWrites.delete(id);
     for(const listId of REAL_LISTS){
       const list = (pendingListWrites.get(listId) || MANIFEST.lists[listId] || []).slice();
@@ -9165,7 +9287,7 @@ function openSeriesHeaderModal(slug){
     const slugVal = ((slugEl.value || '').trim() || seriesSlugify(nameVal)).replace(/[^a-z0-9\-]/gi,'-').toLowerCase();
     if(!slugVal){ toast('Slug is required', 'bad'); return; }
     if(isNew){
-      if(viewSeries(slugVal)){ toast('Series slug already exists', 'bad'); return; }
+      if(viewSeries(slugVal) || viewBsides(slugVal)){ toast('Slug already used by a Series or B-Sides', 'bad'); return; }
       const created = { id: slugVal, name: nameVal, logo: ($('#sh-logo').value||'').trim(), order: [], display: {} };
       pendingSeriesWrites.set(slugVal, created);
       const baseOrder = pendingSeriesOrder || MANIFEST.series_order || [];
@@ -9402,7 +9524,7 @@ function openBsidesHeaderModal(slug){
     const slugVal = ((slugEl.value || '').trim() || seriesSlugify(nameVal)).replace(/[^a-z0-9\-]/gi,'-').toLowerCase();
     if(!slugVal){ toast('Slug is required', 'bad'); return; }
     if(isNew){
-      if(BSIDES.data[slugVal]){ toast('Slug already exists', 'bad'); return; }
+      if(BSIDES.data[slugVal] || viewSeries(slugVal)){ toast('Slug already used by a Series or B-Sides', 'bad'); return; }
       BSIDES.data[slugVal] = { id: slugVal, name: nameVal, logo: ($('#bh-logo').value||'').trim(), entries: [], display: {} };
       if(!BSIDES.order.includes(slugVal)) BSIDES.order.push(slugVal);
       bsidesStage();
