@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-09T00:57:33Z",
+  "updated": "2026-12-09T01:52:07Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -64,6 +64,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Baldur's_Gate_3",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/68033",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
