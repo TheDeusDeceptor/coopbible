@@ -3,7 +3,7 @@
   "name": "GONE Fishing",
   "platform": "PC",
   "size": "6 GB",
-  "hltb": "—",
+  "hltb": "Main: 4",
   "dev": "GONE Studios",
   "pub": "GONE Studios",
   "notes": "",
@@ -16,6 +16,11 @@
       "label": "Steam",
       "url": "https://store.steampowered.com/app/3645890",
       "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/169746",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

@@ -3,7 +3,7 @@
   "name": "Code of Princess EX",
   "platform": "PC",
   "size": "3 GB",
-  "hltb": "—",
+  "hltb": "Main: 5, +Extra: 8",
   "dev": "Studio Saizensen",
   "pub": "Nicalis",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Code_of_Princess_EX",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/1781",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

@@ -3,7 +3,7 @@
   "name": "Crimson Capes",
   "platform": "PC",
   "size": "1 GB",
-  "hltb": "—",
+  "hltb": "+Extra: 15",
   "dev": "Poor Locke",
   "pub": "Poor Locke",
   "notes": "",
@@ -16,6 +16,11 @@
       "label": "Steam",
       "url": "https://store.steampowered.com/app/2488540",
       "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/180884",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],
