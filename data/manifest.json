@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-09T09:08:41Z",
+  "updated": "2026-12-09T09:29:02Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -37309,44 +37309,6 @@
       "series_status": null,
       "series_note": null
     },
-    "marc-ecko-s-getting-up-contents-under-pressure-unreleased-pc": {
-      "id": "marc-ecko-s-getting-up-contents-under-pressure-unreleased-pc",
-      "name": "Marc Eckō's Getting Up: Contents Under Pressure",
-      "platform": "PC",
-      "size": "3 GB",
-      "hltb": "Main: 12, +Extra: 13",
-      "dev": "The Collective, General Arcade",
-      "pub": "Atari, Devolver Digital",
-      "notes": "",
-      "release": "14.02.2006",
-      "ea_release": "",
-      "screenshot": "images/screenshots/marc-ecko-s-getting-up-contents-under-pressure-unreleased-pc.jpg",
-      "logo": "images/logos/marc-ecko-s-getting-up-contents-under-pressure-unreleased-pc.png",
-      "links": [
-        {
-          "label": "Steam",
-          "url": "https://store.steampowered.com/app/260190",
-          "icon": "steam"
-        },
-        {
-          "label": "PCGW",
-          "url": "https://www.pcgamingwiki.com/wiki/Marc_Eck%C5%8D's_Getting_Up%3A_Contents_Under_Pressure",
-          "icon": "pcgw"
-        }
-      ],
-      "alt_names": [],
-      "dlc": [],
-      "flags": {
-        "installed": false,
-        "localCoop": false,
-        "authRequired": false,
-        "ownedSteam": false,
-        "gamepass": false
-      },
-      "series": null,
-      "series_status": null,
-      "series_note": null
-    },
     "xiii-2003-pc": {
       "id": "xiii-2003-pc",
       "name": "XIII",
@@ -39773,49 +39735,6 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Command_%26_Conquer%3A_Renegade",
           "icon": "pcgw"
-        }
-      ],
-      "alt_names": [],
-      "dlc": [],
-      "flags": {
-        "installed": false,
-        "localCoop": false,
-        "authRequired": false,
-        "ownedSteam": false,
-        "gamepass": false
-      },
-      "series": null,
-      "series_status": null,
-      "series_note": null
-    },
-    "luna-abyss-unreleased-pc": {
-      "id": "luna-abyss-unreleased-pc",
-      "name": "Luna Abyss",
-      "platform": "PC",
-      "size": "15 GB",
-      "hltb": "Main: 8, +Extra: 10",
-      "dev": "Kwalee",
-      "pub": "Kwalee",
-      "notes": "",
-      "release": "21.05.2026",
-      "ea_release": "",
-      "screenshot": "images/screenshots/luna-abyss-unreleased-pc.jpg",
-      "logo": "images/logos/luna-abyss-unreleased-pc.png",
-      "links": [
-        {
-          "label": "Steam",
-          "url": "https://store.steampowered.com/app/1933000",
-          "icon": "steam"
-        },
-        {
-          "label": "PCGW",
-          "url": "https://www.pcgamingwiki.com/wiki/Luna_Abyss",
-          "icon": "pcgw"
-        },
-        {
-          "label": "HLTB",
-          "url": "https://howlongtobeat.com/game/112558",
-          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -51584,6 +51503,87 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "marc-ecko-s-getting-up-contents-under-pressure-2006-pc": {
+      "id": "marc-ecko-s-getting-up-contents-under-pressure-2006-pc",
+      "name": "Marc Eckō's Getting Up: Contents Under Pressure",
+      "platform": "PC",
+      "size": "3 GB",
+      "hltb": "Main: 12, +Extra: 13",
+      "dev": "The Collective, General Arcade",
+      "pub": "Atari, Devolver Digital",
+      "notes": "",
+      "release": "14.02.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/marc-ecko-s-getting-up-contents-under-pressure-unreleased-pc.jpg",
+      "logo": "images/logos/marc-ecko-s-getting-up-contents-under-pressure-unreleased-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/260190",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Marc_Eck%C5%8D's_Getting_Up%3A_Contents_Under_Pressure",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "luna-abyss-2026-pc": {
+      "id": "luna-abyss-2026-pc",
+      "name": "Luna Abyss",
+      "platform": "PC",
+      "size": "15 GB",
+      "hltb": "Main: 8, +Extra: 10",
+      "dev": "Kwalee",
+      "pub": "Kwalee",
+      "notes": "",
+      "release": "21.05.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/luna-abyss-unreleased-pc.jpg",
+      "logo": "images/logos/luna-abyss-unreleased-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1933000",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Luna_Abyss",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/112558",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -52711,7 +52711,7 @@
       "mouse-p-i-for-hire-2026-pc",
       "alpha-prime-2006-pc",
       "the-cursed-crusade-2011-pc",
-      "luna-abyss-unreleased-pc",
+      "luna-abyss-2026-pc",
       "command-conquer-renegade-2002-pc",
       "deadfall-adventures-2013-pc",
       "clive-barker-s-undying-2001-pc",
@@ -52780,7 +52780,7 @@
       "kill-switch-2004-pc",
       "xiii-2020-pc",
       "xiii-2003-pc",
-      "marc-ecko-s-getting-up-contents-under-pressure-unreleased-pc",
+      "marc-ecko-s-getting-up-contents-under-pressure-2006-pc",
       "the-suffering-ties-that-bind-2005-pc",
       "the-suffering-2004-pc",
       "constantine-2005-pc",
