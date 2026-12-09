@@ -3,7 +3,7 @@
   "name": "Mark & Lara: Partners In Justice",
   "platform": "PC",
   "size": "0.2 GB",
-  "hltb": "—",
+  "hltb": "+Extra: 2",
   "dev": "Mark Lara Devs",
   "pub": "Mark Lara Devs",
   "notes": "",
@@ -16,6 +16,11 @@
       "label": "Steam",
       "url": "https://store.steampowered.com/app/1591670",
       "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/91978",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

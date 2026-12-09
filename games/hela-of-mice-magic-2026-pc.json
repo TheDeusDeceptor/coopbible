@@ -3,7 +3,7 @@
   "name": "Hela: Of Mice & Magic",
   "platform": "PC",
   "size": "15 GB",
-  "hltb": "—",
+  "hltb": "+Extra: 10",
   "dev": "Windup",
   "pub": "Knights Peak",
   "notes": "",
@@ -22,6 +22,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Hela%3A_Of_Mice_%26_Magic",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/155676",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

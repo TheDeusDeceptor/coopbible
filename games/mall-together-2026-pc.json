@@ -3,7 +3,7 @@
   "name": "Mall Together",
   "platform": "PC",
   "size": "2.9 GB",
-  "hltb": "—",
+  "hltb": "Main: 3",
   "dev": "Business Tycoon",
   "pub": "Business Tycoon",
   "notes": "",
@@ -16,6 +16,11 @@
       "label": "Steam",
       "url": "https://store.steampowered.com/app/4668890",
       "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/191441",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

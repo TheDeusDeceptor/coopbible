@@ -3,7 +3,7 @@
   "name": "Pizza House Simulator🍕",
   "platform": "PC",
   "size": "5 GB",
-  "hltb": "—",
+  "hltb": "+Extra: 16",
   "dev": "Broken Lyre Entertainment, Wendigo Games",
   "pub": "Devotion Interactive",
   "notes": "",
@@ -16,6 +16,11 @@
       "label": "Steam",
       "url": "https://store.steampowered.com/app/4132330",
       "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/192303",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

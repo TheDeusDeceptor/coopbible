@@ -3,7 +3,7 @@
   "name": "Mercenaries 2: World in Flames",
   "platform": "PC",
   "size": "10 GB",
-  "hltb": "—",
+  "hltb": "Main: 16, +Extra: 26",
   "dev": "Pandemic Studios",
   "pub": "Electronic Arts",
   "notes": "",
@@ -16,6 +16,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Mercenaries_2%3A_World_in_Flames",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/5889",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],
