@@ -3,7 +3,7 @@
   "name": "Aliens: Colonial Marines",
   "platform": "PC",
   "size": "20 GB",
-  "hltb": "—",
+  "hltb": "Main: 7, +Extra: 10",
   "dev": "Gearbox Software",
   "pub": "SEGA",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Aliens%3A_Colonial_Marines",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/382",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

@@ -3,7 +3,7 @@
   "name": "Battlefield 2",
   "platform": "PC",
   "size": "2.3 GB",
-  "hltb": "—",
+  "hltb": "Main: 9, +Extra: 33",
   "dev": "DICE",
   "pub": "Electronic Arts",
   "notes": "",
@@ -16,6 +16,16 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Battlefield_2",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/935",
+      "icon": "hltb"
+    },
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/24860/",
+      "icon": "steam"
     }
   ],
   "alt_names": [],

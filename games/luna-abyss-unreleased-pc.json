@@ -7,7 +7,7 @@
   "dev": "Kwalee",
   "pub": "Kwalee",
   "notes": "",
-  "release": "",
+  "release": "21.05.2026",
   "ea_release": "",
   "screenshot": "images/screenshots/luna-abyss-unreleased-pc.jpg",
   "logo": "images/logos/luna-abyss-unreleased-pc.png",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Luna_Abyss",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/112558",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

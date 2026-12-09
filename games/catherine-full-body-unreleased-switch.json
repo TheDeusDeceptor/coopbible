@@ -7,11 +7,17 @@
   "dev": "Atlus",
   "pub": "SEGA",
   "notes": "",
-  "release": "",
+  "release": "14.02.2019",
   "ea_release": "",
   "screenshot": "images/screenshots/catherine-full-body-unreleased-switch.jpg",
   "logo": "images/logos/catherine-full-body-unreleased-switch.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/58042",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

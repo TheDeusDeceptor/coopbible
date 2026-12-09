@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/black-knight-sword-2012-ps3.jpg",
   "logo": "images/logos/black-knight-sword-2012-ps3.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/1096",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {
