@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-09T03:26:44Z",
+  "updated": "2026-12-09T03:31:21Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -4222,7 +4222,16 @@
         }
       ],
       "alt_names": [],
-      "dlc": [],
+      "dlc": [
+        {
+          "name": "Glitchwalkers",
+          "played": false
+        },
+        {
+          "name": "Megatech",
+          "played": false
+        }
+      ],
       "flags": {
         "installed": true,
         "localCoop": false,

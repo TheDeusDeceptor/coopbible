@@ -29,7 +29,16 @@
     }
   ],
   "alt_names": [],
-  "dlc": [],
+  "dlc": [
+    {
+      "name": "Glitchwalkers",
+      "played": false
+    },
+    {
+      "name": "Megatech",
+      "played": false
+    }
+  ],
   "flags": {
     "installed": true,
     "localCoop": false,
