@@ -3,7 +3,7 @@
   "name": "The Lord of the Rings: The Return of the King",
   "platform": "PC",
   "size": "2 GB",
-  "hltb": "—",
+  "hltb": "Main: 8, +Extra: 13",
   "dev": "EA Redwood Shores",
   "pub": "Electronic Arts",
   "notes": "",
@@ -16,6 +16,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/The_Lord_of_the_Rings%3A_The_Return_of_the_King",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/10067",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

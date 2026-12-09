@@ -3,7 +3,7 @@
   "name": "The First Templar",
   "platform": "PC",
   "size": "5 GB",
-  "hltb": "—",
+  "hltb": "Main: 10, +Extra: 14",
   "dev": "Haemimont Games",
   "pub": "Kalypso",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/The_First_Templar_-_Steam_Special_Edition",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/9877",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

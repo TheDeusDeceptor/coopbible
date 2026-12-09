@@ -3,7 +3,7 @@
   "name": "The Lord of the Rings: Conquest",
   "platform": "PC",
   "size": "6 GB",
-  "hltb": "—",
+  "hltb": "Main: 6, +Extra: 9",
   "dev": "Pandemic Studios",
   "pub": "Electronic Arts",
   "notes": "",
@@ -16,6 +16,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/The_Lord_of_the_Rings%3A_Conquest",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/10061",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

@@ -3,7 +3,7 @@
   "name": "Nostalgia",
   "platform": "PC",
   "size": "2 GB",
-  "hltb": "—",
+  "hltb": "Main: 26, +Extra: 35",
   "dev": "CoffeeMonster",
   "pub": "CoffeeMonster",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Golf_Club_Nostalgia",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6675",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

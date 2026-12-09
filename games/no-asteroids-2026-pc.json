@@ -3,7 +3,7 @@
   "name": "No Asteroids",
   "platform": "PC",
   "size": "1 GB",
-  "hltb": "—",
+  "hltb": "Main: 5, +Extra: 12",
   "dev": "Unruled Games",
   "pub": "Unruled Games",
   "notes": "",
@@ -22,6 +22,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/No_Asteroids",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/194428",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],
