@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-09T09:03:37Z",
+  "updated": "2026-12-09T09:08:41Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -40434,39 +40434,6 @@
       "series_status": null,
       "series_note": null
     },
-    "catherine-full-body-unreleased-switch": {
-      "id": "catherine-full-body-unreleased-switch",
-      "name": "Catherine: Full Body",
-      "platform": "Switch",
-      "size": "",
-      "hltb": "Main: 12, +Extra: 18",
-      "dev": "Atlus",
-      "pub": "SEGA",
-      "notes": "",
-      "release": "14.02.2019",
-      "ea_release": "",
-      "screenshot": "images/screenshots/catherine-full-body-unreleased-switch.jpg",
-      "logo": "images/logos/catherine-full-body-unreleased-switch.png",
-      "links": [
-        {
-          "label": "HLTB",
-          "url": "https://howlongtobeat.com/game/58042",
-          "icon": "hltb"
-        }
-      ],
-      "alt_names": [],
-      "dlc": [],
-      "flags": {
-        "installed": false,
-        "localCoop": false,
-        "authRequired": false,
-        "ownedSteam": false,
-        "gamepass": false
-      },
-      "series": null,
-      "series_status": null,
-      "series_note": null
-    },
     "velvet-assassin-2009-pc": {
       "id": "velvet-assassin-2009-pc",
       "name": "Velvet Assassin",
@@ -51584,6 +51551,39 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "catherine-full-body-2019-switch": {
+      "id": "catherine-full-body-2019-switch",
+      "name": "Catherine: Full Body",
+      "platform": "Switch",
+      "size": "",
+      "hltb": "Main: 12, +Extra: 18",
+      "dev": "Atlus",
+      "pub": "SEGA",
+      "notes": "",
+      "release": "14.02.2019",
+      "ea_release": "",
+      "screenshot": "images/screenshots/catherine-full-body-unreleased-switch.jpg",
+      "logo": "images/logos/catherine-full-body-unreleased-switch.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/58042",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -52694,7 +52694,7 @@
       "peter-jackson-s-king-kong-2005-pc",
       "armed-and-dangerous-2003-pc",
       "velvet-assassin-2009-pc",
-      "catherine-full-body-unreleased-switch",
+      "catherine-full-body-2019-switch",
       "catherine-classic-2019-pc",
       "valkyrie-elysium-2022-pc",
       "high-on-life-2-2026-pc",
