@@ -3,7 +3,7 @@
   "name": "KILL IT WITH FIRE! 2",
   "platform": "PC",
   "size": "4 GB",
-  "hltb": "—",
+  "hltb": "Main: 7, +Extra: 16",
   "dev": "Casey Donnellan Games LLC",
   "pub": "tinyBuild",
   "notes": "",
@@ -16,6 +16,11 @@
       "label": "Steam",
       "url": "https://store.steampowered.com/app/2357000",
       "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/129974",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

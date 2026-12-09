@@ -3,7 +3,7 @@
   "name": "We Were Here",
   "platform": "PC",
   "size": "4 GB",
-  "hltb": "—",
+  "hltb": "Main: 2",
   "dev": "Total Mayhem Games",
   "pub": "Total Mayhem Games",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/We_Were_Here_Too",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/43474",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],
