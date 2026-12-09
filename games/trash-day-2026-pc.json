@@ -3,7 +3,7 @@
   "name": "Trash Day",
   "platform": "PC",
   "size": "4 GB",
-  "hltb": "—",
+  "hltb": "Main: 3, +Extra: 6",
   "dev": "Off by One Games",
   "pub": "Off by One Games",
   "notes": "",
@@ -17,6 +17,16 @@
       "label": "Steam",
       "url": "https://store.steampowered.com/app/3314580",
       "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/192545",
+      "icon": "hltb"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Trash_Day",
+      "icon": "pcgw"
     }
   ],
   "alt_names": [],

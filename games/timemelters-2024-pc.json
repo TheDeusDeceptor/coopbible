@@ -3,7 +3,7 @@
   "name": "TimeMelters",
   "platform": "PC",
   "size": "9 GB",
-  "hltb": "—",
+  "hltb": "Main: 15, +Extra: 23",
   "dev": "Autoexec Games",
   "pub": "Autoexec Games",
   "notes": "",
@@ -16,6 +16,11 @@
       "label": "Steam",
       "url": "https://store.steampowered.com/app/2477230",
       "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/111982",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],
