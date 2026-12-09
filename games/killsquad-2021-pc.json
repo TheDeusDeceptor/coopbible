@@ -3,7 +3,7 @@
   "name": "Killsquad",
   "platform": "PC",
   "size": "6 GB",
-  "hltb": "—",
+  "hltb": "+Extra: 19",
   "dev": "Novarama",
   "pub": "Novarama",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Killsquad",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/68572",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

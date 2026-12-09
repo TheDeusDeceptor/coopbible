@@ -3,7 +3,7 @@
   "name": "Filthy Animals: Heist Simulator",
   "platform": "PC",
   "size": "7 GB",
-  "hltb": "—",
+  "hltb": "Main: 7",
   "dev": "Pewter Games Studios",
   "pub": "Green Man Gaming Publishing",
   "notes": "",
@@ -16,6 +16,11 @@
       "label": "Steam",
       "url": "https://store.steampowered.com/app/1195420",
       "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/129425",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

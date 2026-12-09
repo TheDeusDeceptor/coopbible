@@ -3,7 +3,7 @@
   "name": "Chained Beasts",
   "platform": "PC",
   "size": "",
-  "hltb": "—",
+  "hltb": "Main: 3, +Extra: 15",
   "dev": "Featherweight Games",
   "pub": "Featherweight Games",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Chained_Beasts",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/187426",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

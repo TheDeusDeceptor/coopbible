@@ -3,7 +3,7 @@
   "name": "Good Company",
   "platform": "PC",
   "size": "2 GB",
-  "hltb": "—",
+  "hltb": "+Extra: 82",
   "dev": "Chasing Carrots",
   "pub": "Chasing Carrots",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Good_Company",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/67672",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],
