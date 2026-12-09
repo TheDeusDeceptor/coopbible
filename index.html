@@ -4034,12 +4034,19 @@ function auditLoadSaved(){
 function auditSaveMap(map){
   try{ localStorage.setItem(AUDIT_STORAGE_KEY, JSON.stringify(map || {})); }catch(e){}
 }
+function auditFieldHash(it){
+  const c = (it && it.cur) || {};
+  return simpleHash(JSON.stringify([it.name || '', it.platform || '', c.hltb || '', c.hltbLink || '', c.steamLink || '', c.pcgwLink || '']));
+}
 function updIsModGame(it){
   return (it.tabs && it.tabs.has('mods')) || /-pcmod$/i.test(it.id || '');
 }
+function updIsAbortErr(e){
+  return !!(e && (e.message === 'Cancelled' || e.message === 'Paused'));
+}
 function updIsRetryableErr(e){
   const msg = String((e && e.message) || e || '').toLowerCase();
-  if(/abort|timeout|network|failed to fetch|corsfix|http 5\d\d|http 429|http 408|http 403/.test(msg)) return true;
+  if(/abort|timeout|network|failed to fetch|corsfix|http 5\d\d|http 429|http 408/.test(msg)) return true;
   if(e && e.name === 'TypeError') return true;
   return false;
 }
@@ -4051,12 +4058,17 @@ async function updExecWithRetry(fn, myToken, isBatch){
     if(myToken !== updToken) throw new Error('Cancelled');
     if(isBatch && !updRunning) throw new Error('Paused');
     try{
-      return await fn();
+      const res = await fn();
+      if(myToken !== updToken) throw new Error('Cancelled');
+      if(isBatch && !updRunning) throw new Error('Paused');
+      return res;
     }catch(e){
       lastErr = e;
-      if(myToken !== updToken || (isBatch && !updRunning)) throw e;
+      if(myToken !== updToken) throw new Error('Cancelled');
+      if(isBatch && !updRunning) throw new Error('Paused');
       if(!persistent || attempt >= maxTries || !updIsRetryableErr(e)) throw e;
-      await new Promise(r => setTimeout(r, 1000));
+      const waitMs = /http 429/i.test(String(e && e.message || '')) ? 2500 : 1000;
+      await new Promise(r => setTimeout(r, waitMs));
     }
   }
   throw lastErr || new Error('Failed');
@@ -4089,7 +4101,10 @@ function updInitState(){
       pcgwLink:  pcgwLinkOf(g)
     };
     const mem = membershipsOf(id);
-    const savedAud = auditSaved[id] || null;
+    const audHash = auditFieldHash({ name: g.name || id, platform: g.platform || '', cur });
+    const savedRaw = auditSaved[id] || null;
+    const savedAud = (savedRaw && savedRaw.hash === audHash) ? savedRaw : null;
+    if(savedRaw && !savedAud) delete auditSaved[id];
     items.push({
       id,
       name: g.name || id,
@@ -4527,7 +4542,7 @@ function renderUpdaterTab(){
         const it = updState.items.find(x => x.id === id);
         if(it){
           it.auditStatus = st;
-          updState.auditSaved[id] = { status: st, findings: it.auditFindings || [], ts: Date.now() };
+          updState.auditSaved[id] = { status: st, findings: it.auditFindings || [], hash: auditFieldHash(it), ts: Date.now() };
           auditSaveMap(updState.auditSaved);
           renderUpdaterTab();
         }
@@ -4630,6 +4645,7 @@ function updAddPill(pillsMap, field, src, val, extra){
   arr.push({ srcs: [src], val: String(val).trim(), ...(extra || {}) });
 }
 async function parseUpdaterOne(it, myToken, isBatch){
+  const parseAborted = () => myToken !== updToken || (isBatch && !updRunning);
   it.parsing = true;
   it.srcStatus = {};
   updUpdateRow(it.id);
@@ -4658,7 +4674,7 @@ async function parseUpdaterOne(it, myToken, isBatch){
           let pageTitle = pcgwPageCur;
           if(!pageTitle){
             const hits = await updExecWithRetry(() => pcgwSearch(it.name), myToken, isBatch);
-            if(myToken !== updToken) return;
+            if(parseAborted()) return;
             if(hits && hits.length){
               let best = hits[0], bestS = -Infinity;
               for(const h of hits){
@@ -4670,7 +4686,7 @@ async function parseUpdaterOne(it, myToken, isBatch){
           }
           if(pageTitle){
             const wt = await updExecWithRetry(() => pcgwGetWikitext(pageTitle), myToken, isBatch);
-            if(myToken !== updToken) return;
+            if(parseAborted()) return;
             const pf = pcgwMapToFields(wt);
             const psizes = pcgwExtractSizes(wt);
             for(const sz of psizes) updAddPill(pills, 'size', 'pcgw', sz);
@@ -4690,11 +4706,13 @@ async function parseUpdaterOne(it, myToken, isBatch){
             updPushLog('miss', 'pcgw', it.name, 'No match >= 0.45');
           }
         }catch(e){
+          if(updIsAbortErr(e) || parseAborted()) return;
           it.srcStatus.pcgw = 'err:' + e.message;
           updPushLog('err', 'pcgw', it.name, e.message);
         }
       }
     }
+    if(parseAborted()) return;
     const parallel = [];
     if(needSteam){
       if(!allowSteam && !steamAppId){
@@ -4703,7 +4721,7 @@ async function parseUpdaterOne(it, myToken, isBatch){
         parallel.push((async () => {
           try{
             const d = await updExecWithRetry(() => steamSearch(steamAppId || it.name), myToken, isBatch);
-            if(myToken !== updToken) return;
+            if(parseAborted()) return;
             const sf = steamMapToFields(d);
             if(d.appId && !steamAppId) steamAppId = String(d.appId);
             const sizes = Array.isArray(d.sizes) && d.sizes.length ? d.sizes : (sf.size ? [sf.size] : []);
@@ -4717,6 +4735,7 @@ async function parseUpdaterOne(it, myToken, isBatch){
             }
             it.srcStatus.steam = (d && (d.name || d.storeUrl || sf.size)) ? 'ok' : 'none';
           }catch(e){
+            if(updIsAbortErr(e) || parseAborted()) return;
             const msg = String(e.message || '');
             if(/no steam match/i.test(msg)){
               it.srcStatus.steam = 'none';
@@ -4737,18 +4756,19 @@ async function parseUpdaterOne(it, myToken, isBatch){
           if(steamAppId){
             try{
               const hd = await updExecWithRetry(() => hltbSearchBySteam(steamAppId), myToken, isBatch);
-              if(myToken !== updToken) return;
+              if(parseAborted()) return;
               const hf = hltbMapToFields(hd);
               const hurl = hd.url || (hd.game_id ? ('https://howlongtobeat.com/game/' + hd.game_id) : '');
               if(hf.hltb){ updAddPill(pills, 'hltb', 'hltb', hf.hltb, { link: hurl, note: hd.game_name || 'Steam ID' }); gotAnyHltb = true; }
               if(hurl){ updAddPill(pills, 'hltbLink', 'hltb', hurl, { label: hd.game_name || it.name }); gotSteamUrl = true; gotAnyHltb = true; }
             }catch(e){
+              if(updIsAbortErr(e) || parseAborted()) return;
               updPushLog('err', 'hltb', it.name, 'Steam lookup: ' + e.message);
             }
           }
           if(!steamAppId || !gotSteamUrl){
             const raw = await updExecWithRetry(() => hltbSearch(it.name), myToken, isBatch);
-            if(myToken !== updToken) return;
+            if(parseAborted()) return;
             const hits = Array.isArray(raw) ? raw.slice() : (raw && (raw.story || raw.game_name || raw.game_id) ? [raw] : []);
             hits.sort((a,b) => nameSimilarity(b.game_name || b.name || '', it.name) - nameSimilarity(a.game_name || a.name || '', it.name));
             for(const h of hits.slice(0, 4)){
@@ -4761,6 +4781,7 @@ async function parseUpdaterOne(it, myToken, isBatch){
           it.srcStatus.hltb = gotAnyHltb ? 'ok' : 'none';
           if(!gotAnyHltb) updPushLog('miss', 'hltb', it.name, 'No HLTB matches');
         }catch(e){
+          if(updIsAbortErr(e) || parseAborted()) return;
           it.srcStatus.hltb = 'err:' + e.message;
           updPushLog('err', 'hltb', it.name, e.message);
         }
@@ -4770,7 +4791,7 @@ async function parseUpdaterOne(it, myToken, isBatch){
       parallel.push((async () => {
         try{
           const hits = await updExecWithRetry(() => igdbSearch(it.name), myToken, isBatch);
-          if(myToken !== updToken) return;
+          if(parseAborted()) return;
           if(!hits || !hits.length){ it.srcStatus.igdb = 'none'; updPushLog('miss', 'igdb', it.name, 'No match'); return; }
           const scored = hits.map(h => ({ h, s: scoreCandidate(h.name, igdbPlatformString(h), igdbReleaseYear(h), it.name, it.platform, it.cur.release) })).sort((a,b) => b.s - a.s);
           let added = 0;
@@ -4784,6 +4805,7 @@ async function parseUpdaterOne(it, myToken, isBatch){
           it.srcStatus.igdb = added ? 'ok' : 'none';
           if(!added) updPushLog('miss', 'igdb', it.name, 'No match >= 0.45');
         }catch(e){
+          if(updIsAbortErr(e) || parseAborted()) return;
           it.srcStatus.igdb = 'err:' + e.message;
           updPushLog('err', 'igdb', it.name, e.message);
         }
@@ -4793,7 +4815,7 @@ async function parseUpdaterOne(it, myToken, isBatch){
       parallel.push((async () => {
         try{
           const ents = await lbdbLookup(it.name);
-          if(myToken !== updToken) return;
+          if(parseAborted()) return;
           if(!ents || !ents.length){ it.srcStatus.lbdb = 'none'; return; }
           const scored = ents.map(e => ({ e, s: scoreCandidate(e.n || e.name, e.p || '', e.rel || '', it.name, it.platform, it.cur.release) })).sort((a,b) => b.s - a.s);
           let added = 0;
@@ -4805,6 +4827,7 @@ async function parseUpdaterOne(it, myToken, isBatch){
           }
           it.srcStatus.lbdb = added ? 'ok' : 'none';
         }catch(e){
+          if(updIsAbortErr(e) || parseAborted()) return;
           it.srcStatus.lbdb = 'err:' + e.message;
           updPushLog('err', 'lbdb', it.name, e.message);
         }
@@ -4812,12 +4835,12 @@ async function parseUpdaterOne(it, myToken, isBatch){
     }
     if(parallel.length) await Promise.all(parallel);
   }finally{
-    if(myToken === updToken){
-      it.parsing = false;
+    it.parsing = false;
+    if(!parseAborted()){
       it.parsed = true;
       it.pills = pills;
-      updUpdateRow(it.id);
     }
+    if(myToken === updToken) updUpdateRow(it.id);
   }
 }
 async function runUpdaterAll(){
@@ -4854,6 +4877,7 @@ async function runUpdaterAll(){
   toast('Parsed ' + done + ' game' + (done === 1 ? '' : 's'));
 }
 async function auditUpdaterOne(it, myToken, isBatch){
+  const audAborted = () => myToken !== updToken || (isBatch && !updRunning);
   it.auditing = true;
   it.srcStatus = {};
   updUpdateRow(it.id);
@@ -4865,160 +4889,187 @@ async function auditUpdaterOne(it, myToken, isBatch){
   const isConsole = !isPlatformPC(it.platform);
   const isMod = updIsModGame(it);
 
-  if((isConsole || isMod) && (steamId || pcgwPage)){
-    findings.push({
-      sev: 'med',
-      msg: (isMod ? 'Mod entry' : ('Console game (' + it.platform + ')')) + ' has PC store/wiki links',
-      sub: [steamId ? 'Steam #' + steamId : '', pcgwPage ? 'PCGW: ' + pcgwPage : ''].filter(Boolean).join(' · ')
-    });
-  }
-
-  let pcgwSteamId = '', pcgwTitleFound = pcgwPage || '';
-  if(pcgwPage || steamId){
-    try{
-      let wt = '';
-      if(pcgwPage){
-        wt = await updExecWithRetry(() => pcgwGetWikitext(pcgwPage), myToken, isBatch);
-        const cleanPcgwTitle = pcgwPage.replace(/\s*\(\d{4}\)$/, '').replace(/_/g, ' ');
-        if(nameSimilarity(cleanPcgwTitle, it.name) < 0.65){
-          findings.push({ sev:'med', msg:'PCGW link title mismatch ("' + pcgwPage + '")', sub:'Game name: ' + it.name });
-        }
-      } else if(!isConsole && !isMod){
-        const hits = await updExecWithRetry(() => pcgwSearch(it.name), myToken, isBatch);
-        if(hits && hits.length){
-          let best = hits[0], bestS = -Infinity;
-          for(const h of hits){
-            const s = scoreCandidate(h.title, '', '', it.name, it.platform, it.cur.release);
-            if(s > bestS){ bestS = s; best = h; }
-          }
-          if(bestS >= 0.72){
-            pcgwTitleFound = best.title;
-            wt = await updExecWithRetry(() => pcgwGetWikitext(best.title), myToken, isBatch);
-          }
-        }
-      }
-      if(wt){
-        pcgwSteamId = pcgwExtractSteamId(wt);
-        it.srcStatus.pcgw = 'ok';
-      } else {
-        it.srcStatus.pcgw = 'none';
-      }
-    }catch(e){
-      it.srcStatus.pcgw = 'err:' + e.message;
-      updPushLog('err', 'pcgw', it.name, 'Audit: ' + e.message);
+  try{
+    if((isConsole || isMod) && (steamId || pcgwPage)){
+      findings.push({
+        sev: 'med',
+        msg: (isMod ? 'Mod entry' : ('Console game (' + it.platform + ')')) + ' has PC store/wiki links',
+        sub: [steamId ? 'Steam #' + steamId : '', pcgwPage ? 'PCGW: ' + pcgwPage : ''].filter(Boolean).join(' · ')
+      });
     }
-  }
 
-  if(pcgwSteamId && steamId && pcgwSteamId !== steamId){
-    findings.push({
-      sev: 'high',
-      msg: 'PCGW Steam AppID (#' + pcgwSteamId + ') ≠ saved Steam link (#' + steamId + ')',
-      sub: 'PCGW page: ' + pcgwTitleFound,
-      fixKind: 'steamLink',
-      fixVal: 'https://store.steampowered.com/app/' + pcgwSteamId + '/',
-      fixLabel: 'Use #' + pcgwSteamId
-    });
-  }
-
-  if(steamId){
-    try{
-      const sd = await updExecWithRetry(() => steamSearch(steamId), myToken, isBatch);
-      if(myToken !== updToken) return;
-      it.srcStatus.steam = 'ok';
-      if(sd && sd.name && nameSimilarity(sd.name, it.name) < 0.7){
-        findings.push({
-          sev: 'high',
-          msg: 'Steam title mismatch: Steam #' + steamId + ' is "' + sd.name + '"',
-          sub: 'Saved title: ' + it.name
-        });
-      }
-    }catch(e){
-      it.srcStatus.steam = 'err:' + e.message;
-      updPushLog('err', 'steam', it.name, 'Audit #' + steamId + ': ' + e.message);
-    }
-  }
-
-  const curHltb = it.cur.hltb || '';
-  const hasNumericHltb = curHltb && /^\s*(?:Main|\+Extra):\s*[\d.]+/i.test(curHltb);
-  if(hasNumericHltb || hltbId){
-    try{
-      let matched = null;
-      let hits = [];
-      if(steamId){
-        try{
-          const hd = await updExecWithRetry(() => hltbSearchBySteam(steamId), myToken, isBatch);
-          if(hd && (hd.game_id || hd.story || hd.extras)) hits.push(hd);
-        }catch(_){}
-      }
-      const raw = await updExecWithRetry(() => hltbSearch(it.name), myToken, isBatch);
-      if(myToken !== updToken) return;
-      if(Array.isArray(raw)) hits = hits.concat(raw);
-      else if(raw && (raw.story || raw.game_name || raw.game_id)) hits.push(raw);
-
-      if(hits.length){
-        it.srcStatus.hltb = 'ok';
-        const sorted = hits.slice().sort((a,b) => nameSimilarity(b.game_name || b.name || '', it.name) - nameSimilarity(a.game_name || a.name || '', it.name));
-        const byId = hltbId ? hits.find(h => String(h.game_id || '') === hltbId) : null;
-        matched = byId || sorted[0];
-
-        if(hltbId && sorted[0] && sorted[0].game_id && String(sorted[0].game_id) !== hltbId){
-          const bestHit = sorted[0];
-          const bestSim = nameSimilarity(bestHit.game_name || bestHit.name || '', it.name);
-          const curSim = byId ? nameSimilarity(byId.game_name || byId.name || '', it.name) : 0;
-          if(bestSim >= 0.85 && (!byId || bestSim > curSim + 0.15)){
-            const newUrl = bestHit.url || ('https://howlongtobeat.com/game/' + bestHit.game_id);
-            findings.push({
-              sev: 'med',
-              msg: 'HLTB link (#' + hltbId + ') may point to wrong game — best match is "' + (bestHit.game_name || bestHit.name) + '" (#' + bestHit.game_id + ')',
-              sub: byId ? ('Linked name: ' + (byId.game_name || byId.name)) : 'Linked ID not in search hits',
-              fixKind: 'hltbLink',
-              fixVal: newUrl,
-              fixLabel: 'Use #' + bestHit.game_id
-            });
+    let pcgwSteamId = '', pcgwTitleFound = pcgwPage || '';
+    if(pcgwPage || steamId){
+      try{
+        let wt = '';
+        if(pcgwPage){
+          wt = await updExecWithRetry(() => pcgwGetWikitext(pcgwPage), myToken, isBatch);
+          if(audAborted()) return;
+          const cleanPcgwTitle = pcgwPage.replace(/\s*\(\d{4}\)$/, '').replace(/_/g, ' ');
+          if(nameSimilarity(cleanPcgwTitle, it.name) < 0.65){
+            findings.push({ sev:'med', msg:'PCGW link title mismatch ("' + pcgwPage + '")', sub:'Game name: ' + it.name });
           }
-        } else if(byId && byId.game_name && nameSimilarity(byId.game_name, it.name) < 0.65){
-          findings.push({
-            sev: 'med',
-            msg: 'HLTB link title mismatch: #' + hltbId + ' is "' + byId.game_name + '"',
-            sub: 'Saved title: ' + it.name
-          });
-        }
-
-        if(hasNumericHltb && matched){
-          const liveFields = hltbMapToFields(matched);
-          if(liveFields.hltb){
-            const curP = hltbToParts(curHltb);
-            const liveP = hltbToParts(liveFields.hltb);
-            if(curP.main !== liveP.main || curP.extra !== liveP.extra){
-              findings.push({
-                sev: 'med',
-                msg: 'HLTB time mismatch: saved "' + curHltb + '" vs live "' + liveFields.hltb + '"',
-                sub: 'HLTB match: ' + (matched.game_name || it.name),
-                fixKind: 'hltb',
-                fixVal: liveFields.hltb,
-                fixLabel: 'Use "' + liveFields.hltb + '"'
-              });
+        } else if(!isConsole && !isMod){
+          const hits = await updExecWithRetry(() => pcgwSearch(it.name), myToken, isBatch);
+          if(audAborted()) return;
+          if(hits && hits.length){
+            let best = hits[0], bestS = -Infinity;
+            for(const h of hits){
+              const s = scoreCandidate(h.title, '', '', it.name, it.platform, it.cur.release);
+              if(s > bestS){ bestS = s; best = h; }
+            }
+            if(bestS >= 0.72){
+              pcgwTitleFound = best.title;
+              wt = await updExecWithRetry(() => pcgwGetWikitext(best.title), myToken, isBatch);
+              if(audAborted()) return;
             }
           }
         }
-      } else {
-        it.srcStatus.hltb = 'none';
+        if(wt){
+          pcgwSteamId = pcgwExtractSteamId(wt);
+          it.srcStatus.pcgw = 'ok';
+        } else {
+          it.srcStatus.pcgw = 'none';
+        }
+      }catch(e){
+        if(updIsAbortErr(e) || audAborted()) return;
+        it.srcStatus.pcgw = 'err:' + e.message;
+        updPushLog('err', 'pcgw', it.name, 'Audit: ' + e.message);
       }
-    }catch(e){
-      it.srcStatus.hltb = 'err:' + e.message;
-      updPushLog('err', 'hltb', it.name, 'Audit: ' + e.message);
     }
-  }
 
-  if(myToken !== updToken) return;
-  it.auditing = false;
-  it.auditFindings = findings;
-  it.auditStatus = findings.length ? 'flagged' : 'verified';
-  if(updState){
-    updState.auditSaved[it.id] = { status: it.auditStatus, findings, ts: Date.now() };
-    auditSaveMap(updState.auditSaved);
+    if(audAborted()) return;
+    if(pcgwSteamId && steamId && pcgwSteamId !== steamId){
+      findings.push({
+        sev: 'high',
+        msg: 'PCGW Steam AppID (#' + pcgwSteamId + ') ≠ saved Steam link (#' + steamId + ')',
+        sub: 'PCGW page: ' + pcgwTitleFound,
+        fixKind: 'steamLink',
+        fixVal: 'https://store.steampowered.com/app/' + pcgwSteamId + '/',
+        fixLabel: 'Use #' + pcgwSteamId
+      });
+    }
+
+    if(steamId){
+      try{
+        const sd = await updExecWithRetry(() => steamSearch(steamId), myToken, isBatch);
+        if(audAborted()) return;
+        it.srcStatus.steam = 'ok';
+        if(sd && sd.name && nameSimilarity(sd.name, it.name) < 0.7){
+          findings.push({
+            sev: 'high',
+            msg: 'Steam title mismatch: Steam #' + steamId + ' is "' + sd.name + '"',
+            sub: 'Saved title: ' + it.name
+          });
+        }
+      }catch(e){
+        if(updIsAbortErr(e) || audAborted()) return;
+        it.srcStatus.steam = 'err:' + e.message;
+        updPushLog('err', 'steam', it.name, 'Audit #' + steamId + ': ' + e.message);
+      }
+    }
+
+    if(audAborted()) return;
+    const curHltb = it.cur.hltb || '';
+    const hasNumericHltb = curHltb && /^\s*(?:Main|\+Extra):\s*[\d.]+/i.test(curHltb);
+    if(hasNumericHltb || hltbId){
+      try{
+        let matched = null;
+        let hits = [];
+        if(steamId){
+          try{
+            const hd = await updExecWithRetry(() => hltbSearchBySteam(steamId), myToken, isBatch);
+            if(audAborted()) return;
+            if(hd && (hd.game_id || hd.story || hd.extras)) hits.push(hd);
+          }catch(e){
+            if(updIsAbortErr(e) || audAborted()) return;
+          }
+        }
+        const raw = await updExecWithRetry(() => hltbSearch(it.name), myToken, isBatch);
+        if(audAborted()) return;
+        if(Array.isArray(raw)) hits = hits.concat(raw);
+        else if(raw && (raw.story || raw.game_name || raw.game_id)) hits.push(raw);
+
+        if(hits.length){
+          it.srcStatus.hltb = 'ok';
+          const sorted = hits.slice().sort((a,b) => nameSimilarity(b.game_name || b.name || '', it.name) - nameSimilarity(a.game_name || a.name || '', it.name));
+          const byId = hltbId ? hits.find(h => String(h.game_id || '') === hltbId) : null;
+          const topSim = sorted[0] ? nameSimilarity(sorted[0].game_name || sorted[0].name || '', it.name) : 0;
+          matched = byId || (topSim >= 0.85 ? sorted[0] : null);
+
+          if(hltbId && sorted[0] && sorted[0].game_id && String(sorted[0].game_id) !== hltbId){
+            const bestHit = sorted[0];
+            const bestSim = topSim;
+            const curSim = byId ? nameSimilarity(byId.game_name || byId.name || '', it.name) : 0;
+            if(bestSim >= 0.85 && (!byId || bestSim > curSim + 0.15)){
+              const newUrl = bestHit.url || ('https://howlongtobeat.com/game/' + bestHit.game_id);
+              findings.push({
+                sev: 'med',
+                msg: 'HLTB link (#' + hltbId + ') may point to wrong game — best match is "' + (bestHit.game_name || bestHit.name) + '" (#' + bestHit.game_id + ')',
+                sub: byId ? ('Linked name: ' + (byId.game_name || byId.name)) : 'Linked ID not in search hits',
+                fixKind: 'hltbLink',
+                fixVal: newUrl,
+                fixLabel: 'Use #' + bestHit.game_id
+              });
+            }
+          } else if(byId && byId.game_name && nameSimilarity(byId.game_name, it.name) < 0.65){
+            findings.push({
+              sev: 'med',
+              msg: 'HLTB link title mismatch: #' + hltbId + ' is "' + byId.game_name + '"',
+              sub: 'Saved title: ' + it.name
+            });
+          }
+
+          if(hasNumericHltb && matched){
+            const liveFields = hltbMapToFields(matched);
+            if(liveFields.hltb){
+              const curP = hltbToParts(curHltb);
+              const liveP = hltbToParts(liveFields.hltb);
+              const roundH = v => (v != null && /^\d/.test(String(v))) ? Math.max(1, Math.round(parseFloat(String(v).replace(',', '.')))) : null;
+              const cm = roundH(curP.main), ce = roundH(curP.extra);
+              const lm = roundH(liveP.main), le = roundH(liveP.extra);
+              if((cm !== null || ce !== null) && (cm !== lm || ce !== le)){
+                findings.push({
+                  sev: 'med',
+                  msg: 'HLTB time mismatch: saved "' + curHltb + '" vs live "' + liveFields.hltb + '"',
+                  sub: 'HLTB match: ' + (matched.game_name || it.name),
+                  fixKind: 'hltb',
+                  fixVal: liveFields.hltb,
+                  fixLabel: 'Use "' + liveFields.hltb + '"'
+                });
+              }
+            }
+          }
+        } else {
+          it.srcStatus.hltb = 'none';
+        }
+      }catch(e){
+        if(updIsAbortErr(e) || audAborted()) return;
+        it.srcStatus.hltb = 'err:' + e.message;
+        updPushLog('err', 'hltb', it.name, 'Audit: ' + e.message);
+      }
+    }
+
+    if(audAborted()) return;
+    const hasErr = Object.values(it.srcStatus).some(v => String(v).startsWith('err:'));
+    it.auditFindings = findings;
+    if(findings.length > 0){
+      it.auditStatus = 'flagged';
+      if(updState){
+        updState.auditSaved[it.id] = { status: 'flagged', findings, hash: auditFieldHash(it), ts: Date.now() };
+        auditSaveMap(updState.auditSaved);
+      }
+    } else if(!hasErr){
+      it.auditStatus = 'verified';
+      if(updState){
+        updState.auditSaved[it.id] = { status: 'verified', findings: [], hash: auditFieldHash(it), ts: Date.now() };
+        auditSaveMap(updState.auditSaved);
+      }
+    }
+  }finally{
+    it.auditing = false;
+    if(myToken === updToken) updUpdateRow(it.id);
   }
-  updUpdateRow(it.id);
 }
 async function runAuditorAll(){
   if(updRunning || !updState) return;
@@ -5039,6 +5090,7 @@ async function runAuditorAll(){
       if(!updRunning || myToken !== updToken) return;
       const item = queue.shift();
       await auditUpdaterOne(item, myToken, true);
+      if(!updRunning || myToken !== updToken) return;
       done++;
       if(bar && myToken === updToken) bar.style.width = Math.round(done / todo.length * 100) + '%';
       if(queue.length && updRunning && myToken === updToken){
@@ -5057,13 +5109,14 @@ function updApplyAuditFix(it, f){
   if(!f || !f.fixKind) return;
   it.draft[f.fixKind] = f.fixVal || '';
   updCommitItemToPending(it);
-  it.auditFindings = (it.auditFindings || []).filter(x => x !== f);
-  it.auditStatus = it.auditFindings.length ? 'flagged' : 'verified';
-  if(updState){
-    updState.auditSaved[it.id] = { status: it.auditStatus, findings: it.auditFindings, ts: Date.now() };
+  it.auditFindings = [];
+  it.auditStatus = 'unchecked';
+  if(updState && updState.auditSaved[it.id]){
+    delete updState.auditSaved[it.id];
     auditSaveMap(updState.auditSaved);
   }
-  toast('Staged fix for ' + it.name);
+  toast('Staged fix for ' + it.name + ' — re-auditing…');
+  auditUpdaterOne(it, updToken, false);
 }
 function updCommitItemToPending(it){
   const base = viewGame(it.id);
