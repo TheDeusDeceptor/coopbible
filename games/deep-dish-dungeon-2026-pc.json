@@ -3,7 +3,7 @@
   "name": "Deep Dish Dungeon",
   "platform": "PC",
   "size": "2 GB",
-  "hltb": "—",
+  "hltb": "Main: 9, +Extra: 14",
   "dev": "Behold Studios",
   "pub": "Raw Fury",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Deep_Dish_Dungeon",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/173056",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

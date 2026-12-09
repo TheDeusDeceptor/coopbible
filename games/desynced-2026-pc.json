@@ -3,7 +3,7 @@
   "name": "Desynced",
   "platform": "PC",
   "size": "2 GB",
-  "hltb": "—",
+  "hltb": "+Extra: 66",
   "dev": "Stage Games",
   "pub": "Forklift Interactive",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Desynced",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/143825",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

@@ -3,7 +3,7 @@
   "name": "We Were Here Tomorrow",
   "platform": "PC",
   "size": "25 GB",
-  "hltb": "—",
+  "hltb": "Main: 15",
   "dev": "Total Mayhem Games",
   "pub": "Total Mayhem Games",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/We_Were_Here_Tomorrow",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/182551",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

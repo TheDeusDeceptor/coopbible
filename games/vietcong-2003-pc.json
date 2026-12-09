@@ -3,7 +3,7 @@
   "name": "Vietcong",
   "platform": "PC",
   "size": "1.8 GB",
-  "hltb": "—",
+  "hltb": "Main: 8, +Extra: 12",
   "dev": "Illusion Softworks",
   "pub": "Gathering of Developers",
   "notes": "Co-op separate missions",
@@ -16,6 +16,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Vietcong",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/10931",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],
