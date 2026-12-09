@@ -199,6 +199,8 @@
   .icon-badge img{width:32px;height:32px;object-fit:contain;display:block;}
   .overlay-chips{position:absolute;left:0;right:0;bottom:0;display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;}
   .ov-chip{display:inline-flex;align-items:center;padding:.32rem .65rem;background:rgba(8,10,16,.72);border:1px solid rgba(255,255,255,.08);border-radius:6px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);font-family:var(--font-body);font-size:.78rem;font-weight:500;color:#e6ebf2;white-space:nowrap;line-height:1;}
+  .ov-chip.hltb-link{pointer-events:auto;cursor:pointer;text-decoration:none;transition:border-color .15s ease,color .15s ease;}
+  .ov-chip.hltb-link:hover{border-color:var(--hltb);color:#fff;}
   .logo-panel{width:30%;background:rgba(255,255,255,.015);border-left:1px solid var(--border);display:grid;place-items:center;padding:.5rem;position:relative;}
   .logo-box{aspect-ratio:504 / 562;max-width:100%;max-height:100%;display:grid;place-items:center;}
   .logo-box img{max-width:100%;max-height:100%;object-fit:contain;display:block}
@@ -596,7 +598,50 @@
   .status-btn.on{color:var(--green);border-color:rgba(74,222,128,.5);background:rgba(74,222,128,.08);}
   .status-btn.on.rerun{color:var(--amber);border-color:rgba(245,158,11,.5);background:rgba(245,158,11,.08);}
   .status-btn.on.optional{color:var(--muted);border-color:rgba(125,135,152,.5);background:rgba(125,135,152,.1);}
-  .tools-modal{background:var(--card);border:1px solid var(--border);border-radius:12px;width:100%;max-width:820px;max-height:92vh;overflow-y:auto;overscroll-behavior:contain;position:relative;}
+  .tools-modal{background:var(--card);border:1px solid var(--border);border-radius:12px;width:100%;max-width:820px;max-height:92vh;overflow-y:auto;overscroll-behavior:contain;position:relative;transition:max-width .18s ease;}
+  .tools-modal.wide{max-width:min(96vw,1400px);height:92vh;display:flex;flex-direction:column;overflow:hidden;}
+  .tools-modal.wide .admin-body{flex:1;min-height:0;display:flex;flex-direction:column;overflow:hidden;padding:.9rem 1.25rem;}
+  #tools-updater{flex:1;min-height:0;display:flex;flex-direction:column;gap:.55rem;}
+  .upd-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;}
+  .upd-bar .btn,.upd-bar input,.upd-bar select{font-size:.76rem;}
+  .upd-bar input[type="search"],.upd-bar select{font-family:var(--font-body);color:var(--text);background:#0a0e15;border:1px solid var(--border);border-radius:7px;padding:.45rem .65rem;outline:none;}
+  .upd-bar input[type="search"]:focus,.upd-bar select:focus{border-color:var(--accent-line);}
+  .upd-filters{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;}
+  .upd-chip{font-family:var(--font-head);font-size:.58rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;padding:.32rem .65rem;border-radius:999px;border:1px solid var(--border);background:#0a0e15;color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:all .14s ease;}
+  .upd-chip:hover{border-color:var(--accent-line);color:#cbd5e1;}
+  .upd-chip.on{border-color:var(--accent-line);color:var(--accent);background:var(--accent-soft);}
+  .upd-tog{display:inline-flex;align-items:center;gap:.38rem;font-size:.78rem;color:var(--muted);cursor:pointer;user-select:none;}
+  .upd-prog{height:3px;background:rgba(255,255,255,.06);border-radius:2px;overflow:hidden;flex-shrink:0;}
+  .upd-prog i{display:block;height:100%;width:0%;background:linear-gradient(90deg,var(--accent),var(--green));transition:width .2s;}
+  .upd-wrap{flex:1;min-height:0;overflow:auto;border:1px solid var(--border);border-radius:9px;background:#0a0e15;}
+  .upd-table{width:100%;border-collapse:collapse;table-layout:fixed;}
+  .upd-table thead th{position:sticky;top:0;z-index:3;background:#0d121c;font-family:var(--font-head);font-size:.56rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:.65rem .75rem;border-bottom:1px solid var(--border);text-align:left;}
+  .upd-table tbody tr{content-visibility:auto;contain-intrinsic-size:115px;}
+  .upd-table td{padding:.65rem .75rem;border-bottom:1px solid rgba(30,40,54,.65);vertical-align:top;}
+  .upd-table tbody tr:hover td{background:rgba(255,255,255,.018);}
+  .upd-table tbody tr.staged td{opacity:.5;}
+  .upd-gname{font-family:var(--font-head);font-weight:700;font-size:.86rem;color:#fff;margin-bottom:.3rem;word-break:break-word;}
+  .upd-gmeta{display:flex;flex-wrap:wrap;gap:.25rem;}
+  .upd-tag{font-family:var(--font-head);font-size:.5rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.14rem .4rem;border-radius:4px;border:1px solid var(--border);color:var(--muted);}
+  .upd-tag.lnk{border-color:rgba(102,192,244,.4);color:var(--steam);}
+  .upd-tag.ok{border-color:rgba(74,222,128,.45);color:var(--green);}
+  .upd-fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:.45rem;}
+  .upd-frow{border:1px solid var(--border);background:var(--card);border-radius:7px;padding:.45rem .55rem;min-width:0;}
+  .upd-frow.changed{border-color:rgba(74,222,128,.55);background:rgba(74,222,128,.05);}
+  .upd-flbl{display:flex;justify-content:space-between;gap:.4rem;font-family:var(--font-head);font-size:.54rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:.3rem;}
+  .upd-flbl .cur{font-family:var(--font-body);text-transform:none;letter-spacing:0;font-weight:400;color:#64748b;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .upd-finp{display:flex;gap:.3rem;align-items:center;}
+  .upd-finp input{flex:1;min-width:0;font-family:var(--font-body);font-size:.8rem;color:#e6ebf2;background:#0a0e15;border:1px solid var(--border);border-radius:5px;padding:.34rem .5rem;outline:none;}
+  .upd-finp input:focus{border-color:var(--accent-line);}
+  .upd-finp input.dirty{border-color:rgba(74,222,128,.6);}
+  .upd-pills{display:flex;flex-wrap:wrap;gap:.28rem;margin-top:.38rem;}
+  .upd-pills .pill{max-width:100%;min-width:0;font-size:.7rem;padding:.22rem .45rem;}
+  .upd-pills .pill.picked{border-color:var(--green);background:rgba(74,222,128,.12);color:#d1fae5;}
+  .upd-pill-txt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;}
+  .upd-acts{display:flex;flex-direction:column;gap:.35rem;}
+  .upd-acts .row{display:flex;gap:.35rem;}
+  .upd-acts .btn{padding:.4rem .6rem;font-size:.58rem;justify-content:center;}
+  @media (max-width:820px){.upd-table thead th:first-child{width:140px;}.upd-fgrid{grid-template-columns:1fr;}}
   .tools-modal::-webkit-scrollbar{width:10px}
   .tools-modal::-webkit-scrollbar-thumb{background:var(--border);border-radius:8px;}
   .tools-tabs{display:flex;gap:.3rem;padding:0 1.4rem;border-bottom:1px solid var(--border);background:linear-gradient(180deg,#0d1219 0%,#0b1016 100%);flex-wrap:wrap;}
@@ -1387,6 +1432,7 @@ const LBDB_WORKFLOW = 'update-lbdb.yml';
 const LBDB_FILE = 'LBDB/metadata.json';
 const STEAM_ICON = 'images/icons/steam.png';
 const GAMEPASS_ICON = 'images/icons/gamepass.png';
+const HLTB_ICON = 'images/icons/hltb.png';
 const PLATFORMS_FILE = 'data/platforms.json';
 const MANIFEST_FILE = 'data/manifest.json';
 const BSIDES_FILE = 'data/bsides.json';
@@ -3152,14 +3198,16 @@ function toolsModalHTML(){
   const integrityActive = toolsActiveTab === 'integrity';
   const videosActive = toolsActiveTab === 'videos';
   const mediaActive = toolsActiveTab === 'media';
+  const updaterActive = toolsActiveTab === 'updater';
   return `
-    <div class="tools-modal">
+    <div class="tools-modal${updaterActive ? ' wide' : ''}">
       <div class="admin-head">
         <h2><span class="icon icon-tools" style="width:1em;height:1em"></span>Tools</h2>
         <button class="close-x" data-close>✕</button>
       </div>
       <div class="tools-tabs">
         <button class="tools-tab ${generalActive?'active':''}" data-tab="general">General</button>
+        <button class="tools-tab ${updaterActive?'active':''}" data-tab="updater">Updater</button>
         <button class="tools-tab ${platformsActive?'active':''}" data-tab="platforms">Platforms</button>
         <button class="tools-tab ${orphansActive?'active':''}" data-tab="orphans">Orphans</button>
         <button class="tools-tab ${integrityActive?'active':''}" data-tab="integrity">Integrity</button>
@@ -3283,6 +3331,7 @@ function toolsModalHTML(){
             </div>
           </div>
         </div>
+        <div id="tools-updater" style="${updaterActive?'':'display:none'}"></div>
       </div>
     </div>`;
 }
@@ -3296,13 +3345,17 @@ function refreshToolsBody(){
   const integ = toolsSlot.querySelector('#tools-integrity');
   const vids = toolsSlot.querySelector('#tools-videos');
   const med  = toolsSlot.querySelector('#tools-media');
+  const upd  = toolsSlot.querySelector('#tools-updater');
+  host.classList.toggle('wide', toolsActiveTab === 'updater');
   if(gen) gen.style.display = toolsActiveTab === 'general' ? '' : 'none';
   if(plat) plat.style.display = toolsActiveTab === 'platforms' ? '' : 'none';
   if(orph) orph.style.display = toolsActiveTab === 'orphans' ? '' : 'none';
   if(integ) integ.style.display = toolsActiveTab === 'integrity' ? '' : 'none';
   if(vids) vids.style.display = toolsActiveTab === 'videos' ? '' : 'none';
   if(med) med.style.display = toolsActiveTab === 'media' ? '' : 'none';
+  if(upd) upd.style.display = toolsActiveTab === 'updater' ? 'flex' : 'none';
   if(toolsActiveTab === 'general') { renderLbdbStatusInModal(); }
+  if(toolsActiveTab === 'updater') { renderUpdaterTab(); }
   if(toolsActiveTab === 'platforms') { renderPlatformRows(); }
   if(toolsActiveTab === 'orphans') { renderOrphanList(); }
   if(toolsActiveTab === 'integrity') { renderIntegrityList(); }
@@ -3882,8 +3935,531 @@ function openToolsModal(){
   const mediaRename = toolsSlot.querySelector('#media-rename');
   if(mediaRename) mediaRename.onclick = stageMediaRenames;
 }
+const UPD_FIELDS = [
+  ['hltb',      'HLTB'],
+  ['hltbLink',  'HLTB Link'],
+  ['size',      'Size'],
+  ['release',   'Release'],
+  ['dev',       'Developer'],
+  ['pub',       'Publisher'],
+  ['steamLink', 'Steam Link'],
+  ['pcgwLink',  'PCGW Link']
+];
+let updState = null, updRunning = false, updToken = 0;
+function updInitState(){
+  const items = [];
+  const allIds = new Set([...Object.keys(MANIFEST.games), ...pendingGameWrites.keys()]);
+  for(const id of allIds){
+    if(pendingGameDeletes.has(id)) continue;
+    const g = viewGame(id);
+    if(!g) continue;
+    const cur = {
+      hltb:      (g.hltb && g.hltb !== '—') ? g.hltb : '',
+      hltbLink:  hltbLinkOf(g),
+      size:      (g.size && g.size !== '—') ? g.size : '',
+      release:   g.release || g.ea_release || '',
+      dev:       (g.dev && g.dev !== '—') ? g.dev : '',
+      pub:       (g.pub && g.pub !== '—') ? g.pub : '',
+      steamLink: steamLinkOf(g),
+      pcgwLink:  pcgwLinkOf(g)
+    };
+    const mem = membershipsOf(id);
+    items.push({
+      id,
+      name: g.name || id,
+      platform: g.platform || '',
+      tabs: mem,
+      cur,
+      draft: { ...cur },
+      pills: {},
+      parsed: false,
+      parsing: false,
+      staged: false,
+      skipped: false
+    });
+  }
+  items.sort((a,b) => NAME_COLLATOR.compare(a.name, b.name));
+  updState = {
+    items,
+    filters: new Set(['hltb','hltbLink','size','release']),
+    tab: 'all',
+    search: '',
+    showAllFields: false,
+    autoPairHltbLink: true,
+    bound: false
+  };
+}
+function updMissingKeys(it){ return UPD_FIELDS.map(([k]) => k).filter(k => !String(it.cur[k] || '').trim()); }
+function updIsDirty(it){ return UPD_FIELDS.some(([k]) => (it.draft[k] || '') !== (it.cur[k] || '')); }
+function updVisibleFields(it){
+  if(updState.showAllFields) return UPD_FIELDS;
+  return UPD_FIELDS.filter(([k]) => !String(it.cur[k] || '').trim() || (it.draft[k] || '') !== (it.cur[k] || ''));
+}
+function updFilteredItems(){
+  if(!updState) return [];
+  const q = deburr(updState.search).toLowerCase().trim();
+  return updState.items.filter(it => {
+    if(it.skipped) return false;
+    if(updState.tab !== 'all' && !it.tabs.has(updState.tab)) return false;
+    if(q && !deburr(it.name).toLowerCase().includes(q)) return false;
+    const mk = updMissingKeys(it);
+    if(!updState.filters.size) return mk.length > 0;
+    return mk.some(k => updState.filters.has(k));
+  });
+}
+function updShortLinkLabel(k, url, label){
+  if(k === 'hltbLink'){
+    if(label) return label;
+    const m = String(url).match(/\/game\/(\d+)/);
+    return m ? ('HLTB #' + m[1]) : url;
+  }
+  if(k === 'steamLink'){
+    const m = String(url).match(/\/app\/(\d+)/);
+    return m ? ('App #' + m[1]) : url;
+  }
+  if(k === 'pcgwLink'){
+    const m = String(url).match(/\/wiki\/([^?#]+)/);
+    if(m){ try{ return decodeURIComponent(m[1]).replace(/_/g, ' '); }catch(e){ return m[1].replace(/_/g, ' '); } }
+  }
+  return label || url;
+}
+function updPillsHTML(it, k){
+  if(!it.parsed) return '';
+  const list = it.pills[k] || [];
+  if(!list.length) return '<div class="upd-pills"><span style="font-size:.68rem;color:#4a5468;">No match</span></div>';
+  const isLink = k.endsWith('Link');
+  return `<div class="upd-pills">${list.map((p, pi) => {
+    const picked = (it.draft[k] || '') === p.val;
+    const txt = isLink ? updShortLinkLabel(k, p.val, p.label) : p.val;
+    const note = (!isLink && p.note) ? `<span style="color:var(--muted);font-size:.64rem;flex-shrink:0">(${esc(p.note)})</span>` : '';
+    const badges = (p.srcs || []).map(s => `<span class="p-src src-${s}">${s}</span>`).join('');
+    return `<button type="button" class="pill${picked ? ' picked' : ''}" title="${esc(p.val)}" data-upick="${esc(it.id)}|${k}|${pi}">${badges}<span class="upd-pill-txt">${esc(txt)}</span>${note}</button>`;
+  }).join('')}</div>`;
+}
+function updFieldHTML(it, k, label){
+  const cur = it.cur[k] || '', val = it.draft[k] || '', ch = val !== cur;
+  return `<div class="upd-frow${ch ? ' changed' : ''}">
+    <div class="upd-flbl"><span>${esc(label)}</span><span class="cur" title="${esc(cur)}">${cur ? 'Cur: ' + esc(cur) : 'Missing'}</span></div>
+    <div class="upd-finp">
+      <input type="text" value="${esc(val)}" placeholder="Click a pill or type…" data-uinp="${esc(it.id)}|${k}" class="${ch ? 'dirty' : ''}">
+      ${ch ? `<button type="button" class="upd-chip" data-uclr="${esc(it.id)}|${k}" title="Revert" style="padding:.22rem .45rem;">↺</button>` : ''}
+    </div>
+    ${updPillsHTML(it, k)}
+  </div>`;
+}
+function updRowHTML(it){
+  const fs = updVisibleFields(it), dirty = updIsDirty(it);
+  const tabLbls = [...it.tabs].map(t => (ALL_TABS.find(x => x.id === t) || {}).label || t).slice(0, 3);
+  return `<tr class="${it.staged ? 'staged' : ''}" data-utr="${esc(it.id)}">
+    <td>
+      <div class="upd-gname">${esc(it.name)}</div>
+      <div class="upd-gmeta">
+        ${it.platform ? `<span class="upd-tag">${esc(it.platform)}</span>` : ''}
+        ${tabLbls.map(t => `<span class="upd-tag">${esc(t)}</span>`).join('')}
+        ${it.cur.steamLink ? '<span class="upd-tag lnk">Steam</span>' : ''}
+        ${it.cur.pcgwLink  ? '<span class="upd-tag lnk">PCGW</span>'  : ''}
+        ${it.cur.hltbLink  ? '<span class="upd-tag lnk">HLTB</span>'  : ''}
+        ${it.staged ? '<span class="upd-tag ok">Staged</span>' : ''}
+      </div>
+    </td>
+    <td><div class="upd-fgrid">${fs.map(([k, l]) => updFieldHTML(it, k, l)).join('') || '<span style="color:var(--muted);font-size:.78rem;">Nothing missing</span>'}</div></td>
+    <td>
+      <div class="upd-acts">
+        <button type="button" class="btn" data-uparse1="${esc(it.id)}" ${it.parsing ? 'disabled' : ''}>${it.parsing ? '…' : it.parsed ? '↻ Re-parse' : '⚡ Parse'}</button>
+        <div class="row">
+          <button type="button" class="btn ${dirty ? 'primary' : ''}" data-ustage1="${esc(it.id)}" ${!dirty ? 'disabled' : ''} style="flex:1">✓ Stage</button>
+          <button type="button" class="btn" data-uskip1="${esc(it.id)}">Skip</button>
+        </div>
+      </div>
+    </td>
+  </tr>`;
+}
+function updUpdateCounts(){
+  const host = toolsSlot.querySelector('#tools-updater');
+  if(!host || !updState) return;
+  const list = updFilteredItems();
+  const qc = host.querySelector('#upd-qcnt');
+  const mc = host.querySelector('#upd-mcnt');
+  const vc = host.querySelector('#upd-vcnt');
+  if(qc) qc.textContent = list.filter(x => !x.parsed && !x.staged).length;
+  if(mc) mc.textContent = list.filter(x => updIsDirty(x) && !x.staged).length;
+  if(vc) vc.textContent = list.length + ' game' + (list.length === 1 ? '' : 's');
+}
+function updUpdateRow(id){
+  const host = toolsSlot.querySelector('#tools-updater');
+  if(!host || !updState) return;
+  const it = updState.items.find(x => x.id === id);
+  if(!it) return;
+  const tr = host.querySelector(`tr[data-utr="${CSS.escape(id)}"]`);
+  if(tr) tr.outerHTML = updRowHTML(it);
+  updUpdateCounts();
+}
+function updRenderTableOnly(){
+  const host = toolsSlot.querySelector('#tools-updater');
+  if(!host || !updState) return;
+  const wrap = host.querySelector('#upd-wrap');
+  const prevTop = wrap ? wrap.scrollTop : 0;
+  const list = updFilteredItems();
+  const tbody = host.querySelector('#upd-tbody');
+  if(tbody){
+    tbody.innerHTML = list.length
+      ? list.map(updRowHTML).join('')
+      : `<tr><td colspan="3" style="padding:1.5rem;text-align:center;color:var(--muted);font-family:var(--font-head);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;">No matching games</td></tr>`;
+  }
+  if(wrap) wrap.scrollTop = prevTop;
+  updUpdateCounts();
+}
+function renderUpdaterTab(){
+  const host = toolsSlot.querySelector('#tools-updater');
+  if(!host) return;
+  if(!updState) updInitState();
+  const counts = {};
+  UPD_FIELDS.forEach(([k]) => counts[k] = updState.items.filter(it => !it.skipped && !it.cur[k]).length);
+  const list = updFilteredItems();
+  host.innerHTML = `
+    <div class="upd-bar">
+      <button type="button" class="btn primary" id="upd-parse-all" ${updRunning ? 'disabled' : ''}>▶ Parse All (<span id="upd-qcnt">${list.filter(x => !x.parsed && !x.staged).length}</span>)</button>
+      <button type="button" class="btn" id="upd-pause" ${!updRunning ? 'disabled' : ''}>⏸ Pause</button>
+      <button type="button" class="btn primary" id="upd-stage-all" style="background:var(--green);border-color:var(--green);color:#06120b;">✓ Stage Modified (<span id="upd-mcnt">${list.filter(x => updIsDirty(x) && !x.staged).length}</span>)</button>
+      <input type="search" id="upd-search" placeholder="Search visible games…" value="${esc(updState.search)}" autocomplete="off" spellcheck="false" style="width:190px;">
+      <select id="upd-tab-sel">
+        <option value="all" ${updState.tab==='all'?'selected':''}>All tabs</option>
+        ${REAL_LISTS.map(tid => {
+          const tdef = ALL_TABS.find(x => x.id === tid);
+          return `<option value="${tid}" ${updState.tab===tid?'selected':''}>${esc((tdef && tdef.label) || tid)}</option>`;
+        }).join('')}
+      </select>
+      <label class="upd-tog"><input type="checkbox" id="upd-allf" ${updState.showAllFields?'checked':''}> Show all fields</label>
+      <label class="upd-tog" title="Clicking an HLTB time pill also fills HLTB Link automatically"><input type="checkbox" id="upd-pair" ${updState.autoPairHltbLink?'checked':''}> Auto-pair HLTB link</label>
+      <span id="upd-vcnt" style="margin-left:auto;font-family:var(--font-head);font-size:.6rem;color:var(--muted);letter-spacing:.1em;">${list.length} games</span>
+    </div>
+    <div class="upd-filters">
+      <button type="button" class="upd-chip ${updState.filters.size===UPD_FIELDS.length?'on':''}" data-uflt="ALL">All missing</button>
+      ${UPD_FIELDS.map(([k, l]) => `<button type="button" class="upd-chip ${updState.filters.has(k)?'on':''}" data-uflt="${k}">${esc(l)} <span style="opacity:.65">(${counts[k]})</span></button>`).join('')}
+    </div>
+    <div class="upd-prog"><i id="upd-prog-bar"></i></div>
+    <div class="upd-wrap" id="upd-wrap">
+      <table class="upd-table">
+        <thead><tr><th style="width:210px">Game</th><th>Missing Fields &amp; Parsed Pills (no autofill)</th><th style="width:142px">Actions</th></tr></thead>
+        <tbody id="upd-tbody"></tbody>
+      </table>
+    </div>`;
+  updRenderTableOnly();
+  if(!updState.bound){
+    updState.bound = true;
+    host.addEventListener('click', async e => {
+      const flt = e.target.closest('[data-uflt]');
+      if(flt){
+        const k = flt.dataset.uflt;
+        if(k === 'ALL'){
+          if(updState.filters.size === UPD_FIELDS.length) updState.filters.clear();
+          else UPD_FIELDS.forEach(([fk]) => updState.filters.add(fk));
+        } else {
+          if(updState.filters.has(k)) updState.filters.delete(k);
+          else updState.filters.add(k);
+        }
+        renderUpdaterTab();
+        return;
+      }
+      if(e.target.closest('#upd-parse-all')){ runUpdaterAll(); return; }
+      if(e.target.closest('#upd-pause')){ updRunning = false; const p = host.querySelector('#upd-pause'), r = host.querySelector('#upd-parse-all'); if(p) p.disabled = true; if(r) r.disabled = false; return; }
+      if(e.target.closest('#upd-stage-all')){
+        let n = 0;
+        for(const it of updFilteredItems()){
+          if(updIsDirty(it) && !it.staged){ updCommitItemToPending(it); n++; }
+        }
+        if(!n){ toast('Nothing modified to stage', 'bad'); return; }
+        updatePendingStrip(); invalidateAllPanes(); renderContent();
+        renderUpdaterTab();
+        toast('Staged ' + n + ' game' + (n === 1 ? '' : 's'));
+        return;
+      }
+      const p1 = e.target.closest('[data-uparse1]');
+      if(p1){
+        const it = updState.items.find(x => x.id === p1.dataset.uparse1);
+        if(it) await parseUpdaterOne(it, updToken);
+        return;
+      }
+      const s1 = e.target.closest('[data-ustage1]');
+      if(s1){
+        const it = updState.items.find(x => x.id === s1.dataset.ustage1);
+        if(it && updIsDirty(it)){
+          updCommitItemToPending(it);
+          updatePendingStrip(); invalidateAllPanes(); renderContent();
+          updUpdateRow(it.id);
+          toast('Staged ' + it.name);
+        }
+        return;
+      }
+      const sk1 = e.target.closest('[data-uskip1]');
+      if(sk1){
+        const it = updState.items.find(x => x.id === sk1.dataset.uskip1);
+        if(it){ it.skipped = true; renderUpdaterTab(); }
+        return;
+      }
+      const pk = e.target.closest('[data-upick]');
+      if(pk){
+        const [id, k, idxStr] = pk.dataset.upick.split('|');
+        const it = updState.items.find(x => x.id === id);
+        if(!it) return;
+        const opt = (it.pills[k] || [])[+idxStr];
+        if(!opt) return;
+        it.draft[k] = opt.val;
+        if(k === 'hltb' && updState.autoPairHltbLink && opt.link && !it.draft.hltbLink){
+          it.draft.hltbLink = opt.link;
+        }
+        updUpdateRow(id);
+        return;
+      }
+      const clr = e.target.closest('[data-uclr]');
+      if(clr){
+        const [id, k] = clr.dataset.uclr.split('|');
+        const it = updState.items.find(x => x.id === id);
+        if(it){ it.draft[k] = it.cur[k] || ''; updUpdateRow(id); }
+      }
+    });
+    host.addEventListener('input', e => {
+      const t = e.target;
+      if(t.id === 'upd-search'){ updState.search = t.value || ''; updRenderTableOnly(); return; }
+      if(t.id === 'upd-tab-sel'){ updState.tab = t.value; updRenderTableOnly(); return; }
+      if(t.id === 'upd-allf'){ updState.showAllFields = t.checked; updRenderTableOnly(); return; }
+      if(t.id === 'upd-pair'){ updState.autoPairHltbLink = t.checked; return; }
+      if(t.dataset && t.dataset.uinp){
+        const [id, k] = t.dataset.uinp.split('|');
+        const it = updState.items.find(x => x.id === id);
+        if(it){
+          it.draft[k] = t.value;
+          const frow = t.closest('.upd-frow');
+          const ch = (it.draft[k] || '') !== (it.cur[k] || '');
+          t.classList.toggle('dirty', ch);
+          if(frow) frow.classList.toggle('changed', ch);
+          const s1 = host.querySelector(`button[data-ustage1="${CSS.escape(id)}"]`);
+          if(s1){ const d = updIsDirty(it); s1.disabled = !d; s1.classList.toggle('primary', d); }
+          updUpdateCounts();
+        }
+      }
+    });
+  }
+}
+function updAddPill(pillsMap, field, src, val, extra){
+  const clean = String(val || '').trim().replace(/\s+/g, ' ');
+  if(!clean) return;
+  const arr = (pillsMap[field] = pillsMap[field] || []);
+  const normVal = field.endsWith('Link') ? clean.replace(/\/+$/, '').toLowerCase() : clean.toLowerCase();
+  const existing = arr.find(x => (field.endsWith('Link') ? x.val.replace(/\/+$/, '').toLowerCase() : x.val.toLowerCase()) === normVal);
+  if(existing){
+    if(!existing.srcs.includes(src)) existing.srcs.push(src);
+    if(extra && extra.link && !existing.link) existing.link = extra.link;
+    if(extra && extra.label && !existing.label) existing.label = extra.label;
+    return;
+  }
+  arr.push({ srcs: [src], val: String(val).trim(), ...(extra || {}) });
+}
+async function parseUpdaterOne(it, myToken){
+  it.parsing = true;
+  updUpdateRow(it.id);
+  const vis = new Set(updVisibleFields(it).map(([k]) => k));
+  const needHltb = vis.has('hltb') || vis.has('hltbLink');
+  const needSteam = vis.has('size') || vis.has('release') || vis.has('dev') || vis.has('pub') || vis.has('steamLink');
+  const needPcgw = vis.has('size') || vis.has('release') || vis.has('dev') || vis.has('pub') || vis.has('pcgwLink') || vis.has('steamLink');
+  const needIgdb = vis.has('release') || vis.has('dev') || vis.has('pub');
+  const needLbdb = vis.has('release') || vis.has('dev') || vis.has('pub');
+  const pills = {};
+  let steamAppId = parseSteamInput(it.cur.steamLink || '');
+  const pcgwPageCur = parsePcgwInput(it.cur.pcgwLink || '');
+  try{
+    if(needPcgw){
+      try{
+        let pageTitle = pcgwPageCur;
+        if(!pageTitle){
+          const hits = await pcgwSearch(it.name);
+          if(myToken !== updToken) return;
+          if(hits && hits.length){
+            let best = hits[0], bestS = -Infinity;
+            for(const h of hits){
+              const s = scoreCandidate(h.title, '', '', it.name, it.platform, it.cur.release);
+              if(s > bestS){ bestS = s; best = h; }
+            }
+            if(bestS >= 0.45) pageTitle = best.title;
+          }
+        }
+        if(pageTitle){
+          const wt = await pcgwGetWikitext(pageTitle);
+          if(myToken !== updToken) return;
+          const pf = pcgwMapToFields(wt);
+          const psizes = pcgwExtractSizes(wt);
+          for(const sz of psizes) updAddPill(pills, 'size', 'pcgw', sz);
+          if(pf.release) updAddPill(pills, 'release', 'pcgw', pf.release);
+          if(pf.dev) updAddPill(pills, 'dev', 'pcgw', pf.dev);
+          if(pf.pub) updAddPill(pills, 'pub', 'pcgw', pf.pub);
+          const pUrl = 'https://www.pcgamingwiki.com/wiki/' + encodeURIComponent(String(pageTitle).replace(/\s+/g, '_')).replace(/%2F/g, '/');
+          updAddPill(pills, 'pcgwLink', 'pcgw', pUrl, { label: pageTitle.replace(/_/g, ' ') });
+          const pSteam = pcgwExtractSteamId(wt);
+          if(pSteam){
+            if(!steamAppId) steamAppId = pSteam;
+            updAddPill(pills, 'steamLink', 'pcgw', 'https://store.steampowered.com/app/' + pSteam + '/');
+          }
+        }
+      }catch(_){}
+    }
+    const parallel = [];
+    if(needSteam && (steamAppId || isPlatformPC(it.platform))){
+      parallel.push((async () => {
+        try{
+          const d = await steamSearch(steamAppId || it.name);
+          if(myToken !== updToken) return;
+          const sf = steamMapToFields(d);
+          if(d.appId && !steamAppId) steamAppId = String(d.appId);
+          const sizes = Array.isArray(d.sizes) && d.sizes.length ? d.sizes : (sf.size ? [sf.size] : []);
+          for(const sz of sizes) updAddPill(pills, 'size', 'steam', sz);
+          if(sf.release) updAddPill(pills, 'release', 'steam', sf.release);
+          if(sf.dev) updAddPill(pills, 'dev', 'steam', sf.dev);
+          if(sf.pub) updAddPill(pills, 'pub', 'steam', sf.pub);
+          if(d.storeUrl) updAddPill(pills, 'steamLink', 'steam', d.storeUrl.endsWith('/') ? d.storeUrl : d.storeUrl + '/');
+        }catch(_){}
+      })());
+    }
+    if(needHltb){
+      parallel.push((async () => {
+        try{
+          let gotSteamUrl = false;
+          if(steamAppId){
+            try{
+              const hd = await hltbSearchBySteam(steamAppId);
+              if(myToken !== updToken) return;
+              const hf = hltbMapToFields(hd);
+              const hurl = hd.url || (hd.game_id ? ('https://howlongtobeat.com/game/' + hd.game_id) : '');
+              if(hf.hltb) updAddPill(pills, 'hltb', 'hltb', hf.hltb, { link: hurl, note: hd.game_name || 'Steam ID' });
+              if(hurl){ updAddPill(pills, 'hltbLink', 'hltb', hurl, { label: hd.game_name || it.name }); gotSteamUrl = true; }
+            }catch(_){}
+          }
+          if(!steamAppId || !gotSteamUrl){
+            const raw = await hltbSearch(it.name);
+            if(myToken !== updToken) return;
+            const hits = Array.isArray(raw) ? raw.slice() : (raw && (raw.story || raw.game_name || raw.game_id) ? [raw] : []);
+            hits.sort((a,b) => nameSimilarity(b.game_name || b.name || '', it.name) - nameSimilarity(a.game_name || a.name || '', it.name));
+            for(const h of hits.slice(0, 4)){
+              const hf = hltbMapToFields(h);
+              const hurl = h.url || (h.game_id ? ('https://howlongtobeat.com/game/' + h.game_id) : '');
+              if(hf.hltb) updAddPill(pills, 'hltb', 'hltb', hf.hltb, { link: hurl, note: h.game_name || '' });
+              if(hurl) updAddPill(pills, 'hltbLink', 'hltb', hurl, { label: h.game_name || ('HLTB #' + h.game_id) });
+            }
+          }
+        }catch(_){}
+      })());
+    }
+    if(needIgdb){
+      parallel.push((async () => {
+        try{
+          const hits = await igdbSearch(it.name);
+          if(myToken !== updToken) return;
+          if(!hits || !hits.length) return;
+          const scored = hits.map(h => ({ h, s: scoreCandidate(h.name, igdbPlatformString(h), igdbReleaseYear(h), it.name, it.platform, it.cur.release) })).sort((a,b) => b.s - a.s);
+          for(const x of scored.slice(0, 2)){
+            if(x.s < 0.45) continue;
+            const f = igdbMapToFields(x.h);
+            if(f.release) updAddPill(pills, 'release', 'igdb', f.release);
+            if(f.dev) updAddPill(pills, 'dev', 'igdb', f.dev);
+            if(f.pub) updAddPill(pills, 'pub', 'igdb', f.pub);
+          }
+        }catch(_){}
+      })());
+    }
+    if(needLbdb){
+      parallel.push((async () => {
+        try{
+          const ents = await lbdbLookup(it.name);
+          if(myToken !== updToken) return;
+          if(!ents || !ents.length) return;
+          const scored = ents.map(e => ({ e, s: scoreCandidate(e.n || e.name, e.p || '', e.rel || '', it.name, it.platform, it.cur.release) })).sort((a,b) => b.s - a.s);
+          for(const x of scored.slice(0, 2)){
+            const f = lbdbMapToFields(x.e);
+            if(f.release) updAddPill(pills, 'release', 'lbdb', f.release);
+            if(f.dev) updAddPill(pills, 'dev', 'lbdb', f.dev);
+            if(f.pub) updAddPill(pills, 'pub', 'lbdb', f.pub);
+          }
+        }catch(_){}
+      })());
+    }
+    if(parallel.length) await Promise.all(parallel);
+  }finally{
+    if(myToken === updToken){
+      it.parsing = false;
+      it.parsed = true;
+      it.pills = pills;
+      updUpdateRow(it.id);
+    }
+  }
+}
+async function runUpdaterAll(){
+  if(updRunning || !updState) return;
+  const todo = updFilteredItems().filter(x => !x.parsed && !x.staged);
+  if(!todo.length){ toast('Nothing left to parse', 'bad'); return; }
+  updRunning = true;
+  const myToken = updToken;
+  const host = toolsSlot.querySelector('#tools-updater');
+  const goBtn = host?.querySelector('#upd-parse-all');
+  const pauseBtn = host?.querySelector('#upd-pause');
+  const bar = host?.querySelector('#upd-prog-bar');
+  if(goBtn) goBtn.disabled = true;
+  if(pauseBtn) pauseBtn.disabled = false;
+  let done = 0;
+  const queue = todo.slice();
+  async function worker(){
+    while(queue.length){
+      if(!updRunning || myToken !== updToken) return;
+      const item = queue.shift();
+      await parseUpdaterOne(item, myToken);
+      done++;
+      if(bar && myToken === updToken) bar.style.width = Math.round(done / todo.length * 100) + '%';
+      if(queue.length && updRunning && myToken === updToken){
+        await new Promise(r => setTimeout(r, 350));
+      }
+    }
+  }
+  await Promise.all([worker(), worker()]);
+  if(myToken !== updToken) return;
+  updRunning = false;
+  if(goBtn) goBtn.disabled = false;
+  if(pauseBtn) pauseBtn.disabled = true;
+  toast('Parsed ' + done + ' game' + (done === 1 ? '' : 's'));
+}
+function updCommitItemToPending(it){
+  const base = viewGame(it.id);
+  if(!base) return;
+  const copy = JSON.parse(JSON.stringify(base));
+  const val = k => (it.draft[k] || '').trim();
+  if(val('hltb') !== (it.cur.hltb || '')) copy.hltb = val('hltb') || '—';
+  if(val('size') !== (it.cur.size || '')) copy.size = val('size');
+  if(val('release') !== (it.cur.release || '')){
+    if(it.tabs.has('early-access') && !base.release) copy.ea_release = val('release');
+    else copy.release = val('release');
+  }
+  if(val('dev') !== (it.cur.dev || '')) copy.dev = val('dev');
+  if(val('pub') !== (it.cur.pub || '')) copy.pub = val('pub');
+  copy.links = Array.isArray(copy.links) ? copy.links.slice() : [];
+  const upsertLink = (field, label, icon, matchRe) => {
+    const u = val(field);
+    if(u === (it.cur[field] || '') || !/^https?:\/\//i.test(u)) return;
+    const normU = u.replace(/\/+$/, '').toLowerCase();
+    const idx = copy.links.findIndex(l => l.icon === icon || matchRe.test(l.url || ''));
+    if(idx >= 0) copy.links[idx] = { label: copy.links[idx].label || label, url: u, icon };
+    else if(!copy.links.some(l => (l.url || '').replace(/\/+$/, '').toLowerCase() === normU)){
+      copy.links.push({ label, url: u, icon });
+    }
+  };
+  upsertLink('hltbLink',  'HLTB',  'hltb',  /howlongtobeat\.com/i);
+  upsertLink('steamLink', 'Steam', 'steam', /store\.steampowered\.com\/app\//i);
+  upsertLink('pcgwLink',  'PCGW',  'pcgw',  /pcgamingwiki\.com\/wiki\//i);
+  const orig = MANIFEST.games[it.id];
+  if(orig && jsonEqual(orig, copy)) pendingGameWrites.delete(it.id);
+  else pendingGameWrites.set(it.id, copy);
+  it.cur = { ...it.draft };
+  it.staged = true;
+}
 function closeToolsModal(){
   videoScanToken++;
+  updToken++; updRunning = false; updState = null;
   toolsBackdrop.classList.remove('open');
   toolsSlot.innerHTML = '';
   platDraft = null;
@@ -4287,9 +4863,26 @@ pickerBackdrop.addEventListener('click', e => {
     refreshScrollJumpVisibility();
   }
 });
+function ensureEditorHltbLink(url){
+  if(!url || !/^https?:\/\//i.test(url)) return;
+  const linksList = modalSlot.querySelector('#links-list');
+  if(!linksList) return;
+  const exists = [...linksList.querySelectorAll('.link-url')].some(i => /howlongtobeat\.com/i.test(i.value || ''));
+  if(exists) return;
+  const row = document.createElement('div');
+  row.className = 'link-row';
+  row.innerHTML = `<input type="text" class="link-label" value="HLTB"><input type="text" class="link-url" value="${esc(url)}"><button type="button" class="remove-link" title="Remove">✕</button>`;
+  linksList.appendChild(row);
+}
 function applyHltbData(data) {
   const fields = hltbMapToFields(data);
-  if(!fields.hltb){ toast('HLTB: no valid time data', 'bad'); return; }
+  const hltbUrl = (data && (data.url || (data.game_id ? 'https://howlongtobeat.com/game/' + data.game_id : ''))) || '';
+  if(hltbUrl) ensureEditorHltbLink(hltbUrl);
+  if(!fields.hltb){
+    if(hltbUrl){ toast('HLTB link added'); return; }
+    toast('HLTB: no valid time data', 'bad');
+    return;
+  }
   const parts = hltbToParts(fields.hltb);
   const numericRadio = document.querySelector('#f-hltb-type input[value="numeric"]');
   if(numericRadio){ numericRadio.checked = true; numericRadio.dispatchEvent(new Event('change', { bubbles: true })); }
@@ -4857,6 +5450,18 @@ function renderToolbar(){
 }
 function hideToolbar(){ toolbarEl.classList.add('empty'); toolbarEl.innerHTML=''; openDD=null; }
 function closeAllDropdowns(){ toolbarEl.querySelectorAll('.dd.open').forEach(el => el.classList.remove('open')); openDD = null; }
+function hltbLinkOf(g){
+  const l = (g && g.links || []).find(x => (x.icon === 'hltb' || /howlongtobeat\.com/i.test(x.url || '')) && /^https?:\/\//i.test(x.url || ''));
+  return l ? l.url : '';
+}
+function steamLinkOf(g){
+  const l = (g && g.links || []).find(x => (x.icon === 'steam' || /store\.steampowered\.com\/app\//i.test(x.url || '')) && /^https?:\/\//i.test(x.url || ''));
+  return l ? l.url : '';
+}
+function pcgwLinkOf(g){
+  const l = (g && g.links || []).find(x => (x.icon === 'pcgw' || /pcgamingwiki\.com\/wiki\//i.test(x.url || '')) && /^https?:\/\//i.test(x.url || ''));
+  return l ? l.url : '';
+}
 function ovChip(value){
   if(!value || value === '—') return '';
   return `<span class="ov-chip">${esc(value)}</span>`;
@@ -4940,9 +5545,14 @@ function logoImgHTML(g, titleAttr){
 }
 function cardHTML(g, t){
   const dateChip = dateChipValue(g, t);
+  const hltbTxt = fmtHltbMain(g.hltb);
+  const hltbUrl = hltbLinkOf(g);
+  const hltbChip = (hltbTxt && hltbTxt !== '—')
+    ? (hltbUrl ? `<a class="ov-chip hltb-link" href="${esc(hltbUrl)}" target="_blank" rel="noopener" title="Open on HowLongToBeat">${esc(hltbTxt)}</a>` : ovChip(hltbTxt))
+    : '';
   const chips = `
     <div class="overlay-chips">
-      ${ovChip(fmtHltbMain(g.hltb))}${ovChip(g.size)}${ovChip(dateChip)}
+      ${hltbChip}${ovChip(g.size)}${ovChip(dateChip)}
     </div>`;
   const tl = statusTagsHTML(g, t);
   const tr = ownedBadgesHTML(g);
@@ -5615,6 +6225,9 @@ function renderLinks(links){
     if(l.icon === 'steam'){
       return `<a class="link-btn" href="${safeUrl}" target="_blank" rel="noopener"><img class="link-icon-img" src="${STEAM_ICON}" alt="" decoding="async">${safeLabel}</a>`;
     }
+    if(l.icon === 'hltb'){
+      return `<a class="link-btn" href="${safeUrl}" target="_blank" rel="noopener"><img class="link-icon-img" src="${HLTB_ICON}" alt="" decoding="async" onerror="this.style.display='none'">${safeLabel}</a>`;
+    }
     const iconClass = l.icon ? `icon-${l.icon}` : 'icon-generic';
     return `<a class="link-btn" href="${safeUrl}" target="_blank" rel="noopener"><span class="icon ${iconClass}"></span>${safeLabel}</a>`;
   }).join('');
@@ -5918,6 +6531,7 @@ function linkIconGuess(label){
   const l = String(label||'').toLowerCase();
   if(l.includes('steam')) return 'steam';
   if(l.includes('pcgw') || l.includes('pcgamingwiki')) return 'pcgw';
+  if(l.includes('hltb') || l.includes('howlongtobeat')) return 'hltb';
   if(l.includes('nexus')) return 'nexus';
   return '';
 }
@@ -5938,6 +6552,10 @@ function autoAddLinksFromParse(results){
     const title = String(results.pcgw.page).replace(/\s+/g, '_');
     const url = 'https://www.pcgamingwiki.com/wiki/' + encodeURIComponent(title).replace(/%2F/g, '/');
     if(!existingUrls.has(normUrl(url))){ toAdd.push({ label: 'PCGW', url, icon: 'pcgw' }); }
+  }
+  const hltbUrl = results.hltb && results.hltb.url;
+  if(hltbUrl && !existingUrls.has(normUrl(hltbUrl)) && ![...existingUrls].some(u => u.includes('howlongtobeat.com'))){
+    toAdd.push({ label: 'HLTB', url: hltbUrl, icon: 'hltb' });
   }
   toAdd.forEach(l => {
     const row = document.createElement('div');
@@ -7674,8 +8292,9 @@ async function runParse(){
           const data = await hltbSearchBySteam(curSteamId);
           if(modalSlot._sessionId !== parseSession) return;
           const fields = hltbMapToFields(data);
-          if(fields.hltb){
-            results.hltb = { fields, hits: null, query: curName };
+          const hltbUrl = data.url || (data.game_id ? ('https://howlongtobeat.com/game/' + data.game_id) : '');
+          if(fields.hltb || hltbUrl){
+            results.hltb = { fields, url: hltbUrl, hits: null, query: curName };
             setSrcDot(dots.hltb, 'found');
             return;
           }
@@ -7685,11 +8304,13 @@ async function runParse(){
       if(!qName){ if(modalSlot._sessionId === parseSession){ results.hltb = { fields:{} }; setSrcDot(dots.hltb, 'notfound'); } return; }
       const raw = await hltbSearch(qName);
       if(modalSlot._sessionId !== parseSession) return;
-      const hits = Array.isArray(raw) ? raw.slice() : (raw && (raw.story || raw.game_name) ? [raw] : []);
+      const hits = Array.isArray(raw) ? raw.slice() : (raw && (raw.story || raw.game_name || raw.game_id) ? [raw] : []);
       hits.sort((a,b) => nameSimilarity(b.game_name || b.name || '', qName) - nameSimilarity(a.game_name || a.name || '', qName));
-      const fields = hits.length ? hltbMapToFields(hits[0]) : {};
-      if(!fields.hltb){ results.hltb = { fields:{}, hits, query: qName }; setSrcDot(dots.hltb, 'notfound'); return; }
-      results.hltb = { fields, hits, query: qName };
+      const topHit = hits[0] || null;
+      const fields = topHit ? hltbMapToFields(topHit) : {};
+      const hltbUrl = (topHit && (topHit.url || (topHit.game_id ? 'https://howlongtobeat.com/game/' + topHit.game_id : ''))) || '';
+      if(!fields.hltb && !hltbUrl){ results.hltb = { fields:{}, hits, query: qName }; setSrcDot(dots.hltb, 'notfound'); return; }
+      results.hltb = { fields, url: hltbUrl, hits, query: qName };
       setSrcDot(dots.hltb, 'found');
     }catch(e){ if(modalSlot._sessionId === parseSession){ results.hltb = { error: e.message }; setSrcDot(dots.hltb, 'error'); } }
   })());
@@ -8883,6 +9504,7 @@ document.addEventListener('keydown', e => {
 contentEl.addEventListener('load', e => { if(e.target.tagName === 'IMG') e.target.classList.add('img-loaded'); }, true);
 contentEl.addEventListener('error', e => { if(e.target.tagName === 'IMG') e.target.classList.add('img-loaded'); }, true);
 contentEl.addEventListener('click', e => {
+  if(e.target.closest('.ov-chip.hltb-link')){ e.stopPropagation(); return; }
   const sh = e.target.closest('[data-act="series-edit-header"]');
   if(sh){ e.stopPropagation(); openSeriesHeaderModal(sh.dataset.slug); return; }
   const sd = e.target.closest('[data-act="series-del"]');
