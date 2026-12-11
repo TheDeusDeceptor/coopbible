@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-11T05:32:04Z",
+  "updated": "2026-12-11T05:48:13Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -51909,6 +51909,92 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "mortal-shell-2020-pc": {
+      "id": "mortal-shell-2020-pc",
+      "name": "Mortal Shell",
+      "platform": "PC",
+      "size": "12 GB",
+      "hltb": "Main: 11, +Extra: 14",
+      "dev": "Cold Symmetry",
+      "pub": "Playstack",
+      "notes": "",
+      "release": "18.08.2020",
+      "ea_release": "",
+      "screenshot": "images/screenshots/mortal-shell-2020-pc.jpg",
+      "logo": "images/logos/mortal-shell-2020-pc.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/76520",
+          "icon": "hltb"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1110910",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Mortal_Shell",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "mortal-shell-ii-2026-pc": {
+      "id": "mortal-shell-ii-2026-pc",
+      "name": "Mortal Shell II",
+      "platform": "PC",
+      "size": "70 GB",
+      "hltb": "Main: 29, +Extra: 32",
+      "dev": "Cold Symmetry",
+      "pub": "Playstack",
+      "notes": "",
+      "release": "20.08.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/mortal-shell-ii-2026-pc.jpg",
+      "logo": "images/logos/mortal-shell-ii-2026-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2584270",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Mortal_Shell_II",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/169287",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -52874,6 +52960,8 @@
       "portal-2-2011-pc"
     ],
     "backlog": [
+      "mortal-shell-ii-2026-pc",
+      "mortal-shell-2020-pc",
       "returnal-2023-pc",
       "pariah-2005-pc",
       "nier-automata-2017-pc",

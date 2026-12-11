@@ -1,0 +1,43 @@
+{
+  "id": "mortal-shell-2020-pc",
+  "name": "Mortal Shell",
+  "platform": "PC",
+  "size": "12 GB",
+  "hltb": "Main: 11, +Extra: 14",
+  "dev": "Cold Symmetry",
+  "pub": "Playstack",
+  "notes": "",
+  "release": "18.08.2020",
+  "ea_release": "",
+  "screenshot": "images/screenshots/mortal-shell-2020-pc.jpg",
+  "logo": "images/logos/mortal-shell-2020-pc.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/76520",
+      "icon": "hltb"
+    },
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1110910",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Mortal_Shell",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}
