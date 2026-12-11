@@ -1,0 +1,43 @@
+{
+  "id": "vindictus-defying-fate-2027-pc",
+  "name": "Vindictus: Defying Fate",
+  "platform": "PC",
+  "size": "",
+  "hltb": "—",
+  "dev": "Nexon",
+  "pub": "Nexon",
+  "notes": "",
+  "release": "2027",
+  "ea_release": "",
+  "screenshot": "images/screenshots/vindictus-defying-fate-2027-pc.jpg",
+  "logo": "images/logos/vindictus-defying-fate-2027-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2814860",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Vindictus%3A_Defying_Fate",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/146304",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

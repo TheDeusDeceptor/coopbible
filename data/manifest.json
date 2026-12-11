@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-11T04:53:21Z",
+  "updated": "2026-12-11T05:11:59Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -51779,6 +51779,49 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "vindictus-defying-fate-2027-pc": {
+      "id": "vindictus-defying-fate-2027-pc",
+      "name": "Vindictus: Defying Fate",
+      "platform": "PC",
+      "size": "",
+      "hltb": "—",
+      "dev": "Nexon",
+      "pub": "Nexon",
+      "notes": "",
+      "release": "2027",
+      "ea_release": "",
+      "screenshot": "images/screenshots/vindictus-defying-fate-2027-pc.jpg",
+      "logo": "images/logos/vindictus-defying-fate-2027-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2814860",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Vindictus%3A_Defying_Fate",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/146304",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -52500,7 +52543,8 @@
       "armored-core-prisoner-s-vigil-2027-pc",
       "besiege-together-unreleased-pc",
       "back-4-blood-2-2027-pc",
-      "it-takes-another-two-2028-pc"
+      "it-takes-another-two-2028-pc",
+      "vindictus-defying-fate-2027-pc"
     ],
     "mods": [
       "devil-may-cry-3-crimson-2026-pcmod",
