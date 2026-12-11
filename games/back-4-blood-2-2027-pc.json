@@ -1,0 +1,38 @@
+{
+  "id": "back-4-blood-2-2027-pc",
+  "name": "Back 4 Blood 2",
+  "platform": "PC",
+  "size": "",
+  "hltb": "—",
+  "dev": "Turtle Rock Studios",
+  "pub": "Turtle Rock Studios",
+  "notes": "",
+  "release": "27.05.2027",
+  "ea_release": "",
+  "screenshot": "images/screenshots/back-4-blood-2-2027-pc.jpg",
+  "logo": "images/logos/back-4-blood-2-2027-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2411680",
+      "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/195427",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

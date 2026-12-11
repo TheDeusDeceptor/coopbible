@@ -1,0 +1,38 @@
+{
+  "id": "dawnfire-unreleased-pc",
+  "name": "Dawnfire",
+  "platform": "PC",
+  "size": "20 GB",
+  "hltb": "—",
+  "dev": "ProbablyMonsters",
+  "pub": "ProbablyMonsters",
+  "notes": "",
+  "release": "Soon",
+  "ea_release": "",
+  "screenshot": "images/screenshots/dawnfire-unreleased-pc.jpg",
+  "logo": "images/logos/dawnfire-unreleased-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/5322830",
+      "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/195433",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

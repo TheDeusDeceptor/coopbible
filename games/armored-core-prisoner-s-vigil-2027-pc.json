@@ -1,0 +1,38 @@
+{
+  "id": "armored-core-prisoner-s-vigil-2027-pc",
+  "name": "Armored Core Prisoner's Vigil",
+  "platform": "PC",
+  "size": "",
+  "hltb": "—",
+  "dev": "FromSoftware",
+  "pub": "Bandai Namco",
+  "notes": "",
+  "release": "2027",
+  "ea_release": "",
+  "screenshot": "images/screenshots/armored-core-prisoner-s-vigil-2027-pc.jpg",
+  "logo": "images/logos/armored-core-prisoner-s-vigil-2027-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/4413800",
+      "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/195430",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

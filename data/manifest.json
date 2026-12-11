@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-10T03:13:13Z",
+  "updated": "2026-12-11T04:53:21Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -51584,6 +51584,201 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "dawnfire-unreleased-pc": {
+      "id": "dawnfire-unreleased-pc",
+      "name": "Dawnfire",
+      "platform": "PC",
+      "size": "20 GB",
+      "hltb": "—",
+      "dev": "ProbablyMonsters",
+      "pub": "ProbablyMonsters",
+      "notes": "",
+      "release": "Soon",
+      "ea_release": "",
+      "screenshot": "images/screenshots/dawnfire-unreleased-pc.jpg",
+      "logo": "images/logos/dawnfire-unreleased-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/5322830",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/195433",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "armored-core-prisoner-s-vigil-2027-pc": {
+      "id": "armored-core-prisoner-s-vigil-2027-pc",
+      "name": "Armored Core Prisoner's Vigil",
+      "platform": "PC",
+      "size": "",
+      "hltb": "—",
+      "dev": "FromSoftware",
+      "pub": "Bandai Namco",
+      "notes": "",
+      "release": "2027",
+      "ea_release": "",
+      "screenshot": "images/screenshots/armored-core-prisoner-s-vigil-2027-pc.jpg",
+      "logo": "images/logos/armored-core-prisoner-s-vigil-2027-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/4413800",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/195430",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "besiege-together-unreleased-pc": {
+      "id": "besiege-together-unreleased-pc",
+      "name": "Besiege Together",
+      "platform": "PC",
+      "size": "",
+      "hltb": "—",
+      "dev": "Spiderling Studios",
+      "pub": "Spiderling Studios",
+      "notes": "",
+      "release": "TBA",
+      "ea_release": "",
+      "screenshot": "images/screenshots/besiege-together-unreleased-pc.jpg",
+      "logo": "images/logos/besiege-together-unreleased-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3352490",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/195412",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "back-4-blood-2-2027-pc": {
+      "id": "back-4-blood-2-2027-pc",
+      "name": "Back 4 Blood 2",
+      "platform": "PC",
+      "size": "",
+      "hltb": "—",
+      "dev": "Turtle Rock Studios",
+      "pub": "Turtle Rock Studios",
+      "notes": "",
+      "release": "27.05.2027",
+      "ea_release": "",
+      "screenshot": "images/screenshots/back-4-blood-2-2027-pc.jpg",
+      "logo": "images/logos/back-4-blood-2-2027-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2411680",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/195427",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "it-takes-another-two-2028-pc": {
+      "id": "it-takes-another-two-2028-pc",
+      "name": "It Takes Another Two",
+      "platform": "PC",
+      "size": "",
+      "hltb": "—",
+      "dev": "Hazelight",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "2028",
+      "ea_release": "",
+      "screenshot": "images/screenshots/it-takes-another-two-2028-pc.jpg",
+      "logo": "images/logos/it-takes-another-two-2028-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/4377440",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/It_Takes_Another_Two",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/195426",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -52300,7 +52495,12 @@
       "never-alone-2-unreleased-pc",
       "evilbane-unreleased-pc",
       "wo-long-2-wings-of-ember-2027-pc",
-      "dead-ride-unreleased-pc"
+      "dead-ride-unreleased-pc",
+      "dawnfire-unreleased-pc",
+      "armored-core-prisoner-s-vigil-2027-pc",
+      "besiege-together-unreleased-pc",
+      "back-4-blood-2-2027-pc",
+      "it-takes-another-two-2028-pc"
     ],
     "mods": [
       "devil-may-cry-3-crimson-2026-pcmod",

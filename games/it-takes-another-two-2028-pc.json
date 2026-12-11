@@ -1,0 +1,43 @@
+{
+  "id": "it-takes-another-two-2028-pc",
+  "name": "It Takes Another Two",
+  "platform": "PC",
+  "size": "",
+  "hltb": "—",
+  "dev": "Hazelight",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "2028",
+  "ea_release": "",
+  "screenshot": "images/screenshots/it-takes-another-two-2028-pc.jpg",
+  "logo": "images/logos/it-takes-another-two-2028-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/4377440",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/It_Takes_Another_Two",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/195426",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

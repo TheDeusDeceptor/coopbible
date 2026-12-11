@@ -1,0 +1,38 @@
+{
+  "id": "besiege-together-unreleased-pc",
+  "name": "Besiege Together",
+  "platform": "PC",
+  "size": "",
+  "hltb": "—",
+  "dev": "Spiderling Studios",
+  "pub": "Spiderling Studios",
+  "notes": "",
+  "release": "TBA",
+  "ea_release": "",
+  "screenshot": "images/screenshots/besiege-together-unreleased-pc.jpg",
+  "logo": "images/logos/besiege-together-unreleased-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/3352490",
+      "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/195412",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}
