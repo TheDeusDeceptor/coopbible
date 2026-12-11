@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-11T05:11:59Z",
+  "updated": "2026-12-11T05:30:10Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -51822,6 +51822,50 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "lords-of-the-fallen-ii-2027-pc": {
+      "id": "lords-of-the-fallen-ii-2027-pc",
+      "name": "Lords of the Fallen II",
+      "platform": "PC",
+      "size": "",
+      "hltb": "—",
+      "dev": "CI Games",
+      "pub": "CI Games",
+      "notes": "",
+      "release": "29.04.2027",
+      "ea_release": "",
+      "screenshot": "images/screenshots/lords-of-the-fallen-ii-2027-pc.jpg",
+      "logo": "images/logos/lords-of-the-fallen-ii-2027-pc.png",
+      "video": "https://video.akamai.steamstatic.com/store_trailers/4767480/1368488125/88ed09f1c69aa25ee6445b973ccfd41ceb021fbc/1794561678/microtrailer.mp4?t=1794563665",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/4767480",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Lords_of_the_Fallen_II",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/89074",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -52544,7 +52588,8 @@
       "besiege-together-unreleased-pc",
       "back-4-blood-2-2027-pc",
       "it-takes-another-two-2028-pc",
-      "vindictus-defying-fate-2027-pc"
+      "vindictus-defying-fate-2027-pc",
+      "lords-of-the-fallen-ii-2027-pc"
     ],
     "mods": [
       "devil-may-cry-3-crimson-2026-pcmod",
