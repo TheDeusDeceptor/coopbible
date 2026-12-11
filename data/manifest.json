@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-11T05:30:10Z",
+  "updated": "2026-12-11T05:32:04Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -51866,6 +51866,49 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "returnal-2023-pc": {
+      "id": "returnal-2023-pc",
+      "name": "Returnal",
+      "platform": "PC",
+      "size": "60 GB",
+      "hltb": "Main: 19, +Extra: 31",
+      "dev": "Housemarque",
+      "pub": "Playstation Publishing",
+      "notes": "",
+      "release": "15.02.2023",
+      "ea_release": "",
+      "screenshot": "images/screenshots/returnal-2023-pc.jpg",
+      "logo": "images/logos/returnal-2023-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1649240",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/80102",
+          "icon": "hltb"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Returnal",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -52831,6 +52874,7 @@
       "portal-2-2011-pc"
     ],
     "backlog": [
+      "returnal-2023-pc",
       "pariah-2005-pc",
       "nier-automata-2017-pc",
       "nier-replicant-ver-1-22474487139-2021-pc",
