@@ -1,0 +1,43 @@
+{
+  "id": "path-of-exile-2-2026-pc",
+  "name": "Path of Exile 2",
+  "platform": "PC",
+  "size": "155 GB",
+  "hltb": "Main: 38, +Extra: 73",
+  "dev": "Grinding Gear Games",
+  "pub": "Grinding Gear Games",
+  "notes": "",
+  "release": "11.12.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/path-of-exile-2-2026-pc.jpg",
+  "logo": "images/logos/path-of-exile-2-2026-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2694490",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Path_of_Exile_2",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/94796",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

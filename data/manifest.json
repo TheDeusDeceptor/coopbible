@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-11T05:48:13Z",
+  "updated": "2026-12-12T01:25:24Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -51995,6 +51995,92 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "path-of-exile-2013-pc": {
+      "id": "path-of-exile-2013-pc",
+      "name": "Path of Exile",
+      "platform": "PC",
+      "size": "40 GB",
+      "hltb": "Main: 30, +Extra: 109",
+      "dev": "Grinding Gear Games",
+      "pub": "Grinding Gear Games",
+      "notes": "",
+      "release": "23.10.2013",
+      "ea_release": "",
+      "screenshot": "images/screenshots/path-of-exile-2013-pc.jpg",
+      "logo": "images/logos/path-of-exile-2013-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/238960",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Path_of_Exile",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6938",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "path-of-exile-2-2026-pc": {
+      "id": "path-of-exile-2-2026-pc",
+      "name": "Path of Exile 2",
+      "platform": "PC",
+      "size": "155 GB",
+      "hltb": "Main: 38, +Extra: 73",
+      "dev": "Grinding Gear Games",
+      "pub": "Grinding Gear Games",
+      "notes": "",
+      "release": "11.12.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/path-of-exile-2-2026-pc.jpg",
+      "logo": "images/logos/path-of-exile-2-2026-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2694490",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Path_of_Exile_2",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/94796",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -52513,7 +52599,9 @@
       "no-asteroids-2026-pc",
       "let-it-die-inferno-2025-pc",
       "hela-of-mice-magic-2026-pc",
-      "dumpster-gang-2026-pc"
+      "dumpster-gang-2026-pc",
+      "path-of-exile-2013-pc",
+      "path-of-exile-2-2026-pc"
     ],
     "early-access": [
       "bellwright-2024-pc",
