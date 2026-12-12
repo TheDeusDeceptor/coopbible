@@ -3,7 +3,7 @@
   "name": "RUNE II",
   "platform": "PC",
   "size": "35 GB",
-  "hltb": "—",
+  "hltb": "+Extra: 20",
   "dev": "Studio 369",
   "pub": "Ragnarok Game",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Rune_II",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/72972",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

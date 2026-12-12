@@ -3,7 +3,7 @@
   "name": "Dumpster Gang",
   "platform": "PC",
   "size": "",
-  "hltb": "—",
+  "hltb": "Main: 7",
   "dev": "Coyote House Games",
   "pub": "Curve Games",
   "notes": "",
@@ -22,6 +22,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Dumpster_Gang",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/190247",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

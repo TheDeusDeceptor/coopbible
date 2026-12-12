@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-12T01:25:24Z",
+  "updated": "2026-12-12T01:48:48Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -981,6 +981,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Luma_Island",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/146374",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -4430,7 +4435,7 @@
       "name": "RUNE II",
       "platform": "PC",
       "size": "35 GB",
-      "hltb": "—",
+      "hltb": "+Extra: 20",
       "dev": "Studio 369",
       "pub": "Ragnarok Game",
       "notes": "",
@@ -4448,6 +4453,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Rune_II",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/72972",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -5268,6 +5278,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Magicka_2",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/25222",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -6980,6 +6995,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/The_Wonderful_101%3A_Remastered",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/74898",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -7814,6 +7834,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Dungeon_Defenders",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/2939",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -8399,6 +8424,11 @@
           "label": "Steam",
           "url": "https://store.steampowered.com/app/1792010",
           "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/107747",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -13743,6 +13773,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Red_Faction_Armageddon",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/7685",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -17636,6 +17671,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/The_Spell_Brigade",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/157034",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -18202,6 +18242,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/The_Watchers",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/111328",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -36121,7 +36166,7 @@
       "name": "The Smurfs: Dreams",
       "platform": "PC",
       "size": "6 GB",
-      "hltb": "—",
+      "hltb": "Main: 7",
       "dev": "Ocellus Studio",
       "pub": "Microids",
       "notes": "",
@@ -36139,6 +36184,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/The_Smurfs%3A_Dreams",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/149555",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -51238,7 +51288,7 @@
       "name": "Dumpster Gang",
       "platform": "PC",
       "size": "",
-      "hltb": "—",
+      "hltb": "Main: 7",
       "dev": "Coyote House Games",
       "pub": "Curve Games",
       "notes": "",
@@ -51257,6 +51307,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Dumpster_Gang",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/190247",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],

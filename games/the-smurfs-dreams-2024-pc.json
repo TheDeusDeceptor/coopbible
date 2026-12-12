@@ -3,7 +3,7 @@
   "name": "The Smurfs: Dreams",
   "platform": "PC",
   "size": "6 GB",
-  "hltb": "—",
+  "hltb": "Main: 7",
   "dev": "Ocellus Studio",
   "pub": "Microids",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/The_Smurfs%3A_Dreams",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/149555",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],
