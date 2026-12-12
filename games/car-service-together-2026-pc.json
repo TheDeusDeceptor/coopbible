@@ -3,7 +3,7 @@
   "name": "Car Service Together",
   "platform": "PC",
   "size": "6 GB",
-  "hltb": "—",
+  "hltb": "+Extra: 6",
   "dev": "V12 Studio",
   "pub": "V12 Studio",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Car_Service_Together",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/181760",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

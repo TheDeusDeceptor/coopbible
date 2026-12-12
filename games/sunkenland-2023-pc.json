@@ -3,7 +3,7 @@
   "name": "Sunkenland",
   "platform": "PC",
   "size": "",
-  "hltb": "—",
+  "hltb": "+Extra: 22",
   "dev": "Vector3 Studio",
   "pub": "Vector3 Studio",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Sunkenland",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/135960",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

@@ -3,7 +3,7 @@
   "name": "Sapiens",
   "platform": "PC",
   "size": "2 GB",
-  "hltb": "—",
+  "hltb": "+Extra: 11",
   "dev": "Majic Jungle",
   "pub": "Majic Jungle",
   "notes": "Last update was over 1 year ago",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Sapiens",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/108179",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

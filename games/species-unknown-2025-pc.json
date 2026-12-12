@@ -3,7 +3,7 @@
   "name": "Species: Unknown",
   "platform": "PC",
   "size": "5 GB",
-  "hltb": "—",
+  "hltb": "+Extra: 44",
   "dev": "WanadevStudio",
   "pub": "WanadevStudio",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Species%3A_Unknown",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/176316",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

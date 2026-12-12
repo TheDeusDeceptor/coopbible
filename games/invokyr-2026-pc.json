@@ -3,7 +3,7 @@
   "name": "Invokyr",
   "platform": "PC",
   "size": "5 GB",
-  "hltb": "—",
+  "hltb": "+Extra: 6",
   "dev": "Ludogram",
   "pub": "Ludogram, Shochiku",
   "notes": "",
@@ -16,6 +16,11 @@
       "label": "Steam",
       "url": "https://store.steampowered.com/app/3883570",
       "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/192961",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

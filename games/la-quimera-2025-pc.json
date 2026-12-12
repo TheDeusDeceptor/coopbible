@@ -3,7 +3,7 @@
   "name": "La Quimera",
   "platform": "PC",
   "size": "55 GB",
-  "hltb": "—",
+  "hltb": "+Extra: 6",
   "dev": "Reburn",
   "pub": "Reburn",
   "notes": "",
@@ -16,6 +16,16 @@
       "label": "Steam",
       "url": "https://store.steampowered.com/app/2282350",
       "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/164556",
+      "icon": "hltb"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/La_Quimera",
+      "icon": "pcgw"
     }
   ],
   "alt_names": [],

@@ -3,7 +3,7 @@
   "name": "Nuclear Nightmare",
   "platform": "PC",
   "size": "13 GB",
-  "hltb": "—",
+  "hltb": "Main: 4",
   "dev": "BG Productions",
   "pub": "BG Productions",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Nuclear_Nightmare",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/159188",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

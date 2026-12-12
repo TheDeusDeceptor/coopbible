@@ -3,7 +3,7 @@
   "name": "UnderMine 2",
   "platform": "PC",
   "size": "1 GB",
-  "hltb": "—",
+  "hltb": "+Extra: 17",
   "dev": "Thorium",
   "pub": "Thorium",
   "notes": "",
@@ -16,6 +16,11 @@
       "label": "Steam",
       "url": "https://store.steampowered.com/app/1869780",
       "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/148493",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

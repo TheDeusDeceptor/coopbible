@@ -3,7 +3,7 @@
   "name": "Japanese Ramen Simulator",
   "platform": "PC",
   "size": "10 GB",
-  "hltb": "—",
+  "hltb": "Main: 17",
   "dev": "Wild Dog",
   "pub": "Wild Dog",
   "notes": "",
@@ -16,6 +16,11 @@
       "label": "Steam",
       "url": "https://store.steampowered.com/app/4968640",
       "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/192228",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],
