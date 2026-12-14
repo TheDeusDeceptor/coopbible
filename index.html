@@ -197,6 +197,8 @@
   .icon-badge img{width:32px;height:32px;object-fit:contain;display:block;}
   .overlay-chips{position:absolute;left:0;right:0;bottom:0;display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;}
   .ov-chip{display:inline-flex;align-items:center;padding:.32rem .65rem;background:rgba(8,10,16,.72);border:1px solid rgba(255,255,255,.08);border-radius:6px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);font-family:var(--font-body);font-size:.78rem;font-weight:500;color:#e6ebf2;white-space:nowrap;line-height:1;}
+  .ov-chip.cart{color:#93c5fd;border-color:rgba(56,189,248,.35);padding:.3rem .48rem;}
+  .ov-chip.cart svg{width:13px;height:13px;display:block;}
   .ov-chip.hltb-link{pointer-events:auto;cursor:pointer;text-decoration:none;transition:border-color .15s ease,color .15s ease;}
   .ov-chip.hltb-link:hover{border-color:var(--hltb);color:#fff;}
   .logo-panel{width:30%;background:rgba(255,255,255,.015);border-left:1px solid var(--border);display:grid;place-items:center;padding:.5rem;position:relative;}
@@ -534,6 +536,12 @@
   .pill.src-sgdb:hover{border-color:rgba(167,139,250,.5);}
   .pill.src-plat .p-src{background:rgba(56,189,248,.12);color:var(--accent);}
   .pill.src-plat:hover{border-color:var(--accent-line);}
+  .pill .p-src.src-rom{background:rgba(74,222,128,.15);color:var(--green);}
+  .pill .p-src.src-raw{background:rgba(56,189,248,.15);color:#38bdf8;}
+  .pill .p-src.src-ten{background:rgba(167,139,250,.15);color:var(--purple);}
+  .sz-res-row{background:#0a0e15;border:1px solid var(--border);border-radius:8px;padding:.55rem .7rem;display:flex;flex-direction:column;gap:.38rem;}
+  .sz-res-row:hover{border-color:var(--accent-line);}
+  .sz-res-title{font-weight:600;font-size:.86rem;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:.5rem;}
   .pill.picker::after{content:"▾";margin-left:.25rem;font-size:.7em;opacity:.6;}
   .logo-picker{background:var(--card);border:1px solid var(--border);border-radius:12px;width:100%;max-width:820px;padding:1.4rem;position:relative;}
   .logo-picker.wide{max-width:980px;}
@@ -692,11 +700,11 @@
   .lbdb-status.error{color:var(--red);border-color:rgba(239,68,68,.4);}
   .plat-hint{font-size:.76rem;color:var(--muted);line-height:1.5;margin-bottom:.9rem;padding:.6rem .8rem;background:rgba(56,189,248,.04);border:1px solid rgba(56,189,248,.18);border-radius:7px;}
   .plat-hint code{font-family:ui-monospace,monospace;background:rgba(255,255,255,.05);padding:.1rem .35rem;border-radius:4px;font-size:.85em;color:#cbd5e1;}
-  .plat-head{display:grid;grid-template-columns:30px 110px 1fr 78px 92px 86px;gap:.5rem;padding:0 .65rem .35rem;font-family:var(--font-head);font-size:.54rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .plat-head{display:grid;grid-template-columns:30px 110px 1fr 78px 78px 82px 86px;gap:.5rem;padding:0 .65rem .35rem;font-family:var(--font-head);font-size:.54rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
   .plat-item{background:#0a0e15;border:1px solid var(--border);border-radius:7px;margin-bottom:.38rem;overflow:hidden;transition:border-color .18s ease;}
   .plat-item.new{border-color:rgba(74,222,128,.55);box-shadow:0 0 0 1px rgba(74,222,128,.22);}
   .plat-item.edited{border-color:rgba(245,158,11,.55);box-shadow:0 0 0 1px rgba(245,158,11,.2);}
-  .plat-row{display:grid;grid-template-columns:30px 110px 1fr 78px 92px 86px;gap:.5rem;align-items:center;padding:.42rem .65rem;cursor:pointer;}
+  .plat-row{display:grid;grid-template-columns:30px 110px 1fr 78px 78px 82px 86px;gap:.5rem;align-items:center;padding:.42rem .65rem;cursor:pointer;}
   .plat-row:hover{background:rgba(255,255,255,.02);}
   .plat-row input{font-family:var(--font-body);font-size:.82rem;color:#e6ebf2;background:transparent;border:1px solid transparent;border-radius:5px;padding:.32rem .48rem;outline:none;transition:all .15s ease;width:100%;min-width:0;}
   .plat-row input:hover{border-color:var(--border);background:rgba(255,255,255,.02);}
@@ -904,7 +912,7 @@
     header{flex-wrap:wrap;gap:.5rem}
     .header-left{position:static;transform:none;justify-content:center;width:100%}
     .header-right{position:static;transform:none;justify-content:center;width:100%;margin-top:.4rem}
-    .plat-head,.plat-row{grid-template-columns:30px 84px 1fr auto 58px;}
+    .plat-head,.plat-row{grid-template-columns:30px 84px 1fr auto auto 58px;}
     .plat-aliases-cnt{display:none;}
   }
   @media (max-width:640px){
@@ -1464,6 +1472,7 @@ const GITHUB_REPO  = 'coopbible';
 const PAGES_BASE   = 'https://thedeusdeceptor.github.io/coopbible/';
 const LBDB_WORKFLOW = 'update-lbdb.yml';
 const LBDB_FILE = 'LBDB/metadata.json';
+const SIZES_DIR = 'data/sizes/';
 const STEAM_ICON = 'images/icons/steam.png';
 const GAMEPASS_ICON = 'images/icons/gamepass.png';
 const HLTB_ICON = 'images/icons/hltb.png';
@@ -1839,6 +1848,192 @@ function platformIcon(key){
   const m = lookupPlatformEntry(key);
   if(!m) return '';
   return resolveIconFile(m.key, m.entry.icon);
+}
+function resolveSizesFile(key, sizesVal){
+  if(!sizesVal) return '';
+  if(sizesVal === true) return SIZES_DIR + String(key || '').toLowerCase() + '.json';
+  const s = String(sizesVal).trim();
+  if(!s || s === 'false') return '';
+  if(s === 'true') return SIZES_DIR + String(key || '').toLowerCase() + '.json';
+  const f = /\.json$/i.test(s) ? s : (s.toLowerCase() + '.json');
+  return s.includes('/') ? f : (SIZES_DIR + f);
+}
+function platformSizesFile(key){
+  if(!key) return '';
+  const m = lookupPlatformEntry(key);
+  if(!m) return '';
+  return resolveSizesFile(m.key, m.entry.sizes);
+}
+const CART_CHIP_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 3h11l3 3v15H5z"/><rect x="8" y="6" width="8" height="6" rx="1"/><line x1="8" y1="16" x2="16" y2="16"/><line x1="8" y1="19" x2="16" y2="19"/></svg>`;
+function isSmallCartSize(sz){
+  if(!sz || sz === '—') return false;
+  const mb = sizeKey(sz) * 1024;
+  return mb > 0 && mb < 100;
+}
+function sizeCardChip(sz){
+  if(!sz || sz === '—') return '';
+  if(isSmallCartSize(sz)) return `<span class="ov-chip cart" title="${esc(sz)}">${CART_CHIP_SVG}</span>`;
+  return ovChip(sz);
+}
+const SIZE_DB_CACHE = new Map();
+function normSizeSlug(title){
+  let s = deburr(String(title || '')).replace(/[™®©℗'’]/g, '').replace(/&/g, ' and ').toLowerCase();
+  s = s.replace(/\b(xiii|xii|xi|xiv|xv|viii|vii|iii|ii|vi|ix|iv|x|v)\b/g, m => ROMAN_MAP[m] || m);
+  s = s.replace(/^the\s+/, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return s || 'unnamed';
+}
+async function sizeDbEnsure(platKey){
+  const file = platformSizesFile(platKey);
+  if(!file) return null;
+  if(SIZE_DB_CACHE.has(file)) return SIZE_DB_CACHE.get(file);
+  const p = (async () => {
+    try{
+      const res = await fetch(file, { cache: 'no-cache' });
+      if(!res.ok) return null;
+      const data = await res.json();
+      const games = data && data.games ? data.games : {};
+      const list = Object.entries(games).map(([slug, g]) => ({ slug, name: g.name || slug, sizes: g.sizes || [] }));
+      return { platform: data.platform || platKey, games, list };
+    }catch(_){ return null; }
+  })();
+  SIZE_DB_CACHE.set(file, p);
+  return p;
+}
+function sizeFmtCat(fmt){
+  const f = String(fmt || '').toUpperCase();
+  if(f === 'T-EN') return 'ten';
+  if(/^(ISO|GDI|WUX|XCI|ZIP)$/.test(f)) return 'raw';
+  return 'rom';
+}
+function sizeFmtPriority(fmt){
+  const f = String(fmt || '').toUpperCase();
+  if(f === 'T-EN') return 2;
+  if(/^(ISO|GDI|WUX|XCI|ZIP)$/.test(f)) return 3;
+  return 0;
+}
+function mergeSizeVariants(sizes){
+  const ordered = (sizes || []).slice().sort((a, b) => sizeFmtPriority(a.fmt) - sizeFmtPriority(b.fmt));
+  const merged = new Map();
+  for(const r of ordered){
+    const discs = r.discs || 1;
+    const key = r.size + '|' + discs;
+    if(!merged.has(key)){
+      merged.set(key, { fmts: [r.fmt], size: r.size, regs: new Set(String(r.reg || '').split('/').filter(Boolean)), discs });
+    } else {
+      const m = merged.get(key);
+      if(!m.fmts.includes(r.fmt)) m.fmts.push(r.fmt);
+      String(r.reg || '').split('/').filter(Boolean).forEach(x => m.regs.add(x));
+    }
+  }
+  return [...merged.values()].map(m => ({
+    fmts: m.fmts,
+    size: m.size,
+    reg: [...m.regs].join('/') || 'World',
+    discs: m.discs
+  }));
+}
+function sizePillsHTML(sizes){
+  return mergeSizeVariants(sizes).map(m => {
+    const badges = m.fmts.map(f => `<span class="p-src src-${sizeFmtCat(f)}">${esc(f)}</span>`).join('');
+    const discTxt = m.discs > 1 ? ` · ${m.discs} discs` : '';
+    const tip = `${m.fmts.join('/')} · ${m.reg}${discTxt}`;
+    return `<button type="button" class="pill" data-field="size" data-value="${esc(m.size)}" title="${esc(tip)}">${badges}<span>${esc(m.size)}</span></button>`;
+  }).join('');
+}
+async function sizeDbLookup(platKey, name, altNames){
+  const db = await sizeDbEnsure(platKey);
+  if(!db || !db.list.length) return [];
+  const queries = [name, ...(Array.isArray(altNames) ? altNames : [])].map(s => String(s || '').trim()).filter(Boolean);
+  if(!queries.length) return [];
+  const scored = [];
+  const seen = new Set();
+  for(const q of queries){
+    const slug = normSizeSlug(q);
+    if(db.games[slug] && !seen.has(slug)){
+      seen.add(slug);
+      scored.push({ ...db.games[slug], slug, score: 1.0 });
+    }
+  }
+  for(const item of db.list){
+    if(seen.has(item.slug)) continue;
+    let best = 0;
+    for(const q of queries){
+      const s = nameSimilarity(item.name, q);
+      if(s > best) best = s;
+    }
+    if(best >= 0.55) scored.push({ ...item, score: best });
+  }
+  scored.sort((a, b) => b.score - a.score || a.name.localeCompare(b.name));
+  return scored.slice(0, 25);
+}
+function showSizeSearchModal(initialQuery, initialPlat, onPick, opts){
+  opts = opts || {};
+  const altNames = Array.isArray(opts.altNames) ? opts.altNames : [];
+  const platKeys = Object.keys(PLATFORMS).filter(k => !!platformSizesFile(k)).sort();
+  if(!platKeys.length){ toast('No platforms have Sizes enabled in Tools → Platforms', 'bad'); return; }
+  const curMatch = lookupPlatformEntry(initialPlat);
+  let curPlat = (curMatch && platformSizesFile(curMatch.key)) ? curMatch.key : platKeys[0];
+  pickerSlot.innerHTML = `
+    <div class="picker-modal" style="max-width:680px;max-height:82vh;display:flex;flex-direction:column;">
+      <button class="modal-close" data-close>✕</button>
+      <h2>Size DB — Lookup</h2>
+      <div class="logo-picker-search" style="margin-bottom:.75rem;">
+        <input type="text" id="sz-modal-search" value="${esc(initialQuery || '')}" placeholder="Game name…" autocomplete="off" spellcheck="false">
+        <select id="sz-modal-plat" style="font-family:var(--font-body);font-size:.82rem;color:#e6ebf2;background:#0a0e15;border:1px solid var(--border);border-radius:7px;padding:.5rem .65rem;outline:none;">
+          ${platKeys.map(k => `<option value="${esc(k)}" ${k === curPlat ? 'selected' : ''}>${esc(k)} — ${esc(platformLabel(k))}</option>`).join('')}
+        </select>
+        <button type="button" class="btn primary" id="sz-modal-go">Search</button>
+      </div>
+      <div class="picker-list" id="sz-modal-results" style="flex:1;overflow-y:auto;min-height:240px;"></div>
+    </div>`;
+  pickerBackdrop.classList.add('open');
+  refreshScrollJumpVisibility();
+  const close = () => { pickerBackdrop.classList.remove('open'); pickerSlot.innerHTML = ''; refreshScrollJumpVisibility(); };
+  pickerSlot.querySelectorAll('[data-close]').forEach(el => el.onclick = close);
+  const inp = pickerSlot.querySelector('#sz-modal-search');
+  const platSel = pickerSlot.querySelector('#sz-modal-plat');
+  const goBtn = pickerSlot.querySelector('#sz-modal-go');
+  const listEl = pickerSlot.querySelector('#sz-modal-results');
+  const runSearch = async () => {
+    curPlat = platSel.value;
+    const q = inp.value.trim();
+    listEl.innerHTML = '<div style="padding:1rem;text-align:center;color:var(--muted);">Loading Size DB…</div>';
+    const db = await sizeDbEnsure(curPlat);
+    if(!db || !db.list.length){
+      listEl.innerHTML = `<div style="padding:1rem;text-align:center;color:var(--red);">Could not load ${esc(platformSizesFile(curPlat))}</div>`;
+      return;
+    }
+    let hits;
+    if(q){
+      hits = await sizeDbLookup(curPlat, q, altNames);
+      if(!hits.length){
+        const ql = deburr(q).toLowerCase();
+        hits = db.list.filter(x => deburr(x.name).toLowerCase().includes(ql)).slice(0, 40);
+      }
+    } else {
+      hits = db.list.slice(0, 40);
+    }
+    if(!hits.length){
+      listEl.innerHTML = '<div style="padding:1rem;text-align:center;color:var(--muted);">No matches found.</div>';
+      return;
+    }
+    listEl.innerHTML = hits.map(h => `
+      <div class="sz-res-row">
+        <div class="sz-res-title"><span>${esc(h.name)}</span><span style="font-family:var(--font-head);font-size:.55rem;color:var(--muted);">${esc(curPlat)}</span></div>
+        <div class="pills">${sizePillsHTML(h.sizes)}</div>
+      </div>`).join('');
+  };
+  listEl.addEventListener('click', e => {
+    const pill = e.target.closest('.pill[data-value]');
+    if(!pill) return;
+    const val = pill.dataset.value;
+    close();
+    onPick(val);
+  });
+  goBtn.onclick = runSearch;
+  platSel.addEventListener('change', runSearch);
+  inp.addEventListener('keydown', e => { if(e.key === 'Enter'){ e.preventDefault(); runSearch(); } });
+  runSearch();
 }
 function resolveRawPlatform(raw){
   const r = String(raw || '').trim().toLowerCase();
@@ -3259,6 +3454,7 @@ function clonePlatforms(o){
     out[k] = {
       label: v.label || '',
       icon: v.icon === undefined ? false : v.icon,
+      sizes: v.sizes === undefined ? false : v.sizes,
       aliases: Array.isArray(v.aliases) ? v.aliases.slice() : []
     };
     platKeyOrigin.set(k, k);
@@ -3274,6 +3470,15 @@ function platNormIconVal(key, icon){
   if(s.toLowerCase() === low || s.toLowerCase() === low + '.png') return true;
   return s;
 }
+function platNormSizesVal(key, val){
+  if(!val || val === 'false') return false;
+  if(val === true || val === 'true') return true;
+  const s = String(val).trim();
+  if(!s) return false;
+  const low = String(key || '').toLowerCase();
+  if(s.toLowerCase() === low || s.toLowerCase() === low + '.json' || s.toLowerCase() === (SIZES_DIR + low + '.json')) return true;
+  return s;
+}
 function platRowStatus(key){
   const origKey = platKeyOrigin.get(key);
   const orig = origKey ? PLATFORMS_ORIGINAL[origKey] : null;
@@ -3283,18 +3488,21 @@ function platRowStatus(key){
   if(!cur) return 'edited';
   if((orig.label || '') !== (cur.label || '')) return 'edited';
   if(platNormIconVal(origKey, orig.icon) !== platNormIconVal(key, cur.icon)) return 'edited';
+  if(platNormSizesVal(origKey, orig.sizes) !== platNormSizesVal(key, cur.sizes)) return 'edited';
   const oa = Array.isArray(orig.aliases) ? orig.aliases : [];
   const ca = Array.isArray(cur.aliases) ? cur.aliases : [];
   if(oa.length !== ca.length || oa.some((x,i) => x !== ca[i])) return 'edited';
   return '';
 }
 function platRowHTML(key){
-  const p = platDraft[key] || { label:'', icon:false, aliases:[] };
+  const p = platDraft[key] || { label:'', icon:false, sizes:false, aliases:[] };
   const status = platRowStatus(key);
   const badgeCls = status === 'new' ? 'new' : (status === 'edited' ? 'edited' : 'empty');
   const badgeTxt = status === 'new' ? 'NEW' : (status === 'edited' ? 'EDITED' : ' ');
   const iconFile = resolveIconFile(key, p.icon);
   const iconUrl = iconFile ? (PLATFORM_ICON_BASE + iconFile) : '';
+  const sizesFile = resolveSizesFile(key, p.sizes);
+  const sizesDisp = p.sizes === true ? 'true' : (p.sizes ? String(p.sizes) : '');
   const isOpen = platOpenSet.has(key);
   const aliases = Array.isArray(p.aliases) ? p.aliases : [];
   return `
@@ -3304,6 +3512,7 @@ function platRowHTML(key){
         <input type="text" class="key-input" value="${esc(key)}" data-field="key">
         <input type="text" value="${esc(p.label||'')}" data-field="label">
         <button type="button" class="plat-icon-chk ${p.icon ? 'on' : ''}" data-plat-icon="${esc(key)}" title="Auto-load ${esc(PLATFORM_ICON_BASE + key.toLowerCase() + '.png')}"><span class="dot"></span>Icon</button>
+        <button type="button" class="plat-icon-chk ${p.sizes ? 'on' : ''}" data-plat-sizes="${esc(key)}" title="${sizesFile ? esc(sizesFile) : 'No sizes JSON'}"><span class="dot"></span>Sizes</button>
         <span class="plat-aliases-cnt">${aliases.length} alias${aliases.length === 1 ? '' : 'es'} ${isOpen ? '▴' : '▾'}</span>
         <div style="display:flex;align-items:center;gap:.3rem;justify-content:flex-end;">
           <span class="plat-badge ${badgeCls}">${badgeTxt}</span>
@@ -3311,6 +3520,10 @@ function platRowHTML(key){
         </div>
       </div>
       <div class="plat-drawer">
+        <div style="display:flex;align-items:center;gap:.5rem;">
+          <span class="plat-drawer-lbl" style="white-space:nowrap;">Sizes JSON</span>
+          <input type="text" value="${esc(sizesDisp)}" placeholder="true (auto) / custom key (e.g. nes) / blank (off)" data-plat-sizes-path="${esc(key)}" style="flex:1;font-family:ui-monospace,monospace;font-size:.76rem;color:#e6ebf2;background:#0a0e15;border:1px solid var(--border);border-radius:5px;padding:.28rem .5rem;outline:none;">
+        </div>
         <span class="plat-drawer-lbl">Aliases (IGDB / LBDB names → ${esc(key)})</span>
         <div class="alias-wrap">
           ${aliases.map((a, i) => `<span class="alias-chip">${esc(a)}<button type="button" data-del-alias="${i}" title="Remove">✕</button></span>`).join('')}
@@ -3387,7 +3600,7 @@ function toolsModalHTML(){
               <input type="search" id="plat-search" placeholder="Filter platforms or aliases…" autocomplete="off" spellcheck="false" style="flex:1;min-width:180px;font-family:var(--font-body);font-size:.84rem;color:#e6ebf2;background:#0a0e15;border:1px solid var(--border);border-radius:7px;padding:.5rem .75rem;outline:none;">
               <button type="button" class="add-link-btn" id="plat-add"><span class="icon icon-plus"></span>Add platform</button>
             </div>
-            <div class="plat-head"><span></span><span>Key</span><span>Label</span><span style="text-align:center">Icon</span><span style="text-align:right">Aliases</span><span></span></div>
+            <div class="plat-head"><span></span><span>Key</span><span>Label</span><span style="text-align:center">Icon</span><span style="text-align:center">Sizes</span><span style="text-align:right">Aliases</span><span></span></div>
             <div id="plat-rows" style="max-height:46vh;overflow-y:auto;"></div>
             <div class="plat-actions">
               <div class="plat-actions-right">
@@ -3910,6 +4123,15 @@ function openToolsModal(){
       platDraft[key][field] = e.target.value;
       updateBadge(item, key);
     });
+    rowsHost.addEventListener('change', e => {
+      if(e.target.dataset && e.target.dataset.platSizesPath){
+        const k = e.target.dataset.platSizesPath;
+        if(platDraft[k]){
+          platDraft[k].sizes = platNormSizesVal(k, e.target.value);
+          renderPlatformRows();
+        }
+      }
+    });
     rowsHost.addEventListener('blur', e => {
       if(e.target.dataset && e.target.dataset.field === 'key'){ commitPlatKeyRename(e.target); return; }
       if(e.target.dataset && e.target.dataset.addAlias){
@@ -3981,6 +4203,16 @@ function openToolsModal(){
         }
         return;
       }
+      const sizesBtn = e.target.closest('[data-plat-sizes]');
+      if(sizesBtn){
+        e.stopPropagation();
+        const p = platDraft[key];
+        if(p){
+          p.sizes = p.sizes ? false : true;
+          renderPlatformRows();
+        }
+        return;
+      }
       if(e.target.closest('input')) return;
       const acc = e.target.closest('[data-plat-acc]');
       if(acc){
@@ -3994,7 +4226,7 @@ function openToolsModal(){
   if(platAdd) platAdd.onclick = () => {
     let n = 1, key = 'NEW';
     while(platDraft[key]) key = 'NEW_' + (++n);
-    platDraft[key] = { label: '', icon: true, aliases: [] };
+    platDraft[key] = { label: '', icon: true, sizes: false, aliases: [] };
     platOpenSet.add(key);
     platSearchTerm = '';
     if(platSearchInp) platSearchInp.value = '';
@@ -4032,7 +4264,8 @@ function openToolsModal(){
         seenAliases.set(ak, key);
       }
       const icon = platNormIconVal(key, v.icon);
-      cleaned[key] = { label: label || key, icon, aliases };
+      const sizes = platNormSizesVal(key, v.sizes);
+      cleaned[key] = { label: label || key, icon, sizes, aliases };
       const origKey = platKeyOrigin.get(k);
       if(origKey && origKey !== key) renames.push({ from: origKey, to: key });
     }
@@ -4310,8 +4543,9 @@ function updPillsHTML(it, k){
     const picked = (it.draft[k] || '') === p.val;
     const txt = isLink ? updShortLinkLabel(k, p.val, p.label) : p.val;
     const note = (!isLink && p.note) ? `<span class="upd-pill-note" title="${esc(p.note)}">(${esc(p.note)})</span>` : '';
-    const badges = (p.srcs || []).map(s => `<span class="p-src src-${s}">${s}</span>`).join('');
-    return `<button type="button" class="pill${picked ? ' picked' : ''}" title="${esc(p.val + (p.note ? ' — ' + p.note : ''))}" data-upick="${esc(it.id)}|${k}|${pi}">${badges}<span class="upd-pill-txt${isLink ? '' : ' fixed'}">${esc(txt)}</span>${note}</button>`;
+    const badges = (p.srcs || []).map(s => `<span class="p-src src-${esc(p.srcCls ? p.srcCls(s) : s)}">${esc(s)}</span>`).join('');
+    const tip = p.tip || (p.val + (p.note ? ' — ' + p.note : ''));
+    return `<button type="button" class="pill${picked ? ' picked' : ''}" title="${esc(tip)}" data-upick="${esc(it.id)}|${k}|${pi}">${badges}<span class="upd-pill-txt${isLink ? '' : ' fixed'}">${esc(txt)}</span>${note}</button>`;
   }).join('')}</div>`;
 }
 function updFieldHTML(it, k, label){
@@ -4770,6 +5004,7 @@ async function parseUpdaterOne(it, myToken, isBatch){
   const needPcgw  = srcs.has('pcgw') && (vis.has('size') || vis.has('release') || vis.has('dev') || vis.has('pub') || vis.has('pcgwLink') || vis.has('steamLink'));
   const needIgdb  = srcs.has('igdb') && (vis.has('release') || vis.has('dev') || vis.has('pub'));
   const needLbdb  = srcs.has('lbdb') && (vis.has('release') || vis.has('dev') || vis.has('pub'));
+  const needSizeDb = vis.has('size') && !isMod && !!platformSizesFile(it.platform);
   const pills = {};
   let steamAppId = parseSteamInput(it.cur.steamLink || '');
   const pcgwPageCur = parsePcgwInput(it.cur.pcgwLink || '');
@@ -4942,6 +5177,30 @@ async function parseUpdaterOne(it, myToken, isBatch){
           it.srcStatus.lbdb = 'err:' + e.message;
           updPushLog('err', 'lbdb', it.name, e.message);
         }
+      })());
+    }
+    if(needSizeDb){
+      parallel.push((async () => {
+        try{
+          const g = viewGame(it.id);
+          const alts = (g && Array.isArray(g.alt_names)) ? g.alt_names : [];
+          const rHits = await sizeDbLookup(it.platform, it.name, alts);
+          if(parseAborted()) return;
+          if(rHits.length && rHits[0].score >= 0.65){
+            const top = rHits[0];
+            for(const m of mergeSizeVariants(top.sizes)){
+              const discTxt = m.discs > 1 ? ` · ${m.discs} discs` : '';
+              const tip = `${top.name} · ${m.fmts.join('/')} · ${m.reg}${discTxt}`;
+              const arr = (pills.size = pills.size || []);
+              const existing = arr.find(x => x.val.toLowerCase() === m.size.toLowerCase());
+              if(existing){
+                for(const f of m.fmts) if(!existing.srcs.includes(f)) existing.srcs.push(f);
+              } else {
+                arr.push({ srcs: m.fmts, val: m.size, tip, srcCls: sizeFmtCat });
+              }
+            }
+          }
+        }catch(_){}
       })());
     }
     if(parallel.length) await Promise.all(parallel);
@@ -6370,7 +6629,7 @@ function cardHTML(g, t){
     : '';
   const chips = `
     <div class="overlay-chips">
-      ${hltbChip}${ovChip(g.size)}${ovChip(dateChip)}
+      ${hltbChip}${sizeCardChip(g.size)}${ovChip(dateChip)}
     </div>`;
   const tl = statusTagsHTML(g, t);
   const tr = ownedBadgesHTML(g);
@@ -7546,7 +7805,10 @@ function openEditor(g, opts){
               <div class="sec-title">Info &amp; Series</div>
               <div class="form-grid">
                 <div class="field span-2">
-                  <label>Size</label>
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:.6rem;">
+                    <label style="margin:0">Size</label>
+                    <button type="button" class="media-btn" id="size-lookup" style="padding:.25rem .5rem;font-size:.55rem;">🔍 Lookup</button>
+                  </div>
                   <input type="text" id="f-size" value="${esc(draft.size||'')}" maxlength="10">
                   <div class="pills" data-field="size"></div>
                 </div>
@@ -8121,6 +8383,13 @@ function openEditor(g, opts){
       });
     }catch(err){ if(isAlive()) toast('LBDB: ' + err.message, 'bad'); }
     finally{ if(isAlive()){ btn.disabled = false; btn.innerHTML = orig; } }
+  });
+  $('#size-lookup').addEventListener('click', () => {
+    const alts = ($('#f-alt')?.value || '').split(',').map(s => s.trim()).filter(Boolean);
+    showSizeSearchModal((nameInput.value || '').trim(), (platformInput.value || '').trim(), pickedSize => {
+      $('#f-size').value = pickedSize;
+      toast('Size filled: ' + pickedSize);
+    }, { altNames: alts });
   });
   $('#hltb-lookup').addEventListener('click', async () => {
     const steamAppId = parseSteamInput($('#qp-steam')?.value || '');
@@ -8837,7 +9106,15 @@ function renderVariantPills(results){
       if(val === null || val === undefined || val === '') continue;
       pairs.push({ src, val });
     }
-    pillsHost.innerHTML = groupedTextPills(pairs, destField);
+    let romSizeHtml = '';
+    if(field === 'size' && results.rom && Array.isArray(results.rom.hits) && results.rom.hits.length){
+      const top = results.rom.hits[0];
+      romSizeHtml = sizePillsHTML(top.sizes);
+      if(results.rom.hits.length > 1){
+        romSizeHtml += `<button type="button" class="pill src-rom picker" data-field="size" data-picker="size-db"><span class="p-src">db</span>${results.rom.hits.length} matches</button>`;
+      }
+    }
+    pillsHost.innerHTML = romSizeHtml + groupedTextPills(pairs, destField);
   }
   const hltbHost = modalSlot.querySelector('.pills[data-field="hltb"]');
   if(hltbHost){
@@ -8874,6 +9151,15 @@ function attachPillHandlers(){
       const kind = pill.dataset.picker;
       const results = modalSlot._parseResults || {};
       const nameNow = (modalSlot.querySelector('#f-name')?.value || '').trim();
+      if(kind === 'size-db'){
+        const platNow = (modalSlot.querySelector('#f-platform')?.value || '').trim();
+        const altsNow = (modalSlot.querySelector('#f-alt')?.value || '').split(',').map(s => s.trim()).filter(Boolean);
+        showSizeSearchModal(nameNow, platNow, val => {
+          const inp = modalSlot.querySelector('#f-size');
+          if(inp){ inp.value = val; toast('Size filled: ' + val); }
+        }, { altNames: altsNow });
+        return;
+      }
       if(kind === 'hltb'){
         const r = results.hltb || {};
         showHltbSearchModal(r.query || nameNow, picked => { applyHltbData(picked); }, r.hits || null);
@@ -8996,7 +9282,7 @@ async function runParse(){
   PARSE_SOURCES.forEach(s => { if(!locked.has(s)) setSrcDot(dots[s], 'loading'); });
   goBtn.disabled = true;
   const parseSession = modalSlot._sessionId;
-  const results = { igdb:null, steam:null, pcgw:null, lbdb:null, hltb:null, sgdb:null };
+  const results = { igdb:null, steam:null, pcgw:null, lbdb:null, hltb:null, sgdb:null, rom:null };
   locked.forEach(s => { results[s] = prevResults[s] || { fields:{} }; });
   let ranSteam = false, ranPcgw = false;
 
@@ -9168,6 +9454,14 @@ async function runParse(){
       results.sgdb = { fields:{}, logos: data.logos, gameName: data.gameName };
       setSrcDot(dots.sgdb, 'found');
     }catch(e){ if(modalSlot._sessionId === parseSession){ results.sgdb = { error: e.message }; setSrcDot(dots.sgdb, 'error'); } }
+  })());
+  if(hasCurName && !isModsEditor && platformSizesFile(formPlatform)) tasks.push((async () => {
+    try{
+      const altNamesNow = (modalSlot.querySelector('#f-alt')?.value || '').split(',').map(s => s.trim()).filter(Boolean);
+      const rHits = await sizeDbLookup(formPlatform, curName, altNamesNow);
+      if(modalSlot._sessionId !== parseSession) return;
+      results.rom = { hits: rHits };
+    }catch(_){}
   })());
   if(tasks.length) await Promise.all(tasks);
   if(modalSlot._sessionId !== parseSession) return;
