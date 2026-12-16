@@ -2,7 +2,7 @@
   "id": "syphon-filter-2-2000-psx",
   "name": "Syphon Filter 2",
   "platform": "PSX",
-  "size": "",
+  "size": "0.9 GB",
   "hltb": "Main: 10",
   "dev": "Eidetic",
   "pub": "989 Studios",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/syphon-filter-2-2000-psx.jpg",
   "logo": "images/logos/syphon-filter-2-2000-psx.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/9540",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

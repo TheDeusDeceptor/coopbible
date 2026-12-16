@@ -2,7 +2,7 @@
   "id": "silent-hill-downpour-2012-ps3",
   "name": "Silent Hill: Downpour",
   "platform": "PS3",
-  "size": "",
+  "size": "4.5 GB",
   "hltb": "Main: 9, +Extra: 12",
   "dev": "Vatra",
   "pub": "Konami",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/silent-hill-downpour-2012-ps3.jpg",
   "logo": "images/logos/silent-hill-downpour-2012-ps3.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/8530",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

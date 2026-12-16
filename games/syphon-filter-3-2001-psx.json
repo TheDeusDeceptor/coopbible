@@ -2,7 +2,7 @@
   "id": "syphon-filter-3-2001-psx",
   "name": "Syphon Filter 3",
   "platform": "PSX",
-  "size": "",
+  "size": "0.4 GB",
   "hltb": "Main: 6, +Extra: 8",
   "dev": "Bend Studio",
   "pub": "Sony Computer Entertainment",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/syphon-filter-3-2001-psx.jpg",
   "logo": "images/logos/syphon-filter-3-2001-psx.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/9541",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

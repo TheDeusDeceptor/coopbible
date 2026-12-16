@@ -2,7 +2,7 @@
   "id": "syphon-filter-1999-psx",
   "name": "Syphon Filter",
   "platform": "PSX",
-  "size": "",
+  "size": "0.4 GB",
   "hltb": "Main: 10, +Extra: 11",
   "dev": "Eidetic",
   "pub": "989 Studios",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/syphon-filter-1999-psx.jpg",
   "logo": "images/logos/syphon-filter-1999-psx.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/9539",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

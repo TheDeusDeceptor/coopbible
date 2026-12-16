@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-16T14:29:32Z",
+  "updated": "2026-12-16T14:44:45Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -24109,6 +24109,11 @@
           "label": "Steam",
           "url": "https://store.steampowered.com/app/2175840",
           "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/144758",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -27231,7 +27236,7 @@
       "id": "stage-fright-unreleased-pc",
       "name": "Stage Fright",
       "platform": "PC",
-      "size": "",
+      "size": "0.5 GB",
       "hltb": "—",
       "dev": "Ghost Town Games Ltd.",
       "pub": "Hello Games",
@@ -27250,6 +27255,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Stage_Fright",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/160599",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -32438,7 +32448,7 @@
       "size": "",
       "hltb": "Main: 23",
       "dev": "Alcedo Games",
-      "pub": "",
+      "pub": "Gamersky Games",
       "notes": "",
       "release": "03.10.2024",
       "ea_release": "",
@@ -42276,7 +42286,7 @@
       "id": "stranger-than-heaven-2027-pc",
       "name": "Stranger Than Heaven",
       "platform": "PC",
-      "size": "",
+      "size": "65 GB",
       "hltb": "—",
       "dev": "Ryu Ga Gotoku Studio",
       "pub": "SEGA",
@@ -42295,6 +42305,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/STRANGER_THAN_HEAVEN",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/160596",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -42738,7 +42753,7 @@
       "id": "samurai-western-2005-ps2",
       "name": "Samurai Western",
       "platform": "PS2",
-      "size": "",
+      "size": "0.7 GB",
       "hltb": "Main: 5, +Extra: 8",
       "dev": "Spike",
       "pub": "Atlus",
@@ -42912,7 +42927,7 @@
       "id": "shinobido-way-of-the-ninja-2005-ps2",
       "name": "Shinobido: Way of the Ninja",
       "platform": "PS2",
-      "size": "",
+      "size": "2.7 GB",
       "hltb": "Main: 12, +Extra: 17",
       "dev": "Acquire",
       "pub": "Sony Computer Entertainment",
@@ -42939,7 +42954,7 @@
       "id": "shinobido-takumi-2006-ps2",
       "name": "Shinobido Takumi",
       "platform": "PS2",
-      "size": "",
+      "size": "3.5 GB",
       "hltb": "—",
       "dev": "Acquire",
       "pub": "Spike",
@@ -42966,7 +42981,7 @@
       "id": "shinobido-tales-of-the-ninja-2006-psp",
       "name": "Shinobido: Tales of the Ninja",
       "platform": "PSP",
-      "size": "",
+      "size": "0.2 GB",
       "hltb": "Main: 9",
       "dev": "Acquire",
       "pub": "Sony Computer Entertainment",
@@ -42993,7 +43008,7 @@
       "id": "shinobido-2-revenge-of-zen-2011-psvita",
       "name": "Shinobido 2: Revenge of Zen",
       "platform": "PSVita",
-      "size": "",
+      "size": "1 GB",
       "hltb": "Main: 9, +Extra: 11",
       "dev": "Acquire",
       "pub": "Namco Bandai",
@@ -43020,7 +43035,7 @@
       "id": "tenchu-stealth-assassins-1998-psx",
       "name": "Tenchu: Stealth Assassins",
       "platform": "PSX",
-      "size": "",
+      "size": "0.4 GB",
       "hltb": "Main: 6, +Extra: 10",
       "dev": "Acquire",
       "pub": "Activision",
@@ -43047,7 +43062,7 @@
       "id": "tenchu-2-birth-of-the-stealth-assassins-2000-psx",
       "name": "Tenchu 2: Birth of the Stealth Assassins",
       "platform": "PSX",
-      "size": "",
+      "size": "0.4 GB",
       "hltb": "Main: 9, +Extra: 14",
       "dev": "Acquire",
       "pub": "Activision",
@@ -43074,7 +43089,7 @@
       "id": "tenchu-wrath-of-heaven-2003-ps2",
       "name": "Tenchu: Wrath of Heaven",
       "platform": "PS2",
-      "size": "",
+      "size": "1.8 GB",
       "hltb": "Main: 8, +Extra: 12",
       "dev": "K2",
       "pub": "Activision, FromSoftware",
@@ -43101,7 +43116,7 @@
       "id": "tenchu-fatal-shadows-2004-ps2",
       "name": "Tenchu: Fatal Shadows",
       "platform": "PS2",
-      "size": "",
+      "size": "2.8 GB",
       "hltb": "Main: 6, +Extra: 9",
       "dev": "K2",
       "pub": "SEGA",
@@ -43128,7 +43143,7 @@
       "id": "tenchu-time-of-the-assassins-2005-psp",
       "name": "Tenchu: Time of the Assassins",
       "platform": "PSP",
-      "size": "",
+      "size": "0.7 GB",
       "hltb": "Main: 8, +Extra: 17",
       "dev": "K2",
       "pub": "SEGA",
@@ -43155,7 +43170,7 @@
       "id": "tenchu-dark-secret-2006-nds",
       "name": "Tenchu: Dark Secret",
       "platform": "NDS",
-      "size": "",
+      "size": "64 MB",
       "hltb": "Main: 6, +Extra: 6",
       "dev": "Polygon Magic",
       "pub": "Nintendo",
@@ -43182,7 +43197,7 @@
       "id": "tenchu-z-2006-x360",
       "name": "Tenchu Z",
       "platform": "X360",
-      "size": "",
+      "size": "2 GB",
       "hltb": "Main: 18, +Extra: 23",
       "dev": "K2",
       "pub": "Microsoft Game Studios",
@@ -43209,7 +43224,7 @@
       "id": "shadow-assault-tenchu-2008-x360",
       "name": "Shadow Assault: Tenchu",
       "platform": "X360",
-      "size": "",
+      "size": "94 MB",
       "hltb": "Main: 4, +Extra: 4",
       "dev": "FromSoftware",
       "pub": "FromSoftware",
@@ -43236,7 +43251,7 @@
       "id": "tenchu-shadow-assassins-2008-wii",
       "name": "Tenchu: Shadow Assassins",
       "platform": "Wii",
-      "size": "",
+      "size": "3.3 GB",
       "hltb": "Main: 8, +Extra: 9",
       "dev": "Acquire",
       "pub": "Ubisoft",
@@ -43263,7 +43278,7 @@
       "id": "socom-u-s-navy-seals-2002-ps2",
       "name": "SOCOM: U.S. Navy SEALs",
       "platform": "PS2",
-      "size": "",
+      "size": "2.8 GB",
       "hltb": "Main: 10, +Extra: 12",
       "dev": "Zipper Interactive",
       "pub": "Sony Computer Entertainment",
@@ -43272,7 +43287,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/socom-u-s-navy-seals-2002-ps2.jpg",
       "logo": "images/logos/socom-u-s-navy-seals-2002-ps2.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/8706",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -43290,7 +43311,7 @@
       "id": "socom-ii-u-s-navy-seals-2003-ps2",
       "name": "SOCOM II: U.S. Navy SEALs",
       "platform": "PS2",
-      "size": "",
+      "size": "3.5 GB",
       "hltb": "Main: 8, +Extra: 10",
       "dev": "Zipper Interactive",
       "pub": "Sony Computer Entertainment",
@@ -43299,7 +43320,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/socom-ii-u-s-navy-seals-2003-ps2.jpg",
       "logo": "images/logos/socom-ii-u-s-navy-seals-2003-ps2.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/8705",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -43317,7 +43344,7 @@
       "id": "socom-3-u-s-navy-seals-2005-ps2",
       "name": "SOCOM 3: U.S. Navy SEALs",
       "platform": "PS2",
-      "size": "",
+      "size": "3 GB",
       "hltb": "Main: 8, +Extra: 9",
       "dev": "Zipper Interactive",
       "pub": "Sony Computer Entertainment",
@@ -43326,7 +43353,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/socom-3-u-s-navy-seals-2005-ps2.jpg",
       "logo": "images/logos/socom-3-u-s-navy-seals-2005-ps2.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/8703",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -43344,7 +43377,7 @@
       "id": "socom-u-s-navy-seals-fireteam-bravo-2005-psp",
       "name": "SOCOM: U.S. Navy SEALs Fireteam Bravo",
       "platform": "PSP",
-      "size": "",
+      "size": "0.4 GB",
       "hltb": "Main: 7",
       "dev": "Zipper Interactive",
       "pub": "Sony Computer Entertainment",
@@ -43353,7 +43386,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/socom-u-s-navy-seals-fireteam-bravo-2005-psp.jpg",
       "logo": "images/logos/socom-u-s-navy-seals-fireteam-bravo-2005-psp.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/12014",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -43371,7 +43410,7 @@
       "id": "socom-u-s-navy-seals-combined-assault-2006-ps2",
       "name": "SOCOM: U.S. Navy SEALs Combined Assault",
       "platform": "PS2",
-      "size": "",
+      "size": "2.9 GB",
       "hltb": "Main: 7",
       "dev": "Zipper Interactive",
       "pub": "Sony Computer Entertainment",
@@ -43380,7 +43419,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/socom-u-s-navy-seals-combined-assault-2006-ps2.jpg",
       "logo": "images/logos/socom-u-s-navy-seals-combined-assault-2006-ps2.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/8707",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -43398,7 +43443,7 @@
       "id": "socom-u-s-navy-seals-fireteam-bravo-2-2006-psp",
       "name": "SOCOM: U.S. Navy SEALs Fireteam Bravo 2",
       "platform": "PSP",
-      "size": "",
+      "size": "0.6 GB",
       "hltb": "Main: 4, +Extra: 5",
       "dev": "Zipper Interactive",
       "pub": "Sony Computer Entertainment",
@@ -43407,7 +43452,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/socom-u-s-navy-seals-fireteam-bravo-2-2006-psp.jpg",
       "logo": "images/logos/socom-u-s-navy-seals-fireteam-bravo-2-2006-psp.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/8708",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -43425,7 +43476,7 @@
       "id": "socom-u-s-navy-seals-tactical-strike-2007-psp",
       "name": "SOCOM: U.S. Navy SEALs Tactical Strike",
       "platform": "PSP",
-      "size": "",
+      "size": "0.9 GB",
       "hltb": "Main: 7",
       "dev": "Slant Six Games",
       "pub": "Sony Computer Entertainment",
@@ -43434,7 +43485,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/socom-u-s-navy-seals-tactical-strike-2007-psp.jpg",
       "logo": "images/logos/socom-u-s-navy-seals-tactical-strike-2007-psp.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/13426",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -43452,7 +43509,7 @@
       "id": "socom-u-s-navy-seals-fireteam-bravo-3-2010-psp",
       "name": "SOCOM: U.S. Navy SEALs Fireteam Bravo 3",
       "platform": "PSP",
-      "size": "",
+      "size": "0.8 GB",
       "hltb": "Main: 5",
       "dev": "Slant Six Games",
       "pub": "Sony Computer Entertainment",
@@ -43461,7 +43518,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/socom-u-s-navy-seals-fireteam-bravo-3-2010-psp.jpg",
       "logo": "images/logos/socom-u-s-navy-seals-fireteam-bravo-3-2010-psp.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/8709",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -43479,7 +43542,7 @@
       "id": "socom-4-u-s-navy-seals-2011-ps3",
       "name": "SOCOM 4: U.S. Navy SEALs",
       "platform": "PS3",
-      "size": "",
+      "size": "22.1 GB",
       "hltb": "Main: 8, +Extra: 10",
       "dev": "Zipper Interactive",
       "pub": "Sony Computer Entertainment",
@@ -43488,7 +43551,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/socom-4-u-s-navy-seals-2011-ps3.jpg",
       "logo": "images/logos/socom-4-u-s-navy-seals-2011-ps3.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/8704",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -43638,7 +43707,7 @@
       "id": "trauma-center-under-the-knife-2005-nds",
       "name": "Trauma Center: Under the Knife",
       "platform": "NDS",
-      "size": "",
+      "size": "16 MB",
       "hltb": "Main: 8, +Extra: 11",
       "dev": "Atlus",
       "pub": "Atlus",
@@ -43665,7 +43734,7 @@
       "id": "trauma-center-second-opinion-2006-wii",
       "name": "Trauma Center: Second Opinion",
       "platform": "Wii",
-      "size": "",
+      "size": "0.7 GB",
       "hltb": "Main: 9, +Extra: 10",
       "dev": "Atlus",
       "pub": "Atlus",
@@ -43692,7 +43761,7 @@
       "id": "trauma-center-new-blood-2007-wii",
       "name": "Trauma Center: New Blood",
       "platform": "Wii",
-      "size": "",
+      "size": "2.7 GB",
       "hltb": "Main: 10, +Extra: 18",
       "dev": "Atlus",
       "pub": "Atlus",
@@ -43719,7 +43788,7 @@
       "id": "trauma-center-under-the-knife-2-2008-nds",
       "name": "Trauma Center: Under the Knife 2",
       "platform": "NDS",
-      "size": "",
+      "size": "64 MB",
       "hltb": "Main: 11, +Extra: 13",
       "dev": "Atlus",
       "pub": "Atlus",
@@ -43746,7 +43815,7 @@
       "id": "trauma-team-2010-wii",
       "name": "Trauma Team",
       "platform": "Wii",
-      "size": "",
+      "size": "1.6 GB",
       "hltb": "Main: 24, +Extra: 25",
       "dev": "Atlus",
       "pub": "Atlus",
@@ -44485,7 +44554,7 @@
       "id": "syphon-filter-1999-psx",
       "name": "Syphon Filter",
       "platform": "PSX",
-      "size": "",
+      "size": "0.4 GB",
       "hltb": "Main: 10, +Extra: 11",
       "dev": "Eidetic",
       "pub": "989 Studios",
@@ -44494,7 +44563,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/syphon-filter-1999-psx.jpg",
       "logo": "images/logos/syphon-filter-1999-psx.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/9539",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -44512,7 +44587,7 @@
       "id": "syphon-filter-2-2000-psx",
       "name": "Syphon Filter 2",
       "platform": "PSX",
-      "size": "",
+      "size": "0.9 GB",
       "hltb": "Main: 10",
       "dev": "Eidetic",
       "pub": "989 Studios",
@@ -44521,7 +44596,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/syphon-filter-2-2000-psx.jpg",
       "logo": "images/logos/syphon-filter-2-2000-psx.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/9540",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -44539,7 +44620,7 @@
       "id": "syphon-filter-3-2001-psx",
       "name": "Syphon Filter 3",
       "platform": "PSX",
-      "size": "",
+      "size": "0.4 GB",
       "hltb": "Main: 6, +Extra: 8",
       "dev": "Bend Studio",
       "pub": "Sony Computer Entertainment",
@@ -44548,7 +44629,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/syphon-filter-3-2001-psx.jpg",
       "logo": "images/logos/syphon-filter-3-2001-psx.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/9541",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -44566,7 +44653,7 @@
       "id": "syphon-filter-the-omega-strain-2004-ps2",
       "name": "Syphon Filter: The Omega Strain",
       "platform": "PS2",
-      "size": "",
+      "size": "2.5 GB",
       "hltb": "Main: 11, +Extra: 18",
       "dev": "Bend Studio",
       "pub": "Sony Computer Entertainment",
@@ -44593,7 +44680,7 @@
       "id": "syphon-filter-dark-mirror-2007-ps2",
       "name": "Syphon Filter: Dark Mirror",
       "platform": "PS2",
-      "size": "",
+      "size": "3.1 GB",
       "hltb": "Main: 7, +Extra: 8",
       "dev": "Bend Studio",
       "pub": "Sony Computer Entertainment",
@@ -44602,7 +44689,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/syphon-filter-dark-mirror-2007-ps2.jpg",
       "logo": "images/logos/syphon-filter-dark-mirror-2007-ps2.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/9542",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -44620,7 +44713,7 @@
       "id": "syphon-filter-logan-s-shadow-2007-ps2",
       "name": "Syphon Filter: Logan's Shadow",
       "platform": "PS2",
-      "size": "",
+      "size": "3.1 GB",
       "hltb": "Main: 9, +Extra: 10",
       "dev": "Bend Studio",
       "pub": "Sony Computer Entertainment",
@@ -44629,7 +44722,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/syphon-filter-logan-s-shadow-2007-ps2.jpg",
       "logo": "images/logos/syphon-filter-logan-s-shadow-2007-ps2.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/9543",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -44892,7 +44991,7 @@
       "id": "tom-clancy-s-splinter-cell-2002-pc",
       "name": "Tom Clancy's Splinter Cell",
       "platform": "PC",
-      "size": "",
+      "size": "1.5 GB",
       "hltb": "Main: 13, +Extra: 15",
       "dev": "Ubisoft",
       "pub": "Ubisoft",
@@ -45360,7 +45459,7 @@
       "id": "tom-clancy-s-splinter-cell-essentials-2006-psp",
       "name": "Tom Clancy's Splinter Cell: Essentials",
       "platform": "PSP",
-      "size": "",
+      "size": "1.2 GB",
       "hltb": "Main: 8, +Extra: 10",
       "dev": "Ubisoft Montreal",
       "pub": "Ubisoft",
@@ -45819,7 +45918,7 @@
       "id": "resident-evil-the-umbrella-chronicles-2007-wii",
       "name": "Resident Evil: The Umbrella Chronicles",
       "platform": "Wii",
-      "size": "",
+      "size": "3.1 GB",
       "hltb": "Main: 8, +Extra: 11",
       "dev": "Capcom",
       "pub": "Capcom",
@@ -45846,7 +45945,7 @@
       "id": "resident-evil-the-darkside-chronicles-2009-wii",
       "name": "Resident Evil: The Darkside Chronicles",
       "platform": "Wii",
-      "size": "",
+      "size": "3.1 GB",
       "hltb": "Main: 8, +Extra: 11",
       "dev": "Capcom",
       "pub": "Capcom",
@@ -45873,7 +45972,7 @@
       "id": "resident-evil-the-mercenaries-3d-2011-3ds",
       "name": "Resident Evil: The Mercenaries 3D",
       "platform": "3DS",
-      "size": "",
+      "size": "1 GB",
       "hltb": "Main: 5, +Extra: 24",
       "dev": "Capcom",
       "pub": "Capcom",
@@ -46765,7 +46864,7 @@
       "id": "the-house-of-the-dead-4-2012-ps3",
       "name": "The House of the Dead 4",
       "platform": "PS3",
-      "size": "",
+      "size": "4 GB",
       "hltb": "Main: 2, +Extra: 2",
       "dev": "Wow Entertainment",
       "pub": "SEGA",
@@ -46792,7 +46891,7 @@
       "id": "the-house-of-the-dead-4-special-2012-ps3",
       "name": "The House of the Dead 4: Special",
       "platform": "PS3",
-      "size": "",
+      "size": "4 GB",
       "hltb": "Main: 1, +Extra: 1",
       "dev": "Wow Entertainment",
       "pub": "SEGA",
@@ -46949,7 +47048,7 @@
       "id": "the-legend-of-zelda-ocarina-of-time-1998-n64",
       "name": "The Legend of Zelda: Ocarina of Time",
       "platform": "N64",
-      "size": "",
+      "size": "32 MB",
       "hltb": "Main: 27, +Extra: 30",
       "dev": "Nintendo",
       "pub": "Nintendo",
@@ -46976,7 +47075,7 @@
       "id": "the-legend-of-zelda-majora-s-mask-2000-n64",
       "name": "The Legend of Zelda: Majora's Mask",
       "platform": "N64",
-      "size": "",
+      "size": "32 MB",
       "hltb": "Main: 22, +Extra: 31",
       "dev": "Nintendo",
       "pub": "Nintendo",
@@ -47003,7 +47102,7 @@
       "id": "the-legend-of-zelda-the-wind-waker-hd-2013-wiiu",
       "name": "The Legend of Zelda: The Wind Waker HD",
       "platform": "WiiU",
-      "size": "",
+      "size": "1.4 GB",
       "hltb": "Main: 25, +Extra: 33",
       "dev": "Nintendo",
       "pub": "Nintendo",
@@ -47030,7 +47129,7 @@
       "id": "the-legend-of-zelda-twilight-princess-2006-gamecube",
       "name": "The Legend of Zelda: Twilight Princess",
       "platform": "GameCube",
-      "size": "",
+      "size": "0.9 GB",
       "hltb": "Main: 37, +Extra: 45",
       "dev": "Nintendo",
       "pub": "Nintendo",
@@ -47057,7 +47156,7 @@
       "id": "the-legend-of-zelda-skyward-sword-hd-2021-switch",
       "name": "The Legend of Zelda: Skyward Sword HD",
       "platform": "Switch",
-      "size": "",
+      "size": "7.1 GB",
       "hltb": "Main: 31, +Extra: 39",
       "dev": "Nintendo",
       "pub": "Nintendo",
@@ -47084,7 +47183,7 @@
       "id": "the-legend-of-zelda-breath-of-the-wild-2017-wiiu",
       "name": "The Legend of Zelda: Breath of the Wild",
       "platform": "WiiU",
-      "size": "",
+      "size": "12.7 GB",
       "hltb": "Main: 50, +Extra: 98",
       "dev": "Nintendo",
       "pub": "Nintendo",
@@ -47111,7 +47210,7 @@
       "id": "the-legend-of-zelda-tears-of-the-kingdom-2023-switch",
       "name": "The Legend of Zelda: Tears of the Kingdom",
       "platform": "Switch",
-      "size": "",
+      "size": "16.5 GB",
       "hltb": "Main: 59, +Extra: 118",
       "dev": "Nintendo",
       "pub": "Nintendo",
@@ -47138,7 +47237,7 @@
       "id": "super-mario-64-1996-n64",
       "name": "Super Mario 64",
       "platform": "N64",
-      "size": "",
+      "size": "8 MB",
       "hltb": "Main: 12, +Extra: 16",
       "dev": "Nintendo",
       "pub": "Nintendo",
@@ -47147,7 +47246,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/super-mario-64-1996-n64.jpg",
       "logo": "images/logos/super-mario-64-1996-n64.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/9364",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -47224,7 +47329,7 @@
       "id": "super-mario-sunshine-2002-gamecube",
       "name": "Super Mario Sunshine",
       "platform": "GameCube",
-      "size": "",
+      "size": "1 GB",
       "hltb": "Main: 15, +Extra: 20",
       "dev": "Nintendo",
       "pub": "Nintendo",
@@ -47233,7 +47338,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/super-mario-sunshine-2002-gamecube.jpg",
       "logo": "images/logos/super-mario-sunshine-2002-gamecube.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/9386",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -47284,7 +47395,7 @@
       "id": "super-mario-galaxy-2025-switch",
       "name": "Super Mario Galaxy",
       "platform": "Switch",
-      "size": "",
+      "size": "3.7 GB",
       "hltb": "Main: 13, +Extra: 20",
       "dev": "Nintendo",
       "pub": "Nintendo",
@@ -47293,7 +47404,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/super-mario-galaxy-2025-switch.jpg",
       "logo": "images/logos/super-mario-galaxy-2025-switch.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/9377",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -47344,7 +47461,7 @@
       "id": "super-mario-galaxy-2-2025-switch",
       "name": "Super Mario Galaxy 2",
       "platform": "Switch",
-      "size": "",
+      "size": "2.8 GB",
       "hltb": "Main: 13, +Extra: 20",
       "dev": "Nintendo",
       "pub": "Nintendo",
@@ -47353,7 +47470,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/super-mario-galaxy-2-2025-switch.jpg",
       "logo": "images/logos/super-mario-galaxy-2-2025-switch.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/9378",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -47371,7 +47494,7 @@
       "id": "super-mario-3d-land-2011-3ds",
       "name": "Super Mario 3D Land",
       "platform": "3DS",
-      "size": "",
+      "size": "0.5 GB",
       "hltb": "Main: 7, +Extra: 13",
       "dev": "Nintendo",
       "pub": "Nintendo",
@@ -47380,7 +47503,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/super-mario-3d-land-2011-3ds.jpg",
       "logo": "images/logos/super-mario-3d-land-2011-3ds.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/9361",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -47464,7 +47593,7 @@
       "id": "super-mario-3d-world-bowser-s-fury-2021-switch",
       "name": "Super Mario 3D World + Bowser's Fury",
       "platform": "Switch",
-      "size": "",
+      "size": "3 GB",
       "hltb": "Main: 10, +Extra: 17",
       "dev": "Nintendo",
       "pub": "Nintendo",
@@ -47473,7 +47602,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/super-mario-3d-world-bowser-s-fury-2021-switch.jpg",
       "logo": "images/logos/super-mario-3d-world-bowser-s-fury-2021-switch.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/82771",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -47491,7 +47626,7 @@
       "id": "super-mario-odyssey-2017-switch",
       "name": "Super Mario Odyssey",
       "platform": "Switch",
-      "size": "",
+      "size": "5.6 GB",
       "hltb": "Main: 13, +Extra: 27",
       "dev": "Nintendo",
       "pub": "Nintendo",
@@ -47500,7 +47635,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/super-mario-odyssey-2017-switch.jpg",
       "logo": "images/logos/super-mario-odyssey-2017-switch.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/42833",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -47518,7 +47659,7 @@
       "id": "super-mario-bros-wonder-2023-switch",
       "name": "Super Mario Bros. Wonder",
       "platform": "Switch",
-      "size": "",
+      "size": "3.9 GB",
       "hltb": "Main: 10, +Extra: 14",
       "dev": "Nintendo",
       "pub": "Nintendo",
@@ -47527,7 +47668,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/super-mario-bros-wonder-2023-switch.jpg",
       "logo": "images/logos/super-mario-bros-wonder-2023-switch.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/130444",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -47719,7 +47866,7 @@
       "id": "samurai-champloo-sidetracked-2006-ps2",
       "name": "Samurai Champloo: Sidetracked",
       "platform": "PS2",
-      "size": "",
+      "size": "1.8 GB",
       "hltb": "Main: 7, +Extra: 8",
       "dev": "Grasshopper Manufacture",
       "pub": "Bandai",
@@ -48512,6 +48659,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Silent_Hill%3A_The_Arcade",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/26543",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -48531,7 +48683,7 @@
       "id": "silent-hill-origins-2007-psp",
       "name": "Silent Hill: Origins",
       "platform": "PSP",
-      "size": "",
+      "size": "0.7 GB",
       "hltb": "Main: 6, +Extra: 7",
       "dev": "Climax Solent",
       "pub": "Konami",
@@ -48540,7 +48692,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/silent-hill-origins-2007-psp.jpg",
       "logo": "images/logos/silent-hill-origins-2007-psp.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/8532",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -48596,7 +48754,7 @@
       "id": "silent-hill-shattered-memories-2010-ps2",
       "name": "Silent Hill: Shattered Memories",
       "platform": "PS2",
-      "size": "",
+      "size": "1.1 GB",
       "hltb": "Main: 7",
       "dev": "Climax Studios",
       "pub": "Konami",
@@ -48605,7 +48763,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/silent-hill-shattered-memories-2010-ps2.jpg",
       "logo": "images/logos/silent-hill-shattered-memories-2010-ps2.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/8535",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -48623,7 +48787,7 @@
       "id": "silent-hill-downpour-2012-ps3",
       "name": "Silent Hill: Downpour",
       "platform": "PS3",
-      "size": "",
+      "size": "4.5 GB",
       "hltb": "Main: 9, +Extra: 12",
       "dev": "Vatra",
       "pub": "Konami",
@@ -48632,7 +48796,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/silent-hill-downpour-2012-ps3.jpg",
       "logo": "images/logos/silent-hill-downpour-2012-ps3.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/8530",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -48650,7 +48820,7 @@
       "id": "silent-hill-book-of-memories-2012-psvita",
       "name": "Silent Hill: Book of Memories",
       "platform": "PSVita",
-      "size": "",
+      "size": "1.5 GB",
       "hltb": "Main: 18, +Extra: 60",
       "dev": "WayForward",
       "pub": "Konami",
@@ -48659,7 +48829,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/silent-hill-book-of-memories-2012-psvita.jpg",
       "logo": "images/logos/silent-hill-book-of-memories-2012-psvita.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/8529",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {

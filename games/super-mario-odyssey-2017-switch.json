@@ -2,7 +2,7 @@
   "id": "super-mario-odyssey-2017-switch",
   "name": "Super Mario Odyssey",
   "platform": "Switch",
-  "size": "",
+  "size": "5.6 GB",
   "hltb": "Main: 13, +Extra: 27",
   "dev": "Nintendo",
   "pub": "Nintendo",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/super-mario-odyssey-2017-switch.jpg",
   "logo": "images/logos/super-mario-odyssey-2017-switch.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/42833",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

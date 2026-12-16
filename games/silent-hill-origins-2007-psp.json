@@ -2,7 +2,7 @@
   "id": "silent-hill-origins-2007-psp",
   "name": "Silent Hill: Origins",
   "platform": "PSP",
-  "size": "",
+  "size": "0.7 GB",
   "hltb": "Main: 6, +Extra: 7",
   "dev": "Climax Solent",
   "pub": "Konami",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/silent-hill-origins-2007-psp.jpg",
   "logo": "images/logos/silent-hill-origins-2007-psp.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/8532",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

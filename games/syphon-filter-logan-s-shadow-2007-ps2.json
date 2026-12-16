@@ -2,7 +2,7 @@
   "id": "syphon-filter-logan-s-shadow-2007-ps2",
   "name": "Syphon Filter: Logan's Shadow",
   "platform": "PS2",
-  "size": "",
+  "size": "3.1 GB",
   "hltb": "Main: 9, +Extra: 10",
   "dev": "Bend Studio",
   "pub": "Sony Computer Entertainment",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/syphon-filter-logan-s-shadow-2007-ps2.jpg",
   "logo": "images/logos/syphon-filter-logan-s-shadow-2007-ps2.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/9543",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

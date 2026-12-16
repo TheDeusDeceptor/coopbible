@@ -2,7 +2,7 @@
   "id": "super-mario-3d-world-bowser-s-fury-2021-switch",
   "name": "Super Mario 3D World + Bowser's Fury",
   "platform": "Switch",
-  "size": "",
+  "size": "3 GB",
   "hltb": "Main: 10, +Extra: 17",
   "dev": "Nintendo",
   "pub": "Nintendo",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/super-mario-3d-world-bowser-s-fury-2021-switch.jpg",
   "logo": "images/logos/super-mario-3d-world-bowser-s-fury-2021-switch.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/82771",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

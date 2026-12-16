@@ -2,7 +2,7 @@
   "id": "super-mario-bros-wonder-2023-switch",
   "name": "Super Mario Bros. Wonder",
   "platform": "Switch",
-  "size": "",
+  "size": "3.9 GB",
   "hltb": "Main: 10, +Extra: 14",
   "dev": "Nintendo",
   "pub": "Nintendo",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/super-mario-bros-wonder-2023-switch.jpg",
   "logo": "images/logos/super-mario-bros-wonder-2023-switch.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/130444",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

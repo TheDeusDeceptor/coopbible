@@ -2,7 +2,7 @@
   "id": "super-mario-sunshine-2002-gamecube",
   "name": "Super Mario Sunshine",
   "platform": "GameCube",
-  "size": "",
+  "size": "1 GB",
   "hltb": "Main: 15, +Extra: 20",
   "dev": "Nintendo",
   "pub": "Nintendo",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/super-mario-sunshine-2002-gamecube.jpg",
   "logo": "images/logos/super-mario-sunshine-2002-gamecube.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/9386",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

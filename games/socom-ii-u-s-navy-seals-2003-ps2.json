@@ -2,7 +2,7 @@
   "id": "socom-ii-u-s-navy-seals-2003-ps2",
   "name": "SOCOM II: U.S. Navy SEALs",
   "platform": "PS2",
-  "size": "",
+  "size": "3.5 GB",
   "hltb": "Main: 8, +Extra: 10",
   "dev": "Zipper Interactive",
   "pub": "Sony Computer Entertainment",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/socom-ii-u-s-navy-seals-2003-ps2.jpg",
   "logo": "images/logos/socom-ii-u-s-navy-seals-2003-ps2.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/8705",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

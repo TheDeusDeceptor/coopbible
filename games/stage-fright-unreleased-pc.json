@@ -2,7 +2,7 @@
   "id": "stage-fright-unreleased-pc",
   "name": "Stage Fright",
   "platform": "PC",
-  "size": "",
+  "size": "0.5 GB",
   "hltb": "—",
   "dev": "Ghost Town Games Ltd.",
   "pub": "Hello Games",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Stage_Fright",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/160599",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

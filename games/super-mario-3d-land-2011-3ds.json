@@ -2,7 +2,7 @@
   "id": "super-mario-3d-land-2011-3ds",
   "name": "Super Mario 3D Land",
   "platform": "3DS",
-  "size": "",
+  "size": "0.5 GB",
   "hltb": "Main: 7, +Extra: 13",
   "dev": "Nintendo",
   "pub": "Nintendo",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/super-mario-3d-land-2011-3ds.jpg",
   "logo": "images/logos/super-mario-3d-land-2011-3ds.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/9361",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

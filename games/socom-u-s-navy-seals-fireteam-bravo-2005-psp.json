@@ -2,7 +2,7 @@
   "id": "socom-u-s-navy-seals-fireteam-bravo-2005-psp",
   "name": "SOCOM: U.S. Navy SEALs Fireteam Bravo",
   "platform": "PSP",
-  "size": "",
+  "size": "0.4 GB",
   "hltb": "Main: 7",
   "dev": "Zipper Interactive",
   "pub": "Sony Computer Entertainment",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/socom-u-s-navy-seals-fireteam-bravo-2005-psp.jpg",
   "logo": "images/logos/socom-u-s-navy-seals-fireteam-bravo-2005-psp.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/12014",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

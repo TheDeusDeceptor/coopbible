@@ -2,7 +2,7 @@
   "id": "socom-u-s-navy-seals-tactical-strike-2007-psp",
   "name": "SOCOM: U.S. Navy SEALs Tactical Strike",
   "platform": "PSP",
-  "size": "",
+  "size": "0.9 GB",
   "hltb": "Main: 7",
   "dev": "Slant Six Games",
   "pub": "Sony Computer Entertainment",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/socom-u-s-navy-seals-tactical-strike-2007-psp.jpg",
   "logo": "images/logos/socom-u-s-navy-seals-tactical-strike-2007-psp.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/13426",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {
