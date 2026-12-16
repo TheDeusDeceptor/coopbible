@@ -3,7 +3,7 @@
   "name": "Kill.Switch",
   "platform": "PC",
   "size": "0.9 GB",
-  "hltb": "—",
+  "hltb": "Main: 4",
   "dev": "Namco",
   "pub": "Namco",
   "notes": "",
@@ -16,6 +16,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Kill_Switch",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/4978",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

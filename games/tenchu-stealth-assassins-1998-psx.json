@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/tenchu-stealth-assassins-1998-psx.jpg",
   "logo": "images/logos/tenchu-stealth-assassins-1998-psx.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/9691",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

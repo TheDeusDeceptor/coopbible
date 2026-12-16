@@ -2,7 +2,7 @@
   "id": "zombie-hunters-2-2006-ps2",
   "name": "Zombie Hunters 2",
   "platform": "PS2",
-  "size": "",
+  "size": "0.4 GB",
   "hltb": "Main: 5",
   "dev": "Tamsoft",
   "pub": "D3",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/zombie-hunters-2-2006-ps2.jpg",
   "logo": "images/logos/zombie-hunters-2-2006-ps2.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/26047",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

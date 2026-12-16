@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/tenchu-z-2006-x360.jpg",
   "logo": "images/logos/tenchu-z-2006-x360.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/9687",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {
