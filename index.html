@@ -1849,6 +1849,7 @@ function platformIcon(key){
   if(!m) return '';
   return resolveIconFile(m.key, m.entry.icon);
 }
+const ICON_MISSING = new Set();
 function resolveSizesFile(key, sizesVal){
   if(!sizesVal) return '';
   if(sizesVal === true) return SIZES_DIR + String(key || '').toLowerCase() + '.json';
@@ -3510,6 +3511,7 @@ function platRowHTML(key){
   const badgeTxt = status === 'new' ? 'NEW' : (status === 'edited' ? 'EDITED' : ' ');
   const iconFile = resolveIconFile(key, p.icon);
   const iconUrl = iconFile ? (PLATFORM_ICON_BASE + iconFile) : '';
+  const showIcon = iconUrl && !ICON_MISSING.has(iconUrl);
   const sizesFile = resolveSizesFile(key, p.sizes);
   const sizesDisp = p.sizes === true ? 'true' : (p.sizes ? String(p.sizes) : '');
   const isOpen = platOpenSet.has(key);
@@ -3517,7 +3519,7 @@ function platRowHTML(key){
   return `
     <div class="plat-item ${status}${isOpen ? ' open' : ''}" data-key="${esc(key)}">
       <div class="plat-row" data-plat-acc="${esc(key)}">
-        <div class="plat-icon-preview ${iconUrl ? '' : 'empty'}" title="${iconUrl ? esc(iconUrl) : 'No icon'}">${iconUrl ? `<img src="${esc(iconUrl)}" alt="" onerror="this.style.display='none';this.parentElement.classList.add('empty');">` : ''}</div>
+        <div class="plat-icon-preview ${showIcon ? '' : 'empty'}" title="${iconUrl ? esc(iconUrl) : 'No icon'}">${showIcon ? `<img src="${esc(iconUrl)}" alt="" loading="lazy" decoding="async" onerror="ICON_MISSING.add(this.getAttribute('src'));this.style.display='none';this.parentElement.classList.add('empty');">` : ''}</div>
         <input type="text" class="key-input" value="${esc(key)}" data-field="key">
         <input type="text" value="${esc(p.label||'')}" data-field="label">
         <button type="button" class="plat-icon-chk ${p.icon ? 'on' : ''}" data-plat-icon="${esc(key)}" title="Auto-load ${esc(PLATFORM_ICON_BASE + key.toLowerCase() + '.png')}"><span class="dot"></span>Icon</button>
@@ -4132,12 +4134,16 @@ function openToolsModal(){
       platDraft[key][field] = e.target.value;
       updateBadge(item, key);
     });
+    const updatePlatItem = (item, key) => {
+      if(!item) return;
+      item.outerHTML = platRowHTML(key);
+    };
     rowsHost.addEventListener('change', e => {
       if(e.target.dataset && e.target.dataset.platSizesPath){
         const k = e.target.dataset.platSizesPath;
         if(platDraft[k]){
           platDraft[k].sizes = platNormSizesVal(k, e.target.value);
-          renderPlatformRows();
+          updatePlatItem(e.target.closest('.plat-item'), k);
         }
       }
     });
@@ -4146,11 +4152,13 @@ function openToolsModal(){
       if(e.target.dataset && e.target.dataset.addAlias){
         const val = e.target.value.trim();
         if(!val) return;
-        const p = platDraft[e.target.dataset.addAlias];
+        const k = e.target.dataset.addAlias;
+        const p = platDraft[k];
         if(p){
           p.aliases = Array.isArray(p.aliases) ? p.aliases : [];
           if(!p.aliases.some(a => a.toLowerCase() === val.toLowerCase())) p.aliases.push(val);
-          renderPlatformRows();
+          e.target.value = '';
+          updatePlatItem(e.target.closest('.plat-item'), k);
         }
       }
     }, true);
@@ -4166,7 +4174,8 @@ function openToolsModal(){
           p.aliases = Array.isArray(p.aliases) ? p.aliases : [];
           if(!p.aliases.some(a => a.toLowerCase() === val.toLowerCase())) p.aliases.push(val);
           platOpenSet.add(k);
-          renderPlatformRows();
+          e.target.value = '';
+          updatePlatItem(e.target.closest('.plat-item'), k);
           const inp = rowsHost.querySelector(`.alias-add[data-add-alias="${CSS.escape(k)}"]`);
           if(inp) inp.focus();
         }
@@ -4189,7 +4198,8 @@ function openToolsModal(){
         delete platDraft[key];
         platOpenSet.delete(key);
         platKeyOrigin.delete(key);
-        renderPlatformRows();
+        item.remove();
+        if(!rowsHost.querySelector('.plat-item')) renderPlatformRows();
         return;
       }
       const delA = e.target.closest('[data-del-alias]');
@@ -4198,7 +4208,7 @@ function openToolsModal(){
         const p = platDraft[key];
         if(p && Array.isArray(p.aliases)){
           p.aliases.splice(+delA.dataset.delAlias, 1);
-          renderPlatformRows();
+          updatePlatItem(item, key);
         }
         return;
       }
@@ -4208,7 +4218,7 @@ function openToolsModal(){
         const p = platDraft[key];
         if(p){
           p.icon = p.icon ? false : true;
-          renderPlatformRows();
+          updatePlatItem(item, key);
         }
         return;
       }
@@ -4218,16 +4228,22 @@ function openToolsModal(){
         const p = platDraft[key];
         if(p){
           p.sizes = p.sizes ? false : true;
-          renderPlatformRows();
+          updatePlatItem(item, key);
         }
         return;
       }
       if(e.target.closest('input')) return;
       const acc = e.target.closest('[data-plat-acc]');
       if(acc){
-        if(platOpenSet.has(key)) platOpenSet.delete(key);
-        else platOpenSet.add(key);
-        renderPlatformRows();
+        const open = !platOpenSet.has(key);
+        if(open) platOpenSet.add(key);
+        else platOpenSet.delete(key);
+        item.classList.toggle('open', open);
+        const cntEl = item.querySelector('.plat-aliases-cnt');
+        if(cntEl){
+          const n = Array.isArray(platDraft[key]?.aliases) ? platDraft[key].aliases.length : 0;
+          cntEl.textContent = `${n} alias${n === 1 ? '' : 'es'} ${open ? '▴' : '▾'}`;
+        }
       }
     });
   }
@@ -6623,9 +6639,10 @@ function platformBadgeHTML(g){
   if(!key || isPlatformPC(key)) return '';
   const label = platformLabel(key);
   const icon = platformIcon(key);
-  if(icon){
+  const iconUrl = icon ? (PLATFORM_ICON_BASE + icon) : '';
+  if(iconUrl && !ICON_MISSING.has(iconUrl)){
     const safe = esc(label);
-    return `<span class="icon-badge" title="${safe}"><img src="${PLATFORM_ICON_BASE + esc(icon)}" alt="${safe}" decoding="async" onerror="const s=this.parentElement;s.className='status-tag platform';s.textContent=this.alt;"></span>`;
+    return `<span class="icon-badge" title="${safe}"><img src="${esc(iconUrl)}" alt="${safe}" loading="lazy" decoding="async" onerror="ICON_MISSING.add(this.getAttribute('src'));const s=this.parentElement;s.className='status-tag platform';s.textContent=this.alt;"></span>`;
   }
   return `<span class="status-tag platform">${esc(label)}</span>`;
 }
@@ -7361,8 +7378,9 @@ function renderLinks(links){
     const safeUrl = esc(l.url||'');
     const safeLabel = esc(l.label||'Link');
     const iconName = slugify(l.icon || l.label || '');
-    const iconHTML = iconName
-      ? `<img class="link-icon-img" src="${PLATFORM_ICON_BASE + esc(iconName)}.png" alt="" decoding="async" onerror="this.style.display='none'">`
+    const iconUrl = iconName ? (PLATFORM_ICON_BASE + iconName + '.png') : '';
+    const iconHTML = (iconUrl && !ICON_MISSING.has(iconUrl))
+      ? `<img class="link-icon-img" src="${esc(iconUrl)}" alt="" decoding="async" onerror="ICON_MISSING.add(this.getAttribute('src'));this.style.display='none'">`
       : '';
     return `<a class="link-btn" href="${safeUrl}" target="_blank" rel="noopener">${iconHTML}${safeLabel}</a>`;
   }).join('');
