@@ -1906,14 +1906,19 @@ async function sizeDbEnsure(platKey){
 function sizeFmtCat(fmt){
   const f = String(fmt || '').toUpperCase();
   if(f === 'T-EN') return 'ten';
-  if(/^(ISO|GDI|WUX|XCI|ZIP)$/.test(f)) return 'raw';
-  return 'rom';
+  if(/^(CHD|CSO|RVZ|WUA|WUX|XISO|NSP|NSZ|XCI|ROM|RGH|XBLA|TP|NONPDRM|FPKG)$/.test(f)) return 'rom';
+  return 'raw';
 }
 function sizeFmtPriority(fmt){
   const f = String(fmt || '').toUpperCase();
-  if(f === 'T-EN') return 2;
-  if(/^(ISO|GDI|WUX|XCI|ZIP)$/.test(f)) return 3;
-  return 0;
+  if(f === 'WUA') return 0;
+  if(f === 'WUX') return 1;
+  if(f === 'NSP' || f === 'NSZ') return 0;
+  if(f === 'XCI') return 1;
+  if(/^(CHD|CSO|RVZ|XISO|ROM|RGH|XBLA|TP|NONPDRM|FPKG)$/.test(f)) return 0;
+  if(/^(ISO|GDI|WUD)$/.test(f)) return 2;
+  if(f === 'T-EN') return 3;
+  return 4;
 }
 function mergeSizeVariants(sizes){
   const ordered = (sizes || []).slice().sort((a, b) => sizeFmtPriority(a.fmt) - sizeFmtPriority(b.fmt));
@@ -4512,7 +4517,6 @@ function updInitState(){
     showAllFields: false,
     onlyFilteredFields: false,
     autoPairHltbLink: true,
-    gateConsoleMods: true,
     retryMode: 'fast',
     logs: [],
     logOpen: false,
@@ -4523,6 +4527,7 @@ function updInitState(){
   };
 }
 function updIsMissingField(it, k){
+  if((k === 'steamLink' || k === 'pcgwLink') && (!isPlatformPC(it.platform) || updIsModGame(it))) return false;
   const v = String(it.cur[k] || '').trim();
   if(!v) return true;
   if(k === 'release' && !UPD_FULL_DATE_RE.test(v)) return true;
@@ -5045,12 +5050,12 @@ async function parseUpdaterOne(it, myToken, isBatch, myRunId){
   updUpdateRow(it.id);
   const vis = new Set(updTargetKeys(it).map(([k]) => k));
   const srcs = updState ? updState.sources : new Set(['igdb','steam','pcgw','hltb','lbdb','sizes']);
-  const gateOn = !updState || updState.gateConsoleMods;
   const isConsole = !isPlatformPC(it.platform);
   const isMod = updIsModGame(it);
+  const pcOnly = !isConsole && !isMod;
   const needHltb  = srcs.has('hltb') && (vis.has('hltb') || vis.has('hltbLink'));
-  const needSteam = srcs.has('steam') && (vis.has('size') || vis.has('release') || vis.has('dev') || vis.has('pub') || vis.has('steamLink'));
-  const needPcgw  = srcs.has('pcgw') && (vis.has('size') || vis.has('release') || vis.has('dev') || vis.has('pub') || vis.has('pcgwLink') || vis.has('steamLink'));
+  const needSteam = srcs.has('steam') && (vis.has('release') || vis.has('dev') || vis.has('pub') || (pcOnly && (vis.has('size') || vis.has('steamLink'))));
+  const needPcgw  = srcs.has('pcgw') && (vis.has('release') || vis.has('dev') || vis.has('pub') || (pcOnly && (vis.has('size') || vis.has('pcgwLink') || vis.has('steamLink'))));
   const needIgdb  = srcs.has('igdb') && (vis.has('release') || vis.has('dev') || vis.has('pub'));
   const needLbdb  = srcs.has('lbdb') && (vis.has('release') || vis.has('dev') || vis.has('pub'));
   const needSizeDb = srcs.has('sizes') && vis.has('size') && !isMod && !!platformSizesFile(it.platform);
@@ -5058,8 +5063,8 @@ async function parseUpdaterOne(it, myToken, isBatch, myRunId){
   let steamAppId = parseSteamInput(it.cur.steamLink || '');
   const pcgwPageCur = parsePcgwInput(it.cur.pcgwLink || '');
   const skipReason = isMod ? 'Mods' : (isConsole ? 'Console' : '');
-  const allowPcgw = !gateOn || !skipReason || !!pcgwPageCur;
-  const allowSteam = !gateOn || !skipReason || !!steamAppId;
+  const allowPcgw = pcOnly || !!pcgwPageCur;
+  const allowSteam = pcOnly || !!steamAppId;
   try{
     if(needPcgw){
       if(!allowPcgw){
@@ -5084,16 +5089,18 @@ async function parseUpdaterOne(it, myToken, isBatch, myRunId){
             if(parseAborted()) return;
             const pf = pcgwMapToFields(wt);
             const psizes = pcgwExtractSizes(wt);
-            for(const sz of psizes) updAddPill(pills, 'size', 'pcgw', sz);
+            if(!isConsole) for(const sz of psizes) updAddPill(pills, 'size', 'pcgw', sz);
             if(pf.release) updAddPill(pills, 'release', 'pcgw', pf.release);
             if(pf.dev) updAddPill(pills, 'dev', 'pcgw', pf.dev);
             if(pf.pub) updAddPill(pills, 'pub', 'pcgw', pf.pub);
-            const pUrl = 'https://www.pcgamingwiki.com/wiki/' + encodeURIComponent(String(pageTitle).replace(/\s+/g, '_')).replace(/%2F/g, '/');
-            updAddPill(pills, 'pcgwLink', 'pcgw', pUrl, { label: pageTitle.replace(/_/g, ' ') });
+            if(pcOnly){
+              const pUrl = 'https://www.pcgamingwiki.com/wiki/' + encodeURIComponent(String(pageTitle).replace(/\s+/g, '_')).replace(/%2F/g, '/');
+              updAddPill(pills, 'pcgwLink', 'pcgw', pUrl, { label: pageTitle.replace(/_/g, ' ') });
+            }
             const pSteam = pcgwExtractSteamId(wt);
             if(pSteam){
               if(!steamAppId) steamAppId = pSteam;
-              updAddPill(pills, 'steamLink', 'pcgw', 'https://store.steampowered.com/app/' + pSteam + '/', { label: pageTitle.replace(/_/g, ' ') });
+              if(pcOnly) updAddPill(pills, 'steamLink', 'pcgw', 'https://store.steampowered.com/app/' + pSteam + '/', { label: pageTitle.replace(/_/g, ' ') });
             }
             it.srcStatus.pcgw = 'ok';
           } else {
@@ -5120,11 +5127,11 @@ async function parseUpdaterOne(it, myToken, isBatch, myRunId){
             const sf = steamMapToFields(d);
             if(d.appId && !steamAppId) steamAppId = String(d.appId);
             const sizes = Array.isArray(d.sizes) && d.sizes.length ? d.sizes : (sf.size ? [sf.size] : []);
-            for(const sz of sizes) updAddPill(pills, 'size', 'steam', sz);
+            if(!isConsole) for(const sz of sizes) updAddPill(pills, 'size', 'steam', sz);
             if(sf.release) updAddPill(pills, 'release', 'steam', sf.release);
             if(sf.dev) updAddPill(pills, 'dev', 'steam', sf.dev);
             if(sf.pub) updAddPill(pills, 'pub', 'steam', sf.pub);
-            if(d.storeUrl){
+            if(pcOnly && d.storeUrl){
               const su = d.storeUrl.endsWith('/') ? d.storeUrl : d.storeUrl + '/';
               updAddPill(pills, 'steamLink', 'steam', su, { label: d.name || it.name });
             }
@@ -5659,6 +5666,8 @@ async function steamSearch(name){
 function steamFmtDate(str){
   if(!str) return '';
   const s = String(str).trim();
+  if(/^to\s+be\s+announced$/i.test(s)) return 'TBA';
+  if(/^coming\s+soon$/i.test(s)) return 'Soon';
   const iso = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s);
   if(iso) return iso[3] + '.' + iso[2] + '.' + iso[1];
   const hasFullDay = /\b\d{1,2}\b/.test(s) && /\b\d{4}\b/.test(s) && /[a-z]/i.test(s);
