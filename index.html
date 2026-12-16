@@ -1870,9 +1870,9 @@ function isSmallCartSize(sz){
   const mb = sizeKey(sz) * 1024;
   return mb > 0 && mb < 100;
 }
-function sizeCardChip(sz){
+function sizeCardChip(sz, plat){
   if(!sz || sz === '—') return '';
-  if(isSmallCartSize(sz)) return `<span class="ov-chip cart" title="${esc(sz)}">${CART_CHIP_SVG}</span>`;
+  if(!isPlatformPC(plat) && isSmallCartSize(sz)) return `<span class="ov-chip cart" title="${esc(sz)}">${CART_CHIP_SVG}</span>`;
   return ovChip(sz);
 }
 const SIZE_DB_CACHE = new Map();
@@ -1887,17 +1887,20 @@ async function sizeDbEnsure(platKey){
   if(!file) return null;
   if(SIZE_DB_CACHE.has(file)) return SIZE_DB_CACHE.get(file);
   const p = (async () => {
-    try{
-      const res = await fetch(file, { cache: 'no-cache' });
-      if(!res.ok) return null;
-      const data = await res.json();
-      const games = data && data.games ? data.games : {};
-      const list = Object.entries(games).map(([slug, g]) => ({ slug, name: g.name || slug, sizes: g.sizes || [] }));
-      return { platform: data.platform || platKey, games, list };
-    }catch(_){ return null; }
+    const res = await fetch(file, { cache: 'no-cache' });
+    if(!res.ok) throw new Error('Size DB HTTP ' + res.status + ' (' + file + ')');
+    const data = await res.json();
+    const games = data && data.games ? data.games : {};
+    const list = Object.entries(games).map(([slug, g]) => ({ slug, name: g.name || slug, sizes: g.sizes || [] }));
+    return { platform: data.platform || platKey, games, list };
   })();
   SIZE_DB_CACHE.set(file, p);
-  return p;
+  try{
+    return await p;
+  }catch(e){
+    SIZE_DB_CACHE.delete(file);
+    throw e;
+  }
 }
 function sizeFmtCat(fmt){
   const f = String(fmt || '').toUpperCase();
@@ -1998,7 +2001,11 @@ function showSizeSearchModal(initialQuery, initialPlat, onPick, opts){
     curPlat = platSel.value;
     const q = inp.value.trim();
     listEl.innerHTML = '<div style="padding:1rem;text-align:center;color:var(--muted);">Loading Size DB…</div>';
-    const db = await sizeDbEnsure(curPlat);
+    let db = null; try{ db = await sizeDbEnsure(curPlat); }
+    catch(e){
+      listEl.innerHTML = `<div style="padding:1rem;text-align:center;color:var(--red);">${esc(e.message)}</div>`;
+      return;
+    }
     if(!db || !db.list.length){
       listEl.innerHTML = `<div style="padding:1rem;text-align:center;color:var(--red);">Could not load ${esc(platformSizesFile(curPlat))}</div>`;
       return;
@@ -2709,6 +2716,7 @@ function savePendingToStorage(){
       fileWrites: [...pendingFileWrites.entries()],
       fileDeletes: [...pendingFileDeletes],
       fileRenames: [...pendingFileRenames.entries()],
+      gameRenames: [...pendingGameRenames.entries()],
       seriesWrites: [...pendingSeriesWrites.entries()],
       seriesDeletes: [...pendingSeriesDeletes],
       seriesOrder: pendingSeriesOrder
@@ -2752,6 +2760,7 @@ function restorePendingFromStorage(){
   loadMap(pendingFileWrites, saved.fileWrites);
   loadSet(pendingFileDeletes, saved.fileDeletes);
   loadMap(pendingFileRenames, saved.fileRenames);
+  loadMap(pendingGameRenames, saved.gameRenames);
   loadMap(pendingSeriesWrites, saved.seriesWrites);
   loadSet(pendingSeriesDeletes, saved.seriesDeletes);
   pendingSeriesOrder = Array.isArray(saved.seriesOrder) ? saved.seriesOrder : null;
@@ -4253,15 +4262,20 @@ function openToolsModal(){
       const v = platDraft[k] || {};
       const key = String(k).trim();
       const label = String(v.label || '').trim();
-      const aliases = Array.isArray(v.aliases) ? v.aliases.map(s => String(s).trim()).filter(Boolean) : [];
-      if((!key && !label) || (/^NEW(?:_\d+)?$/.test(key) && !label && !aliases.length)) continue;
-      for(const al of aliases){
+      const rawAliases = Array.isArray(v.aliases) ? v.aliases.map(s => String(s).trim()).filter(Boolean) : [];
+      if((!key && !label) || (/^NEW(?:_\d+)?$/.test(key) && !label && !rawAliases.length)) continue;
+      const seenSelf = new Set();
+      const aliases = [];
+      for(const al of rawAliases){
         const ak = al.toLowerCase();
-        if(seenAliases.has(ak)){
+        if(seenSelf.has(ak)) continue;
+        seenSelf.add(ak);
+        if(seenAliases.has(ak) && seenAliases.get(ak) !== key){
           toast('Duplicate alias "' + al + '" on ' + key + ' and ' + seenAliases.get(ak), 'bad');
           return;
         }
         seenAliases.set(ak, key);
+        aliases.push(al);
       }
       const icon = platNormIconVal(key, v.icon);
       const sizes = platNormSizesVal(key, v.sizes);
@@ -4363,10 +4377,12 @@ const UPD_SOURCES = [
   ['steam', 'Steam'],
   ['pcgw',  'PCGW'],
   ['hltb',  'HLTB'],
-  ['lbdb',  'LBDB']
+  ['lbdb',  'LBDB'],
+  ['sizes', 'Sizes']
 ];
 const AUDIT_STORAGE_KEY = 'coopvault_audit_v1';
-let updState = null, updRunning = false, updToken = 0;
+const UPD_FULL_DATE_RE = /^\d{1,2}\.\d{1,2}\.\d{4}$/;
+let updState = null, updRunning = false, updToken = 0, updRunId = 0;
 
 function auditLoadSaved(){
   try{
@@ -4394,22 +4410,23 @@ function updIsRetryableErr(e){
   if(e && e.name === 'TypeError') return true;
   return false;
 }
-async function updExecWithRetry(fn, myToken, isBatch){
+async function updExecWithRetry(fn, myToken, isBatch, myRunId){
   const persistent = updState && updState.retryMode === 'persistent';
   const maxTries = persistent ? 10 : 1;
   let lastErr = null;
+  const isStopped = () => isBatch && (!updRunning || (myRunId != null && myRunId !== updRunId));
   for(let attempt = 1; attempt <= maxTries; attempt++){
     if(myToken !== updToken) throw new Error('Cancelled');
-    if(isBatch && !updRunning) throw new Error('Paused');
+    if(isStopped()) throw new Error('Paused');
     try{
       const res = await fn();
       if(myToken !== updToken) throw new Error('Cancelled');
-      if(isBatch && !updRunning) throw new Error('Paused');
+      if(isStopped()) throw new Error('Paused');
       return res;
     }catch(e){
       lastErr = e;
       if(myToken !== updToken) throw new Error('Cancelled');
-      if(isBatch && !updRunning) throw new Error('Paused');
+      if(isStopped()) throw new Error('Paused');
       if(!persistent || attempt >= maxTries || !updIsRetryableErr(e)) throw e;
       const waitMs = /http 429/i.test(String(e && e.message || '')) ? 2500 : 1000;
       await new Promise(r => setTimeout(r, waitMs));
@@ -4459,6 +4476,7 @@ function updInitState(){
       pills: {},
       srcStatus: {},
       parsed: false,
+      hadError: false,
       parsing: false,
       staged: false,
       skipped: false,
@@ -4472,7 +4490,7 @@ function updInitState(){
     items,
     mode: 'parse',
     filters: new Set(['hltb','hltbLink','size','release']),
-    sources: new Set(['igdb','steam','pcgw','hltb','lbdb']),
+    sources: new Set(['igdb','steam','pcgw','hltb','lbdb','sizes']),
     tab: 'all',
     search: '',
     showAllFields: false,
@@ -4488,14 +4506,20 @@ function updInitState(){
     bound: false
   };
 }
-function updMissingKeys(it){ return UPD_FIELDS.map(([k]) => k).filter(k => !String(it.cur[k] || '').trim()); }
+function updIsMissingField(it, k){
+  const v = String(it.cur[k] || '').trim();
+  if(!v) return true;
+  if(k === 'release' && !UPD_FULL_DATE_RE.test(v)) return true;
+  return false;
+}
+function updMissingKeys(it){ return UPD_FIELDS.map(([k]) => k).filter(k => updIsMissingField(it, k)); }
 function updIsDirty(it){ return UPD_FIELDS.some(([k]) => (it.draft[k] || '') !== (it.cur[k] || '')); }
 function updTargetKeys(it){
   if(updState.showAllFields) return UPD_FIELDS;
   if(updState.onlyFilteredFields && updState.filters.size){
-    return UPD_FIELDS.filter(([k]) => updState.filters.has(k) && (!String(it.cur[k] || '').trim() || (it.draft[k] || '') !== (it.cur[k] || '')));
+    return UPD_FIELDS.filter(([k]) => updState.filters.has(k) && (updIsMissingField(it, k) || (it.draft[k] || '') !== (it.cur[k] || '')));
   }
-  return UPD_FIELDS.filter(([k]) => !String(it.cur[k] || '').trim() || (it.draft[k] || '') !== (it.cur[k] || ''));
+  return UPD_FIELDS.filter(([k]) => updIsMissingField(it, k) || (it.draft[k] || '') !== (it.cur[k] || ''));
 }
 function updVisibleFields(it){
   return updTargetKeys(it);
@@ -4535,7 +4559,10 @@ function updShortLinkLabel(k, url, label){
   return label || url;
 }
 function updPillsHTML(it, k){
-  if(!it.parsed) return '';
+  if(!it.parsed){
+    if(it.hadError) return '<div class="upd-pills"><span style="font-size:.68rem;color:var(--red);">Error — check Log</span></div>';
+    return '';
+  }
   const list = it.pills[k] || [];
   if(!list.length) return '<div class="upd-pills"><span style="font-size:.68rem;color:#4a5468;">No match</span></div>';
   const isLink = k.endsWith('Link');
@@ -4724,7 +4751,8 @@ function renderUpdaterTab(){
   const isAudit = updState.mode === 'audit';
   const list = updFilteredItems();
   const counts = {};
-  UPD_FIELDS.forEach(([k]) => counts[k] = updState.items.filter(it => !it.skipped && !it.cur[k]).length);
+  UPD_FIELDS.forEach(([k]) => counts[k] = updState.items.filter(it => !it.skipped && updIsMissingField(it, k)).length);
+  const errItemsCount = updState.items.filter(it => !it.skipped && it.hadError).length;
   const aCounts = {
     all: updState.items.filter(it => !it.skipped && (it.cur.steamLink || it.cur.pcgwLink || it.cur.hltbLink || it.cur.hltb || it.auditFindings.length)).length,
     unchecked: updState.items.filter(it => !it.skipped && it.auditStatus === 'unchecked' && (it.cur.steamLink || it.cur.pcgwLink || it.cur.hltbLink || it.cur.hltb)).length,
@@ -4749,6 +4777,7 @@ function renderUpdaterTab(){
     ` : `
       <button type="button" class="btn primary" id="upd-parse-all" ${updRunning ? 'disabled' : ''}>▶ Parse All (<span id="upd-qcnt">${list.filter(x => !x.parsed && !x.staged).length}</span>)</button>
       <button type="button" class="btn" id="upd-pause" ${!updRunning ? 'disabled' : ''}>⏸ Pause</button>
+      ${errItemsCount ? `<button type="button" class="btn" id="upd-retry-errs" ${updRunning ? 'disabled' : ''} style="border-color:rgba(239,68,68,.5);color:var(--red);">↻ Retry Errors (${errItemsCount})</button>` : ''}
       <button type="button" class="btn primary" id="upd-stage-all" style="background:var(--green);border-color:var(--green);color:#06120b;">✓ Stage Modified (<span id="upd-mcnt">${list.filter(x => updIsDirty(x) && !x.staged).length}</span>)</button>
       <input type="search" id="upd-search" placeholder="Search visible games…" value="${esc(updState.search)}" autocomplete="off" spellcheck="false" style="width:175px;">
       <select id="upd-tab-sel">
@@ -4839,14 +4868,17 @@ function renderUpdaterTab(){
       }
       const uaflt = e.target.closest('[data-uaflt]');
       if(uaflt){ updState.auditFilter = uaflt.dataset.uaflt; renderUpdaterTab(); return; }
-      if(e.target.closest('#upd-parse-all')){ runUpdaterAll(); return; }
+      if(e.target.closest('#upd-parse-all')){ runUpdaterAll(false); return; }
+      if(e.target.closest('#upd-retry-errs')){ runUpdaterAll(true); return; }
       if(e.target.closest('#aud-run-all')){ runAuditorAll(); return; }
       if(e.target.closest('#upd-pause')){
-        updRunning = false;
+        updRunning = false; updRunId++;
         const p = host.querySelector('#upd-pause');
         const r = host.querySelector('#upd-parse-all') || host.querySelector('#aud-run-all');
+        const re = host.querySelector('#upd-retry-errs');
         if(p) p.disabled = true;
         if(r) r.disabled = false;
+        if(re) re.disabled = false;
         return;
       }
       if(e.target.closest('#aud-clear-prog')){
@@ -4989,13 +5021,14 @@ function updAddPill(pillsMap, field, src, val, extra){
   }
   arr.push({ srcs: [src], val: String(val).trim(), ...(extra || {}) });
 }
-async function parseUpdaterOne(it, myToken, isBatch){
-  const parseAborted = () => myToken !== updToken || (isBatch && !updRunning);
+async function parseUpdaterOne(it, myToken, isBatch, myRunId){
+  const parseAborted = () => myToken !== updToken || (isBatch && (!updRunning || (myRunId != null && myRunId !== updRunId)));
   it.parsing = true;
+  it.hadError = false;
   it.srcStatus = {};
   updUpdateRow(it.id);
   const vis = new Set(updTargetKeys(it).map(([k]) => k));
-  const srcs = updState ? updState.sources : new Set(['igdb','steam','pcgw','hltb','lbdb']);
+  const srcs = updState ? updState.sources : new Set(['igdb','steam','pcgw','hltb','lbdb','sizes']);
   const gateOn = !updState || updState.gateConsoleMods;
   const isConsole = !isPlatformPC(it.platform);
   const isMod = updIsModGame(it);
@@ -5004,7 +5037,7 @@ async function parseUpdaterOne(it, myToken, isBatch){
   const needPcgw  = srcs.has('pcgw') && (vis.has('size') || vis.has('release') || vis.has('dev') || vis.has('pub') || vis.has('pcgwLink') || vis.has('steamLink'));
   const needIgdb  = srcs.has('igdb') && (vis.has('release') || vis.has('dev') || vis.has('pub'));
   const needLbdb  = srcs.has('lbdb') && (vis.has('release') || vis.has('dev') || vis.has('pub'));
-  const needSizeDb = vis.has('size') && !isMod && !!platformSizesFile(it.platform);
+  const needSizeDb = srcs.has('sizes') && vis.has('size') && !isMod && !!platformSizesFile(it.platform);
   const pills = {};
   let steamAppId = parseSteamInput(it.cur.steamLink || '');
   const pcgwPageCur = parsePcgwInput(it.cur.pcgwLink || '');
@@ -5019,7 +5052,7 @@ async function parseUpdaterOne(it, myToken, isBatch){
         try{
           let pageTitle = pcgwPageCur;
           if(!pageTitle){
-            const hits = await updExecWithRetry(() => pcgwSearch(it.name), myToken, isBatch);
+            const hits = await updExecWithRetry(() => pcgwSearch(it.name), myToken, isBatch, myRunId);
             if(parseAborted()) return;
             if(hits && hits.length){
               let best = hits[0], bestS = -Infinity;
@@ -5031,7 +5064,7 @@ async function parseUpdaterOne(it, myToken, isBatch){
             }
           }
           if(pageTitle){
-            const wt = await updExecWithRetry(() => pcgwGetWikitext(pageTitle), myToken, isBatch);
+            const wt = await updExecWithRetry(() => pcgwGetWikitext(pageTitle), myToken, isBatch, myRunId);
             if(parseAborted()) return;
             const pf = pcgwMapToFields(wt);
             const psizes = pcgwExtractSizes(wt);
@@ -5066,7 +5099,7 @@ async function parseUpdaterOne(it, myToken, isBatch){
       } else {
         parallel.push((async () => {
           try{
-            const d = await updExecWithRetry(() => steamSearch(steamAppId || it.name), myToken, isBatch);
+            const d = await updExecWithRetry(() => steamSearch(steamAppId || it.name), myToken, isBatch, myRunId);
             if(parseAborted()) return;
             const sf = steamMapToFields(d);
             if(d.appId && !steamAppId) steamAppId = String(d.appId);
@@ -5101,7 +5134,7 @@ async function parseUpdaterOne(it, myToken, isBatch){
           let gotAnyHltb = false;
           if(steamAppId){
             try{
-              const hd = await updExecWithRetry(() => hltbSearchBySteam(steamAppId), myToken, isBatch);
+              const hd = await updExecWithRetry(() => hltbSearchBySteam(steamAppId), myToken, isBatch, myRunId);
               if(parseAborted()) return;
               const hf = hltbMapToFields(hd);
               const hurl = hd.url || (hd.game_id ? ('https://howlongtobeat.com/game/' + hd.game_id) : '');
@@ -5113,7 +5146,7 @@ async function parseUpdaterOne(it, myToken, isBatch){
             }
           }
           if(!steamAppId || !gotSteamUrl){
-            const raw = await updExecWithRetry(() => hltbSearch(it.name), myToken, isBatch);
+            const raw = await updExecWithRetry(() => hltbSearch(it.name), myToken, isBatch, myRunId);
             if(parseAborted()) return;
             const hits = Array.isArray(raw) ? raw.slice() : (raw && (raw.story || raw.game_name || raw.game_id) ? [raw] : []);
             hits.sort((a,b) => nameSimilarity(b.game_name || b.name || '', it.name) - nameSimilarity(a.game_name || a.name || '', it.name));
@@ -5136,7 +5169,7 @@ async function parseUpdaterOne(it, myToken, isBatch){
     if(needIgdb){
       parallel.push((async () => {
         try{
-          const hits = await updExecWithRetry(() => igdbSearch(it.name), myToken, isBatch);
+          const hits = await updExecWithRetry(() => igdbSearch(it.name), myToken, isBatch, myRunId);
           if(parseAborted()) return;
           if(!hits || !hits.length){ it.srcStatus.igdb = 'none'; updPushLog('miss', 'igdb', it.name, 'No match'); return; }
           const scored = hits.map(h => ({ h, s: scoreCandidate(h.name, igdbPlatformString(h), igdbReleaseYear(h), it.name, it.platform, it.cur.release) })).sort((a,b) => b.s - a.s);
@@ -5199,55 +5232,76 @@ async function parseUpdaterOne(it, myToken, isBatch){
                 arr.push({ srcs: m.fmts, val: m.size, tip, srcCls: sizeFmtCat });
               }
             }
+            it.srcStatus.sizes = 'ok';
+          } else {
+            it.srcStatus.sizes = 'none';
+            updPushLog('miss', 'sizes', it.name, 'No size DB match');
           }
-        }catch(_){}
+        }catch(e){
+          if(updIsAbortErr(e) || parseAborted()) return;
+          it.srcStatus.sizes = 'err:' + e.message;
+          updPushLog('err', 'sizes', it.name, e.message);
+        }
       })());
     }
     if(parallel.length) await Promise.all(parallel);
   }finally{
     it.parsing = false;
     if(!parseAborted()){
-      it.parsed = true;
-      it.pills = pills;
+      const stVals = Object.values(it.srcStatus || {});
+      const allErr = stVals.length > 0 && stVals.every(s => String(s).startsWith('err:'));
+      if(allErr){
+        it.parsed = false;
+        it.hadError = true;
+      } else {
+        it.parsed = true;
+        it.hadError = false;
+        it.pills = pills;
+      }
     }
     if(myToken === updToken) updUpdateRow(it.id);
   }
 }
-async function runUpdaterAll(){
+async function runUpdaterAll(onlyErrors){
   if(updRunning || !updState) return;
-  const todo = updFilteredItems().filter(x => !x.parsed && !x.staged);
-  if(!todo.length){ toast('Nothing left to parse', 'bad'); return; }
+  const todo = onlyErrors
+    ? updFilteredItems().filter(x => x.hadError && !x.staged)
+    : updFilteredItems().filter(x => !x.parsed && !x.staged);
+  if(!todo.length){ toast(onlyErrors ? 'No errored games to retry' : 'Nothing left to parse', 'bad'); return; }
   updRunning = true;
   const myToken = updToken;
+  const myRunId = ++updRunId;
   const host = toolsSlot.querySelector('#tools-updater');
   const goBtn = host?.querySelector('#upd-parse-all');
+  const retryBtn = host?.querySelector('#upd-retry-errs');
   const pauseBtn = host?.querySelector('#upd-pause');
   const bar = host?.querySelector('#upd-prog-bar');
   if(goBtn) goBtn.disabled = true;
+  if(retryBtn) retryBtn.disabled = true;
   if(pauseBtn) pauseBtn.disabled = false;
   let done = 0;
   const queue = todo.slice();
   async function worker(){
     while(queue.length){
-      if(!updRunning || myToken !== updToken) return;
+      if(!updRunning || myToken !== updToken || myRunId !== updRunId) return;
       const item = queue.shift();
-      await parseUpdaterOne(item, myToken, true);
+      await parseUpdaterOne(item, myToken, true, myRunId);
+      if(!updRunning || myToken !== updToken || myRunId !== updRunId) return;
       done++;
       if(bar && myToken === updToken) bar.style.width = Math.round(done / todo.length * 100) + '%';
-      if(queue.length && updRunning && myToken === updToken){
+      if(queue.length && updRunning && myToken === updToken && myRunId === updRunId){
         await new Promise(r => setTimeout(r, 350));
       }
     }
   }
   await Promise.all([worker(), worker()]);
-  if(myToken !== updToken) return;
+  if(myToken !== updToken || myRunId !== updRunId) return;
   updRunning = false;
-  if(goBtn) goBtn.disabled = false;
-  if(pauseBtn) pauseBtn.disabled = true;
+  renderUpdaterTab();
   toast('Parsed ' + done + ' game' + (done === 1 ? '' : 's'));
 }
-async function auditUpdaterOne(it, myToken, isBatch){
-  const audAborted = () => myToken !== updToken || (isBatch && !updRunning);
+async function auditUpdaterOne(it, myToken, isBatch, myRunId){
+  const audAborted = () => myToken !== updToken || (isBatch && (!updRunning || (myRunId != null && myRunId !== updRunId)));
   it.auditing = true;
   it.srcStatus = {};
   updUpdateRow(it.id);
@@ -5447,6 +5501,7 @@ async function runAuditorAll(){
   if(!todo.length){ toast('No unchecked games in filter', 'bad'); return; }
   updRunning = true;
   const myToken = updToken;
+  const myRunId = ++updRunId;
   const host = toolsSlot.querySelector('#tools-updater');
   const goBtn = host?.querySelector('#aud-run-all');
   const pauseBtn = host?.querySelector('#upd-pause');
@@ -5457,22 +5512,21 @@ async function runAuditorAll(){
   const queue = todo.slice();
   async function worker(){
     while(queue.length){
-      if(!updRunning || myToken !== updToken) return;
+      if(!updRunning || myToken !== updToken || myRunId !== updRunId) return;
       const item = queue.shift();
-      await auditUpdaterOne(item, myToken, true);
-      if(!updRunning || myToken !== updToken) return;
+      await auditUpdaterOne(item, myToken, true, myRunId);
+      if(!updRunning || myToken !== updToken || myRunId !== updRunId) return;
       done++;
       if(bar && myToken === updToken) bar.style.width = Math.round(done / todo.length * 100) + '%';
-      if(queue.length && updRunning && myToken === updToken){
+      if(queue.length && updRunning && myToken === updToken && myRunId === updRunId){
         await new Promise(r => setTimeout(r, 350));
       }
     }
   }
   await Promise.all([worker(), worker()]);
-  if(myToken !== updToken) return;
+  if(myToken !== updToken || myRunId !== updRunId) return;
   updRunning = false;
-  if(goBtn) goBtn.disabled = false;
-  if(pauseBtn) pauseBtn.disabled = true;
+  renderUpdaterTab();
   toast('Audited ' + done + ' game' + (done === 1 ? '' : 's'));
 }
 function updApplyAuditFix(it, f){
@@ -5504,9 +5558,11 @@ function updCommitItemToPending(it){
   copy.links = Array.isArray(copy.links) ? copy.links.slice() : [];
   const upsertLink = (field, label, icon, matchRe) => {
     const u = val(field);
-    if(u === (it.cur[field] || '') || !/^https?:\/\//i.test(u)) return;
-    const normU = u.replace(/\/+$/, '').toLowerCase();
+    if(u === (it.cur[field] || '')) return;
     const idx = copy.links.findIndex(l => l.icon === icon || matchRe.test(l.url || ''));
+    if(!u){ if(idx >= 0) copy.links.splice(idx, 1); return; }
+    if(!/^https?:\/\//i.test(u)){ toast('Invalid link URL ignored: ' + u, 'bad'); it.draft[field] = it.cur[field] || ''; return; }
+    const normU = u.replace(/\/+$/, '').toLowerCase();
     if(idx >= 0) copy.links[idx] = { label: copy.links[idx].label || label, url: u, icon };
     else if(!copy.links.some(l => (l.url || '').replace(/\/+$/, '').toLowerCase() === normU)){
       copy.links.push({ label, url: u, icon });
@@ -5523,7 +5579,7 @@ function updCommitItemToPending(it){
 }
 function closeToolsModal(){
   videoScanToken++;
-  updToken++; updRunning = false; updState = null;
+  updToken++; updRunId++; updRunning = false; updState = null;
   toolsBackdrop.classList.remove('open');
   toolsSlot.innerHTML = '';
   platDraft = null;
@@ -6629,7 +6685,7 @@ function cardHTML(g, t){
     : '';
   const chips = `
     <div class="overlay-chips">
-      ${hltbChip}${sizeCardChip(g.size)}${ovChip(dateChip)}
+      ${hltbChip}${sizeCardChip(g.size, g.platform)}${ovChip(dateChip)}
     </div>`;
   const tl = statusTagsHTML(g, t);
   const tr = ownedBadgesHTML(g);
@@ -7015,11 +7071,13 @@ function openRadarEditor(idx){
   seriesSlot.querySelector('#rp-save').onclick = () => {
     const nameVal = (seriesSlot.querySelector('#rp-name').value || '').trim();
     if(!nameVal){ toast('Name is required', 'bad'); return; }
+    const urlVal = (seriesSlot.querySelector('#rp-url').value || '').trim();
+    if(urlVal && !/^https?:\/\//i.test(urlVal)){ toast('Radar URL must start with http:// or https://', 'bad'); return; }
     const sOn = statusRow.querySelector('.status-btn.on');
     const obj = {
       id: p.id || slugify(nameVal),
       name: nameVal,
-      url: (seriesSlot.querySelector('#rp-url').value || '').trim(),
+      url: urlVal,
       platform: (seriesSlot.querySelector('#rp-platform').value || '').trim(),
       status: sOn && sOn.dataset.status ? sOn.dataset.status : 'in-dev',
       note: (seriesSlot.querySelector('#rp-note').value || '').trim()
@@ -8501,12 +8559,17 @@ function openEditor(g, opts){
     const hltb = hltbType === 'numeric'
       ? partsToHltb($('#f-hltb-main').value, $('#f-hltb-extra').value)
       : ($('#f-hltb-raw').value.trim() || '—');
-    const links = [...linksList.querySelectorAll('.link-row')].map(row => {
+    const linkRows = [...linksList.querySelectorAll('.link-row')];
+    for(const row of linkRows){
+      const u = row.querySelector('.link-url').value.trim();
+      if(u && !/^https?:\/\//i.test(u)){ toast('Link URLs must start with http:// or https://', 'bad'); return; }
+    }
+    const links = linkRows.map(row => {
       const label = row.querySelector('.link-label').value.trim();
       const url   = row.querySelector('.link-url').value.trim();
       if(!label && !url) return null;
       const obj = { label: label || 'Link', url };
-      const guess = linkIconGuess(label);
+      const guess = linkIconGuess(label, url);
       if(guess) obj.icon = guess;
       return obj;
     }).filter(Boolean);
@@ -8671,7 +8734,12 @@ function openEditor(g, opts){
         }
       }
       bsidesStage();
-      if(MANIFEST.games[oldId]){ pendingGameDeletes.add(oldId); pendingGameRenames.set(id, oldId); }
+      const renameOrigin = pendingGameRenames.get(oldId) || (MANIFEST.games[oldId] ? oldId : '');
+      if(renameOrigin){
+        pendingGameRenames.delete(oldId);
+        pendingGameDeletes.add(renameOrigin);
+        if(id !== renameOrigin) pendingGameRenames.set(id, renameOrigin);
+      }
       pendingGameWrites.delete(oldId);
       for(const [listId, list] of pendingListWrites){
         const filtered = list.filter(x => x !== oldId);
