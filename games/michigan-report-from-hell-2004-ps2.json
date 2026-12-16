@@ -2,7 +2,7 @@
   "id": "michigan-report-from-hell-2004-ps2",
   "name": "Michigan: Report from Hell",
   "platform": "PS2",
-  "size": "",
+  "size": "3.8 GB",
   "hltb": "Main: 5, +Extra: 6",
   "dev": "Grasshopper Manufacture",
   "pub": "505 Gamestreet",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/michigan-report-from-hell-2004-ps2.jpg",
   "logo": "images/logos/michigan-report-from-hell-2004-ps2.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/5977",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

@@ -2,7 +2,7 @@
   "id": "call-of-duty-world-at-war-final-fronts-2008-ps2",
   "name": "Call of Duty: World at War Final Fronts",
   "platform": "PS2",
-  "size": "",
+  "size": "1.1 GB",
   "hltb": "Main: 5, +Extra: 7",
   "dev": "Rebellion Developments",
   "pub": "Activision",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/call-of-duty-world-at-war-final-fronts-2008-ps2.jpg",
   "logo": "images/logos/call-of-duty-world-at-war-final-fronts-2008-ps2.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/1484",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

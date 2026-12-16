@@ -2,7 +2,7 @@
   "id": "call-of-duty-black-ops-declassified-2012-psvita",
   "name": "Call of Duty: Black Ops Declassified",
   "platform": "PSVita",
-  "size": "",
+  "size": "2.2 GB",
   "hltb": "Main: 2, +Extra: 4",
   "dev": "nStigate Games",
   "pub": "Activision",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/call-of-duty-black-ops-declassified-2012-psvita.jpg",
   "logo": "images/logos/call-of-duty-black-ops-declassified-2012-psvita.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/1473",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

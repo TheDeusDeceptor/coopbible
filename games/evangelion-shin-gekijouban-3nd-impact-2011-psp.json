@@ -2,7 +2,7 @@
   "id": "evangelion-shin-gekijouban-3nd-impact-2011-psp",
   "name": "Evangelion Shin Gekijouban: 3nd Impact",
   "platform": "PSP",
-  "size": "",
+  "size": "0.9 GB",
   "hltb": "Main: 2",
   "dev": "Grasshopper Manufacture",
   "pub": "Bandai",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/evangelion-shin-gekijouban-3nd-impact-2011-psp.jpg",
   "logo": "images/logos/evangelion-shin-gekijouban-3nd-impact-2011-psp.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/47269",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

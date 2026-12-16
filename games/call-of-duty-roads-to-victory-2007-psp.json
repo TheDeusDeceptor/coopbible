@@ -2,7 +2,7 @@
   "id": "call-of-duty-roads-to-victory-2007-psp",
   "name": "Call of Duty: Roads to Victory",
   "platform": "PSP",
-  "size": "",
+  "size": "0.4 GB",
   "hltb": "Main: 4, +Extra: 5",
   "dev": "Amaze Entertainment",
   "pub": "Activision",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/call-of-duty-roads-to-victory-2007-psp.jpg",
   "logo": "images/logos/call-of-duty-roads-to-victory-2007-psp.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/1481",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

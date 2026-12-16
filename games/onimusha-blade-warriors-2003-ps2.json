@@ -2,7 +2,7 @@
   "id": "onimusha-blade-warriors-2003-ps2",
   "name": "Onimusha: Blade Warriors",
   "platform": "PS2",
-  "size": "",
+  "size": "0.7 GB",
   "hltb": "Main: 1, +Extra: 5",
   "dev": "Capcom",
   "pub": "Capcom",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/onimusha-blade-warriors-2003-ps2.jpg",
   "logo": "images/logos/onimusha-blade-warriors-2003-ps2.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6765",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

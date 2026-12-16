@@ -2,7 +2,7 @@
   "id": "new-super-mario-bros-u-deluxe-2019-switch",
   "name": "New Super Mario Bros. U Deluxe",
   "platform": "Switch",
-  "size": "",
+  "size": "2.5 GB",
   "hltb": "Main: 9, +Extra: 16",
   "dev": "Nintendo",
   "pub": "Nintendo",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/new-super-mario-bros-u-deluxe-2019-switch.jpg",
   "logo": "images/logos/new-super-mario-bros-u-deluxe-2019-switch.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/63660",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

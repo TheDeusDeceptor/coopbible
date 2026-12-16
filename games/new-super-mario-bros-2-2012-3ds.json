@@ -2,7 +2,7 @@
   "id": "new-super-mario-bros-2-2012-3ds",
   "name": "New Super Mario Bros. 2",
   "platform": "3DS",
-  "size": "",
+  "size": "0.5 GB",
   "hltb": "Main: 5, +Extra: 11",
   "dev": "Nintendo",
   "pub": "Nintendo",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/new-super-mario-bros-2-2012-3ds.jpg",
   "logo": "images/logos/new-super-mario-bros-2-2012-3ds.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6535",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

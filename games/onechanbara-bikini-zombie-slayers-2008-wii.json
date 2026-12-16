@@ -2,7 +2,7 @@
   "id": "onechanbara-bikini-zombie-slayers-2008-wii",
   "name": "OneChanbara: Bikini Zombie Slayers",
   "platform": "Wii",
-  "size": "",
+  "size": "0.9 GB",
   "hltb": "Main: 6, +Extra: 8",
   "dev": "Tamsoft",
   "pub": "D3",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/onechanbara-bikini-zombie-slayers-2008-wii.jpg",
   "logo": "images/logos/onechanbara-bikini-zombie-slayers-2008-wii.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6759",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

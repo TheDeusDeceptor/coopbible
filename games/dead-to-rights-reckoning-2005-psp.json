@@ -2,7 +2,7 @@
   "id": "dead-to-rights-reckoning-2005-psp",
   "name": "Dead to Rights: Reckoning",
   "platform": "PSP",
-  "size": "",
+  "size": "0.1 GB",
   "hltb": "Main: 2",
   "dev": "Rebellion Developments",
   "pub": "Namco",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/dead-to-rights-reckoning-2005-psp.jpg",
   "logo": "images/logos/dead-to-rights-reckoning-2005-psp.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/2343",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

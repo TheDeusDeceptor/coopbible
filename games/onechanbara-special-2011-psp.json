@@ -2,7 +2,7 @@
   "id": "onechanbara-special-2011-psp",
   "name": "Onechanbara Special",
   "platform": "PSP",
-  "size": "",
+  "size": "0.2 GB",
   "hltb": "Main: 4",
   "dev": "Tamsoft",
   "pub": "D3",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/onechanbara-special-2011-psp.jpg",
   "logo": "images/logos/onechanbara-special-2011-psp.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/25706",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

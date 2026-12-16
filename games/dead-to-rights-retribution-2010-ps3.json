@@ -2,7 +2,7 @@
   "id": "dead-to-rights-retribution-2010-ps3",
   "name": "Dead to Rights: Retribution",
   "platform": "PS3",
-  "size": "",
+  "size": "6.3 GB",
   "hltb": "Main: 8, +Extra: 10",
   "dev": "Volatile Games",
   "pub": "Bandai Namco Entertainment",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/dead-to-rights-retribution-2010-ps3.jpg",
   "logo": "images/logos/dead-to-rights-retribution-2010-ps3.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/2344",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

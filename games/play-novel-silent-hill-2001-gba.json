@@ -2,7 +2,7 @@
   "id": "play-novel-silent-hill-2001-gba",
   "name": "Play Novel: Silent Hill",
   "platform": "GBA",
-  "size": "",
+  "size": "12 MB",
   "hltb": "Main: 2, +Extra: 3",
   "dev": "Konami Computer Entertainment Tokyo",
   "pub": "Konami",
@@ -15,6 +15,11 @@
     {
       "label": "PC Fan Game",
       "url": "https://giromancy.itch.io/silent-hill-play-novel-pc-port?ac=Q8uS8a4hVvG"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/8534",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

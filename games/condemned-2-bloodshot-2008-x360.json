@@ -2,7 +2,7 @@
   "id": "condemned-2-bloodshot-2008-x360",
   "name": "Condemned 2: Bloodshot",
   "platform": "X360",
-  "size": "",
+  "size": "6.8 GB",
   "hltb": "Main: 9, +Extra: 11",
   "dev": "Monolith Productions",
   "pub": "SEGA",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/condemned-2-bloodshot-2008-x360.jpg",
   "logo": "images/logos/condemned-2-bloodshot-2008-x360.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/1880",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

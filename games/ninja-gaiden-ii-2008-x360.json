@@ -2,7 +2,7 @@
   "id": "ninja-gaiden-ii-2008-x360",
   "name": "Ninja Gaiden II",
   "platform": "X360",
-  "size": "",
+  "size": "3 GB",
   "hltb": "Main: 14, +Extra: 17",
   "dev": "Team Ninja",
   "pub": "Tecmo",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/ninja-gaiden-ii-2008-x360.jpg",
   "logo": "images/logos/ninja-gaiden-ii-2008-x360.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6626",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

@@ -2,7 +2,7 @@
   "id": "blood-one-night-kiss-2006-ps2",
   "name": "Blood+: One Night Kiss",
   "platform": "PS2",
-  "size": "",
+  "size": "2.4 GB",
   "hltb": "Main: 10, +Extra: 12",
   "dev": "Grasshopper Manufacture",
   "pub": "Namco Bandai Games",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/blood-one-night-kiss-2006-ps2.jpg",
   "logo": "images/logos/blood-one-night-kiss-2006-ps2.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/31551",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

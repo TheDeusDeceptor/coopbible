@@ -2,7 +2,7 @@
   "id": "call-of-duty-3-2006-x360",
   "name": "Call of Duty 3",
   "platform": "X360",
-  "size": "",
+  "size": "5.8 GB",
   "hltb": "Main: 8, +Extra: 10",
   "dev": "Treyarch",
   "pub": "Activision",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/call-of-duty-3-2006-x360.jpg",
   "logo": "images/logos/call-of-duty-3-2006-x360.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/1467",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

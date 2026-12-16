@@ -2,7 +2,7 @@
   "id": "onimusha-dawn-of-dreams-2006-ps2",
   "name": "Onimusha: Dawn of Dreams",
   "platform": "PS2",
-  "size": "",
+  "size": "6.9 GB",
   "hltb": "Main: 19, +Extra: 24",
   "dev": "Capcom",
   "pub": "Capcom",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/onimusha-dawn-of-dreams-2006-ps2.jpg",
   "logo": "images/logos/onimusha-dawn-of-dreams-2006-ps2.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6767",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

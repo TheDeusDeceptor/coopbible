@@ -2,7 +2,7 @@
   "id": "onechanbara-bikini-samurai-squad-2006-x360",
   "name": "Onechanbara: Bikini Samurai Squad",
   "platform": "X360",
-  "size": "",
+  "size": "2.3 GB",
   "hltb": "Main: 6, +Extra: 25",
   "dev": "Tamsoft",
   "pub": "D3",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/onechanbara-bikini-samurai-squad-2006-x360.jpg",
   "logo": "images/logos/onechanbara-bikini-samurai-squad-2006-x360.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6758",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

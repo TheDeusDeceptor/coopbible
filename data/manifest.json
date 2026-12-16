@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-16T11:19:49Z",
+  "updated": "2026-12-16T14:29:32Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -26302,6 +26302,11 @@
           "label": "Steam",
           "url": "https://store.steampowered.com/app/2340970",
           "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/169462",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -30804,6 +30809,11 @@
           "label": "Steam",
           "url": "https://store.steampowered.com/app/617290",
           "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/68318",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -32444,6 +32454,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Old_Market_Simulator",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/151953",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -34181,6 +34196,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Core_Keeper",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/104760",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -35564,7 +35584,7 @@
       "id": "resident-evil-outbreak-file-2-2004-ps2",
       "name": "Resident Evil Outbreak File #2",
       "platform": "PS2",
-      "size": "",
+      "size": "3.3 GB",
       "hltb": "Main: 9, +Extra: 27",
       "dev": "Capcom Production Studio 1",
       "pub": "Capcom",
@@ -35591,7 +35611,7 @@
       "id": "resident-evil-outbreak-2003-ps2",
       "name": "Resident Evil Outbreak",
       "platform": "PS2",
-      "size": "",
+      "size": "3.2 GB",
       "hltb": "Main: 8, +Extra: 12",
       "dev": "Capcom Production Studio 1",
       "pub": "Capcom",
@@ -36443,6 +36463,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Never_Alone_2",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/148538",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -39922,7 +39947,7 @@
       "id": "condemned-2-bloodshot-2008-x360",
       "name": "Condemned 2: Bloodshot",
       "platform": "X360",
-      "size": "",
+      "size": "6.8 GB",
       "hltb": "Main: 9, +Extra: 11",
       "dev": "Monolith Productions",
       "pub": "SEGA",
@@ -39931,7 +39956,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/condemned-2-bloodshot-2008-x360.jpg",
       "logo": "images/logos/condemned-2-bloodshot-2008-x360.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1880",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -40964,6 +40995,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Daemon_Vector",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/99132",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -41063,6 +41099,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Contract_J.A.C.K",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1920",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -41091,7 +41132,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/raven-squad-operation-hidden-dagger-2009-pc.jpg",
       "logo": "images/logos/raven-squad-operation-hidden-dagger-2009-pc.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/7599",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -43525,7 +43572,7 @@
       "id": "dead-to-rights-reckoning-2005-psp",
       "name": "Dead to Rights: Reckoning",
       "platform": "PSP",
-      "size": "",
+      "size": "0.1 GB",
       "hltb": "Main: 2",
       "dev": "Rebellion Developments",
       "pub": "Namco",
@@ -43534,7 +43581,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/dead-to-rights-reckoning-2005-psp.jpg",
       "logo": "images/logos/dead-to-rights-reckoning-2005-psp.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/2343",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -43552,7 +43605,7 @@
       "id": "dead-to-rights-retribution-2010-ps3",
       "name": "Dead to Rights: Retribution",
       "platform": "PS3",
-      "size": "",
+      "size": "6.3 GB",
       "hltb": "Main: 8, +Extra: 10",
       "dev": "Volatile Games",
       "pub": "Bandai Namco Entertainment",
@@ -43561,7 +43614,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/dead-to-rights-retribution-2010-ps3.jpg",
       "logo": "images/logos/dead-to-rights-retribution-2010-ps3.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/2344",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -44095,7 +44154,7 @@
       "id": "onechanbara-bikini-samurai-squad-2006-x360",
       "name": "Onechanbara: Bikini Samurai Squad",
       "platform": "X360",
-      "size": "",
+      "size": "2.3 GB",
       "hltb": "Main: 6, +Extra: 25",
       "dev": "Tamsoft",
       "pub": "D3",
@@ -44104,7 +44163,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/onechanbara-bikini-samurai-squad-2006-x360.jpg",
       "logo": "images/logos/onechanbara-bikini-samurai-squad-2006-x360.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6758",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -44122,7 +44187,7 @@
       "id": "onechanbara-bikini-zombie-slayers-2008-wii",
       "name": "OneChanbara: Bikini Zombie Slayers",
       "platform": "Wii",
-      "size": "",
+      "size": "0.9 GB",
       "hltb": "Main: 6, +Extra: 8",
       "dev": "Tamsoft",
       "pub": "D3",
@@ -44131,7 +44196,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/onechanbara-bikini-zombie-slayers-2008-wii.jpg",
       "logo": "images/logos/onechanbara-bikini-zombie-slayers-2008-wii.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6759",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -44149,7 +44220,7 @@
       "id": "onechanbara-special-2011-psp",
       "name": "Onechanbara Special",
       "platform": "PSP",
-      "size": "",
+      "size": "0.2 GB",
       "hltb": "Main: 4",
       "dev": "Tamsoft",
       "pub": "D3",
@@ -44158,7 +44229,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/onechanbara-special-2011-psp.jpg",
       "logo": "images/logos/onechanbara-special-2011-psp.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/25706",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -44176,7 +44253,7 @@
       "id": "onechanbara-z-kagura-with-no-no-no-2013-ps3",
       "name": "OneChanbara Z: Kagura With No No No!",
       "platform": "PS3",
-      "size": "",
+      "size": "1.6 GB",
       "hltb": "Main: 5, +Extra: 8",
       "dev": "Tamsoft",
       "pub": "D3",
@@ -44260,6 +44337,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Onee_Chanbara_Origin",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/72810",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -45488,7 +45570,7 @@
       "id": "resident-evil-survivor-2000-psx",
       "name": "Resident Evil Survivor",
       "platform": "PSX",
-      "size": "",
+      "size": "0.2 GB",
       "hltb": "Main: 2",
       "dev": "Tose",
       "pub": "Capcom",
@@ -45515,7 +45597,7 @@
       "id": "resident-evil-code-veronica-x-hd-2011-ps3",
       "name": "Resident Evil Code: Veronica X HD",
       "platform": "PS3",
-      "size": "",
+      "size": "2.4 GB",
       "hltb": "Main: 12, +Extra: 14",
       "dev": "Capcom",
       "pub": "Capcom",
@@ -45542,7 +45624,7 @@
       "id": "resident-evil-survivor-2-code-veronica-2001-ps2",
       "name": "Resident Evil Survivor 2 – Code: Veronica",
       "platform": "PS2",
-      "size": "",
+      "size": "0.7 GB",
       "hltb": "Main: 1, +Extra: 2",
       "dev": "Namco",
       "pub": "Capcom",
@@ -45645,7 +45727,7 @@
       "id": "resident-evil-dead-aim-2003-ps2",
       "name": "Resident Evil: Dead Aim",
       "platform": "PS2",
-      "size": "",
+      "size": "1.9 GB",
       "hltb": "Main: 3",
       "dev": "Cavia",
       "pub": "Capcom",
@@ -45710,7 +45792,7 @@
       "id": "resident-evil-deadly-silence-2006-nds",
       "name": "Resident Evil: Deadly Silence",
       "platform": "NDS",
-      "size": "",
+      "size": "0.1 GB",
       "hltb": "Main: 6, +Extra: 8",
       "dev": "Capcom",
       "pub": "Capcom",
@@ -46263,7 +46345,7 @@
       "id": "ninja-gaiden-dragon-sword-2008-nds",
       "name": "Ninja Gaiden: Dragon Sword",
       "platform": "NDS",
-      "size": "",
+      "size": "0.1 GB",
       "hltb": "Main: 6, +Extra: 7",
       "dev": "Team Ninja",
       "pub": "Ubisoft",
@@ -46272,7 +46354,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/ninja-gaiden-dragon-sword-2008-nds.jpg",
       "logo": "images/logos/ninja-gaiden-dragon-sword-2008-nds.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6625",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -46290,7 +46378,7 @@
       "id": "ninja-gaiden-ii-2008-x360",
       "name": "Ninja Gaiden II",
       "platform": "X360",
-      "size": "",
+      "size": "3 GB",
       "hltb": "Main: 14, +Extra: 17",
       "dev": "Team Ninja",
       "pub": "Tecmo",
@@ -46299,7 +46387,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/ninja-gaiden-ii-2008-x360.jpg",
       "logo": "images/logos/ninja-gaiden-ii-2008-x360.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6626",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -46483,6 +46577,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Ninja_Gaiden%3A_Ragebound",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/160587",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -47152,7 +47251,7 @@
       "id": "new-super-mario-bros-2006-nds",
       "name": "New Super Mario Bros.",
       "platform": "NDS",
-      "size": "",
+      "size": "32 MB",
       "hltb": "Main: 7, +Extra: 11",
       "dev": "Nintendo",
       "pub": "Nintendo",
@@ -47161,7 +47260,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/new-super-mario-bros-2006-nds.jpg",
       "logo": "images/logos/new-super-mario-bros-2006-nds.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6534",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -47206,7 +47311,7 @@
       "id": "new-super-mario-bros-wii-2009-wii",
       "name": "New Super Mario Bros. Wii",
       "platform": "Wii",
-      "size": "",
+      "size": "0.4 GB",
       "hltb": "Main: 9, +Extra: 14",
       "dev": "Nintendo",
       "pub": "Nintendo",
@@ -47215,7 +47320,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/new-super-mario-bros-wii-2009-wii.jpg",
       "logo": "images/logos/new-super-mario-bros-wii-2009-wii.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6537",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -47287,7 +47398,7 @@
       "id": "new-super-mario-bros-2-2012-3ds",
       "name": "New Super Mario Bros. 2",
       "platform": "3DS",
-      "size": "",
+      "size": "0.5 GB",
       "hltb": "Main: 5, +Extra: 11",
       "dev": "Nintendo",
       "pub": "Nintendo",
@@ -47296,7 +47407,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/new-super-mario-bros-2-2012-3ds.jpg",
       "logo": "images/logos/new-super-mario-bros-2-2012-3ds.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6535",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -47314,7 +47431,7 @@
       "id": "new-super-mario-bros-u-deluxe-2019-switch",
       "name": "New Super Mario Bros. U Deluxe",
       "platform": "Switch",
-      "size": "",
+      "size": "2.5 GB",
       "hltb": "Main: 9, +Extra: 16",
       "dev": "Nintendo",
       "pub": "Nintendo",
@@ -47323,7 +47440,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/new-super-mario-bros-u-deluxe-2019-switch.jpg",
       "logo": "images/logos/new-super-mario-bros-u-deluxe-2019-switch.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/63660",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -47460,7 +47583,7 @@
       "id": "flower-sun-and-rain-murder-and-mystery-in-paradise-2008-nds",
       "name": "Flower, Sun, and Rain: Murder and Mystery in Paradise",
       "platform": "NDS",
-      "size": "",
+      "size": "64 MB",
       "hltb": "Main: 11, +Extra: 13",
       "dev": "h.a.n.d.",
       "pub": "Marvelous Entertainment",
@@ -47487,7 +47610,7 @@
       "id": "michigan-report-from-hell-2004-ps2",
       "name": "Michigan: Report from Hell",
       "platform": "PS2",
-      "size": "",
+      "size": "3.8 GB",
       "hltb": "Main: 5, +Extra: 6",
       "dev": "Grasshopper Manufacture",
       "pub": "505 Gamestreet",
@@ -47496,7 +47619,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/michigan-report-from-hell-2004-ps2.jpg",
       "logo": "images/logos/michigan-report-from-hell-2004-ps2.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/5977",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -47845,7 +47974,7 @@
       "id": "contact-2006-nds",
       "name": "Contact",
       "platform": "NDS",
-      "size": "",
+      "size": "64 MB",
       "hltb": "Main: 12, +Extra: 19",
       "dev": "Grasshopper Manufacture",
       "pub": "Atlus",
@@ -47854,7 +47983,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/contact-2006-nds.jpg",
       "logo": "images/logos/contact-2006-nds.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1906",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -47932,7 +48067,7 @@
       "id": "blood-one-night-kiss-2006-ps2",
       "name": "Blood+: One Night Kiss",
       "platform": "PS2",
-      "size": "",
+      "size": "2.4 GB",
       "hltb": "Main: 10, +Extra: 12",
       "dev": "Grasshopper Manufacture",
       "pub": "Namco Bandai Games",
@@ -47941,7 +48076,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/blood-one-night-kiss-2006-ps2.jpg",
       "logo": "images/logos/blood-one-night-kiss-2006-ps2.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/31551",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -47959,7 +48100,7 @@
       "id": "evangelion-shin-gekijouban-3nd-impact-2011-psp",
       "name": "Evangelion Shin Gekijouban: 3nd Impact",
       "platform": "PSP",
-      "size": "",
+      "size": "0.9 GB",
       "hltb": "Main: 2",
       "dev": "Grasshopper Manufacture",
       "pub": "Bandai",
@@ -47968,7 +48109,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/evangelion-shin-gekijouban-3nd-impact-2011-psp.jpg",
       "logo": "images/logos/evangelion-shin-gekijouban-3nd-impact-2011-psp.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/47269",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -48215,7 +48362,7 @@
       "id": "play-novel-silent-hill-2001-gba",
       "name": "Play Novel: Silent Hill",
       "platform": "GBA",
-      "size": "",
+      "size": "12 MB",
       "hltb": "Main: 2, +Extra: 3",
       "dev": "Konami Computer Entertainment Tokyo",
       "pub": "Konami",
@@ -48228,6 +48375,11 @@
         {
           "label": "PC Fan Game",
           "url": "https://giromancy.itch.io/silent-hill-play-novel-pc-port?ac=Q8uS8a4hVvG"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/8534",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -48525,7 +48677,7 @@
       "id": "p-t-2014-ps4",
       "name": "P.T.",
       "platform": "PS4",
-      "size": "",
+      "size": "1.4 GB",
       "hltb": "Main: 1, +Extra: 3",
       "dev": "Kojima Productions",
       "pub": "Konami",
@@ -49317,7 +49469,7 @@
       "id": "ghostrunner-ii-2023-pc",
       "name": "Ghostrunner II",
       "platform": "PC",
-      "size": "",
+      "size": "65 GB",
       "hltb": "Main: 8, +Extra: 11",
       "dev": "One More Level",
       "pub": "505 Games",
@@ -49469,7 +49621,7 @@
       "id": "medal-of-honor-1999-psx",
       "name": "Medal of Honor",
       "platform": "PSX",
-      "size": "",
+      "size": "0.4 GB",
       "hltb": "Main: 8",
       "dev": "Dreamworks Interactive",
       "pub": "Electronic Arts",
@@ -49496,7 +49648,7 @@
       "id": "medal-of-honor-underground-2000-psx",
       "name": "Medal of Honor: Underground",
       "platform": "PSX",
-      "size": "",
+      "size": "0.5 GB",
       "hltb": "Main: 10, +Extra: 11",
       "dev": "Dreamworks Interactive",
       "pub": "Electronic Arts",
@@ -49523,7 +49675,7 @@
       "id": "medal-of-honor-frontline-2002-ps2",
       "name": "Medal of Honor: Frontline",
       "platform": "PS2",
-      "size": "",
+      "size": "2.6 GB",
       "hltb": "Main: 9, +Extra: 10",
       "dev": "Electronic Arts Los Angeles",
       "pub": "Electronic Arts",
@@ -49550,7 +49702,7 @@
       "id": "medal-of-honor-rising-sun-2003-ps2",
       "name": "Medal of Honor: Rising Sun",
       "platform": "PS2",
-      "size": "",
+      "size": "3.4 GB",
       "hltb": "Main: 8, +Extra: 9",
       "dev": "Electronic Arts Los Angeles",
       "pub": "Electronic Arts",
@@ -49577,7 +49729,7 @@
       "id": "medal-of-honor-infiltrator-2003-gba",
       "name": "Medal of Honor: Infiltrator",
       "platform": "GBA",
-      "size": "",
+      "size": "16 MB",
       "hltb": "Main: 3, +Extra: 4",
       "dev": "Netherock",
       "pub": "Electronic Arts",
@@ -49637,7 +49789,7 @@
       "id": "medal-of-honor-european-assault-2005-ps2",
       "name": "Medal of Honor: European Assault",
       "platform": "PS2",
-      "size": "",
+      "size": "1.3 GB",
       "hltb": "Main: 6, +Extra: 7",
       "dev": "Electronic Arts Los Angeles",
       "pub": "Electronic Arts",
@@ -49664,7 +49816,7 @@
       "id": "medal-of-honor-heroes-2006-psp",
       "name": "Medal of Honor: Heroes",
       "platform": "PSP",
-      "size": "",
+      "size": "0.4 GB",
       "hltb": "Main: 3",
       "dev": "Team Fusion",
       "pub": "Electronic Arts",
@@ -49691,7 +49843,7 @@
       "id": "medal-of-honor-vanguard-2007-ps2",
       "name": "Medal of Honor: Vanguard",
       "platform": "PS2",
-      "size": "",
+      "size": "0.9 GB",
       "hltb": "Main: 4, +Extra: 7",
       "dev": "Electronic Arts Los Angeles",
       "pub": "Electronic Arts",
@@ -49751,7 +49903,7 @@
       "id": "medal-of-honor-heroes-2-2007-psp",
       "name": "Medal of Honor: Heroes 2",
       "platform": "PSP",
-      "size": "",
+      "size": "0.3 GB",
       "hltb": "Main: 4, +Extra: 5",
       "dev": "Electronic Arts Canada",
       "pub": "Electronic Arts",
@@ -50338,7 +50490,7 @@
       "id": "genma-onimusha-2002-xbox",
       "name": "Genma Onimusha",
       "platform": "XBOX",
-      "size": "",
+      "size": "4.6 GB",
       "hltb": "Main: 5, +Extra: 6",
       "dev": "Capcom",
       "pub": "Capcom",
@@ -50365,7 +50517,7 @@
       "id": "onimusha-blade-warriors-2003-ps2",
       "name": "Onimusha: Blade Warriors",
       "platform": "PS2",
-      "size": "",
+      "size": "0.7 GB",
       "hltb": "Main: 1, +Extra: 5",
       "dev": "Capcom",
       "pub": "Capcom",
@@ -50374,7 +50526,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/onimusha-blade-warriors-2003-ps2.jpg",
       "logo": "images/logos/onimusha-blade-warriors-2003-ps2.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6765",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -50392,7 +50550,7 @@
       "id": "onimusha-3-demon-siege-2004-ps2",
       "name": "Onimusha 3: Demon Siege",
       "platform": "PS2",
-      "size": "",
+      "size": "1.8 GB",
       "hltb": "Main: 12, +Extra: 13",
       "dev": "Capcom",
       "pub": "Capcom",
@@ -50401,7 +50559,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/onimusha-3-demon-siege-2004-ps2.jpg",
       "logo": "images/logos/onimusha-3-demon-siege-2004-ps2.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6764",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -50419,7 +50583,7 @@
       "id": "onimusha-dawn-of-dreams-2006-ps2",
       "name": "Onimusha: Dawn of Dreams",
       "platform": "PS2",
-      "size": "",
+      "size": "6.9 GB",
       "hltb": "Main: 19, +Extra: 24",
       "dev": "Capcom",
       "pub": "Capcom",
@@ -50428,7 +50592,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/onimusha-dawn-of-dreams-2006-ps2.jpg",
       "logo": "images/logos/onimusha-dawn-of-dreams-2006-ps2.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6767",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -50593,7 +50763,7 @@
       "id": "call-of-duty-finest-hour-2004-ps2",
       "name": "Call of Duty: Finest Hour",
       "platform": "PS2",
-      "size": "",
+      "size": "1.4 GB",
       "hltb": "Main: 7",
       "dev": "Spark Unlimited",
       "pub": "Activision",
@@ -50602,7 +50772,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/call-of-duty-finest-hour-2004-ps2.jpg",
       "logo": "images/logos/call-of-duty-finest-hour-2004-ps2.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1474",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -50658,7 +50834,7 @@
       "id": "call-of-duty-2-big-red-one-2005-ps2",
       "name": "Call of Duty 2: Big Red One",
       "platform": "PS2",
-      "size": "",
+      "size": "2 GB",
       "hltb": "Main: 7, +Extra: 8",
       "dev": "Treyarch",
       "pub": "Activision",
@@ -50667,7 +50843,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/call-of-duty-2-big-red-one-2005-ps2.jpg",
       "logo": "images/logos/call-of-duty-2-big-red-one-2005-ps2.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1466",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -50685,7 +50867,7 @@
       "id": "call-of-duty-3-2006-x360",
       "name": "Call of Duty 3",
       "platform": "X360",
-      "size": "",
+      "size": "5.8 GB",
       "hltb": "Main: 8, +Extra: 10",
       "dev": "Treyarch",
       "pub": "Activision",
@@ -50694,7 +50876,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/call-of-duty-3-2006-x360.jpg",
       "logo": "images/logos/call-of-duty-3-2006-x360.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1467",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -50712,7 +50900,7 @@
       "id": "call-of-duty-roads-to-victory-2007-psp",
       "name": "Call of Duty: Roads to Victory",
       "platform": "PSP",
-      "size": "",
+      "size": "0.4 GB",
       "hltb": "Main: 4, +Extra: 5",
       "dev": "Amaze Entertainment",
       "pub": "Activision",
@@ -50721,7 +50909,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/call-of-duty-roads-to-victory-2007-psp.jpg",
       "logo": "images/logos/call-of-duty-roads-to-victory-2007-psp.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1481",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -50772,7 +50966,7 @@
       "id": "call-of-duty-world-at-war-final-fronts-2008-ps2",
       "name": "Call of Duty: World at War Final Fronts",
       "platform": "PS2",
-      "size": "",
+      "size": "1.1 GB",
       "hltb": "Main: 5, +Extra: 7",
       "dev": "Rebellion Developments",
       "pub": "Activision",
@@ -50781,7 +50975,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/call-of-duty-world-at-war-final-fronts-2008-ps2.jpg",
       "logo": "images/logos/call-of-duty-world-at-war-final-fronts-2008-ps2.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1484",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -50875,7 +51075,7 @@
       "id": "call-of-duty-black-ops-declassified-2012-psvita",
       "name": "Call of Duty: Black Ops Declassified",
       "platform": "PSVita",
-      "size": "",
+      "size": "2.2 GB",
       "hltb": "Main: 2, +Extra: 4",
       "dev": "nStigate Games",
       "pub": "Activision",
@@ -50884,7 +51084,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/call-of-duty-black-ops-declassified-2012-psvita.jpg",
       "logo": "images/logos/call-of-duty-black-ops-declassified-2012-psvita.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1473",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -51865,7 +52071,7 @@
       "id": "catherine-full-body-2019-switch",
       "name": "Catherine: Full Body",
       "platform": "Switch",
-      "size": "",
+      "size": "14.3 GB",
       "hltb": "Main: 12, +Extra: 18",
       "dev": "Atlus",
       "pub": "SEGA",
@@ -52036,6 +52242,11 @@
           "label": "HLTB",
           "url": "https://howlongtobeat.com/game/195430",
           "icon": "hltb"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Armored_Core%3A_Prisoner's_Vigil",
+          "icon": "pcgw"
         }
       ],
       "alt_names": [],
@@ -52112,6 +52323,11 @@
           "label": "HLTB",
           "url": "https://howlongtobeat.com/game/195427",
           "icon": "hltb"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Back_4_Blood_2",
+          "icon": "pcgw"
         }
       ],
       "alt_names": [],

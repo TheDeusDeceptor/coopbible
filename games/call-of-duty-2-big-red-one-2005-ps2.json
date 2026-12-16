@@ -2,7 +2,7 @@
   "id": "call-of-duty-2-big-red-one-2005-ps2",
   "name": "Call of Duty 2: Big Red One",
   "platform": "PS2",
-  "size": "",
+  "size": "2 GB",
   "hltb": "Main: 7, +Extra: 8",
   "dev": "Treyarch",
   "pub": "Activision",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/call-of-duty-2-big-red-one-2005-ps2.jpg",
   "logo": "images/logos/call-of-duty-2-big-red-one-2005-ps2.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/1466",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {
