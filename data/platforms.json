@@ -2,6 +2,7 @@
   "PC": {
     "label": "PC",
     "icon": false,
+    "sizes": false,
     "aliases": [
       "PC (Microsoft Windows)",
       "Windows",
@@ -42,6 +43,7 @@
   "DOS": {
     "label": "MS-DOS",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "MS-DOS",
       "Microsoft MS-DOS",
@@ -54,6 +56,7 @@
   "Linux": {
     "label": "Linux",
     "icon": false,
+    "sizes": false,
     "aliases": [
       "GNU/Linux"
     ]
@@ -61,6 +64,7 @@
   "Mac": {
     "label": "Mac",
     "icon": false,
+    "sizes": false,
     "aliases": [
       "Apple Mac OS",
       "Mac OS",
@@ -72,6 +76,7 @@
   "Android": {
     "label": "Android",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Droid"
     ]
@@ -79,6 +84,7 @@
   "iOS": {
     "label": "iOS",
     "icon": true,
+    "sizes": false,
     "aliases": [
       "Apple iOS",
       "iPhone",
@@ -90,9 +96,9 @@
   "Web": {
     "label": "Web Browser",
     "icon": false,
+    "sizes": false,
     "aliases": [
       "Web Browser",
-      "Web browser",
       "Browser",
       "Browser Games",
       "Web Games",
@@ -103,10 +109,10 @@
   "PSX": {
     "label": "PlayStation",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "PlayStation",
       "Sony Playstation",
-      "Playstation",
       "Play Station",
       "Sony Play Station",
       "PS1",
@@ -120,10 +126,10 @@
   "PS2": {
     "label": "PlayStation 2",
     "icon": false,
+    "sizes": true,
     "aliases": [
       "PlayStation 2",
       "Sony Playstation 2",
-      "Playstation 2",
       "Play Station 2",
       "Sony Play Station 2"
     ]
@@ -131,10 +137,10 @@
   "PS3": {
     "label": "PlayStation 3",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "PlayStation 3",
       "Sony Playstation 3",
-      "Playstation 3",
       "Play Station 3",
       "Sony Play Station 3"
     ]
@@ -142,10 +148,10 @@
   "PS4": {
     "label": "PlayStation 4",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "PlayStation 4",
       "Sony Playstation 4",
-      "Playstation 4",
       "Play Station 4",
       "Sony Play Station 4"
     ]
@@ -153,6 +159,7 @@
   "PS5": {
     "label": "PlayStation 5",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "PlayStation 5",
       "Sony Playstation 5"
@@ -161,6 +168,7 @@
   "PSP": {
     "label": "PSP",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "PlayStation Portable",
       "Sony PSP",
@@ -171,10 +179,10 @@
   "PSVita": {
     "label": "PS Vita",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "PlayStation Vita",
       "Sony Playstation Vita",
-      "Playstation Vita",
       "PS Vita",
       "Vita"
     ]
@@ -182,6 +190,7 @@
   "XBOX": {
     "label": "Xbox",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Xbox",
       "Microsoft Xbox",
@@ -194,6 +203,7 @@
   "X360": {
     "label": "Xbox 360",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Xbox 360",
       "Microsoft Xbox 360",
@@ -205,6 +215,7 @@
   "XONE": {
     "label": "Xbox One",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Xbox One",
       "Microsoft Xbox One"
@@ -213,6 +224,7 @@
   "XSX": {
     "label": "Xbox Series X/S",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Xbox Series X|S",
       "Microsoft Xbox Series X/S",
@@ -222,6 +234,7 @@
   "NES": {
     "label": "NES",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Nintendo Entertainment System",
       "Nintendo Entertainment System (NES)",
@@ -232,6 +245,7 @@
   "Famicom": {
     "label": "Famicom",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Family Computer",
       "FC"
@@ -240,6 +254,7 @@
   "FDS": {
     "label": "Famicom Disk System",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Family Computer Disk System",
       "Nintendo Famicom Disk System",
@@ -251,6 +266,7 @@
   "SNES": {
     "label": "Super Nintendo",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Super Nintendo Entertainment System",
       "Super Nintendo",
@@ -264,6 +280,7 @@
   "SFC": {
     "label": "Super Famicom",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Super Famicom",
       "Nintendo Super Famicom",
@@ -273,6 +290,7 @@
   "N64": {
     "label": "Nintendo 64",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Nintendo 64",
       "Nintendo N64"
@@ -281,6 +299,7 @@
   "N64DD": {
     "label": "Nintendo 64DD",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "64DD",
       "Nintendo 64DD"
@@ -289,6 +308,7 @@
   "GameCube": {
     "label": "GameCube",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Nintendo GameCube",
       "NGC",
@@ -300,6 +320,7 @@
   "Wii": {
     "label": "Wii",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Nintendo Wii",
       "Revolution"
@@ -308,6 +329,7 @@
   "WiiU": {
     "label": "Wii U",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Wii U",
       "Nintendo Wii U",
@@ -317,6 +339,7 @@
   "Switch": {
     "label": "Nintendo Switch",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Nintendo Switch",
       "NX"
@@ -325,6 +348,7 @@
   "Switch2": {
     "label": "Nintendo Switch 2",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Nintendo Switch 2",
       "Switch 2"
@@ -333,6 +357,7 @@
   "GB": {
     "label": "Game Boy",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Game Boy",
       "Nintendo Game Boy",
@@ -345,6 +370,7 @@
   "GBC": {
     "label": "Game Boy Color",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Game Boy Color",
       "Nintendo Game Boy Color",
@@ -356,6 +382,7 @@
   "GBA": {
     "label": "Game Boy Advance",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Game Boy Advance",
       "Nintendo Game Boy Advance",
@@ -367,6 +394,7 @@
   "NDS": {
     "label": "Nintendo DS",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Nintendo DS",
       "DS",
@@ -378,6 +406,7 @@
   "3DS": {
     "label": "Nintendo 3DS",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Nintendo 3DS",
       "New Nintendo 3DS",
@@ -388,6 +417,7 @@
   "VirtualBoy": {
     "label": "Virtual Boy",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Virtual Boy",
       "Nintendo Virtual Boy",
@@ -400,6 +430,7 @@
   "MasterSystem": {
     "label": "Master System",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Sega Master System",
       "Sega Master System/Mark III",
@@ -410,6 +441,7 @@
   "MarkIII": {
     "label": "Sega Mark III",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Mark III",
       "Sega Mark III"
@@ -418,6 +450,7 @@
   "MegaDrive": {
     "label": "Mega Drive",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Sega Mega Drive/Genesis",
       "Sega Mega Drive",
@@ -430,6 +463,7 @@
   "Genesis": {
     "label": "Sega Genesis",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Sega Genesis"
     ]
@@ -437,6 +471,7 @@
   "SegaCD": {
     "label": "Sega CD",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Sega CD"
     ]
@@ -444,6 +479,7 @@
   "MegaCD": {
     "label": "Mega-CD",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Mega CD",
       "Mega-CD"
@@ -452,6 +488,7 @@
   "Sega32X": {
     "label": "Sega 32X",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Sega 32X",
       "Sega32",
@@ -461,6 +498,7 @@
   "Saturn": {
     "label": "Sega Saturn",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Sega Saturn"
     ]
@@ -468,6 +506,7 @@
   "Dreamcast": {
     "label": "Dreamcast",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Sega Dreamcast",
       "DC"
@@ -476,6 +515,7 @@
   "GameGear": {
     "label": "Game Gear",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Sega Game Gear",
       "Game Gear",
@@ -486,6 +526,7 @@
   "SG1000": {
     "label": "SG-1000",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "SG-1000",
       "Sega SG-1000",
@@ -496,6 +537,7 @@
   "PCEngine": {
     "label": "PC Engine",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "PC Engine",
       "NEC PC Engine",
@@ -506,6 +548,7 @@
   "TG16": {
     "label": "TurboGrafx-16",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "NEC TurboGrafx-16",
       "TurboGrafx-16",
@@ -519,6 +562,7 @@
   "PCEngineCD": {
     "label": "PC Engine CD",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "PC Engine CD",
       "NEC PC Engine CD",
@@ -531,6 +575,7 @@
   "TGCD": {
     "label": "TurboGrafx-CD",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "NEC TurboGrafx-CD",
       "TurboGrafx-CD",
@@ -541,6 +586,7 @@
   "SuperGrafx": {
     "label": "SuperGrafx",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "PC Engine SuperGrafx",
       "NEC SuperGrafx"
@@ -549,6 +595,7 @@
   "PCFX": {
     "label": "PC-FX",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "PC-FX",
       "NEC PC-FX"
@@ -557,6 +604,7 @@
   "NeoGeo": {
     "label": "Neo Geo",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "SNK Neo Geo AES",
       "SNK Neo Geo MVS",
@@ -576,6 +624,7 @@
   "NeoGeoCD": {
     "label": "Neo Geo CD",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "SNK Neo Geo CD",
       "Neo Geo CD",
@@ -589,6 +638,7 @@
   "NGP": {
     "label": "Neo Geo Pocket",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "SNK Neo Geo Pocket",
       "Neo Geo Pocket",
@@ -599,6 +649,7 @@
   "NGPC": {
     "label": "Neo Geo Pocket Color",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "SNK Neo Geo Pocket Color",
       "Neo Geo Pocket Color",
@@ -609,16 +660,19 @@
   "Arcade": {
     "label": "Arcade",
     "icon": true,
+    "sizes": true,
     "aliases": []
   },
   "MAME": {
     "label": "MAME",
     "icon": true,
+    "sizes": true,
     "aliases": []
   },
   "FBNeo": {
     "label": "Final Burn Neo",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "FinalBurn Neo"
     ]
@@ -626,6 +680,7 @@
   "CPS1": {
     "label": "CPS I",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "CPS-1"
     ]
@@ -633,6 +688,7 @@
   "CPS2": {
     "label": "CPS II",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "CPS-2"
     ]
@@ -640,6 +696,7 @@
   "CPS3": {
     "label": "CPS III",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "CPS-3"
     ]
@@ -647,6 +704,7 @@
   "Model2": {
     "label": "Sega Model 2",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Sega Model 2"
     ]
@@ -654,6 +712,7 @@
   "Model3": {
     "label": "Sega Model 3",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Sega Model 3"
     ]
@@ -661,6 +720,7 @@
   "Naomi": {
     "label": "Sega NAOMI",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Sega Naomi"
     ]
@@ -668,6 +728,7 @@
   "Naomi2": {
     "label": "Sega NAOMI 2",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Sega Naomi 2"
     ]
@@ -675,6 +736,7 @@
   "Atomiswave": {
     "label": "Atomiswave",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Sammy Atomiswave"
     ]
@@ -682,11 +744,13 @@
   "TeknoParrot": {
     "label": "TeknoParrot",
     "icon": true,
+    "sizes": true,
     "aliases": []
   },
   "Atari2600": {
     "label": "Atari 2600",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Atari 2600",
       "2600",
@@ -696,6 +760,7 @@
   "Atari5200": {
     "label": "Atari 5200",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Atari 5200",
       "5200",
@@ -707,6 +772,7 @@
   "Atari7800": {
     "label": "Atari 7800",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Atari 7800",
       "7800",
@@ -718,6 +784,7 @@
   "Atari800": {
     "label": "Atari 800",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Atari 800",
       "Atari 8-bit",
@@ -727,6 +794,7 @@
   "AtariST": {
     "label": "Atari ST",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Atari ST",
       "Atari-ST",
@@ -736,6 +804,7 @@
   "Jaguar": {
     "label": "Atari Jaguar",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Atari Jaguar"
     ]
@@ -743,6 +812,7 @@
   "JaguarCD": {
     "label": "Atari Jaguar CD",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Atari Jaguar CD",
       "Jaguar CD",
@@ -752,6 +822,7 @@
   "Lynx": {
     "label": "Atari Lynx",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Atari Lynx"
     ]
@@ -759,6 +830,7 @@
   "3DO": {
     "label": "3DO",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "3DO Interactive Multiplayer",
       "Panasonic 3DO",
@@ -768,6 +840,7 @@
   "CDi": {
     "label": "Philips CD-i",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Philips CD-i",
       "CD-i",
@@ -778,6 +851,7 @@
   "ColecoVision": {
     "label": "ColecoVision",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Coleco",
       "Coleco Vision"
@@ -786,6 +860,7 @@
   "Intellivision": {
     "label": "Intellivision",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Mattel Intellivision"
     ]
@@ -793,6 +868,7 @@
   "Vectrex": {
     "label": "Vectrex",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "GCE Vectrex"
     ]
@@ -800,6 +876,7 @@
   "WSwan": {
     "label": "WonderSwan",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "WonderSwan",
       "Bandai WonderSwan",
@@ -810,6 +887,7 @@
   "WSwanC": {
     "label": "WonderSwan Color",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "WonderSwan Color",
       "Bandai WonderSwan Color",
@@ -820,6 +898,7 @@
   "C64": {
     "label": "Commodore 64",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Commodore 64",
       "Commodore C64/128/MAX",
@@ -834,6 +913,7 @@
   "Amiga": {
     "label": "Amiga",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Commodore Amiga"
     ]
@@ -841,6 +921,7 @@
   "Amiga500": {
     "label": "Amiga 500",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Amiga 500"
     ]
@@ -848,6 +929,7 @@
   "Amiga1200": {
     "label": "Amiga 1200",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Amiga 1200"
     ]
@@ -855,6 +937,7 @@
   "AmigaCD32": {
     "label": "Amiga CD32",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Amiga CD32",
       "Commodore Amiga CD32"
@@ -863,6 +946,7 @@
   "ZXSpectrum": {
     "label": "ZX Spectrum",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "ZX Spectrum",
       "Sinclair ZX Spectrum",
@@ -873,6 +957,7 @@
   "AmstradCPC": {
     "label": "Amstrad CPC",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Amstrad CPC",
       "ACPC",
@@ -883,6 +968,7 @@
   "MSX": {
     "label": "MSX",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Microsoft MSX"
     ]
@@ -890,6 +976,7 @@
   "MSX2": {
     "label": "MSX2",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Microsoft MSX2",
       "MSX 2"
@@ -898,6 +985,7 @@
   "MSX2+": {
     "label": "MSX2+",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Microsoft MSX2+",
       "MSX 2+"
@@ -906,6 +994,7 @@
   "Apple2": {
     "label": "Apple II",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Apple II",
       "Apple]["
@@ -914,6 +1003,7 @@
   "X68000": {
     "label": "Sharp X68000",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Sharp X68000"
     ]
@@ -921,6 +1011,7 @@
   "PC98": {
     "label": "NEC PC-9800",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "NEC PC-9801",
       "PC-9800 Series",
@@ -930,6 +1021,7 @@
   "PC88": {
     "label": "NEC PC-8800",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "NEC PC-8801",
       "PC-8800 Series",
@@ -939,6 +1031,7 @@
   "FMTowns": {
     "label": "FM Towns",
     "icon": true,
+    "sizes": true,
     "aliases": [
       "Fujitsu FM Towns Marty",
       "FM Towns",
@@ -949,14 +1042,15 @@
   "PICO8": {
     "label": "PICO-8",
     "icon": true,
+    "sizes": true,
     "aliases": [
-      "PICO-8",
-      "Pico-8"
+      "PICO-8"
     ]
   },
   "ScummVM": {
     "label": "ScummVM",
     "icon": true,
+    "sizes": true,
     "aliases": []
   }
 }
