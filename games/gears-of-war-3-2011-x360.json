@@ -2,7 +2,7 @@
   "id": "gears-of-war-3-2011-x360",
   "name": "Gears of War 3",
   "platform": "X360",
-  "size": "",
+  "size": "7 GB",
   "hltb": "Main: 10, +Extra: 13",
   "dev": "Epic Games",
   "pub": "Microsoft Game Studios",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/gears-of-war-3-2011-x360.jpg",
   "logo": "images/logos/gears-of-war-3-2011-x360.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/3865",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

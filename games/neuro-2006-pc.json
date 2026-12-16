@@ -3,7 +3,7 @@
   "name": "Neuro",
   "platform": "PC",
   "size": "2.5 GB",
-  "hltb": "—",
+  "hltb": "Main: 5",
   "dev": "Revolt Games",
   "pub": "Strategy First",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Neuro",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/22520",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

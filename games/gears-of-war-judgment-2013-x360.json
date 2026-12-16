@@ -2,7 +2,7 @@
   "id": "gears-of-war-judgment-2013-x360",
   "name": "Gears of War: Judgment",
   "platform": "X360",
-  "size": "",
+  "size": "8.1 GB",
   "hltb": "Main: 7, +Extra: 8",
   "dev": "People Can Fly, Epic Games",
   "pub": "Microsoft Game Studios",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/gears-of-war-judgment-2013-x360.jpg",
   "logo": "images/logos/gears-of-war-judgment-2013-x360.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/3867",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

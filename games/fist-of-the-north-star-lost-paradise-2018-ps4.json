@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/fist-of-the-north-star-lost-paradise-2018-ps4.jpg",
   "logo": "images/logos/fist-of-the-north-star-lost-paradise-2018-ps4.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/61455",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

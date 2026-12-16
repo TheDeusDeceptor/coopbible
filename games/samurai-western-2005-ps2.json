@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/samurai-western-2005-ps2.jpg",
   "logo": "images/logos/samurai-western-2005-ps2.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/8144",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/fatal-frame-iii-the-tormented-2005-ps2.jpg",
   "logo": "images/logos/fatal-frame-iii-the-tormented-2005-ps2.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/3397",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

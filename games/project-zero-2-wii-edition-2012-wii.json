@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/project-zero-2-wii-edition-2012-wii.jpg",
   "logo": "images/logos/project-zero-2-wii-edition-2012-wii.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/13317",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

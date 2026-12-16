@@ -5,7 +5,7 @@
   "size": "0.3 GB",
   "hltb": "Main: 14, +Extra: 19",
   "dev": "Quantic Dream",
-  "pub": "",
+  "pub": "Square Enix",
   "notes": "",
   "release": "29.10.1999",
   "ea_release": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Omikron%3A_The_Nomad_Soul",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6733",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],
