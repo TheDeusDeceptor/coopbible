@@ -3,7 +3,7 @@
   "name": "Dead Man's Hand",
   "platform": "PC",
   "size": "2 GB",
-  "hltb": "—",
+  "hltb": "Main: 6, +Extra: 7",
   "dev": "Human Head Studios",
   "pub": "Atari",
   "notes": "",
@@ -16,6 +16,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Dead_Man's_Hand",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/2308",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

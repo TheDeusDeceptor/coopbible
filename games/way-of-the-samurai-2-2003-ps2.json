@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/way-of-the-samurai-2-2003-ps2.jpg",
   "logo": "images/logos/way-of-the-samurai-2-2003-ps2.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/11113",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

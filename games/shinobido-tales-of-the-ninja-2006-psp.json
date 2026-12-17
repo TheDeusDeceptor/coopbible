@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/shinobido-tales-of-the-ninja-2006-psp.jpg",
   "logo": "images/logos/shinobido-tales-of-the-ninja-2006-psp.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/13319",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

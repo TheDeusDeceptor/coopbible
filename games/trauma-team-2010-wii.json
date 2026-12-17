@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/trauma-team-2010-wii.jpg",
   "logo": "images/logos/trauma-team-2010-wii.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/10625",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

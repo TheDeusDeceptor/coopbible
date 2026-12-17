@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/trauma-center-second-opinion-2006-wii.jpg",
   "logo": "images/logos/trauma-center-second-opinion-2006-wii.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/10622",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

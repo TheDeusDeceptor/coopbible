@@ -3,7 +3,7 @@
   "name": "Tormented Souls",
   "platform": "PC",
   "size": "4 GB",
-  "hltb": "—",
+  "hltb": "Main: 9, +Extra: 11",
   "dev": "Dual Effect, Abstract Digital",
   "pub": "PQube",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Tormented_Souls",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/89133",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

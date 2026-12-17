@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/onechanbara-z-kagura-with-no-no-no-2013-ps3.jpg",
   "logo": "images/logos/onechanbara-z-kagura-with-no-no-no-2013-ps3.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/83487",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/tenchu-time-of-the-assassins-2005-psp.jpg",
   "logo": "images/logos/tenchu-time-of-the-assassins-2005-psp.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/12084",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

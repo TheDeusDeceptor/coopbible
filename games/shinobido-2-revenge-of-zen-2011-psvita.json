@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/shinobido-2-revenge-of-zen-2011-psvita.jpg",
   "logo": "images/logos/shinobido-2-revenge-of-zen-2011-psvita.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/8473",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

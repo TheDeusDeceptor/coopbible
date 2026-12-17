@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/trauma-center-new-blood-2007-wii.jpg",
   "logo": "images/logos/trauma-center-new-blood-2007-wii.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/10621",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

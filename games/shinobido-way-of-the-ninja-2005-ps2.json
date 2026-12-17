@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/shinobido-way-of-the-ninja-2005-ps2.jpg",
   "logo": "images/logos/shinobido-way-of-the-ninja-2005-ps2.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/13318",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {
