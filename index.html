@@ -4584,10 +4584,12 @@ function updMissingKeys(it){ return UPD_FIELDS.map(([k]) => k).filter(k => updIs
 function updIsDirty(it){ return UPD_FIELDS.some(([k]) => (it.draft[k] || '') !== (it.cur[k] || '')); }
 function updTargetKeys(it){
   if(updState.showAllFields) return UPD_FIELDS;
+  const ds = updDepotStatus(it);
+  const depotSizeWant = !!((updState.filters.has('depotMismatch') && ds.mismatch) || (updState.filters.has('depotDlc') && ds.hasPlusDlc));
   if(updState.onlyFilteredFields && updState.filters.size){
-    return UPD_FIELDS.filter(([k]) => updState.filters.has(k) && (updIsMissingField(it, k) || (it.draft[k] || '') !== (it.cur[k] || '')));
+    return UPD_FIELDS.filter(([k]) => ((k === 'size' && depotSizeWant) || updState.filters.has(k)) && ((k === 'size' && depotSizeWant) || updIsMissingField(it, k) || (it.draft[k] || '') !== (it.cur[k] || '')));
   }
-  return UPD_FIELDS.filter(([k]) => updIsMissingField(it, k) || (it.draft[k] || '') !== (it.cur[k] || ''));
+  return UPD_FIELDS.filter(([k]) => (k === 'size' && depotSizeWant) || updIsMissingField(it, k) || (it.draft[k] || '') !== (it.cur[k] || ''));
 }
 function updVisibleFields(it){
   return updTargetKeys(it);
@@ -4603,9 +4605,12 @@ function updFilteredItems(){
       if(updState.auditFilter !== 'all' && it.auditStatus !== updState.auditFilter) return false;
       return !!(it.cur.steamLink || it.cur.pcgwLink || it.cur.hltbLink || it.cur.hltb || it.auditFindings.length);
     }
-    const mk = updMissingKeys(it);
-    if(!updState.filters.size) return mk.length > 0;
-    return mk.some(k => updState.filters.has(k));
+    const keys = updMissingKeys(it);
+    const ds = updDepotStatus(it);
+    if(ds.mismatch) keys.push('depotMismatch');
+    if(ds.hasPlusDlc) keys.push('depotDlc');
+    if(!updState.filters.size) return keys.length > 0;
+    return keys.some(k => updState.filters.has(k));
   });
 }
 function updShortLinkLabel(k, url, label){
@@ -4627,14 +4632,15 @@ function updShortLinkLabel(k, url, label){
   return label || url;
 }
 function updPillsHTML(it, k){
+  const depotHTML = k === 'size' ? updDepotPillsHTML(it) : '';
   if(!it.parsed){
-    if(it.hadError) return '<div class="upd-pills"><span style="font-size:.68rem;color:var(--red);">Error — check Log</span></div>';
-    return '';
+    if(it.hadError) return `<div class="upd-pills">${depotHTML}<span style="font-size:.68rem;color:var(--red);">Error — check Log</span></div>`;
+    return depotHTML ? `<div class="upd-pills">${depotHTML}</div>` : '';
   }
   const list = it.pills[k] || [];
-  if(!list.length) return '<div class="upd-pills"><span style="font-size:.68rem;color:#4a5468;">No match</span></div>';
+  if(!list.length && !depotHTML) return '<div class="upd-pills"><span style="font-size:.68rem;color:#4a5468;">No match</span></div>';
   const isLink = k.endsWith('Link');
-  return `<div class="upd-pills">${list.map((p, pi) => {
+  return `<div class="upd-pills">${depotHTML}${list.map((p, pi) => {
     const picked = (it.draft[k] || '') === p.val;
     const txt = isLink ? updShortLinkLabel(k, p.val, p.label) : p.val;
     const note = (!isLink && p.note) ? `<span class="upd-pill-note" title="${esc(p.note)}">(${esc(p.note)})</span>` : '';
@@ -4847,6 +4853,8 @@ function renderUpdaterTab(){
       <button type="button" class="btn" id="upd-pause" ${!updRunning ? 'disabled' : ''}>⏸ Pause</button>
       ${errItemsCount ? `<button type="button" class="btn" id="upd-retry-errs" ${updRunning ? 'disabled' : ''} style="border-color:rgba(239,68,68,.5);color:var(--red);">↻ Retry Errors (${errItemsCount})</button>` : ''}
       <button type="button" class="btn primary" id="upd-stage-all" style="background:var(--green);border-color:var(--green);color:#06120b;">✓ Stage Modified (<span id="upd-mcnt">${list.filter(x => updIsDirty(x) && !x.staged).length}</span>)</button>
+      <button type="button" class="btn" id="upd-load-depot" title="Load steam_depots.json from your PC">${UPD_DEPOT_DB ? '📂 Depot (' + Object.keys(UPD_DEPOT_DB.apps || {}).length + ')' : '📂 Depot JSON'}</button>
+      <input type="file" id="upd-depot-file" accept=".json" style="display:none">
       <input type="search" id="upd-search" placeholder="Search visible games…" value="${esc(updState.search)}" autocomplete="off" spellcheck="false" style="width:175px;">
       <select id="upd-tab-sel">
         <option value="all" ${updState.tab==='all'?'selected':''}>All tabs</option>
@@ -4871,6 +4879,7 @@ function renderUpdaterTab(){
       <div class="upd-filters">
         <button type="button" class="upd-chip ${updState.filters.size===UPD_FIELDS.length?'on':''}" data-uflt="ALL">All missing</button>
         ${UPD_FIELDS.map(([k, l]) => `<button type="button" class="upd-chip ${updState.filters.has(k)?'on':''}" data-uflt="${k}">${esc(l)} <span style="opacity:.65">(${counts[k]})</span></button>`).join('')}
+        ${UPD_DEPOT_DB ? `<button type="button" class="upd-chip ${updState.filters.has('depotMismatch')?'on':''}" data-uflt="depotMismatch">Depot Mismatch <span style="opacity:.65">(${updState.items.filter(it => !it.skipped && updDepotStatus(it).mismatch).length})</span></button><button type="button" class="upd-chip ${updState.filters.has('depotDlc')?'on':''}" data-uflt="depotDlc">Depot +DLC <span style="opacity:.65">(${updState.items.filter(it => !it.skipped && updDepotStatus(it).hasPlusDlc).length})</span></button>` : ''}
       </div>
       <div class="upd-filters">
         ${UPD_SOURCES.map(([k, l]) => `<button type="button" class="upd-chip ${updState.sources.has(k)?'src-on':''}" data-usrc="${k}">${esc(l)}</button>`).join('')}
@@ -5027,6 +5036,20 @@ function renderUpdaterTab(){
         if(it){ it.skipped = true; renderUpdaterTab(); }
         return;
       }
+      if(e.target.closest('#upd-load-depot')){
+        const fi = host.querySelector('#upd-depot-file');
+        if(fi){ fi.value = ''; fi.click(); }
+        return;
+      }
+      const dpk = e.target.closest('[data-udepot]');
+      if(dpk){
+        const sep = dpk.dataset.udepot.indexOf('|');
+        const id = dpk.dataset.udepot.slice(0, sep);
+        const val = dpk.dataset.udepot.slice(sep + 1);
+        const it = updState.items.find(x => x.id === id);
+        if(it){ it.draft.size = val; updUpdateRow(id); }
+        return;
+      }
       const pk = e.target.closest('[data-upick]');
       if(pk){
         const [id, k, idxStr] = pk.dataset.upick.split('|');
@@ -5046,6 +5069,24 @@ function renderUpdaterTab(){
         const [id, k] = clr.dataset.uclr.split('|');
         const it = updState.items.find(x => x.id === id);
         if(it){ it.draft[k] = it.cur[k] || ''; updUpdateRow(id); }
+      }
+    });
+    host.addEventListener('change', e => {
+      if(e.target.id === 'upd-depot-file'){
+        const f = e.target.files && e.target.files[0];
+        if(!f) return;
+        const r = new FileReader();
+        r.onload = () => {
+          try{
+            const parsed = JSON.parse(String(r.result || '{}'));
+            if(!parsed || !parsed.apps || typeof parsed.apps !== 'object') throw new Error('Invalid steam_depots.json');
+            UPD_DEPOT_DB = parsed;
+            updState.filters = new Set(['depotMismatch']);
+            renderUpdaterTab();
+            toast('Loaded ' + Object.keys(parsed.apps).length + ' Steam depot entries');
+          }catch(err){ toast(err.message, 'bad'); }
+        };
+        r.readAsText(f);
       }
     });
     host.addEventListener('input', e => {
