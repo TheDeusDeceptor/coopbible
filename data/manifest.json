@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-17T10:34:50Z",
+  "updated": "2026-12-17T10:37:28Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -184,7 +184,7 @@
       "id": "the-casting-of-frank-stone-2024-pc",
       "name": "The Casting of Frank Stone",
       "platform": "PC",
-      "size": "48 GB",
+      "size": "70 GB",
       "hltb": "Main: 6, +Extra: 7",
       "dev": "Supermassive Games",
       "pub": "Behaviour Interactive",
@@ -213,7 +213,7 @@
       "alt_names": [],
       "dlc": [],
       "flags": {
-        "installed": true,
+        "installed": false,
         "localCoop": true,
         "authRequired": false,
         "ownedSteam": false,
