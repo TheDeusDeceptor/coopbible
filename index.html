@@ -4773,7 +4773,7 @@ function renderUpdaterTab(){
   const list = updFilteredItems();
   const counts = {};
   UPD_FIELDS.forEach(([k]) => counts[k] = updState.items.filter(it => !it.skipped && updIsMissingField(it, k)).length);
-  const errItemsCount = updState.items.filter(it => !it.skipped && it.hadError).length;
+  const errItemsCount = updState.items.filter(it => !it.skipped && !it.staged && it.hadError).length;
   const aCounts = {
     all: updState.items.filter(it => !it.skipped && (it.cur.steamLink || it.cur.pcgwLink || it.cur.hltbLink || it.cur.hltb || it.auditFindings.length)).length,
     unchecked: updState.items.filter(it => !it.skipped && it.auditStatus === 'unchecked' && (it.cur.steamLink || it.cur.pcgwLink || it.cur.hltbLink || it.cur.hltb)).length,
@@ -4811,7 +4811,6 @@ function renderUpdaterTab(){
       <label class="upd-tog"><input type="checkbox" id="upd-allf" ${updState.showAllFields?'checked':''}> All fields</label>
       <label class="upd-tog" title="Only query sources for selected field chips"><input type="checkbox" id="upd-onlyf" ${updState.onlyFilteredFields?'checked':''}> Filtered only</label>
       <label class="upd-tog" title="Clicking an HLTB time pill also fills HLTB Link automatically"><input type="checkbox" id="upd-pair" ${updState.autoPairHltbLink?'checked':''}> Auto-pair HLTB</label>
-      <label class="upd-tog" title="Skip PCGW & Steam-by-name on Console games and Mods"><input type="checkbox" id="upd-gate" ${updState.gateConsoleMods?'checked':''}> Gate Console/Mods</label>
       <label class="upd-tog" title="Persistent retries transient network/5xx errors every 1s (up to 10x)"><input type="checkbox" id="upd-persist" ${updState.retryMode==='persistent'?'checked':''}> Persistent (1s×10)</label>
       <span id="upd-vcnt" style="margin-left:auto;font-family:var(--font-head);font-size:.6rem;color:var(--muted);letter-spacing:.1em;">${list.length} games</span>
     `;
@@ -5009,7 +5008,6 @@ function renderUpdaterTab(){
       if(t.id === 'upd-allf'){ updState.showAllFields = t.checked; updRenderTableOnly(); return; }
       if(t.id === 'upd-onlyf'){ updState.onlyFilteredFields = t.checked; updRenderTableOnly(); return; }
       if(t.id === 'upd-pair'){ updState.autoPairHltbLink = t.checked; return; }
-      if(t.id === 'upd-gate'){ updState.gateConsoleMods = t.checked; return; }
       if(t.id === 'upd-persist'){ updState.retryMode = t.checked ? 'persistent' : 'fast'; return; }
       if(t.dataset && t.dataset.uinp){
         const [id, k] = t.dataset.uinp.split('|');
@@ -5272,13 +5270,13 @@ async function parseUpdaterOne(it, myToken, isBatch, myRunId){
     it.parsing = false;
     if(!parseAborted()){
       const stVals = Object.values(it.srcStatus || {});
+      const anyErr = stVals.some(s => String(s).startsWith('err:'));
       const allErr = stVals.length > 0 && stVals.every(s => String(s).startsWith('err:'));
+      it.hadError = anyErr;
       if(allErr){
         it.parsed = false;
-        it.hadError = true;
       } else {
         it.parsed = true;
-        it.hadError = false;
         it.pills = pills;
       }
     }
