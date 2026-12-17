@@ -4404,6 +4404,53 @@ const UPD_SOURCES = [
 const AUDIT_STORAGE_KEY = 'coopvault_audit_v1';
 const UPD_FULL_DATE_RE = /^\d{1,2}\.\d{1,2}\.\d{4}$/;
 let updState = null, updRunning = false, updToken = 0, updRunId = 0;
+let UPD_DEPOT_DB = null;
+function updDepotEntry(it){
+  if(!UPD_DEPOT_DB || !UPD_DEPOT_DB.apps || !it || !isPlatformPC(it.platform) || updIsModGame(it)) return null;
+  const aid = parseSteamInput(it.cur && it.cur.steamLink || '');
+  return (aid && UPD_DEPOT_DB.apps[aid]) || null;
+}
+function updDepotDiffers(a, b){
+  if(a <= 0 || b <= 0) return true;
+  const d = Math.abs(a - b);
+  return d >= 0.5 && (d / Math.max(a, b)) >= 0.15;
+}
+function updDepotStatus(it){
+  const entry = updDepotEntry(it);
+  if(!entry || !entry.base) return { entry: null, mismatch: false, hasPlusDlc: false };
+  const curGb = sizeKey(it.cur.size);
+  const missing = !String(it.cur.size || '').trim() || curGb <= 0;
+  const baseGb = sizeKey(entry.base);
+  const dlcGb = entry.dlc ? sizeKey(entry.dlc) : -1;
+  const fullGb = entry.full ? sizeKey(entry.full) : -1;
+  const mismatch = missing || (updDepotDiffers(curGb, baseGb) && (dlcGb <= 0 || updDepotDiffers(curGb, dlcGb)) && (fullGb <= 0 || updDepotDiffers(curGb, fullGb)));
+  const hasPlusDlc = (dlcGb > 0 && entry.dlc !== entry.base && (missing || updDepotDiffers(curGb, dlcGb))) || (fullGb > 0 && entry.full !== (entry.dlc || entry.base) && (missing || updDepotDiffers(curGb, fullGb)));
+  return { entry, mismatch, hasPlusDlc };
+}
+function updDepotPillsHTML(it){
+  const entry = updDepotEntry(it);
+  if(!entry || !entry.base) return '';
+  const inc = (entry.dlc_included || []).length ? ('Included DLCs: ' + entry.dlc_included.join(', ')) : '';
+  const hdInc = (entry.hd_included || []).length ? ('4K/HD Packs: ' + entry.hd_included.join(', ')) : '';
+  const skp = (entry.dlc_skipped || []).length ? ('Skipped: ' + entry.dlc_skipped.join(', ')) : '';
+  const baseTip = ['Steam Depot Base: ' + entry.base, skp].filter(Boolean).join(' | ');
+  const hasExtra = (entry.dlc && entry.dlc !== entry.base) || (entry.full && entry.full !== (entry.dlc || entry.base));
+  const out = [];
+  if(hasExtra){
+    out.push(`<button type="button" class="pill${(it.draft.size||'')===entry.base?' picked':''}" title="${esc(baseTip)}" data-udepot="${esc(it.id)}|${esc(entry.base)}"><span class="p-src src-steam">DEPOT</span><span class="p-src src-rom">BASE</span><span class="upd-pill-txt fixed">${esc(entry.base)}</span></button>`);
+    if(entry.dlc && entry.dlc !== entry.base){
+      const dlcTip = ['Steam Depot Base + DLCs: ' + entry.dlc, inc, skp].filter(Boolean).join(' | ');
+      out.push(`<button type="button" class="pill${(it.draft.size||'')===entry.dlc?' picked':''}" title="${esc(dlcTip)}" data-udepot="${esc(it.id)}|${esc(entry.dlc)}"><span class="p-src src-steam">DEPOT</span><span class="p-src src-ten">+DLC</span><span class="upd-pill-txt fixed">${esc(entry.dlc)}</span></button>`);
+    }
+    if(entry.full && entry.full !== (entry.dlc || entry.base)){
+      const fullTip = ['Steam Depot Full (+4K/HD): ' + entry.full, inc, hdInc, skp].filter(Boolean).join(' | ');
+      out.push(`<button type="button" class="pill${(it.draft.size||'')===entry.full?' picked':''}" title="${esc(fullTip)}" data-udepot="${esc(it.id)}|${esc(entry.full)}"><span class="p-src src-steam">DEPOT</span><span class="p-src src-lbdb">+4K</span><span class="upd-pill-txt fixed">${esc(entry.full)}</span></button>`);
+    }
+  } else {
+    out.push(`<button type="button" class="pill${(it.draft.size||'')===entry.base?' picked':''}" title="${esc(baseTip)}" data-udepot="${esc(it.id)}|${esc(entry.base)}"><span class="p-src src-steam">DEPOT</span><span class="upd-pill-txt fixed">${esc(entry.base)}</span></button>`);
+  }
+  return out.join('');
+}
 
 function auditLoadSaved(){
   try{
