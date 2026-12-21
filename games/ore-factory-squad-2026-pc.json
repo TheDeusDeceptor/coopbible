@@ -1,0 +1,39 @@
+{
+  "id": "ore-factory-squad-2026-pc",
+  "name": "Ore Factory Squad ⛏️",
+  "platform": "PC",
+  "size": "15 GB",
+  "hltb": "+Extra: 37",
+  "dev": "threeW",
+  "pub": "PlayWay",
+  "notes": "",
+  "release": "16.07.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/ore-factory-squad-2026-pc.jpg",
+  "logo": "images/logos/ore-factory-squad-2026-pc.png",
+  "video": "https://video.akamai.steamstatic.com/store_trailers/4210580/1445663987/9be5b5054a362ab690f8964e441e1b796a82380b/1781547370/microtrailer.mp4?t=1783004290",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/4210580",
+      "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/183591",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

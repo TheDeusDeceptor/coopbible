@@ -1,0 +1,44 @@
+{
+  "id": "waterpark-simulator-2026-pc",
+  "name": "Waterpark Simulator",
+  "platform": "PC",
+  "size": "20 GB",
+  "hltb": "Main: 20, +Extra: 31",
+  "dev": "CayPlay",
+  "pub": "CayPlay",
+  "notes": "",
+  "release": "31.07.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/waterpark-simulator-2026-pc.jpg",
+  "logo": "images/logos/waterpark-simulator-2026-pc.png",
+  "video": "https://video.akamai.steamstatic.com/store_trailers/3293260/1669703419/fbacee6eb1b5d9d93d5e3ac5d2c8a3bb694e1e1f/1754601483/microtrailer.mp4?t=1755881143",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/3293260",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Waterpark_Simulator",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/173690",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

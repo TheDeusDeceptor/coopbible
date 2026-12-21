@@ -1,0 +1,39 @@
+{
+  "id": "log-riders-2026-pc",
+  "name": "Log Riders",
+  "platform": "PC",
+  "size": "1 GB",
+  "hltb": "Main: 2",
+  "dev": "Bluespy Studios",
+  "pub": "Bluespy Studios",
+  "notes": "",
+  "release": "12.02.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/log-riders-2026-pc.jpg",
+  "logo": "images/logos/log-riders-2026-pc.png",
+  "video": "https://video.akamai.steamstatic.com/store_trailers/4082750/895213692/b41f72420d0284a96a2d91e3b447e16ffe8e8a19/1769642417/microtrailer.mp4?t=1769647111",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/4082750",
+      "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/181868",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ecto-2026-pc",
+  "name": "Ecto",
+  "platform": "PC",
+  "size": "1 GB",
+  "hltb": "—",
+  "dev": "Dez Boyle",
+  "pub": "Dez Boyle",
+  "notes": "",
+  "release": "28.04.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/ecto-2026-pc.jpg",
+  "logo": "images/logos/ecto-2026-pc.png",
+  "video": "https://video.akamai.steamstatic.com/store_trailers/2256970/1768755594/de33f4337bbdc1ebfb6b5d1fbf39b6079dada482/1772820132/microtrailer.mp4?t=1773773966",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2256970",
+      "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/186891",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

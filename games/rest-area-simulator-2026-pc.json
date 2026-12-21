@@ -1,0 +1,44 @@
+{
+  "id": "rest-area-simulator-2026-pc",
+  "name": "Rest Area Simulator",
+  "platform": "PC",
+  "size": "3 GB",
+  "hltb": "—",
+  "dev": "Oriseus Studios",
+  "pub": "PlayWay",
+  "notes": "",
+  "release": "24.04.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/rest-area-simulator-2026-pc.jpg",
+  "logo": "images/logos/rest-area-simulator-2026-pc.png",
+  "video": "https://video.akamai.steamstatic.com/store_trailers/3732960/180765479/8c37423ab6d70b0d36dd1933712fc70c577be6ae/1776176431/microtrailer.mp4?t=1776473117",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/3732960",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Rest_Area_Simulator",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/191395",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

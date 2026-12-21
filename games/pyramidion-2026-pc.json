@@ -1,0 +1,34 @@
+{
+  "id": "pyramidion-2026-pc",
+  "name": "Pyramidion",
+  "platform": "PC",
+  "size": "2 GB",
+  "hltb": "—",
+  "dev": "TechDevAYDIN",
+  "pub": "TechDevAYDIN",
+  "notes": "",
+  "release": "21.10.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/pyramidion-2026-pc.jpg",
+  "logo": "images/logos/pyramidion-2026-pc.png",
+  "video": "https://video.akamai.steamstatic.com/store_trailers/4024600/904131745/ae632c6b37890696f08683d8d12a087b6e935532/1792655948/microtrailer.mp4?t=1792657659",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/4024600",
+      "icon": "steam"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

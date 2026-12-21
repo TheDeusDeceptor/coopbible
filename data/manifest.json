@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-21T04:14:08Z",
+  "updated": "2026-12-21T05:02:45Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -50438,7 +50438,7 @@
         "installed": false,
         "localCoop": false,
         "authRequired": false,
-        "ownedSteam": false,
+        "ownedSteam": true,
         "gamepass": false
       },
       "series": null,
@@ -54084,6 +54084,438 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "scrapscrap-2026-pc": {
+      "id": "scrapscrap-2026-pc",
+      "name": "Scrapscrap",
+      "platform": "PC",
+      "size": "4 GB",
+      "hltb": "Main: 4",
+      "dev": "Maison Bap",
+      "pub": "Maison Bap",
+      "notes": "",
+      "release": "01.12.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/scrapscrap-2026-pc.jpg",
+      "logo": "images/logos/scrapscrap-2026-pc.png",
+      "video": "https://video.akamai.steamstatic.com/store_trailers/5279840/1112497070/8541c4166f218daff859ea871b07f6c90d4fadc1/1794372232/microtrailer.mp4?t=1794372899",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/5279840",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/194110",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "waterpark-simulator-2026-pc": {
+      "id": "waterpark-simulator-2026-pc",
+      "name": "Waterpark Simulator",
+      "platform": "PC",
+      "size": "20 GB",
+      "hltb": "Main: 20, +Extra: 31",
+      "dev": "CayPlay",
+      "pub": "CayPlay",
+      "notes": "",
+      "release": "31.07.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/waterpark-simulator-2026-pc.jpg",
+      "logo": "images/logos/waterpark-simulator-2026-pc.png",
+      "video": "https://video.akamai.steamstatic.com/store_trailers/3293260/1669703419/fbacee6eb1b5d9d93d5e3ac5d2c8a3bb694e1e1f/1754601483/microtrailer.mp4?t=1755881143",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3293260",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Waterpark_Simulator",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/173690",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "ore-factory-squad-2026-pc": {
+      "id": "ore-factory-squad-2026-pc",
+      "name": "Ore Factory Squad ⛏️",
+      "platform": "PC",
+      "size": "15 GB",
+      "hltb": "+Extra: 37",
+      "dev": "threeW",
+      "pub": "PlayWay",
+      "notes": "",
+      "release": "16.07.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/ore-factory-squad-2026-pc.jpg",
+      "logo": "images/logos/ore-factory-squad-2026-pc.png",
+      "video": "https://video.akamai.steamstatic.com/store_trailers/4210580/1445663987/9be5b5054a362ab690f8964e441e1b796a82380b/1781547370/microtrailer.mp4?t=1783004290",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/4210580",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/183591",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "log-riders-2026-pc": {
+      "id": "log-riders-2026-pc",
+      "name": "Log Riders",
+      "platform": "PC",
+      "size": "1 GB",
+      "hltb": "Main: 2",
+      "dev": "Bluespy Studios",
+      "pub": "Bluespy Studios",
+      "notes": "",
+      "release": "12.02.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/log-riders-2026-pc.jpg",
+      "logo": "images/logos/log-riders-2026-pc.png",
+      "video": "https://video.akamai.steamstatic.com/store_trailers/4082750/895213692/b41f72420d0284a96a2d91e3b447e16ffe8e8a19/1769642417/microtrailer.mp4?t=1769647111",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/4082750",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/181868",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "ecto-2026-pc": {
+      "id": "ecto-2026-pc",
+      "name": "Ecto",
+      "platform": "PC",
+      "size": "1 GB",
+      "hltb": "—",
+      "dev": "Dez Boyle",
+      "pub": "Dez Boyle",
+      "notes": "",
+      "release": "28.04.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/ecto-2026-pc.jpg",
+      "logo": "images/logos/ecto-2026-pc.png",
+      "video": "https://video.akamai.steamstatic.com/store_trailers/2256970/1768755594/de33f4337bbdc1ebfb6b5d1fbf39b6079dada482/1772820132/microtrailer.mp4?t=1773773966",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2256970",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/186891",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "pyramidion-2026-pc": {
+      "id": "pyramidion-2026-pc",
+      "name": "Pyramidion",
+      "platform": "PC",
+      "size": "2 GB",
+      "hltb": "—",
+      "dev": "TechDevAYDIN",
+      "pub": "TechDevAYDIN",
+      "notes": "",
+      "release": "21.10.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/pyramidion-2026-pc.jpg",
+      "logo": "images/logos/pyramidion-2026-pc.png",
+      "video": "https://video.akamai.steamstatic.com/store_trailers/4024600/904131745/ae632c6b37890696f08683d8d12a087b6e935532/1792655948/microtrailer.mp4?t=1792657659",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/4024600",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "backroom-company-2025-pc": {
+      "id": "backroom-company-2025-pc",
+      "name": "Backroom Company",
+      "platform": "PC",
+      "size": "5 GB",
+      "hltb": "—",
+      "dev": "Hypercent Inc.",
+      "pub": "Hypercent Inc.",
+      "notes": "",
+      "release": "29.07.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/backroom-company-2025-pc.jpg",
+      "logo": "images/logos/backroom-company-2025-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3010460",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/176427",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "rest-area-simulator-2026-pc": {
+      "id": "rest-area-simulator-2026-pc",
+      "name": "Rest Area Simulator",
+      "platform": "PC",
+      "size": "3 GB",
+      "hltb": "—",
+      "dev": "Oriseus Studios",
+      "pub": "PlayWay",
+      "notes": "",
+      "release": "24.04.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/rest-area-simulator-2026-pc.jpg",
+      "logo": "images/logos/rest-area-simulator-2026-pc.png",
+      "video": "https://video.akamai.steamstatic.com/store_trailers/3732960/180765479/8c37423ab6d70b0d36dd1933712fc70c577be6ae/1776176431/microtrailer.mp4?t=1776473117",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3732960",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Rest_Area_Simulator",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/191395",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "bureau-of-contacts-2025-pc": {
+      "id": "bureau-of-contacts-2025-pc",
+      "name": "Bureau of Contacts",
+      "platform": "PC",
+      "size": "15 GB",
+      "hltb": "+Extra: 4",
+      "dev": "MIROWIN",
+      "pub": "MIROWIN",
+      "notes": "",
+      "release": "12.04.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/bureau-of-contacts-2025-pc.jpg",
+      "logo": "images/logos/bureau-of-contacts-2025-pc.png",
+      "video": "https://video.akamai.steamstatic.com/store_trailers/2840210/733053/098ac91aee491a3990a06ee0f624edf12031fd3e/1750946526/microtrailer.mp4?t=1722335204",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2840210",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/147264",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "kunkun-defender-2-2025-pc": {
+      "id": "kunkun-defender-2-2025-pc",
+      "name": "Kunkun Defender 2",
+      "platform": "PC",
+      "size": "5 GB",
+      "hltb": "—",
+      "dev": "Seal",
+      "pub": "Seal",
+      "notes": "",
+      "release": "16.05.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/kunkun-defender-2-2025-pc.jpg",
+      "logo": "images/logos/kunkun-defender-2-2025-pc.png",
+      "video": "https://video.akamai.steamstatic.com/store_trailers/3585310/1638665877/a2ba9ac5e00ed3a1e667fcb62eb829549e28230e/1750461757/microtrailer.mp4?t=1746995490",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3585310",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "the-other-side-2025-pc": {
+      "id": "the-other-side-2025-pc",
+      "name": "The Other Side",
+      "platform": "PC",
+      "size": "20 GB",
+      "hltb": "—",
+      "dev": "Vectora Games",
+      "pub": "Vectora Games",
+      "notes": "",
+      "release": "",
+      "ea_release": "07.03.2025",
+      "screenshot": "images/screenshots/the-other-side-2025-pc.jpg",
+      "logo": "images/logos/the-other-side-2025-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2764750",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/The_Other_Side",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/186381",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -54603,7 +55035,18 @@
       "hela-of-mice-magic-2026-pc",
       "dumpster-gang-2026-pc",
       "path-of-exile-2013-pc",
-      "path-of-exile-2-2026-pc"
+      "path-of-exile-2-2026-pc",
+      "scrapscrap-2026-pc",
+      "waterpark-simulator-2026-pc",
+      "ore-factory-squad-2026-pc",
+      "log-riders-2026-pc",
+      "sketchy-s-contract-2026-pc",
+      "ecto-2026-pc",
+      "pyramidion-2026-pc",
+      "backroom-company-2025-pc",
+      "rest-area-simulator-2026-pc",
+      "bureau-of-contacts-2025-pc",
+      "kunkun-defender-2-2025-pc"
     ],
     "early-access": [
       "bellwright-2024-pc",
@@ -54721,7 +55164,8 @@
       "good-heavens-2026-pc",
       "drive-with-friends-2026-pc",
       "farmer-s-diary-2026-pc",
-      "trollheim-gnomes-2026-pc"
+      "trollheim-gnomes-2026-pc",
+      "the-other-side-2025-pc"
     ],
     "unreleased": [
       "paddle-cats-2026-pc",

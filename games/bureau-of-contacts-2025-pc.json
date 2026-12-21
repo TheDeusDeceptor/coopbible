@@ -1,0 +1,39 @@
+{
+  "id": "bureau-of-contacts-2025-pc",
+  "name": "Bureau of Contacts",
+  "platform": "PC",
+  "size": "15 GB",
+  "hltb": "+Extra: 4",
+  "dev": "MIROWIN",
+  "pub": "MIROWIN",
+  "notes": "",
+  "release": "12.04.2025",
+  "ea_release": "",
+  "screenshot": "images/screenshots/bureau-of-contacts-2025-pc.jpg",
+  "logo": "images/logos/bureau-of-contacts-2025-pc.png",
+  "video": "https://video.akamai.steamstatic.com/store_trailers/2840210/733053/098ac91aee491a3990a06ee0f624edf12031fd3e/1750946526/microtrailer.mp4?t=1722335204",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2840210",
+      "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/147264",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

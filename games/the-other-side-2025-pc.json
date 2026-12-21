@@ -1,0 +1,43 @@
+{
+  "id": "the-other-side-2025-pc",
+  "name": "The Other Side",
+  "platform": "PC",
+  "size": "20 GB",
+  "hltb": "—",
+  "dev": "Vectora Games",
+  "pub": "Vectora Games",
+  "notes": "",
+  "release": "",
+  "ea_release": "07.03.2025",
+  "screenshot": "images/screenshots/the-other-side-2025-pc.jpg",
+  "logo": "images/logos/the-other-side-2025-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2764750",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/The_Other_Side",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/186381",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

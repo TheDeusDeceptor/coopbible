@@ -1,0 +1,39 @@
+{
+  "id": "scrapscrap-2026-pc",
+  "name": "Scrapscrap",
+  "platform": "PC",
+  "size": "4 GB",
+  "hltb": "Main: 4",
+  "dev": "Maison Bap",
+  "pub": "Maison Bap",
+  "notes": "",
+  "release": "01.12.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/scrapscrap-2026-pc.jpg",
+  "logo": "images/logos/scrapscrap-2026-pc.png",
+  "video": "https://video.akamai.steamstatic.com/store_trailers/5279840/1112497070/8541c4166f218daff859ea871b07f6c90d4fadc1/1794372232/microtrailer.mp4?t=1794372899",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/5279840",
+      "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/194110",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

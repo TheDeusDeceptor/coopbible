@@ -1,0 +1,38 @@
+{
+  "id": "backroom-company-2025-pc",
+  "name": "Backroom Company",
+  "platform": "PC",
+  "size": "5 GB",
+  "hltb": "—",
+  "dev": "Hypercent Inc.",
+  "pub": "Hypercent Inc.",
+  "notes": "",
+  "release": "29.07.2025",
+  "ea_release": "",
+  "screenshot": "images/screenshots/backroom-company-2025-pc.jpg",
+  "logo": "images/logos/backroom-company-2025-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/3010460",
+      "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/176427",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}
