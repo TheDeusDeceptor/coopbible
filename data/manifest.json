@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-21T05:02:45Z",
+  "updated": "2026-12-21T05:35:49Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -19257,7 +19257,7 @@
       "dev": "CodeManu",
       "pub": "HypeTrain Digital",
       "notes": "",
-      "release": "",
+      "release": "2027",
       "ea_release": "23.05.2025",
       "screenshot": "images/screenshots/tinkerlands-2025-pc.jpg",
       "logo": "images/logos/tinkerlands-2025-pc.png",
@@ -19652,7 +19652,7 @@
       "dev": "Keepsake Games",
       "pub": "Keepsake Games",
       "notes": "",
-      "release": "",
+      "release": "2027",
       "ea_release": "19.09.2025",
       "screenshot": "images/screenshots/jump-space-2025-pc.jpg",
       "logo": "images/logos/jump-space-2025-pc.png",
@@ -19738,7 +19738,7 @@
       "dev": "WanadevStudio",
       "pub": "WanadevStudio",
       "notes": "",
-      "release": "",
+      "release": "Q4 2027",
       "ea_release": "23.10.2025",
       "screenshot": "images/screenshots/species-unknown-2025-pc.jpg",
       "logo": "images/logos/species-unknown-2025-pc.png",
@@ -19821,11 +19821,11 @@
       "platform": "PC",
       "size": "1.7 GB",
       "hltb": "Main: 9, +Extra: 19",
-      "dev": "TVT Co. Ltd., Ratata Arts",
+      "dev": "Ratata Arts",
       "pub": "Game Source Entertainment",
       "notes": "",
-      "release": "",
-      "ea_release": "18.09.2025",
+      "release": "14.10.2026",
+      "ea_release": "",
       "screenshot": "images/screenshots/ratatan-2025-pc.jpg",
       "logo": "images/logos/ratatan-2025-pc.png",
       "links": [
@@ -19856,7 +19856,8 @@
       },
       "series": null,
       "series_status": null,
-      "series_note": null
+      "series_note": null,
+      "video": "https://video.akamai.steamstatic.com/store_trailers/2949320/787956/b7bb9f5e4e41b6fe1f6aee3947e498651e1b60c6/1750952347/microtrailer.mp4?t=1732242637"
     },
     "scp-5k-2022-pc": {
       "id": "scp-5k-2022-pc",
@@ -19866,7 +19867,7 @@
       "hltb": "Main: 5, +Extra: 6",
       "dev": "Affray Interactive",
       "pub": "Balor Games",
-      "notes": "",
+      "notes": "Last update was over 1 year ago",
       "release": "",
       "ea_release": "22.02.2022",
       "screenshot": "images/screenshots/scp-5k-2022-pc.jpg",
@@ -20473,39 +20474,6 @@
       "series_status": null,
       "series_note": null
     },
-    "varthos-heir-to-the-throne-2025-pc": {
-      "id": "varthos-heir-to-the-throne-2025-pc",
-      "name": "Varthos: Heir to the Throne",
-      "platform": "PC",
-      "size": "15 GB",
-      "hltb": "—",
-      "dev": "Nightshift Game Development",
-      "pub": "Nightshift Game Development, Three River Games",
-      "notes": "",
-      "release": "",
-      "ea_release": "16.12.2025",
-      "screenshot": "images/screenshots/varthos-heir-to-the-throne-2025-pc.jpg",
-      "logo": "images/logos/varthos-heir-to-the-throne-2025-pc.png",
-      "links": [
-        {
-          "label": "Steam",
-          "url": "https://store.steampowered.com/app/3065870",
-          "icon": "steam"
-        }
-      ],
-      "alt_names": [],
-      "dlc": [],
-      "flags": {
-        "installed": false,
-        "localCoop": false,
-        "authRequired": false,
-        "ownedSteam": false,
-        "gamepass": false
-      },
-      "series": null,
-      "series_status": null,
-      "series_note": null
-    },
     "atlas-2018-pc": {
       "id": "atlas-2018-pc",
       "name": "Atlas",
@@ -20514,7 +20482,7 @@
       "hltb": "Main: 18",
       "dev": "Grapeshot Games, Instinct Games",
       "pub": "Grapeshot Games, Snail Games USA",
-      "notes": "",
+      "notes": "Last update was over 3 years ago",
       "release": "",
       "ea_release": "22.12.2018",
       "screenshot": "images/screenshots/atlas-2018-pc.jpg",
@@ -20552,7 +20520,7 @@
       "hltb": "Main: 1",
       "dev": "Grump Dog Games",
       "pub": "Grump Dog Games",
-      "notes": "",
+      "notes": "Last update was over 3 years ago.",
       "release": "",
       "ea_release": "21.10.2022",
       "screenshot": "images/screenshots/dead-containment-2022-pc.jpg",
@@ -20753,7 +20721,7 @@
       "dev": "Rantabl",
       "pub": "Rantabl",
       "notes": "",
-      "release": "",
+      "release": "24.10.2026",
       "ea_release": "24.10.2025",
       "screenshot": "images/screenshots/urbex-murder-2025-pc.jpg",
       "logo": "images/logos/urbex-murder-2025-pc.png",
@@ -20856,7 +20824,7 @@
       "hltb": "—",
       "dev": "Monday Squid",
       "pub": "Monday Squid",
-      "notes": "",
+      "notes": "Last update was over 1 year ago.",
       "release": "",
       "ea_release": "13.11.2025",
       "screenshot": "images/screenshots/robbing-time-2025-pc.jpg",
@@ -21193,7 +21161,7 @@
         "installed": false,
         "localCoop": false,
         "authRequired": false,
-        "ownedSteam": false,
+        "ownedSteam": true,
         "gamepass": false
       },
       "series": null,
@@ -21626,7 +21594,7 @@
         "installed": false,
         "localCoop": false,
         "authRequired": false,
-        "ownedSteam": false,
+        "ownedSteam": true,
         "gamepass": false
       },
       "series": null,
@@ -21679,7 +21647,7 @@
       "hltb": "—",
       "dev": "Kyle's Garage",
       "pub": "Kyle's Garage",
-      "notes": "",
+      "notes": "Last update was over 2 years ago.",
       "release": "",
       "ea_release": "27.08.2021",
       "screenshot": "images/screenshots/obsideo-2021-pc.jpg",
@@ -22098,7 +22066,7 @@
       "dev": "FiftyEight Studios",
       "pub": "FiftyEight Studios",
       "notes": "",
-      "release": "2026",
+      "release": "Q1 2027",
       "ea_release": "30.01.2026",
       "screenshot": "images/screenshots/dig-island-2026-pc.jpg",
       "logo": "images/logos/dig-island-2026-pc.png",
@@ -22866,7 +22834,7 @@
       "dev": "Moon",
       "pub": "Moon",
       "notes": "",
-      "release": "",
+      "release": "27.10.2026",
       "ea_release": "15.04.2026",
       "screenshot": "images/screenshots/hatters-2026-pc.jpg",
       "logo": "images/logos/hatters-2026-pc.png",
@@ -22875,11 +22843,6 @@
           "label": "Steam",
           "url": "https://store.steampowered.com/app/3612660",
           "icon": "steam"
-        },
-        {
-          "label": "PCGW",
-          "url": "https://www.pcgamingwiki.com/wiki/Zero_Punctuation%3A_Hatfall_-_Hatters_Gonna_Hat_Edition",
-          "icon": "pcgw"
         },
         {
           "label": "HLTB",
@@ -22898,7 +22861,8 @@
       },
       "series": null,
       "series_status": null,
-      "series_note": null
+      "series_note": null,
+      "video": "https://video.akamai.steamstatic.com/store_trailers/3612660/31018922/536b264822aa2f55d2dfc817b962e7e87b28b75f/1764698579/microtrailer.mp4?t=1764792399"
     },
     "codex-mortis-2026-pc": {
       "id": "codex-mortis-2026-pc",
@@ -23858,7 +23822,7 @@
       "hltb": "Main: 7, +Extra: 8",
       "dev": "Systemic Reaction",
       "pub": "Systemic Reaction",
-      "notes": "",
+      "notes": "Last update was over 4 years ago (also game is not avalible for purchase anymore).",
       "release": "",
       "ea_release": "13.10.2020",
       "screenshot": "images/screenshots/second-extinction-2020-pc.jpg",
@@ -53309,7 +53273,7 @@
       "release": "",
       "ea_release": "07.12.2026",
       "screenshot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/ec9c08b2e7435e1f7e3df68bd214896199cacdf1/ss_ec9c08b2e7435e1f7e3df68bd214896199cacdf1.1920x1080.jpg?t=1796652202",
-      "logo": "",
+      "logo": "images/logos/trollheim-gnomes-2026-pc.png",
       "links": [
         {
           "label": "Steam",
@@ -54516,6 +54480,39 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "varthos-heir-to-the-throne-2026-pc": {
+      "id": "varthos-heir-to-the-throne-2026-pc",
+      "name": "Varthos: Heir to the Throne",
+      "platform": "PC",
+      "size": "15 GB",
+      "hltb": "—",
+      "dev": "Nightshift Game Development",
+      "pub": "Nightshift Game Development, Three River Games",
+      "notes": "",
+      "release": "10.12.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/varthos-heir-to-the-throne-2025-pc.jpg",
+      "logo": "images/logos/varthos-heir-to-the-throne-2025-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3065870",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -55046,7 +55043,11 @@
       "backroom-company-2025-pc",
       "rest-area-simulator-2026-pc",
       "bureau-of-contacts-2025-pc",
-      "kunkun-defender-2-2025-pc"
+      "kunkun-defender-2-2025-pc",
+      "ratatan-2025-pc",
+      "varthos-heir-to-the-throne-2026-pc",
+      "urbex-murder-2025-pc",
+      "hatters-2026-pc"
     ],
     "early-access": [
       "bellwright-2024-pc",
@@ -55064,7 +55065,6 @@
       "vein-2025-pc",
       "species-unknown-2025-pc",
       "titan-quest-ii-2025-pc",
-      "ratatan-2025-pc",
       "scp-5k-2022-pc",
       "grounded-2-2025-pc",
       "whiskerwood-2025-pc",
@@ -55078,14 +55078,12 @@
       "starrupture-2027-pc",
       "alpha-response-2024-pc",
       "sapiens-2022-pc",
-      "varthos-heir-to-the-throne-2025-pc",
       "atlas-2018-pc",
       "dead-containment-2022-pc",
       "dungeon-crowley-2018-pc",
       "la-quimera-2025-pc",
       "war-islands-a-co-op-adventure-2020-pc",
       "solar-purge-2020-pc",
-      "urbex-murder-2025-pc",
       "cloak-and-coin-2025-pc",
       "cure-a-hospital-simulator-2025-pc",
       "robbing-time-2025-pc",
@@ -55096,7 +55094,6 @@
       "crab-champions-2023-pc",
       "beavers-be-dammed-2018-pc",
       "wild-woods-2024-pc",
-      "sketchy-s-contract-2026-pc",
       "interstellar-marines-2013-pc",
       "nightingale-2024-pc",
       "lost-rift-2025-pc",
@@ -55129,7 +55126,6 @@
       "another-try-2-2025-pc",
       "nested-lands-2026-pc",
       "everwind-2026-pc",
-      "hatters-2026-pc",
       "farever-2026-pc",
       "deep-rock-galactic-rogue-core-2026-pc",
       "sledding-game-2026-pc",

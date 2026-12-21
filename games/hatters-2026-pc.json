@@ -7,7 +7,7 @@
   "dev": "Moon",
   "pub": "Moon",
   "notes": "",
-  "release": "",
+  "release": "27.10.2026",
   "ea_release": "15.04.2026",
   "screenshot": "images/screenshots/hatters-2026-pc.jpg",
   "logo": "images/logos/hatters-2026-pc.png",
@@ -16,11 +16,6 @@
       "label": "Steam",
       "url": "https://store.steampowered.com/app/3612660",
       "icon": "steam"
-    },
-    {
-      "label": "PCGW",
-      "url": "https://www.pcgamingwiki.com/wiki/Zero_Punctuation%3A_Hatfall_-_Hatters_Gonna_Hat_Edition",
-      "icon": "pcgw"
     },
     {
       "label": "HLTB",
@@ -39,5 +34,6 @@
   },
   "series": null,
   "series_status": null,
-  "series_note": null
+  "series_note": null,
+  "video": "https://video.akamai.steamstatic.com/store_trailers/3612660/31018922/536b264822aa2f55d2dfc817b962e7e87b28b75f/1764698579/microtrailer.mp4?t=1764792399"
 }
