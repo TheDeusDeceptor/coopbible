@@ -1,0 +1,43 @@
+{
+  "id": "code-vein-ii-2026-pc",
+  "name": "Code Vein II",
+  "platform": "PC",
+  "size": "70 GB",
+  "hltb": "Main: 32, +Extra: 44",
+  "dev": "Bandai Namco",
+  "pub": "Bandai Namco",
+  "notes": "",
+  "release": "29.01.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/code-vein-ii-2026-pc.jpg",
+  "logo": "images/logos/code-vein-ii-2026-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2362060",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Code_Vein_II",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/169252",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

@@ -1,0 +1,43 @@
+{
+  "id": "code-vein-2019-pc",
+  "name": "Code Vein",
+  "platform": "PC",
+  "size": "35 GB",
+  "hltb": "Main: 27, +Extra: 36",
+  "dev": "Bandai Namco",
+  "pub": "Bandai Namco",
+  "notes": "",
+  "release": "26.09.2019",
+  "ea_release": "",
+  "screenshot": "images/screenshots/code-vein-2019-pc.jpg",
+  "logo": "images/logos/code-vein-2019-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/678960",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Code_Vein",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/46470",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": true,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}
