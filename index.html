@@ -5157,26 +5157,32 @@ async function parseUpdaterOne(it, myToken, isBatch, myRunId){
         it.srcStatus.pcgw = 'skip:' + skipReason;
       } else {
         try{
-          let pageTitle = pcgwPageCur;
-          if(!pageTitle){
+          let pageTitle = pcgwPageCur, wt = '';
+          if(pageTitle){
+            wt = await updExecWithRetry(() => pcgwGetWikitext(pageTitle), myToken, isBatch, myRunId);
+            if(parseAborted()) return;
+            if(!wt || /^#redirect\b/i.test(wt.trim())) pageTitle = '';
+          } else {
             const hits = await updExecWithRetry(() => pcgwSearch(it.name), myToken, isBatch, myRunId);
             if(parseAborted()) return;
             if(hits && hits.length){
-              let best = hits[0], bestS = -Infinity;
-              for(const h of hits){
-                const s = scoreCandidate(h.title, '', '', it.name, it.platform, it.cur.release);
-                if(s > bestS){ bestS = s; best = h; }
+              const cands = hits
+                .map(h => ({ title: h.title, s: scoreCandidate(h.title, '', '', it.name, it.platform, it.cur.release) }))
+                .filter(x => x.s >= 0.45)
+                .sort((a, b) => b.s - a.s)
+                .slice(0, 3);
+              for(const c of cands){
+                const candWt = await updExecWithRetry(() => pcgwGetWikitext(c.title), myToken, isBatch, myRunId);
+                if(parseAborted()) return;
+                if(pcgwIsUsablePage(candWt)){ pageTitle = c.title; wt = candWt; break; }
               }
-              if(bestS >= 0.45) pageTitle = best.title;
             }
           }
-          if(pageTitle){
-            const wt = await updExecWithRetry(() => pcgwGetWikitext(pageTitle), myToken, isBatch, myRunId);
-            if(parseAborted()) return;
+          if(pageTitle && wt){
             const pf = pcgwMapToFields(wt);
             const psizes = pcgwExtractSizes(wt);
             if(!isConsole) for(const sz of psizes) updAddPill(pills, 'size', 'pcgw', sz);
-            if(pf.release) updAddPill(pills, 'release', 'pcgw', pf.release);
+            for(const dt of pcgwExtractDates(wt)) updAddPill(pills, 'release', 'pcgw', dt);
             if(pf.dev) updAddPill(pills, 'dev', 'pcgw', pf.dev);
             if(pf.pub) updAddPill(pills, 'pub', 'pcgw', pf.pub);
             if(pcOnly){
@@ -5817,18 +5823,51 @@ function corsfixFetchTimed(target, ms = 15000){
   ]);
 }
 async function pcgwSearch(name){
-  const target = 'https://www.pcgamingwiki.com/w/api.php?action=query&list=search&srsearch=' + encodeURIComponent(name) + '&srlimit=5&format=json';
-  const res = await corsfixFetchTimed(target);
-  if(!res.ok) throw new Error('search HTTP ' + res.status);
-  const data = await res.json();
-  return (data.query && data.query.search) || [];
+  const cleanQ = String(name || '').replace(/[®™©℗]/g, '').replace(/\s+/g, ' ').trim();
+  if(!cleanQ) return [];
+  const searchUrl = 'https://www.pcgamingwiki.com/w/api.php?action=query&list=search&srsearch=' + encodeURIComponent(cleanQ) + '&srlimit=10&format=json';
+  const openUrl = 'https://www.pcgamingwiki.com/w/api.php?action=opensearch&search=' + encodeURIComponent(cleanQ) + '&limit=8&redirects=resolve&format=json';
+  const [sRes, oRes] = await Promise.allSettled([corsfixFetchTimed(searchUrl), corsfixFetchTimed(openUrl)]);
+  const merged = [], seen = new Set();
+  const addTitle = (title) => {
+    const t = String(title || '').trim();
+    if(!t || /\/|\(disambiguation\)$/i.test(t)) return;
+    const k = t.toLowerCase();
+    if(seen.has(k)) return;
+    seen.add(k);
+    merged.push({ title: t });
+  };
+  let anyOk = false, lastErr = null;
+  if(oRes.status === 'fulfilled'){
+    if(oRes.value.ok){
+      anyOk = true;
+      const oData = await oRes.value.json().catch(() => null);
+      if(Array.isArray(oData) && Array.isArray(oData[1])) oData[1].forEach(addTitle);
+    } else lastErr = new Error('opensearch HTTP ' + oRes.value.status);
+  } else lastErr = oRes.reason;
+  if(sRes.status === 'fulfilled'){
+    if(sRes.value.ok){
+      anyOk = true;
+      const sData = await sRes.value.json().catch(() => null);
+      ((sData && sData.query && sData.query.search) || []).forEach(h => addTitle(h && h.title));
+    } else lastErr = new Error('search HTTP ' + sRes.value.status);
+  } else lastErr = sRes.reason;
+  if(!anyOk) throw (lastErr || new Error('PCGW search failed'));
+  return merged;
 }
 async function pcgwGetWikitext(pageTitle){
-  const target = 'https://www.pcgamingwiki.com/w/api.php?action=parse&page=' + encodeURIComponent(pageTitle) + '&prop=wikitext&format=json';
+  const target = 'https://www.pcgamingwiki.com/w/api.php?action=parse&page=' + encodeURIComponent(pageTitle) + '&redirects=1&prop=wikitext&format=json';
   const res = await corsfixFetchTimed(target);
   if(!res.ok) throw new Error('page HTTP ' + res.status);
   const data = await res.json();
   return (data.parse && data.parse.wikitext && data.parse.wikitext['*']) || '';
+}
+function pcgwIsUsablePage(wt){
+  if(!wt) return false;
+  const trimmed = wt.trim();
+  if(/^#redirect\b/i.test(trimmed)) return false;
+  if(/\{\{\s*disambig/i.test(trimmed)) return false;
+  return /\{\{\s*(?:Infobox game|System requirements|Availability)/i.test(trimmed);
 }
 function pcgwExtractTemplateField(wikitext, field){
   const re = new RegExp('\\{\\{\\s*Infobox game\\/row\\/' + field + '\\s*\\|\\s*([^\\}\\|]+?)\\s*(?:\\||\\}\\})', 'gi');
@@ -5839,61 +5878,138 @@ function pcgwExtractTemplateField(wikitext, field){
   }
   return out;
 }
-function pcgwExtractDates(wikitext){
-  const re = /\{\{\s*Infobox game\/row\/date\s*\|\s*([^\|\}]+?)\s*\|\s*([^\|\}]+?)\s*(?:\||\}\})/gi;
-  const winDates = [], otherDates = []; let m;
-  while((m = re.exec(wikitext)) !== null){
-    const os = m[1].trim();
-    const raw = m[2].trim();
-    const bucket = /windows|\bpc\b/i.test(os) ? winDates : otherDates;
-    const dm = /^(\d{4})-(\d{2})-(\d{2})$/.exec(raw);
-    if(dm){
-      bucket.push(dm[3] + '.' + dm[2] + '.' + dm[1]);
-      continue;
-    }
-    const ymOnly = /^(?:[A-Za-z]+\s+)?(\d{4})$/.exec(raw) || /^(\d{4})-\d{2}$/.exec(raw);
-    if(ymOnly){
-      bucket.push(ymOnly[1]);
-      continue;
-    }
-    const qYr = !/(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i.test(raw) && /\b(19\d{2}|20\d{2}|2100)\b/.exec(raw);
-    if(qYr){ bucket.push(qYr[1]); continue; }
-    if(/\b\d{1,2}\b/.test(raw) && /\b\d{4}\b/.test(raw)){
-      const d = new Date(raw);
-      if(!isNaN(d.getTime())){
-        bucket.push(String(d.getDate()).padStart(2,'0') + '.' + String(d.getMonth()+1).padStart(2,'0') + '.' + d.getFullYear());
-      }
-    }
+function pcgwCleanWikiVal(s){
+  return String(s || '')
+    .replace(/<!--[\s\S]*?-->/g, '')
+    .replace(/<ref[^>]*>[\s\S]*?<\/ref>/gi, '')
+    .replace(/<ref[^>]*\/>/gi, '')
+    .replace(/\[\[(?:[^\]|]+\|)?([^\]]+)\]\]/g, '$1')
+    .replace(/\{\{\s*(?:circa|c\.)\s*\}\}/gi, '')
+    .replace(/\{\{\s*(?:ref|efn|note|tooltip|cite[^|}]*)\b[^}]*\}\}/gi, '')
+    .replace(/\{\{[^|{}]+\|([^{}]+)\}\}/g, '$1')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+function pcgwSplitTopArgs(inner){
+  const args = [];
+  let cur = '', dCurly = 0, dSq = 0;
+  for(let i = 0; i < inner.length; i++){
+    const c = inner[i], n = inner[i + 1];
+    if(c === '{' && n === '{'){ dCurly++; cur += '{{'; i++; continue; }
+    if(c === '}' && n === '}' && dCurly > 0){ dCurly--; cur += '}}'; i++; continue; }
+    if(c === '[' && n === '['){ dSq++; cur += '[['; i++; continue; }
+    if(c === ']' && n === ']' && dSq > 0){ dSq--; cur += ']]'; i++; continue; }
+    if(c === '|' && dCurly === 0 && dSq === 0){ args.push(cur); cur = ''; continue; }
+    cur += c;
   }
-  return [...winDates, ...otherDates];
+  args.push(cur);
+  return args;
+}
+function pcgwTemplateCalls(wikitext, nameRe){
+  const out = [], s = String(wikitext || '');
+  let m;
+  nameRe.lastIndex = 0;
+  while((m = nameRe.exec(s)) !== null){
+    let i = m.index + m[0].length, depth = 1;
+    const start = i;
+    while(i < s.length && depth > 0){
+      if(s[i] === '{' && s[i + 1] === '{'){ depth++; i += 2; continue; }
+      if(s[i] === '}' && s[i + 1] === '}'){ depth--; if(depth === 0) break; i += 2; continue; }
+      i++;
+    }
+    if(depth === 0) out.push(pcgwSplitTopArgs(s.slice(start, i)));
+  }
+  return out;
+}
+function pcgwParseDateStr(raw){
+  let s = pcgwCleanWikiVal(raw);
+  if(!s) return '';
+  s = s.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+  if(!s) return '';
+  if(/^to\s+be\s+announced$|^tba$/i.test(s)) return 'TBA';
+  if(/^tbd$|^to\s+be\s+determined$/i.test(s)) return 'TBD';
+  if(/^coming\s+soon$|^soon$/i.test(s)) return 'Soon';
+  const dm = /\b(\d{4})-(\d{2})-(\d{2})\b/.exec(s);
+  if(dm) return dm[3] + '.' + dm[2] + '.' + dm[1];
+  const dmy = /\b(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+),?\s+(\d{4})\b/.exec(s);
+  if(dmy && REL_MONTHS[dmy[2].toLowerCase()]){
+    return String(dmy[1]).padStart(2,'0') + '.' + String(REL_MONTHS[dmy[2].toLowerCase()]).padStart(2,'0') + '.' + dmy[3];
+  }
+  const mdy = /\b([A-Za-z]+)\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})\b/.exec(s);
+  if(mdy && REL_MONTHS[mdy[1].toLowerCase()]){
+    return String(mdy[2]).padStart(2,'0') + '.' + String(REL_MONTHS[mdy[1].toLowerCase()]).padStart(2,'0') + '.' + mdy[3];
+  }
+  const ym = /^(\d{4})-(\d{2})$/.exec(s);
+  if(ym) return ym[1];
+  const monY = /\b([A-Za-z]+)\s*,?\s*(19\d{2}|20\d{2}|2100)\b/.exec(s);
+  if(monY && REL_MONTHS[monY[1].toLowerCase()]) return monY[1] + ' ' + monY[2];
+  const qY = /\bQ([1-4])\s*[-/]?\s*(19\d{2}|20\d{2}|2100)\b/i.exec(s);
+  if(qY) return 'Q' + qY[1] + ' ' + qY[2];
+  const yr = /\b(19\d{2}|20\d{2}|2100)\b/.exec(s);
+  return yr ? yr[1] : '';
+}
+function pcgwExtractDates(wikitext){
+  const winDates = [], otherDates = [];
+  const addUnique = (arr, v) => { if(v && !arr.includes(v)) arr.push(v); };
+  for(const args of pcgwTemplateCalls(wikitext, /\{\{\s*Infobox game\/row\/date\s*\|/gi)){
+    if(args.length < 2) continue;
+    const os = pcgwCleanWikiVal(args[0]);
+    const parsed = pcgwParseDateStr(args[1]);
+    if(!parsed) continue;
+    const bucket = /windows|\bpc\b|steam|gog|epic|ea\b|ubisoft|retail|digital/i.test(os) ? winDates : otherDates;
+    addUnique(bucket, parsed);
+  }
+  const out = [...winDates];
+  for(const d of otherDates) addUnique(out, d);
+  return out;
 }
 function pcgwParseSizeStr(raw){
-  const sz = String(raw || '').match(/(\d+(?:[.,]\d+)*)\s*(GB|MB|TB)\b/i);
+  const cleaned = pcgwCleanWikiVal(raw);
+  const sz = cleaned.match(/(\d+(?:[.,]\d+)*)\s*(GiB|MiB|TiB|KiB|GB|MB|TB|KB)\b/i);
   if(!sz) return '';
   let numStr = sz[1];
   if(/^\d{1,3}(?:,\d{3})+(?:\.\d+)?$/.test(numStr)) numStr = numStr.replace(/,/g, '');
   else numStr = numStr.replace(',', '.');
   let num = parseFloat(numStr);
-  if(!isFinite(num)) return '';
-  let unit = sz[2].toUpperCase();
+  if(!isFinite(num) || num <= 0) return '';
+  let unit = sz[2].toUpperCase().replace('IB', 'B');
   if(unit === 'MB' && num >= 100){ num = num / 1024; unit = 'GB'; }
   return (Math.round(num * 10) / 10) + ' ' + unit;
 }
 function pcgwExtractSizes(wikitext){
-  const out = [];
-  const addFromRe = (re) => {
-    let m;
-    while((m = re.exec(wikitext)) !== null){
-      const parsed = pcgwParseSizeStr(m[1].trim());
-      if(parsed){
-        if(!out.some(x => x.toLowerCase() === parsed.toLowerCase())) out.push(parsed);
-        break;
+  const winSizes = [], otherSizes = [];
+  const addUnique = (arr, v) => { if(v && !arr.some(x => x.toLowerCase() === v.toLowerCase())) arr.push(v); };
+  for(const args of pcgwTemplateCalls(wikitext, /\{\{\s*System requirements\s*\|/gi)){
+    let osFam = '';
+    const mins = [], recs = [];
+    for(const arg of args){
+      const eq = arg.indexOf('=');
+      if(eq < 0) continue;
+      const k = arg.slice(0, eq).trim().toLowerCase();
+      const v = arg.slice(eq + 1).trim();
+      if(k === 'osfamily' || k === 'platform') osFam = pcgwCleanWikiVal(v);
+      else if(/^(?:alt\d*)?min(?:hd|hdd|ssd|disk|storage|space)$/.test(k)){
+        const p = pcgwParseSizeStr(v); if(p) mins.push(p);
+      } else if(/^(?:alt\d*)?rec(?:hd|hdd|ssd|disk|storage|space)$/.test(k)){
+        const p = pcgwParseSizeStr(v); if(p) recs.push(p);
       }
     }
-  };
-  addFromRe(/\|minHD\s*=\s*([^\|\}\n]+)/gi);
-  addFromRe(/\|recHD\s*=\s*([^\|\}\n]+)/gi);
-  return out;
+    const bucket = (!osFam || /windows|\bpc\b/i.test(osFam)) ? winSizes : otherSizes;
+    for(const p of mins) addUnique(bucket, p);
+    for(const p of recs) addUnique(bucket, p);
+  }
+  if(winSizes.length) return winSizes;
+  if(otherSizes.length) return otherSizes;
+  const fallback = [];
+  for(const re of [/\|(?:alt\d*)?min(?:HD|HDD|SSD|Disk|Storage|Space)\s*=\s*([^\n]+)/gi, /\|(?:alt\d*)?rec(?:HD|HDD|SSD|Disk|Storage|Space)\s*=\s*([^\n]+)/gi]){
+    let m;
+    while((m = re.exec(wikitext)) !== null){
+      const p = pcgwParseSizeStr(m[1]);
+      if(p) addUnique(fallback, p);
+    }
+  }
+  return fallback;
 }
 function pcgwExtractSize(wikitext){
   return pcgwExtractSizes(wikitext)[0] || '';
@@ -7927,8 +8043,8 @@ function openEditor(g, opts){
             <button type="button" class="go-btn" id="parse-go">GO</button>
           </div>
           <div class="quick-parse-bar">
-            <input type="text" id="qp-steam" placeholder="Steam URL or App ID…" autocomplete="off" spellcheck="false">
-            <input type="text" id="qp-pcgw"  placeholder="PCGW URL or page name…" autocomplete="off" spellcheck="false">
+            <input type="text" id="qp-steam" value="${esc(steamLinkOf(draft))}" placeholder="Steam URL or App ID…" autocomplete="off" spellcheck="false">
+            <input type="text" id="qp-pcgw"  value="${esc(pcgwLinkOf(draft))}" placeholder="PCGW URL or page name…" autocomplete="off" spellcheck="false">
           </div>
         </div>
         <div class="ed-cols">
@@ -9282,6 +9398,10 @@ function renderVariantPills(results){
         for(const sz of r.sizes) if(sz) pairs.push({ src, val: sz });
         continue;
       }
+      if(field === 'release' && Array.isArray(r.dates) && r.dates.length){
+        for(const dt of r.dates) if(dt) pairs.push({ src, val: dt });
+        continue;
+      }
       if(!r.fields || r.fields[field] === undefined) continue;
       const val = r.fields[field];
       if(val === null || val === undefined || val === '') continue;
@@ -9471,23 +9591,29 @@ async function runParse(){
     ranPcgw = true;
     try{
       const linked = parsePcgwInput(modalSlot.querySelector('#qp-pcgw')?.value || '');
-      let pageTitle;
-      if(linked){ pageTitle = linked; }
-      else {
+      let pageTitle = '', wt = '';
+      if(linked){
+        pageTitle = linked;
+        wt = await pcgwGetWikitext(pageTitle);
+        if(modalSlot._sessionId !== parseSession) return;
+        if(!wt || /^#redirect\b/i.test(wt.trim())){ results.pcgw = { fields:{} }; setSrcDot(dots.pcgw, 'notfound'); return; }
+      } else {
         const hits = await pcgwSearch(qName);
         if(modalSlot._sessionId !== parseSession) return;
         if(!hits || !hits.length){ results.pcgw = { fields:{} }; setSrcDot(dots.pcgw, 'notfound'); return; }
-        let best = hits[0], bestScore = -Infinity;
-        for(const h of hits){
-          const s = scoreCandidate(h.title, '', '', qName, formPlatform, formRelease);
-          if(s > bestScore){ bestScore = s; best = h; }
+        const pcgwCands = hits
+          .map(h => ({ title: h.title, s: scoreCandidate(h.title, '', '', qName, formPlatform, formRelease) }))
+          .filter(x => x.s >= 0.45)
+          .sort((a, b) => b.s - a.s)
+          .slice(0, 3);
+        for(const c of pcgwCands){
+          const candWt = await pcgwGetWikitext(c.title);
+          if(modalSlot._sessionId !== parseSession) return;
+          if(pcgwIsUsablePage(candWt)){ pageTitle = c.title; wt = candWt; break; }
         }
-        if(bestScore < 0.45){ results.pcgw = { fields:{} }; setSrcDot(dots.pcgw, 'notfound'); return; }
-        pageTitle = best.title;
+        if(!pageTitle){ results.pcgw = { fields:{} }; setSrcDot(dots.pcgw, 'notfound'); return; }
       }
-      const wt = await pcgwGetWikitext(pageTitle);
-      if(modalSlot._sessionId !== parseSession) return;
-      results.pcgw = { fields: pcgwMapToFields(wt), sizes: pcgwExtractSizes(wt), page: pageTitle };
+      results.pcgw = { fields: pcgwMapToFields(wt), dates: pcgwExtractDates(wt), sizes: pcgwExtractSizes(wt), page: pageTitle };
       setSrcDot(dots.pcgw, 'found');
       if(pageTitle && nameInput && !nameInput.value.trim()){
         nameInput.value = pageTitle.replace(/_/g, ' ');
