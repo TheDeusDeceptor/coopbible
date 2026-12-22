@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/loving-deads-the-house-of-the-dead-ex-2008-arcade.jpg",
   "logo": "images/logos/loving-deads-the-house-of-the-dead-ex-2008-arcade.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/158616",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

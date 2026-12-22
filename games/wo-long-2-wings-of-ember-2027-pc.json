@@ -2,7 +2,7 @@
   "id": "wo-long-2-wings-of-ember-2027-pc",
   "name": "Wo Long 2: Wings of Ember",
   "platform": "PC",
-  "size": "",
+  "size": "95 GB",
   "hltb": "—",
   "dev": "KOEI TECMO",
   "pub": "KOEI TECMO",
@@ -17,6 +17,16 @@
       "label": "Steam",
       "url": "https://store.steampowered.com/app/4507990",
       "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/187164",
+      "icon": "hltb"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Wo_Long_2%3A_Wings_of_Ember",
+      "icon": "pcgw"
     }
   ],
   "alt_names": [],

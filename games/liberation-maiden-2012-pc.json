@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/liberation-maiden-2012-pc.jpg",
   "logo": "images/logos/liberation-maiden-2012-pc.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/5291",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

@@ -2,7 +2,7 @@
   "id": "zombie-revenge-1999-dreamcast",
   "name": "Zombie Revenge",
   "platform": "Dreamcast",
-  "size": "",
+  "size": "0.2 GB",
   "hltb": "Main: 1, +Extra: 3",
   "dev": "Data East",
   "pub": "SEGA",
@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/zombie-revenge-1999-dreamcast.jpg",
   "logo": "images/logos/zombie-revenge-1999-dreamcast.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/11577",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

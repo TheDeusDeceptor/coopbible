@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/the-house-of-the-dead-scarlet-dawn-2018-arcade.jpg",
   "logo": "images/logos/the-house-of-the-dead-scarlet-dawn-2018-arcade.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/68155",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

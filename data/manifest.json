@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-22T05:37:36Z",
+  "updated": "2026-12-22T05:49:31Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -23975,6 +23975,11 @@
           "label": "Steam",
           "url": "https://store.steampowered.com/app/2593980",
           "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/168796",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -26096,6 +26101,11 @@
           "label": "Steam",
           "url": "https://store.steampowered.com/app/1792460",
           "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/130999",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -45082,7 +45092,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/zombie-hunters-2005-ps2.jpg",
       "logo": "images/logos/zombie-hunters-2005-ps2.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/26046",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -46326,7 +46342,7 @@
       "id": "wo-long-2-wings-of-ember-2027-pc",
       "name": "Wo Long 2: Wings of Ember",
       "platform": "PC",
-      "size": "",
+      "size": "95 GB",
       "hltb": "—",
       "dev": "KOEI TECMO",
       "pub": "KOEI TECMO",
@@ -46341,6 +46357,16 @@
           "label": "Steam",
           "url": "https://store.steampowered.com/app/4507990",
           "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/187164",
+          "icon": "hltb"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Wo_Long_2%3A_Wings_of_Ember",
+          "icon": "pcgw"
         }
       ],
       "alt_names": [],
@@ -47343,6 +47369,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Resident_Evil_Veronica",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/186985",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -47362,7 +47393,7 @@
       "id": "ninja-gaiden-black-2005-xbox",
       "name": "Ninja Gaiden Black",
       "platform": "XBOX",
-      "size": "",
+      "size": "7.3 GB",
       "hltb": "Main: 16, +Extra: 25",
       "dev": "Team Ninja",
       "pub": "Tecmo",
@@ -47371,7 +47402,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/ninja-gaiden-black-2005-xbox.jpg",
       "logo": "images/logos/ninja-gaiden-black-2005-xbox.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6624",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -47787,7 +47824,7 @@
       "id": "zombie-revenge-1999-dreamcast",
       "name": "Zombie Revenge",
       "platform": "Dreamcast",
-      "size": "",
+      "size": "0.2 GB",
       "hltb": "Main: 1, +Extra: 3",
       "dev": "Data East",
       "pub": "SEGA",
@@ -47796,7 +47833,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/zombie-revenge-1999-dreamcast.jpg",
       "logo": "images/logos/zombie-revenge-1999-dreamcast.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/11577",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -47910,7 +47953,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/loving-deads-the-house-of-the-dead-ex-2008-arcade.jpg",
       "logo": "images/logos/loving-deads-the-house-of-the-dead-ex-2008-arcade.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/158616",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -47937,7 +47986,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/the-house-of-the-dead-scarlet-dawn-2018-arcade.jpg",
       "logo": "images/logos/the-house-of-the-dead-scarlet-dawn-2018-arcade.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/68155",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -49191,7 +49246,13 @@
       "ea_release": "",
       "screenshot": "images/screenshots/liberation-maiden-2012-pc.jpg",
       "logo": "images/logos/liberation-maiden-2012-pc.png",
-      "links": [],
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/5291",
+          "icon": "hltb"
+        }
+      ],
       "alt_names": [],
       "dlc": [],
       "flags": {
@@ -51036,6 +51097,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Medal_of_Honor_Pacific_Assault",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/5787",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -53667,7 +53733,7 @@
       "name": "Vindictus: Defying Fate",
       "platform": "PC",
       "size": "",
-      "hltb": "—",
+      "hltb": "Main: 8",
       "dev": "Nexon",
       "pub": "Nexon",
       "notes": "",
