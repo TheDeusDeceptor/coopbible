@@ -1,0 +1,38 @@
+{
+  "id": "need-for-speed-prostreet-2007-pc",
+  "name": "Need for Speed: ProStreet",
+  "platform": "PC",
+  "size": "",
+  "hltb": "Main: 11, +Extra: 16",
+  "dev": "EA Black Box",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "13.11.2007",
+  "ea_release": "",
+  "screenshot": "images/screenshots/need-for-speed-prostreet-2007-pc.jpg",
+  "logo": "images/logos/need-for-speed-prostreet-2007-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_ProStreet",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6481",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": null,
+  "series_note": null
+}

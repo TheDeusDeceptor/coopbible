@@ -1,0 +1,38 @@
+{
+  "id": "need-for-speed-world-2010-pc",
+  "name": "Need for Speed: World",
+  "platform": "PC",
+  "size": "",
+  "hltb": "Main: 40, +Extra: 100",
+  "dev": "EA Singapore",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "27.07.2010",
+  "ea_release": "",
+  "screenshot": "images/screenshots/need-for-speed-world-2010-pc.jpg",
+  "logo": "images/logos/need-for-speed-world-2010-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_World",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/12597",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": null,
+  "series_note": "Optional, MMO, server emulators exist (**Soapbox Race World**)"
+}

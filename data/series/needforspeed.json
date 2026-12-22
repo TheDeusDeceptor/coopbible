@@ -1,0 +1,52 @@
+{
+  "id": "needforspeed",
+  "name": "Need for Speed",
+  "logo": "images/series/needforspeed.png",
+  "order": [
+    "road-track-presents-the-need-for-speed-special-edition-1996-pc",
+    "need-for-speed-ii-special-edition-1997-pc",
+    "need-for-speed-iii-hot-pursuit-1998-pc",
+    "need-for-speed-high-stakes-1999-psx",
+    "need-for-speed-porsche-unleashed-2000-pc",
+    "motor-city-online-2001-pc",
+    "need-for-speed-hot-pursuit-2-2002-ps2",
+    "need-for-speed-underground-2003-pc",
+    "need-for-speed-underground-2-2004-pc",
+    "need-for-speed-underground-rivals-2005-pc",
+    "need-for-speed-most-wanted-2005-pc",
+    "need-for-speed-most-wanted-5-1-0-2005-psp",
+    "need-for-speed-carbon-2006-pc",
+    "need-for-speed-carbon-own-the-city-2006-psp",
+    "need-for-speed-prostreet-2007-pc",
+    "need-for-speed-undercover-2008-pc",
+    "need-for-speed-shift-2009-pc",
+    "need-for-speed-nitro-2009-wii",
+    "need-for-speed-world-2010-pc",
+    "need-for-speed-hot-pursuit-remastered-2020-pc",
+    "shift-2-unleashed-2011-pc",
+    "need-for-speed-the-run-2011-pc",
+    "need-for-speed-most-wanted-2012-pc",
+    "need-for-speed-rivals-2013-pc",
+    "need-for-speed-2016-pc",
+    "need-for-speed-payback-2017-pc",
+    "need-for-speed-edge-2017-pc",
+    "need-for-speed-heat-2019-pc",
+    "need-for-speed-unbound-2022-pc"
+  ],
+  "display": {
+    "road-track-presents-the-need-for-speed-special-edition-1996-pc": {
+      "display_name": "Road & Track Presents: The Need for Speed _(Special Edition)_",
+      "display_release": "1994 *^_(1996)_^*"
+    },
+    "need-for-speed-ii-special-edition-1997-pc": {
+      "display_name": "Need for Speed II _(Special Edition)_"
+    },
+    "need-for-speed-hot-pursuit-remastered-2020-pc": {
+      "display_name": "Need for Speed: Hot Pursuit _(Remastered)_",
+      "display_release": "2010 _(2020)_"
+    },
+    "shift-2-unleashed-2011-pc": {
+      "display_name": "_(Need for Speed)_ Shift 2: Unleashed"
+    }
+  }
+}

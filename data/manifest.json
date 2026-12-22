@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-22T04:18:23Z",
+  "updated": "2026-12-22T05:37:36Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -54514,6 +54514,1118 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "road-track-presents-the-need-for-speed-special-edition-1996-pc": {
+      "id": "road-track-presents-the-need-for-speed-special-edition-1996-pc",
+      "name": "Road & Track Presents: The Need for Speed Special Edition",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 3, +Extra: 5",
+      "dev": "EA Canada",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "31.12.1996",
+      "ea_release": "",
+      "screenshot": "images/screenshots/road-track-presents-the-need-for-speed-special-edition-1996-pc.jpg",
+      "logo": "images/logos/road-track-presents-the-need-for-speed-special-edition-1996-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/The_Need_for_Speed%3A_Special_Edition",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/13096",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": "*Good luck.*"
+    },
+    "need-for-speed-ii-special-edition-1997-pc": {
+      "id": "need-for-speed-ii-special-edition-1997-pc",
+      "name": "Need for Speed II: Special Edition",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 4, +Extra: 14",
+      "dev": "EA Canada",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "06.11.1997",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-ii-special-edition-1997-pc.jpg",
+      "logo": "images/logos/need-for-speed-ii-special-edition-1997-pc.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6469",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "need-for-speed-iii-hot-pursuit-1998-pc": {
+      "id": "need-for-speed-iii-hot-pursuit-1998-pc",
+      "name": "Need for Speed III: Hot Pursuit",
+      "platform": "PC",
+      "size": "0.1 GB",
+      "hltb": "Main: 10, +Extra: 13",
+      "dev": "EA Canada, EA Seattle",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "30.09.1998",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-iii-hot-pursuit-1998-pc.jpg",
+      "logo": "https://cdn2.steamgriddb.com/logo/42ed1b7279877a5157fd539949878601.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_III%3A_Hot_Pursuit",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6470",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "need-for-speed-high-stakes-1999-psx": {
+      "id": "need-for-speed-high-stakes-1999-psx",
+      "name": "Need for Speed: High Stakes",
+      "platform": "PSX",
+      "size": "0.5 GB",
+      "hltb": "Main: 18, +Extra: 21",
+      "dev": "EA Canada, EA Seattle",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "20.06.1999",
+      "ea_release": "",
+      "screenshot": "https://images.launchbox-app.com/5bd389ec-176c-4121-b3fc-aa89aea337d8.jpg",
+      "logo": "images/logos/need-for-speed-high-stakes-1999-psx.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed%3A_High_Stakes",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6473",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "need-for-speed-porsche-unleashed-2000-pc": {
+      "id": "need-for-speed-porsche-unleashed-2000-pc",
+      "name": "Need for Speed: Porsche Unleashed",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 18, +Extra: 21",
+      "dev": "EA Canada, Eden Studios",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "22.03.2000",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-porsche-unleashed-2000-pc.jpg",
+      "logo": "images/logos/need-for-speed-porsche-unleashed-2000-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Porsche_Unleashed",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6480",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "motor-city-online-2001-pc": {
+      "id": "motor-city-online-2001-pc",
+      "name": "Motor City Online",
+      "platform": "PC",
+      "size": "0.8 GB",
+      "hltb": "Main: 3",
+      "dev": "EA Seattle",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "29.10.2001",
+      "ea_release": "",
+      "screenshot": "images/screenshots/motor-city-online-2001-pc.jpg",
+      "logo": "images/logos/motor-city-online-2001-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Motor_City_Online",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/58960",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": "MMO, some portion (around **3** hours) is playable offline."
+    },
+    "need-for-speed-hot-pursuit-2-2002-ps2": {
+      "id": "need-for-speed-hot-pursuit-2-2002-ps2",
+      "name": "Need for Speed: Hot Pursuit 2",
+      "platform": "PS2",
+      "size": "2.3 GB",
+      "hltb": "Main: 11, +Extra: 17",
+      "dev": "Black Box Games, EA Seattle",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "01.10.2002",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-hot-pursuit-2-2002-ps2.jpg",
+      "logo": "images/logos/need-for-speed-hot-pursuit-2-2002-ps2.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed%3A_Hot_Pursuit_2",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6475",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "need-for-speed-underground-2003-pc": {
+      "id": "need-for-speed-underground-2003-pc",
+      "name": "Need for Speed: Underground",
+      "platform": "PC",
+      "size": "2.5 GB",
+      "hltb": "Main: 14, +Extra: 18",
+      "dev": "EA Black Box",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "17.11.2003",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-underground-2003-pc.jpg",
+      "logo": "images/logos/need-for-speed-underground-2003-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Underground",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6485",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "need-for-speed-underground-2-2004-pc": {
+      "id": "need-for-speed-underground-2-2004-pc",
+      "name": "Need for Speed: Underground 2",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 20, +Extra: 24",
+      "dev": "EA Black Box",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "09.11.2004",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-underground-2-2004-pc.jpg",
+      "logo": "images/logos/need-for-speed-underground-2-2004-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Underground_2",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6486",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "need-for-speed-underground-rivals-2005-pc": {
+      "id": "need-for-speed-underground-rivals-2005-pc",
+      "name": "Need for Speed: Underground Rivals",
+      "platform": "PC",
+      "size": "0.2 GB",
+      "hltb": "Main: 13, +Extra: 18",
+      "dev": "Team Fusion",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "14.03.2005",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-underground-rivals-2005-pc.jpg",
+      "logo": "images/logos/need-for-speed-underground-rivals-2005-pc.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6487",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "need-for-speed-most-wanted-2005-pc": {
+      "id": "need-for-speed-most-wanted-2005-pc",
+      "name": "Need for Speed: Most Wanted",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 20, +Extra: 25",
+      "dev": "EA Black Box, EA Redwood Shores",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "15.11.2005",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-most-wanted-2005-pc.jpg",
+      "logo": "images/logos/need-for-speed-most-wanted-2005-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Most_Wanted",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6477",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "need-for-speed-most-wanted-5-1-0-2005-psp": {
+      "id": "need-for-speed-most-wanted-5-1-0-2005-psp",
+      "name": "Need for Speed: Most Wanted 5-1-0",
+      "platform": "PSP",
+      "size": "0.2 GB",
+      "hltb": "Main: 12, +Extra: 13",
+      "dev": "Team Fusion",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "15.11.2005",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-most-wanted-5-1-0-2005-psp.jpg",
+      "logo": "images/logos/need-for-speed-most-wanted-5-1-0-2005-psp.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/16243",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "need-for-speed-carbon-2006-pc": {
+      "id": "need-for-speed-carbon-2006-pc",
+      "name": "Need for Speed: Carbon",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 11, +Extra: 13",
+      "dev": "EA Black Box, EA Canada",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "31.10.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-carbon-2006-pc.jpg",
+      "logo": "images/logos/need-for-speed-carbon-2006-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Carbon",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6472",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": "done",
+      "series_note": null
+    },
+    "need-for-speed-carbon-own-the-city-2006-psp": {
+      "id": "need-for-speed-carbon-own-the-city-2006-psp",
+      "name": "Need for Speed: Carbon Own The City",
+      "platform": "PSP",
+      "size": "0.3 GB",
+      "hltb": "Main: 9, +Extra: 13",
+      "dev": "Team Fusion",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "31.10.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-carbon-own-the-city-2006-psp.jpg",
+      "logo": "images/logos/need-for-speed-carbon-own-the-city-2006-psp.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/14799",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "need-for-speed-prostreet-2007-pc": {
+      "id": "need-for-speed-prostreet-2007-pc",
+      "name": "Need for Speed: ProStreet",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 11, +Extra: 16",
+      "dev": "EA Black Box",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "13.11.2007",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-prostreet-2007-pc.jpg",
+      "logo": "images/logos/need-for-speed-prostreet-2007-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_ProStreet",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6481",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "need-for-speed-undercover-2008-pc": {
+      "id": "need-for-speed-undercover-2008-pc",
+      "name": "Need for Speed: Undercover",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 11, +Extra: 15",
+      "dev": "EA Black Box",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "18.11.2008",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-undercover-2008-pc.jpg",
+      "logo": "images/logos/need-for-speed-undercover-2008-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Undercover",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6484",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "need-for-speed-shift-2009-pc": {
+      "id": "need-for-speed-shift-2009-pc",
+      "name": "Need for Speed: Shift",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 13, +Extra: 26",
+      "dev": "Slightly Mad Studios",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "15.09.2009",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-shift-2009-pc.jpg",
+      "logo": "images/logos/need-for-speed-shift-2009-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Shift",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6482",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": "rerun",
+      "series_note": null
+    },
+    "need-for-speed-nitro-2009-wii": {
+      "id": "need-for-speed-nitro-2009-wii",
+      "name": "Need for Speed: Nitro",
+      "platform": "Wii",
+      "size": "1.4 GB",
+      "hltb": "Main: 8, +Extra: 10",
+      "dev": "EA Montreal",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "03.11.2009",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-nitro-2009-wii.jpg",
+      "logo": "images/logos/need-for-speed-nitro-2009-wii.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6479",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "need-for-speed-world-2010-pc": {
+      "id": "need-for-speed-world-2010-pc",
+      "name": "Need for Speed: World",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 40, +Extra: 100",
+      "dev": "EA Singapore",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "27.07.2010",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-world-2010-pc.jpg",
+      "logo": "images/logos/need-for-speed-world-2010-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_World",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/12597",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": "Optional, MMO, server emulators exist (**Soapbox Race World**)"
+    },
+    "need-for-speed-hot-pursuit-remastered-2020-pc": {
+      "id": "need-for-speed-hot-pursuit-remastered-2020-pc",
+      "name": "Need for Speed Hot Pursuit Remastered",
+      "platform": "PC",
+      "size": "45 GB",
+      "hltb": "Main: 17, +Extra: 22",
+      "dev": "Criterion Games, Stellar Entertainment",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "06.11.2020",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-hot-pursuit-remastered-2020-pc.jpg",
+      "logo": "images/logos/need-for-speed-hot-pursuit-remastered-2020-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1328660",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_speed_hot_pursuit_remastered",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/131367",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "shift-2-unleashed-2011-pc": {
+      "id": "shift-2-unleashed-2011-pc",
+      "name": "Shift 2: Unleashed",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 20, +Extra: 37",
+      "dev": "Slightly Mad Studios",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "29.03.2011",
+      "ea_release": "",
+      "screenshot": "images/screenshots/shift-2-unleashed-2011-pc.jpg",
+      "logo": "images/logos/shift-2-unleashed-2011-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/47920",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Shift_2%3A_Unleashed",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/8417",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "need-for-speed-the-run-2011-pc": {
+      "id": "need-for-speed-the-run-2011-pc",
+      "name": "Need for Speed: The Run",
+      "platform": "PC",
+      "size": "18 GB",
+      "hltb": "Main: 4, +Extra: 7",
+      "dev": "EA Black Box",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "15.11.2011",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-the-run-2011-pc.jpg",
+      "logo": "images/logos/need-for-speed-the-run-2011-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed%3A_The_Run",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6483",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": "rerun",
+      "series_note": null
+    },
+    "need-for-speed-most-wanted-2012-pc": {
+      "id": "need-for-speed-most-wanted-2012-pc",
+      "name": "Need for Speed: Most Wanted",
+      "platform": "PC",
+      "size": "20 GB",
+      "hltb": "Main: 10, +Extra: 16",
+      "dev": "Criterion Games",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "30.10.2012",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-most-wanted-2012-pc.jpg",
+      "logo": "images/logos/need-for-speed-most-wanted-2012-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1262560",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/6478",
+          "icon": "hltb"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed%3A_Most_Wanted_(2012)",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": "Special Wii U version exists, unstable on emulator and 30 FPS only."
+    },
+    "need-for-speed-rivals-2013-pc": {
+      "id": "need-for-speed-rivals-2013-pc",
+      "name": "Need for Speed: Rivals",
+      "platform": "PC",
+      "size": "30 GB",
+      "hltb": "Main: 13, +Extra: 20",
+      "dev": "Ghost Games, Criterion Games",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "15.11.2013",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-rivals-2013-pc.jpg",
+      "logo": "images/logos/need-for-speed-rivals-2013-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1262600",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed%3A_Rivals",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/14334",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "need-for-speed-2016-pc": {
+      "id": "need-for-speed-2016-pc",
+      "name": "Need for Speed",
+      "platform": "PC",
+      "size": "30 GB",
+      "hltb": "Main: 16, +Extra: 23",
+      "dev": "Ghost Games",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "15.03.2016",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-2016-pc.jpg",
+      "logo": "images/logos/need-for-speed-2016-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1262540",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/26804",
+          "icon": "hltb"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_(2016)",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "need-for-speed-payback-2017-pc": {
+      "id": "need-for-speed-payback-2017-pc",
+      "name": "Need for Speed: Payback",
+      "platform": "PC",
+      "size": "30 GB",
+      "hltb": "Main: 19, +Extra: 28",
+      "dev": "Ghost Games",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "10.11.2017",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-payback-2017-pc.jpg",
+      "logo": "images/logos/need-for-speed-payback-2017-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1262580",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/46292",
+          "icon": "hltb"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Payback",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "need-for-speed-edge-2017-pc": {
+      "id": "need-for-speed-edge-2017-pc",
+      "name": "Need for Speed: Edge",
+      "platform": "PC",
+      "size": "",
+      "hltb": "—",
+      "dev": "EA Spearhead",
+      "pub": "Nexon, Tencent Games",
+      "notes": "",
+      "release": "14.12.2017",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-edge-2017-pc.jpg",
+      "logo": "images/logos/need-for-speed-edge-2017-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed%3A_Edge",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": "**Very optional**, MMO, server emulator exists (**Project Verge**)."
+    },
+    "need-for-speed-heat-2019-pc": {
+      "id": "need-for-speed-heat-2019-pc",
+      "name": "Need for Speed: Heat",
+      "platform": "PC",
+      "size": "50 GB",
+      "hltb": "Main: 14, +Extra: 26",
+      "dev": "Ghost Games",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "08.11.2019",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-heat-2019-pc.jpg",
+      "logo": "images/logos/need-for-speed-heat-2019-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1222680",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Heat",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/69695",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
+    },
+    "need-for-speed-unbound-2022-pc": {
+      "id": "need-for-speed-unbound-2022-pc",
+      "name": "Need for Speed Unbound",
+      "platform": "PC",
+      "size": "50 GB",
+      "hltb": "Main: 23, +Extra: 31",
+      "dev": "Criterion Games",
+      "pub": "Electronic Arts",
+      "notes": "",
+      "release": "01.12.2022",
+      "ea_release": "",
+      "screenshot": "images/screenshots/need-for-speed-unbound-2022-pc.jpg",
+      "logo": "images/logos/need-for-speed-unbound-2022-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1846380",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Unbound",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/114314",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": "needforspeed",
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -56108,11 +57220,11 @@
       ],
       "display": {
         "gears-of-war-ultimate-edition-2016-pc": {
-          "display_name": "Gears of War _(: Ultimate Edition)_",
+          "display_name": "Gears of War _(Ultimate Edition)_",
           "display_release": "2007 *^_(2016)_^*"
         },
         "gears-of-war-2-2008-x360": {
-          "display_name": "Gears of War 2 _(: Hollow)_",
+          "display_name": "Gears of War 2 _(Hollow)_",
           "display_release": "2008 *^_(2026)_^*",
           "display_platform": "PC"
         },
@@ -56421,7 +57533,7 @@
           "display_release": "2005 *^_(2018)_^*"
         },
         "shadows-of-the-damned-hella-remastered-2024-pc": {
-          "display_name": "Shadows of the Damned _(: Hella Remastered)_",
+          "display_name": "Shadows of the Damned _(Hella Remastered)_",
           "display_release": "2011 *^_(2024)_^*"
         },
         "lollipop-chainsaw-repop-2024-pc": {
@@ -56609,6 +57721,58 @@
         "call-of-duty-modern-warfare-4-2026-pc"
       ],
       "display": {}
+    },
+    "needforspeed": {
+      "id": "needforspeed",
+      "name": "Need for Speed",
+      "logo": "images/series/needforspeed.png",
+      "order": [
+        "road-track-presents-the-need-for-speed-special-edition-1996-pc",
+        "need-for-speed-ii-special-edition-1997-pc",
+        "need-for-speed-iii-hot-pursuit-1998-pc",
+        "need-for-speed-high-stakes-1999-psx",
+        "need-for-speed-porsche-unleashed-2000-pc",
+        "motor-city-online-2001-pc",
+        "need-for-speed-hot-pursuit-2-2002-ps2",
+        "need-for-speed-underground-2003-pc",
+        "need-for-speed-underground-2-2004-pc",
+        "need-for-speed-underground-rivals-2005-pc",
+        "need-for-speed-most-wanted-2005-pc",
+        "need-for-speed-most-wanted-5-1-0-2005-psp",
+        "need-for-speed-carbon-2006-pc",
+        "need-for-speed-carbon-own-the-city-2006-psp",
+        "need-for-speed-prostreet-2007-pc",
+        "need-for-speed-undercover-2008-pc",
+        "need-for-speed-shift-2009-pc",
+        "need-for-speed-nitro-2009-wii",
+        "need-for-speed-world-2010-pc",
+        "need-for-speed-hot-pursuit-remastered-2020-pc",
+        "shift-2-unleashed-2011-pc",
+        "need-for-speed-the-run-2011-pc",
+        "need-for-speed-most-wanted-2012-pc",
+        "need-for-speed-rivals-2013-pc",
+        "need-for-speed-2016-pc",
+        "need-for-speed-payback-2017-pc",
+        "need-for-speed-edge-2017-pc",
+        "need-for-speed-heat-2019-pc",
+        "need-for-speed-unbound-2022-pc"
+      ],
+      "display": {
+        "road-track-presents-the-need-for-speed-special-edition-1996-pc": {
+          "display_name": "Road & Track Presents: The Need for Speed _(Special Edition)_",
+          "display_release": "1994 *^_(1996)_^*"
+        },
+        "need-for-speed-ii-special-edition-1997-pc": {
+          "display_name": "Need for Speed II _(Special Edition)_"
+        },
+        "need-for-speed-hot-pursuit-remastered-2020-pc": {
+          "display_name": "Need for Speed: Hot Pursuit _(Remastered)_",
+          "display_release": "2010 _(2020)_"
+        },
+        "shift-2-unleashed-2011-pc": {
+          "display_name": "_(Need for Speed)_ Shift 2: Unleashed"
+        }
+      }
     }
   },
   "series_order": [
@@ -56640,6 +57804,7 @@
     "deck13",
     "spiders",
     "onimusha",
-    "callofduty"
+    "callofduty",
+    "needforspeed"
   ]
 }

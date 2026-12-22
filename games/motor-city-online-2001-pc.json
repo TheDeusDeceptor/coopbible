@@ -1,0 +1,38 @@
+{
+  "id": "motor-city-online-2001-pc",
+  "name": "Motor City Online",
+  "platform": "PC",
+  "size": "0.8 GB",
+  "hltb": "Main: 3",
+  "dev": "EA Seattle",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "29.10.2001",
+  "ea_release": "",
+  "screenshot": "images/screenshots/motor-city-online-2001-pc.jpg",
+  "logo": "images/logos/motor-city-online-2001-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Motor_City_Online",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/58960",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": null,
+  "series_note": "MMO, some portion (around **3** hours) is playable offline."
+}

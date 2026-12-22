@@ -1,0 +1,43 @@
+{
+  "id": "need-for-speed-most-wanted-2012-pc",
+  "name": "Need for Speed: Most Wanted",
+  "platform": "PC",
+  "size": "20 GB",
+  "hltb": "Main: 10, +Extra: 16",
+  "dev": "Criterion Games",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "30.10.2012",
+  "ea_release": "",
+  "screenshot": "images/screenshots/need-for-speed-most-wanted-2012-pc.jpg",
+  "logo": "images/logos/need-for-speed-most-wanted-2012-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1262560",
+      "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6478",
+      "icon": "hltb"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed%3A_Most_Wanted_(2012)",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": null,
+  "series_note": "Special Wii U version exists, unstable on emulator and 30 FPS only."
+}

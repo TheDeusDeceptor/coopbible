@@ -1,0 +1,38 @@
+{
+  "id": "need-for-speed-the-run-2011-pc",
+  "name": "Need for Speed: The Run",
+  "platform": "PC",
+  "size": "18 GB",
+  "hltb": "Main: 4, +Extra: 7",
+  "dev": "EA Black Box",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "15.11.2011",
+  "ea_release": "",
+  "screenshot": "images/screenshots/need-for-speed-the-run-2011-pc.jpg",
+  "logo": "images/logos/need-for-speed-the-run-2011-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed%3A_The_Run",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6483",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": "rerun",
+  "series_note": null
+}

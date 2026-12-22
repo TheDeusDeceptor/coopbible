@@ -1,0 +1,43 @@
+{
+  "id": "need-for-speed-hot-pursuit-remastered-2020-pc",
+  "name": "Need for Speed Hot Pursuit Remastered",
+  "platform": "PC",
+  "size": "45 GB",
+  "hltb": "Main: 17, +Extra: 22",
+  "dev": "Criterion Games, Stellar Entertainment",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "06.11.2020",
+  "ea_release": "",
+  "screenshot": "images/screenshots/need-for-speed-hot-pursuit-remastered-2020-pc.jpg",
+  "logo": "images/logos/need-for-speed-hot-pursuit-remastered-2020-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1328660",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_speed_hot_pursuit_remastered",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/131367",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": null,
+  "series_note": null
+}

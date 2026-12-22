@@ -1,0 +1,38 @@
+{
+  "id": "need-for-speed-iii-hot-pursuit-1998-pc",
+  "name": "Need for Speed III: Hot Pursuit",
+  "platform": "PC",
+  "size": "0.1 GB",
+  "hltb": "Main: 10, +Extra: 13",
+  "dev": "EA Canada, EA Seattle",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "30.09.1998",
+  "ea_release": "",
+  "screenshot": "images/screenshots/need-for-speed-iii-hot-pursuit-1998-pc.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/42ed1b7279877a5157fd539949878601.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_III%3A_Hot_Pursuit",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6470",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": null,
+  "series_note": null
+}

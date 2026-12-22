@@ -1,0 +1,38 @@
+{
+  "id": "need-for-speed-shift-2009-pc",
+  "name": "Need for Speed: Shift",
+  "platform": "PC",
+  "size": "",
+  "hltb": "Main: 13, +Extra: 26",
+  "dev": "Slightly Mad Studios",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "15.09.2009",
+  "ea_release": "",
+  "screenshot": "images/screenshots/need-for-speed-shift-2009-pc.jpg",
+  "logo": "images/logos/need-for-speed-shift-2009-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Shift",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6482",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": "rerun",
+  "series_note": null
+}

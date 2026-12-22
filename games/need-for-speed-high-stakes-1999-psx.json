@@ -1,0 +1,38 @@
+{
+  "id": "need-for-speed-high-stakes-1999-psx",
+  "name": "Need for Speed: High Stakes",
+  "platform": "PSX",
+  "size": "0.5 GB",
+  "hltb": "Main: 18, +Extra: 21",
+  "dev": "EA Canada, EA Seattle",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "20.06.1999",
+  "ea_release": "",
+  "screenshot": "https://images.launchbox-app.com/5bd389ec-176c-4121-b3fc-aa89aea337d8.jpg",
+  "logo": "images/logos/need-for-speed-high-stakes-1999-psx.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed%3A_High_Stakes",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6473",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": null,
+  "series_note": null
+}

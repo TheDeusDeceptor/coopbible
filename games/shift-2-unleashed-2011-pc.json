@@ -1,0 +1,43 @@
+{
+  "id": "shift-2-unleashed-2011-pc",
+  "name": "Shift 2: Unleashed",
+  "platform": "PC",
+  "size": "",
+  "hltb": "Main: 20, +Extra: 37",
+  "dev": "Slightly Mad Studios",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "29.03.2011",
+  "ea_release": "",
+  "screenshot": "images/screenshots/shift-2-unleashed-2011-pc.jpg",
+  "logo": "images/logos/shift-2-unleashed-2011-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/47920",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Shift_2%3A_Unleashed",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/8417",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": null,
+  "series_note": null
+}

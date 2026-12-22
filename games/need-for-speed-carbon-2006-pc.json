@@ -1,0 +1,38 @@
+{
+  "id": "need-for-speed-carbon-2006-pc",
+  "name": "Need for Speed: Carbon",
+  "platform": "PC",
+  "size": "",
+  "hltb": "Main: 11, +Extra: 13",
+  "dev": "EA Black Box, EA Canada",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "31.10.2006",
+  "ea_release": "",
+  "screenshot": "images/screenshots/need-for-speed-carbon-2006-pc.jpg",
+  "logo": "images/logos/need-for-speed-carbon-2006-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Carbon",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6472",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": "done",
+  "series_note": null
+}

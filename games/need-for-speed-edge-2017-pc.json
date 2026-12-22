@@ -1,0 +1,33 @@
+{
+  "id": "need-for-speed-edge-2017-pc",
+  "name": "Need for Speed: Edge",
+  "platform": "PC",
+  "size": "",
+  "hltb": "—",
+  "dev": "EA Spearhead",
+  "pub": "Nexon, Tencent Games",
+  "notes": "",
+  "release": "14.12.2017",
+  "ea_release": "",
+  "screenshot": "images/screenshots/need-for-speed-edge-2017-pc.jpg",
+  "logo": "images/logos/need-for-speed-edge-2017-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed%3A_Edge",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": null,
+  "series_note": "**Very optional**, MMO, server emulator exists (**Project Verge**)."
+}

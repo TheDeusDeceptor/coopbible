@@ -1,0 +1,43 @@
+{
+  "id": "need-for-speed-2016-pc",
+  "name": "Need for Speed",
+  "platform": "PC",
+  "size": "30 GB",
+  "hltb": "Main: 16, +Extra: 23",
+  "dev": "Ghost Games",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "15.03.2016",
+  "ea_release": "",
+  "screenshot": "images/screenshots/need-for-speed-2016-pc.jpg",
+  "logo": "images/logos/need-for-speed-2016-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1262540",
+      "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/26804",
+      "icon": "hltb"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_(2016)",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": null,
+  "series_note": null
+}

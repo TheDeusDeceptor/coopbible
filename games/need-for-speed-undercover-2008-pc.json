@@ -1,0 +1,38 @@
+{
+  "id": "need-for-speed-undercover-2008-pc",
+  "name": "Need for Speed: Undercover",
+  "platform": "PC",
+  "size": "",
+  "hltb": "Main: 11, +Extra: 15",
+  "dev": "EA Black Box",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "18.11.2008",
+  "ea_release": "",
+  "screenshot": "images/screenshots/need-for-speed-undercover-2008-pc.jpg",
+  "logo": "images/logos/need-for-speed-undercover-2008-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Undercover",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6484",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": null,
+  "series_note": null
+}

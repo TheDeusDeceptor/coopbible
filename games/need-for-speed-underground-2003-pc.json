@@ -1,0 +1,38 @@
+{
+  "id": "need-for-speed-underground-2003-pc",
+  "name": "Need for Speed: Underground",
+  "platform": "PC",
+  "size": "2.5 GB",
+  "hltb": "Main: 14, +Extra: 18",
+  "dev": "EA Black Box",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "17.11.2003",
+  "ea_release": "",
+  "screenshot": "images/screenshots/need-for-speed-underground-2003-pc.jpg",
+  "logo": "images/logos/need-for-speed-underground-2003-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Underground",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6485",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": null,
+  "series_note": null
+}

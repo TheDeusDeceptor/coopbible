@@ -1,0 +1,43 @@
+{
+  "id": "need-for-speed-unbound-2022-pc",
+  "name": "Need for Speed Unbound",
+  "platform": "PC",
+  "size": "50 GB",
+  "hltb": "Main: 23, +Extra: 31",
+  "dev": "Criterion Games",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "01.12.2022",
+  "ea_release": "",
+  "screenshot": "images/screenshots/need-for-speed-unbound-2022-pc.jpg",
+  "logo": "images/logos/need-for-speed-unbound-2022-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1846380",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Unbound",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/114314",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": true,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": null,
+  "series_note": null
+}

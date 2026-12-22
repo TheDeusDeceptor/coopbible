@@ -1,0 +1,38 @@
+{
+  "id": "need-for-speed-most-wanted-2005-pc",
+  "name": "Need for Speed: Most Wanted",
+  "platform": "PC",
+  "size": "",
+  "hltb": "Main: 20, +Extra: 25",
+  "dev": "EA Black Box, EA Redwood Shores",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "15.11.2005",
+  "ea_release": "",
+  "screenshot": "images/screenshots/need-for-speed-most-wanted-2005-pc.jpg",
+  "logo": "images/logos/need-for-speed-most-wanted-2005-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Most_Wanted",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6477",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": null,
+  "series_note": null
+}

@@ -1,0 +1,33 @@
+{
+  "id": "need-for-speed-nitro-2009-wii",
+  "name": "Need for Speed: Nitro",
+  "platform": "Wii",
+  "size": "1.4 GB",
+  "hltb": "Main: 8, +Extra: 10",
+  "dev": "EA Montreal",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "03.11.2009",
+  "ea_release": "",
+  "screenshot": "images/screenshots/need-for-speed-nitro-2009-wii.jpg",
+  "logo": "images/logos/need-for-speed-nitro-2009-wii.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6479",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": null,
+  "series_note": null
+}

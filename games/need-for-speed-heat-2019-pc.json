@@ -1,0 +1,43 @@
+{
+  "id": "need-for-speed-heat-2019-pc",
+  "name": "Need for Speed: Heat",
+  "platform": "PC",
+  "size": "50 GB",
+  "hltb": "Main: 14, +Extra: 26",
+  "dev": "Ghost Games",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "08.11.2019",
+  "ea_release": "",
+  "screenshot": "images/screenshots/need-for-speed-heat-2019-pc.jpg",
+  "logo": "images/logos/need-for-speed-heat-2019-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1222680",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Heat",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/69695",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": true,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": null,
+  "series_note": null
+}

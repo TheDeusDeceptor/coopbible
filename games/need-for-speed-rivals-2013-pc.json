@@ -1,0 +1,43 @@
+{
+  "id": "need-for-speed-rivals-2013-pc",
+  "name": "Need for Speed: Rivals",
+  "platform": "PC",
+  "size": "30 GB",
+  "hltb": "Main: 13, +Extra: 20",
+  "dev": "Ghost Games, Criterion Games",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "15.11.2013",
+  "ea_release": "",
+  "screenshot": "images/screenshots/need-for-speed-rivals-2013-pc.jpg",
+  "logo": "images/logos/need-for-speed-rivals-2013-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1262600",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed%3A_Rivals",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/14334",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": null,
+  "series_note": null
+}

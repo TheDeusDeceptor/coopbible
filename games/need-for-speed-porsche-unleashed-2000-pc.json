@@ -1,0 +1,38 @@
+{
+  "id": "need-for-speed-porsche-unleashed-2000-pc",
+  "name": "Need for Speed: Porsche Unleashed",
+  "platform": "PC",
+  "size": "",
+  "hltb": "Main: 18, +Extra: 21",
+  "dev": "EA Canada, Eden Studios",
+  "pub": "Electronic Arts",
+  "notes": "",
+  "release": "22.03.2000",
+  "ea_release": "",
+  "screenshot": "images/screenshots/need-for-speed-porsche-unleashed-2000-pc.jpg",
+  "logo": "images/logos/need-for-speed-porsche-unleashed-2000-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Need_for_Speed_Porsche_Unleashed",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/6480",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "needforspeed",
+  "series_status": null,
+  "series_note": null
+}
