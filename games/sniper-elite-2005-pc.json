@@ -1,0 +1,43 @@
+{
+  "id": "sniper-elite-2005-pc",
+  "name": "Sniper Elite",
+  "platform": "PC",
+  "size": "4 GB",
+  "hltb": "Main: 13, +Extra: 15",
+  "dev": "Rebellion",
+  "pub": "Rebellion",
+  "notes": "",
+  "release": "18.10.2005",
+  "ea_release": "",
+  "screenshot": "images/screenshots/sniper-elite-2005-pc.jpg",
+  "logo": "images/logos/sniper-elite-2005-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/3700",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Sniper_Elite",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/8678",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": true,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "sniperelite",
+  "series_status": null,
+  "series_note": null
+}

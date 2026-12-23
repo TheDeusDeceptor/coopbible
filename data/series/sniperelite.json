@@ -1,0 +1,24 @@
+{
+  "id": "sniperelite",
+  "name": "Sniper Elite",
+  "logo": "images/series/sniperelite.png",
+  "order": [
+    "sniper-elite-2005-pc",
+    "sniper-elite-v2-remastered-2019-pc",
+    "sniper-elite-3-2014-pc",
+    "zombie-army-trilogy-2015-pc",
+    "sniper-elite-4-2017-pc",
+    "zombie-army-4-dead-war-2020-pc",
+    "sniper-elite-5-2022-pc",
+    "sniper-elite-resistance-2025-pc"
+  ],
+  "display": {
+    "sniper-elite-v2-remastered-2019-pc": {
+      "display_name": "Sniper Elite V2 _(Remastered)_",
+      "display_release": "2012 *^_(2019)_^*"
+    },
+    "sniper-elite-3-2014-pc": {
+      "display_name": "Sniper Elite III"
+    }
+  }
+}

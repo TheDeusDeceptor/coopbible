@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-23T04:46:39Z",
+  "updated": "2026-12-23T05:00:06Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -5701,7 +5701,7 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
+      "series": "sniperelite",
       "series_status": null,
       "series_note": null
     },
@@ -5761,7 +5761,7 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
+      "series": "sniperelite",
       "series_status": null,
       "series_note": null
     },
@@ -5817,7 +5817,7 @@
         "ownedSteam": true,
         "gamepass": false
       },
-      "series": null,
+      "series": "sniperelite",
       "series_status": null,
       "series_note": null
     },
@@ -5877,7 +5877,7 @@
         "ownedSteam": true,
         "gamepass": false
       },
-      "series": null,
+      "series": "sniperelite",
       "series_status": null,
       "series_note": null
     },
@@ -5937,7 +5937,7 @@
         "ownedSteam": false,
         "gamepass": true
       },
-      "series": null,
+      "series": "sniperelite",
       "series_status": null,
       "series_note": null
     },
@@ -5997,8 +5997,8 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
+      "series": "sniperelite",
+      "series_status": "rerun",
       "series_note": null
     },
     "crime-simulator-2025-pc": {
@@ -28354,11 +28354,11 @@
         "installed": false,
         "localCoop": false,
         "authRequired": false,
-        "ownedSteam": true,
+        "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
+      "series": "sniperelite",
+      "series_status": "done",
       "series_note": null
     },
     "dead-island-2011-pc": {
@@ -56239,6 +56239,49 @@
       "series": "metalgearsolid",
       "series_status": null,
       "series_note": null
+    },
+    "sniper-elite-2005-pc": {
+      "id": "sniper-elite-2005-pc",
+      "name": "Sniper Elite",
+      "platform": "PC",
+      "size": "4 GB",
+      "hltb": "Main: 13, +Extra: 15",
+      "dev": "Rebellion",
+      "pub": "Rebellion",
+      "notes": "",
+      "release": "18.10.2005",
+      "ea_release": "",
+      "screenshot": "images/screenshots/sniper-elite-2005-pc.jpg",
+      "logo": "images/logos/sniper-elite-2005-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3700",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Sniper_Elite",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/8678",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": true,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "sniperelite",
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -58430,6 +58473,30 @@
           "display_release": "2010 *^_(2026)_^*"
         }
       }
+    },
+    "sniperelite": {
+      "id": "sniperelite",
+      "name": "Sniper Elite",
+      "logo": "images/series/sniperelite.png",
+      "order": [
+        "sniper-elite-2005-pc",
+        "sniper-elite-v2-remastered-2019-pc",
+        "sniper-elite-3-2014-pc",
+        "zombie-army-trilogy-2015-pc",
+        "sniper-elite-4-2017-pc",
+        "zombie-army-4-dead-war-2020-pc",
+        "sniper-elite-5-2022-pc",
+        "sniper-elite-resistance-2025-pc"
+      ],
+      "display": {
+        "sniper-elite-v2-remastered-2019-pc": {
+          "display_name": "Sniper Elite V2 _(Remastered)_",
+          "display_release": "2012 *^_(2019)_^*"
+        },
+        "sniper-elite-3-2014-pc": {
+          "display_name": "Sniper Elite III"
+        }
+      }
     }
   },
   "series_order": [
@@ -58463,6 +58530,7 @@
     "onimusha",
     "callofduty",
     "needforspeed",
-    "metalgearsolid"
+    "metalgearsolid",
+    "sniperelite"
   ]
 }
