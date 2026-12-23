@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-23T05:55:35Z",
+  "updated": "2026-12-23T06:03:25Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -56324,6 +56324,48 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "me-coop-2026-pcmod": {
+      "id": "me-coop-2026-pcmod",
+      "name": "ME-Coop",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 61, +Extra: 102",
+      "dev": "Mellow-Fellows",
+      "pub": "",
+      "notes": "",
+      "release": "22.12.2026",
+      "ea_release": "",
+      "screenshot": "",
+      "logo": "",
+      "links": [
+        {
+          "label": "Nexus",
+          "url": "https://www.nexusmods.com/masseffectlegendaryedition/mods/3695",
+          "icon": "nexus"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Mellow-Fellows/me-coop"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/84851",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -57098,7 +57140,8 @@
       "bet-on-soldier-co-op-2026-pcmod",
       "village-coop-2026-pcmod",
       "molded-together-2026-pcmod",
-      "re9-co-op-2026-pcmod"
+      "re9-co-op-2026-pcmod",
+      "me-coop-2026-pcmod"
     ],
     "lan-fun": [],
     "coop-beaten": [

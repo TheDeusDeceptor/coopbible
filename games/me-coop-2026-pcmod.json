@@ -1,0 +1,42 @@
+{
+  "id": "me-coop-2026-pcmod",
+  "name": "ME-Coop",
+  "platform": "PC",
+  "size": "",
+  "hltb": "Main: 61, +Extra: 102",
+  "dev": "Mellow-Fellows",
+  "pub": "",
+  "notes": "",
+  "release": "22.12.2026",
+  "ea_release": "",
+  "screenshot": "",
+  "logo": "",
+  "links": [
+    {
+      "label": "Nexus",
+      "url": "https://www.nexusmods.com/masseffectlegendaryedition/mods/3695",
+      "icon": "nexus"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Mellow-Fellows/me-coop"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/84851",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}
