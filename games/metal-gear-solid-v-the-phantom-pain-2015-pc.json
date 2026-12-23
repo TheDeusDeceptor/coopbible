@@ -1,0 +1,43 @@
+{
+  "id": "metal-gear-solid-v-the-phantom-pain-2015-pc",
+  "name": "Metal Gear Solid V: The Phantom Pain",
+  "platform": "PC",
+  "size": "28 GB",
+  "hltb": "Main: 46, +Extra: 81",
+  "dev": "Kojima Productions",
+  "pub": "Konami",
+  "notes": "",
+  "release": "01.09.2015",
+  "ea_release": "",
+  "screenshot": "images/screenshots/metal-gear-solid-v-the-phantom-pain-2015-pc.jpg",
+  "logo": "images/logos/metal-gear-solid-v-the-phantom-pain-2015-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/287700",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Metal_Gear_Solid_V%3A_The_Phantom_Pain",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/5918",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": true,
+    "gamepass": false
+  },
+  "series": "metalgearsolid",
+  "series_status": "done",
+  "series_note": null
+}

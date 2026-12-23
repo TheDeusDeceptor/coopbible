@@ -1,0 +1,43 @@
+{
+  "id": "metal-gear-solid-v-ground-zeroes-2014-pc",
+  "name": "Metal Gear Solid V: Ground Zeroes",
+  "platform": "PC",
+  "size": "4 GB",
+  "hltb": "Main: 2, +Extra: 7",
+  "dev": "Kojima Productions",
+  "pub": "Konami",
+  "notes": "",
+  "release": "18.12.2014",
+  "ea_release": "",
+  "screenshot": "images/screenshots/metal-gear-solid-v-ground-zeroes-2014-pc.jpg",
+  "logo": "images/logos/metal-gear-solid-v-ground-zeroes-2014-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/311340",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Metal_Gear_Solid_V%3A_Ground_Zeroes",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/17291",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": true,
+    "gamepass": false
+  },
+  "series": "metalgearsolid",
+  "series_status": "done",
+  "series_note": null
+}

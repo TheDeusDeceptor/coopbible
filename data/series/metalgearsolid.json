@@ -1,0 +1,44 @@
+{
+  "id": "metalgearsolid",
+  "name": "Metal Gear Solid",
+  "logo": "images/series/metalgearsolid.png",
+  "order": [
+    "metal-gear-solid-master-collection-version-2023-pc",
+    "metal-gear-solid-2-sons-of-liberty-master-collection-version-2023-pc",
+    "metal-gear-solid-the-twin-snakes-2004-gamecube",
+    "metal-gear-solid-3-snake-eater-master-collection-version-2023-pc",
+    "metal-gear-solid-portable-ops-2006-psp",
+    "metal-gear-solid-portable-ops-plus-2007-psp",
+    "metal-gear-solid-mobile-2008-n-gage",
+    "metal-gear-solid-4-guns-of-the-patriots-master-collection-version-2026-pc",
+    "metal-gear-solid-peace-walker-master-collection-version-2026-pc",
+    "metal-gear-solid-snake-eater-3d-2012-3ds",
+    "metal-gear-rising-revengeance-2014-pc",
+    "metal-gear-solid-v-ground-zeroes-2014-pc",
+    "metal-gear-solid-v-the-phantom-pain-2015-pc",
+    "metal-gear-survive-2018-pc",
+    "metal-gear-solid-snake-eater-2025-pc"
+  ],
+  "display": {
+    "metal-gear-solid-master-collection-version-2023-pc": {
+      "display_name": "Metal Gear Solid _(Master Collection Version)_",
+      "display_release": "1998 *_^(2023)^_*"
+    },
+    "metal-gear-solid-2-sons-of-liberty-master-collection-version-2023-pc": {
+      "display_name": "Metal Gear Solid 2: Sons of Liberty _(Master Collection Version)_",
+      "display_release": "2001 *^_(2023)_^*"
+    },
+    "metal-gear-solid-3-snake-eater-master-collection-version-2023-pc": {
+      "display_name": "Metal Gear Solid 3: Snake Eater _(Master Collection Version)_",
+      "display_release": "2004 *^_(2023)_^*"
+    },
+    "metal-gear-solid-4-guns-of-the-patriots-master-collection-version-2026-pc": {
+      "display_name": "Metal Gear Solid 4: Guns of the Patriots _(Master Collection Version)_",
+      "display_release": "2008 *^_(2026)_^*"
+    },
+    "metal-gear-solid-peace-walker-master-collection-version-2026-pc": {
+      "display_name": "Metal Gear Solid: Peace Walker _(Master Collection Version)_",
+      "display_release": "2010 *^_(2026)_^*"
+    }
+  }
+}

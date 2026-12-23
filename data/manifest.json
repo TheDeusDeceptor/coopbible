@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-23T04:04:24Z",
+  "updated": "2026-12-23T04:46:39Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -18298,7 +18298,7 @@
     },
     "metal-gear-solid-peace-walker-master-collection-version-2026-pc": {
       "id": "metal-gear-solid-peace-walker-master-collection-version-2026-pc",
-      "name": "Metal Gear Solid: Peace Walker - Master Collection Version",
+      "name": "Metal Gear Solid: Peace Walker Master Collection Version",
       "platform": "PC",
       "size": "21 GB",
       "hltb": "Main: 18, +Extra: 28",
@@ -18330,7 +18330,7 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
+      "series": "metalgearsolid",
       "series_status": null,
       "series_note": null
     },
@@ -55692,6 +55692,553 @@
       "series": "needforspeed",
       "series_status": null,
       "series_note": null
+    },
+    "metal-gear-solid-master-collection-version-2023-pc": {
+      "id": "metal-gear-solid-master-collection-version-2023-pc",
+      "name": "Metal Gear Solid: Master Collection Version",
+      "platform": "PC",
+      "size": "9 GB",
+      "hltb": "Main: 13, +Extra: 15",
+      "dev": "Konami, M2",
+      "pub": "Konami",
+      "notes": "",
+      "release": "24.10.2023",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metal-gear-solid-master-collection-version-2023-pc.jpg",
+      "logo": "images/logos/metal-gear-solid-master-collection-version-2023-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2131630",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Metal_Gear_Solid_-_Master_Collection_Version",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/5908",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "metalgearsolid",
+      "series_status": null,
+      "series_note": null
+    },
+    "metal-gear-solid-2-sons-of-liberty-master-collection-version-2023-pc": {
+      "id": "metal-gear-solid-2-sons-of-liberty-master-collection-version-2023-pc",
+      "name": "Metal Gear Solid 2: Sons of Liberty Master Collection Version",
+      "platform": "PC",
+      "size": "17 GB",
+      "hltb": "Main: 13, +Extra: 15",
+      "dev": "Konami",
+      "pub": "Konami",
+      "notes": "",
+      "release": "24.10.2023",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metal-gear-solid-2-sons-of-liberty-master-collection-version-2023-pc.jpg",
+      "logo": "images/logos/metal-gear-solid-2-sons-of-liberty-master-collection-version-2023-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2131640",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Metal_Gear_Solid_2%3A_Sons_of_Liberty_-_Master_Collection_Version",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/5910",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "metalgearsolid",
+      "series_status": null,
+      "series_note": null
+    },
+    "metal-gear-solid-the-twin-snakes-2004-gamecube": {
+      "id": "metal-gear-solid-the-twin-snakes-2004-gamecube",
+      "name": "Metal Gear Solid: The Twin Snakes",
+      "platform": "GameCube",
+      "size": "2.3 GB",
+      "hltb": "Main: 10, +Extra: 12",
+      "dev": "Silicon Knights",
+      "pub": "Konami",
+      "notes": "",
+      "release": "09.03.2004",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metal-gear-solid-the-twin-snakes-2004-gamecube.jpg",
+      "logo": "images/logos/metal-gear-solid-the-twin-snakes-2004-gamecube.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/5922",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "metalgearsolid",
+      "series_status": null,
+      "series_note": null
+    },
+    "metal-gear-solid-3-snake-eater-master-collection-version-2023-pc": {
+      "id": "metal-gear-solid-3-snake-eater-master-collection-version-2023-pc",
+      "name": "Metal Gear Solid 3: Snake Eater Master Collection Version",
+      "platform": "PC",
+      "size": "15 GB",
+      "hltb": "Main: 16, +Extra: 19",
+      "dev": "Konami",
+      "pub": "Konami",
+      "notes": "",
+      "release": "24.10.2023",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metal-gear-solid-3-snake-eater-master-collection-version-2023-pc.jpg",
+      "logo": "images/logos/metal-gear-solid-3-snake-eater-master-collection-version-2023-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2131650",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Metal_Gear_Solid_3%3A_Snake_Eater_-_Master_Collection_Version",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/5913",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "metalgearsolid",
+      "series_status": null,
+      "series_note": null
+    },
+    "metal-gear-solid-portable-ops-2006-psp": {
+      "id": "metal-gear-solid-portable-ops-2006-psp",
+      "name": "Metal Gear Solid: Portable Ops",
+      "platform": "PSP",
+      "size": "0.8 GB",
+      "hltb": "Main: 11, +Extra: 16",
+      "dev": "Kojima Productions",
+      "pub": "Konami",
+      "notes": "",
+      "release": "05.12.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metal-gear-solid-portable-ops-2006-psp.jpg",
+      "logo": "images/logos/metal-gear-solid-portable-ops-2006-psp.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/5920",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "metalgearsolid",
+      "series_status": null,
+      "series_note": null
+    },
+    "metal-gear-solid-portable-ops-plus-2007-psp": {
+      "id": "metal-gear-solid-portable-ops-plus-2007-psp",
+      "name": "Metal Gear Solid: Portable Ops Plus",
+      "platform": "PSP",
+      "size": "0.6 GB",
+      "hltb": "Main: 4, +Extra: 9",
+      "dev": "Kojima Productions",
+      "pub": "Konami",
+      "notes": "",
+      "release": "20.09.2007",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metal-gear-solid-portable-ops-plus-2007-psp.jpg",
+      "logo": "images/logos/metal-gear-solid-portable-ops-plus-2007-psp.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/16302",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "metalgearsolid",
+      "series_status": null,
+      "series_note": "Optional, expansion focused on online play."
+    },
+    "metal-gear-solid-mobile-2008-n-gage": {
+      "id": "metal-gear-solid-mobile-2008-n-gage",
+      "name": "Metal Gear Solid Mobile",
+      "platform": "N-Gage",
+      "size": "",
+      "hltb": "Main: 2, +Extra: 3",
+      "dev": "Ideaworks Game Studio",
+      "pub": "Konami",
+      "notes": "",
+      "release": "19.03.2008",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metal-gear-solid-mobile-2008-n-gage.jpg",
+      "logo": "images/logos/metal-gear-solid-mobile-2008-n-gage.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/67546",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "metalgearsolid",
+      "series_status": null,
+      "series_note": "*Damn.*"
+    },
+    "metal-gear-solid-4-guns-of-the-patriots-master-collection-version-2026-pc": {
+      "id": "metal-gear-solid-4-guns-of-the-patriots-master-collection-version-2026-pc",
+      "name": "Metal Gear Solid 4: Guns of the Patriots Master Collection Version",
+      "platform": "PC",
+      "size": "25 GB",
+      "hltb": "Main: 18, +Extra: 21",
+      "dev": "Kojima Productions, Virtuos, M2, Logicalbeat",
+      "pub": "Konami",
+      "notes": "",
+      "release": "27.08.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metal-gear-solid-4-guns-of-the-patriots-master-collection-version-2026-pc.jpg",
+      "logo": "images/logos/metal-gear-solid-4-guns-of-the-patriots-master-collection-version-2026-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2492670",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Metal_Gear_Solid_4%3A_Guns_of_the_Patriots_-_Master_Collection_Version",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/5916",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "metalgearsolid",
+      "series_status": null,
+      "series_note": null
+    },
+    "metal-gear-solid-snake-eater-3d-2012-3ds": {
+      "id": "metal-gear-solid-snake-eater-3d-2012-3ds",
+      "name": "Metal Gear Solid: Snake Eater 3D",
+      "platform": "3DS",
+      "size": "4 GB",
+      "hltb": "Main: 17, +Extra: 22",
+      "dev": "Kojima Productions",
+      "pub": "Konami",
+      "notes": "",
+      "release": "21.02.2012",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metal-gear-solid-snake-eater-3d-2012-3ds.jpg",
+      "logo": "images/logos/metal-gear-solid-snake-eater-3d-2012-3ds.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/5921",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "metalgearsolid",
+      "series_status": null,
+      "series_note": "Optional, enhanced version for 3DS."
+    },
+    "metal-gear-rising-revengeance-2014-pc": {
+      "id": "metal-gear-rising-revengeance-2014-pc",
+      "name": "Metal Gear Rising: Revengeance",
+      "platform": "PC",
+      "size": "25 GB",
+      "hltb": "Main: 7, +Extra: 12",
+      "dev": "PlatinumGames",
+      "pub": "Konami",
+      "notes": "",
+      "release": "09.01.2014",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metal-gear-rising-revengeance-2014-pc.jpg",
+      "logo": "images/logos/metal-gear-rising-revengeance-2014-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/235460",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Metal_Gear_Rising%3A_Revengeance",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/5905",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "metalgearsolid",
+      "series_status": null,
+      "series_note": null
+    },
+    "metal-gear-solid-v-ground-zeroes-2014-pc": {
+      "id": "metal-gear-solid-v-ground-zeroes-2014-pc",
+      "name": "Metal Gear Solid V: Ground Zeroes",
+      "platform": "PC",
+      "size": "4 GB",
+      "hltb": "Main: 2, +Extra: 7",
+      "dev": "Kojima Productions",
+      "pub": "Konami",
+      "notes": "",
+      "release": "18.12.2014",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metal-gear-solid-v-ground-zeroes-2014-pc.jpg",
+      "logo": "images/logos/metal-gear-solid-v-ground-zeroes-2014-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/311340",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Metal_Gear_Solid_V%3A_Ground_Zeroes",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/17291",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": "metalgearsolid",
+      "series_status": "done",
+      "series_note": null
+    },
+    "metal-gear-solid-v-the-phantom-pain-2015-pc": {
+      "id": "metal-gear-solid-v-the-phantom-pain-2015-pc",
+      "name": "Metal Gear Solid V: The Phantom Pain",
+      "platform": "PC",
+      "size": "28 GB",
+      "hltb": "Main: 46, +Extra: 81",
+      "dev": "Kojima Productions",
+      "pub": "Konami",
+      "notes": "",
+      "release": "01.09.2015",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metal-gear-solid-v-the-phantom-pain-2015-pc.jpg",
+      "logo": "images/logos/metal-gear-solid-v-the-phantom-pain-2015-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/287700",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Metal_Gear_Solid_V%3A_The_Phantom_Pain",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/5918",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": "metalgearsolid",
+      "series_status": "done",
+      "series_note": null
+    },
+    "metal-gear-survive-2018-pc": {
+      "id": "metal-gear-survive-2018-pc",
+      "name": "Metal Gear Survive",
+      "platform": "PC",
+      "size": "20 GB",
+      "hltb": "Main: 23, +Extra: 31",
+      "dev": "Konami",
+      "pub": "Konami",
+      "notes": "",
+      "release": "21.02.2018",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metal-gear-survive-2018-pc.jpg",
+      "logo": "images/logos/metal-gear-survive-2018-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/543900",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Metal_Gear_Survive",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/40116",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "metalgearsolid",
+      "series_status": null,
+      "series_note": null
+    },
+    "metal-gear-solid-snake-eater-2025-pc": {
+      "id": "metal-gear-solid-snake-eater-2025-pc",
+      "name": "Metal Gear Solid Δ: Snake Eater",
+      "platform": "PC",
+      "size": "118 GB",
+      "hltb": "Main: 12, +Extra: 16",
+      "dev": "Konami",
+      "pub": "Konami",
+      "notes": "",
+      "release": "28.08.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metal-gear-solid-snake-eater-2025-pc.jpg",
+      "logo": "images/logos/metal-gear-solid-snake-eater-2025-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2417610",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/129234",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "metalgearsolid",
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -57839,6 +58386,50 @@
           "display_name": "_(Need for Speed)_ Shift 2: Unleashed"
         }
       }
+    },
+    "metalgearsolid": {
+      "id": "metalgearsolid",
+      "name": "Metal Gear Solid",
+      "logo": "images/series/metalgearsolid.png",
+      "order": [
+        "metal-gear-solid-master-collection-version-2023-pc",
+        "metal-gear-solid-2-sons-of-liberty-master-collection-version-2023-pc",
+        "metal-gear-solid-the-twin-snakes-2004-gamecube",
+        "metal-gear-solid-3-snake-eater-master-collection-version-2023-pc",
+        "metal-gear-solid-portable-ops-2006-psp",
+        "metal-gear-solid-portable-ops-plus-2007-psp",
+        "metal-gear-solid-mobile-2008-n-gage",
+        "metal-gear-solid-4-guns-of-the-patriots-master-collection-version-2026-pc",
+        "metal-gear-solid-peace-walker-master-collection-version-2026-pc",
+        "metal-gear-solid-snake-eater-3d-2012-3ds",
+        "metal-gear-rising-revengeance-2014-pc",
+        "metal-gear-solid-v-ground-zeroes-2014-pc",
+        "metal-gear-solid-v-the-phantom-pain-2015-pc",
+        "metal-gear-survive-2018-pc",
+        "metal-gear-solid-snake-eater-2025-pc"
+      ],
+      "display": {
+        "metal-gear-solid-master-collection-version-2023-pc": {
+          "display_name": "Metal Gear Solid _(Master Collection Version)_",
+          "display_release": "1998 *_^(2023)^_*"
+        },
+        "metal-gear-solid-2-sons-of-liberty-master-collection-version-2023-pc": {
+          "display_name": "Metal Gear Solid 2: Sons of Liberty _(Master Collection Version)_",
+          "display_release": "2001 *^_(2023)_^*"
+        },
+        "metal-gear-solid-3-snake-eater-master-collection-version-2023-pc": {
+          "display_name": "Metal Gear Solid 3: Snake Eater _(Master Collection Version)_",
+          "display_release": "2004 *^_(2023)_^*"
+        },
+        "metal-gear-solid-4-guns-of-the-patriots-master-collection-version-2026-pc": {
+          "display_name": "Metal Gear Solid 4: Guns of the Patriots _(Master Collection Version)_",
+          "display_release": "2008 *^_(2026)_^*"
+        },
+        "metal-gear-solid-peace-walker-master-collection-version-2026-pc": {
+          "display_name": "Metal Gear Solid: Peace Walker _(Master Collection Version)_",
+          "display_release": "2010 *^_(2026)_^*"
+        }
+      }
     }
   },
   "series_order": [
@@ -57871,6 +58462,7 @@
     "spiders",
     "onimusha",
     "callofduty",
-    "needforspeed"
+    "needforspeed",
+    "metalgearsolid"
   ]
 }

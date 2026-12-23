@@ -1,0 +1,38 @@
+{
+  "id": "metal-gear-solid-snake-eater-2025-pc",
+  "name": "Metal Gear Solid Δ: Snake Eater",
+  "platform": "PC",
+  "size": "118 GB",
+  "hltb": "Main: 12, +Extra: 16",
+  "dev": "Konami",
+  "pub": "Konami",
+  "notes": "",
+  "release": "28.08.2025",
+  "ea_release": "",
+  "screenshot": "images/screenshots/metal-gear-solid-snake-eater-2025-pc.jpg",
+  "logo": "images/logos/metal-gear-solid-snake-eater-2025-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2417610",
+      "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/129234",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "metalgearsolid",
+  "series_status": null,
+  "series_note": null
+}

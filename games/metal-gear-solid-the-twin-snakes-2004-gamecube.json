@@ -1,0 +1,33 @@
+{
+  "id": "metal-gear-solid-the-twin-snakes-2004-gamecube",
+  "name": "Metal Gear Solid: The Twin Snakes",
+  "platform": "GameCube",
+  "size": "2.3 GB",
+  "hltb": "Main: 10, +Extra: 12",
+  "dev": "Silicon Knights",
+  "pub": "Konami",
+  "notes": "",
+  "release": "09.03.2004",
+  "ea_release": "",
+  "screenshot": "images/screenshots/metal-gear-solid-the-twin-snakes-2004-gamecube.jpg",
+  "logo": "images/logos/metal-gear-solid-the-twin-snakes-2004-gamecube.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/5922",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "metalgearsolid",
+  "series_status": null,
+  "series_note": null
+}

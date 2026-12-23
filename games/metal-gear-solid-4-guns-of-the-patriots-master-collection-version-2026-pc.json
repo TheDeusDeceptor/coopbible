@@ -1,0 +1,43 @@
+{
+  "id": "metal-gear-solid-4-guns-of-the-patriots-master-collection-version-2026-pc",
+  "name": "Metal Gear Solid 4: Guns of the Patriots Master Collection Version",
+  "platform": "PC",
+  "size": "25 GB",
+  "hltb": "Main: 18, +Extra: 21",
+  "dev": "Kojima Productions, Virtuos, M2, Logicalbeat",
+  "pub": "Konami",
+  "notes": "",
+  "release": "27.08.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/metal-gear-solid-4-guns-of-the-patriots-master-collection-version-2026-pc.jpg",
+  "logo": "images/logos/metal-gear-solid-4-guns-of-the-patriots-master-collection-version-2026-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2492670",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Metal_Gear_Solid_4%3A_Guns_of_the_Patriots_-_Master_Collection_Version",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/5916",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "metalgearsolid",
+  "series_status": null,
+  "series_note": null
+}

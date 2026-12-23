@@ -1,0 +1,43 @@
+{
+  "id": "metal-gear-solid-3-snake-eater-master-collection-version-2023-pc",
+  "name": "Metal Gear Solid 3: Snake Eater Master Collection Version",
+  "platform": "PC",
+  "size": "15 GB",
+  "hltb": "Main: 16, +Extra: 19",
+  "dev": "Konami",
+  "pub": "Konami",
+  "notes": "",
+  "release": "24.10.2023",
+  "ea_release": "",
+  "screenshot": "images/screenshots/metal-gear-solid-3-snake-eater-master-collection-version-2023-pc.jpg",
+  "logo": "images/logos/metal-gear-solid-3-snake-eater-master-collection-version-2023-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2131650",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Metal_Gear_Solid_3%3A_Snake_Eater_-_Master_Collection_Version",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/5913",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "metalgearsolid",
+  "series_status": null,
+  "series_note": null
+}

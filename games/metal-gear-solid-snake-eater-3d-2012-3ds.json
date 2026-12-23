@@ -1,0 +1,33 @@
+{
+  "id": "metal-gear-solid-snake-eater-3d-2012-3ds",
+  "name": "Metal Gear Solid: Snake Eater 3D",
+  "platform": "3DS",
+  "size": "4 GB",
+  "hltb": "Main: 17, +Extra: 22",
+  "dev": "Kojima Productions",
+  "pub": "Konami",
+  "notes": "",
+  "release": "21.02.2012",
+  "ea_release": "",
+  "screenshot": "images/screenshots/metal-gear-solid-snake-eater-3d-2012-3ds.jpg",
+  "logo": "images/logos/metal-gear-solid-snake-eater-3d-2012-3ds.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/5921",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "metalgearsolid",
+  "series_status": null,
+  "series_note": "Optional, enhanced version for 3DS."
+}

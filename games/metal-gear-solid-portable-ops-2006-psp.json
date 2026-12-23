@@ -1,0 +1,33 @@
+{
+  "id": "metal-gear-solid-portable-ops-2006-psp",
+  "name": "Metal Gear Solid: Portable Ops",
+  "platform": "PSP",
+  "size": "0.8 GB",
+  "hltb": "Main: 11, +Extra: 16",
+  "dev": "Kojima Productions",
+  "pub": "Konami",
+  "notes": "",
+  "release": "05.12.2006",
+  "ea_release": "",
+  "screenshot": "images/screenshots/metal-gear-solid-portable-ops-2006-psp.jpg",
+  "logo": "images/logos/metal-gear-solid-portable-ops-2006-psp.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/5920",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "metalgearsolid",
+  "series_status": null,
+  "series_note": null
+}

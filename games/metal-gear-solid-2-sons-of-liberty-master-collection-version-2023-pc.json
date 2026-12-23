@@ -1,0 +1,43 @@
+{
+  "id": "metal-gear-solid-2-sons-of-liberty-master-collection-version-2023-pc",
+  "name": "Metal Gear Solid 2: Sons of Liberty Master Collection Version",
+  "platform": "PC",
+  "size": "17 GB",
+  "hltb": "Main: 13, +Extra: 15",
+  "dev": "Konami",
+  "pub": "Konami",
+  "notes": "",
+  "release": "24.10.2023",
+  "ea_release": "",
+  "screenshot": "images/screenshots/metal-gear-solid-2-sons-of-liberty-master-collection-version-2023-pc.jpg",
+  "logo": "images/logos/metal-gear-solid-2-sons-of-liberty-master-collection-version-2023-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2131640",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Metal_Gear_Solid_2%3A_Sons_of_Liberty_-_Master_Collection_Version",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/5910",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "metalgearsolid",
+  "series_status": null,
+  "series_note": null
+}

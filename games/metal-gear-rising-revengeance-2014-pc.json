@@ -1,0 +1,43 @@
+{
+  "id": "metal-gear-rising-revengeance-2014-pc",
+  "name": "Metal Gear Rising: Revengeance",
+  "platform": "PC",
+  "size": "25 GB",
+  "hltb": "Main: 7, +Extra: 12",
+  "dev": "PlatinumGames",
+  "pub": "Konami",
+  "notes": "",
+  "release": "09.01.2014",
+  "ea_release": "",
+  "screenshot": "images/screenshots/metal-gear-rising-revengeance-2014-pc.jpg",
+  "logo": "images/logos/metal-gear-rising-revengeance-2014-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/235460",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Metal_Gear_Rising%3A_Revengeance",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/5905",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "metalgearsolid",
+  "series_status": null,
+  "series_note": null
+}
