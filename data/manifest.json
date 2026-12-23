@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-23T06:03:25Z",
+  "updated": "2026-12-23T06:48:23Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -27426,6 +27426,10 @@
           "label": "Nexus",
           "url": "https://www.nexusmods.com/liesofp/mods/368",
           "icon": "nexus"
+        },
+        {
+          "label": "Patreon",
+          "url": "https://www.patreon.com/cw/EmberWaveTeam/posts"
         }
       ],
       "alt_names": [],
@@ -27518,6 +27522,10 @@
           "label": "Nexus",
           "url": "https://www.nexusmods.com/blackmythwukong/mods/1205",
           "icon": "nexus"
+        },
+        {
+          "label": "Website",
+          "url": "https://portal.ready.mp/en"
         }
       ],
       "alt_names": [],
@@ -27616,6 +27624,10 @@
           "label": "Nexus",
           "url": "https://www.nexusmods.com/darksoulsremastered/mods/899",
           "icon": "nexus"
+        },
+        {
+          "label": "Patreon",
+          "url": "https://www.patreon.com/cw/yuiamoroll/posts"
         }
       ],
       "alt_names": [],
@@ -27649,6 +27661,10 @@
           "label": "Nexus",
           "url": "https://www.nexusmods.com/darksouls2/mods/1468",
           "icon": "nexus"
+        },
+        {
+          "label": "Patreon",
+          "url": "https://www.patreon.com/cw/yuiamoroll/posts"
         }
       ],
       "alt_names": [],
@@ -27682,6 +27698,10 @@
           "label": "Nexus",
           "url": "https://www.nexusmods.com/darksouls3/mods/1895",
           "icon": "nexus"
+        },
+        {
+          "label": "Patreon",
+          "url": "https://www.patreon.com/cw/yuiamoroll/posts"
         }
       ],
       "alt_names": [],
@@ -27748,6 +27768,10 @@
           "label": "Nexus",
           "url": "https://www.nexusmods.com/eldenring/mods/541",
           "icon": "nexus"
+        },
+        {
+          "label": "Wiki",
+          "url": "https://err.fandom.com/wiki/ELDEN_RING_Reforged_Wiki"
         }
       ],
       "alt_names": [],
@@ -56366,6 +56390,120 @@
       "series": null,
       "series_status": null,
       "series_note": null
+    },
+    "sa-coop-2026-pcmod": {
+      "id": "sa-coop-2026-pcmod",
+      "name": "SA:COOP",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 30, +Extra: 44",
+      "dev": "Karimov-Akbar",
+      "pub": "",
+      "notes": "",
+      "release": "18.10.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/sa-coop-2026-pcmod.jpg",
+      "logo": "images/logos/sa-coop-2026-pcmod.png",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Karimov-Akbar/sa-coop"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/4073",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "daybreak-2026-pcmod": {
+      "id": "daybreak-2026-pcmod",
+      "name": "Daybreak",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 29, +Extra: 41",
+      "dev": "Team Daybreak",
+      "pub": "",
+      "notes": "",
+      "release": "19.01.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/daybreak-2026-pcmod.jpg",
+      "logo": "images/logos/daybreak-2026-pcmod.png",
+      "links": [
+        {
+          "label": "Nexus",
+          "url": "https://www.nexusmods.com/eldenringnightreign/mods/578",
+          "icon": "nexus"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/160589",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "elden-vins-nightreign-2025-pcmod": {
+      "id": "elden-vins-nightreign-2025-pcmod",
+      "name": "Elden Vins Nightreign",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 29, +Extra: 41",
+      "dev": "mayk",
+      "pub": "",
+      "notes": "",
+      "release": "19.07.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/elden-vins-nightreign-2025-pc.jpg",
+      "logo": "images/logos/elden-vins-nightreign-2025-pcmod.png",
+      "video": "https://i.imgur.com/kngGL7r.mp4",
+      "links": [
+        {
+          "label": "Nexus",
+          "url": "https://www.nexusmods.com/eldenringnightreign/mods/287",
+          "icon": "nexus"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/160589",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -57111,6 +57249,7 @@
       "wukongmp-2025-pcmod",
       "skyrim-together-reborn-2022-pcmod",
       "coopandreas-2025-pcmod",
+      "sa-coop-2026-pcmod",
       "dark-souls-remastered-seamless-co-op-2025-pcmod",
       "dark-souls-ii-scholar-of-the-first-sin-seamless-co-op-2026-pcmod",
       "dark-souls-iii-seamless-co-op-2025-pcmod",
@@ -57141,7 +57280,9 @@
       "village-coop-2026-pcmod",
       "molded-together-2026-pcmod",
       "re9-co-op-2026-pcmod",
-      "me-coop-2026-pcmod"
+      "me-coop-2026-pcmod",
+      "daybreak-2026-pcmod",
+      "elden-vins-nightreign-2025-pcmod"
     ],
     "lan-fun": [],
     "coop-beaten": [

@@ -1,0 +1,38 @@
+{
+  "id": "daybreak-2026-pcmod",
+  "name": "Daybreak",
+  "platform": "PC",
+  "size": "",
+  "hltb": "Main: 29, +Extra: 41",
+  "dev": "Team Daybreak",
+  "pub": "",
+  "notes": "",
+  "release": "19.01.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/daybreak-2026-pcmod.jpg",
+  "logo": "images/logos/daybreak-2026-pcmod.png",
+  "links": [
+    {
+      "label": "Nexus",
+      "url": "https://www.nexusmods.com/eldenringnightreign/mods/578",
+      "icon": "nexus"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/160589",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

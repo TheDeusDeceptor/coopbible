@@ -1,0 +1,37 @@
+{
+  "id": "sa-coop-2026-pcmod",
+  "name": "SA:COOP",
+  "platform": "PC",
+  "size": "",
+  "hltb": "Main: 30, +Extra: 44",
+  "dev": "Karimov-Akbar",
+  "pub": "",
+  "notes": "",
+  "release": "18.10.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/sa-coop-2026-pcmod.jpg",
+  "logo": "images/logos/sa-coop-2026-pcmod.png",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Karimov-Akbar/sa-coop"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/4073",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}
