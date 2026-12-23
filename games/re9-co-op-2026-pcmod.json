@@ -1,0 +1,42 @@
+{
+  "id": "re9-co-op-2026-pcmod",
+  "name": "RE9 Co-op",
+  "platform": "PC",
+  "size": "",
+  "hltb": "Main: 11, +Extra: 14",
+  "dev": "haisuts",
+  "pub": "",
+  "notes": "",
+  "release": "14.12.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/re9-co-op-2026-pcmod.jpg",
+  "logo": "images/logos/re9-co-op-2026-pcmod.png",
+  "links": [
+    {
+      "label": "Nexus",
+      "url": "https://www.nexusmods.com/residentevilrequiem/mods/3351",
+      "icon": "nexus"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/haisuts/re9-coop-online"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/169267",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}

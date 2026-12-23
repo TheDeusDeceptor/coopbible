@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-23T05:00:06Z",
+  "updated": "2026-12-23T05:55:35Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -56282,6 +56282,48 @@
       "series": "sniperelite",
       "series_status": null,
       "series_note": null
+    },
+    "re9-co-op-2026-pcmod": {
+      "id": "re9-co-op-2026-pcmod",
+      "name": "RE9 Co-op",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 11, +Extra: 14",
+      "dev": "haisuts",
+      "pub": "",
+      "notes": "",
+      "release": "14.12.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/re9-co-op-2026-pcmod.jpg",
+      "logo": "images/logos/re9-co-op-2026-pcmod.png",
+      "links": [
+        {
+          "label": "Nexus",
+          "url": "https://www.nexusmods.com/residentevilrequiem/mods/3351",
+          "icon": "nexus"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/haisuts/re9-coop-online"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/169267",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -57055,7 +57097,8 @@
       "witcher-online-2026-pcmod",
       "bet-on-soldier-co-op-2026-pcmod",
       "village-coop-2026-pcmod",
-      "molded-together-2026-pcmod"
+      "molded-together-2026-pcmod",
+      "re9-co-op-2026-pcmod"
     ],
     "lan-fun": [],
     "coop-beaten": [
