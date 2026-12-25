@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-25T04:20:24Z",
+  "updated": "2026-12-25T05:12:20Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -33445,8 +33445,8 @@
         "ownedSteam": true,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
+      "series": "ghostrecon",
+      "series_status": "done",
       "series_note": null
     },
     "tom-clancy-s-ghost-recon-breakpoint-2019-pc": {
@@ -33496,8 +33496,8 @@
         "ownedSteam": true,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
+      "series": "ghostrecon",
+      "series_status": "done",
       "series_note": null
     },
     "wolfquest-anniversary-edition-2025-pc": {
@@ -35029,7 +35029,7 @@
       "name": "Tom Clancy's Ghost Recon",
       "platform": "PC",
       "size": "1 GB",
-      "hltb": "Main: 10, +Extra: 12",
+      "hltb": "Main: 16, +Extra: 19",
       "dev": "Red Storm Entertainment",
       "pub": "Ubisoft",
       "notes": "",
@@ -35067,9 +35067,9 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
-      "series_note": null
+      "series": "ghostrecon",
+      "series_status": "done",
+      "series_note": "**Desert Siege** and **Island Thunder** expansions included."
     },
     "vikings-wolves-of-midgard-2017-pc": {
       "id": "vikings-wolves-of-midgard-2017-pc",
@@ -35262,9 +35262,9 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
-      "series_note": null
+      "series": "ghostrecon",
+      "series_status": "done",
+      "series_note": "*^Three slightly different games across platforms, but apparently with the same story.^*"
     },
     "tom-clancy-s-ghost-recon-advanced-warfighter-2-2007-pc": {
       "id": "tom-clancy-s-ghost-recon-advanced-warfighter-2-2007-pc",
@@ -35300,9 +35300,9 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
-      "series_note": null
+      "series": "ghostrecon",
+      "series_status": "done",
+      "series_note": "Same situation as GRAW1."
     },
     "earth-defense-force-insect-armageddon-2011-pc": {
       "id": "earth-defense-force-insect-armageddon-2011-pc",
@@ -35779,7 +35779,7 @@
       "dlc": [
         {
           "name": "Raven Strike",
-          "played": false
+          "played": true
         }
       ],
       "flags": {
@@ -35789,8 +35789,8 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
+      "series": "ghostrecon",
+      "series_status": "done",
       "series_note": null
     },
     "resident-evil-outbreak-file-2-2004-ps2": {
@@ -56595,7 +56595,7 @@
       },
       "series": "metalgearsolid",
       "series_status": null,
-      "series_note": null
+      "series_note": "Remake of MGS3."
     },
     "sniper-elite-2005-pc": {
       "id": "sniper-elite-2005-pc",
@@ -56868,6 +56868,462 @@
         "gamepass": false
       },
       "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "sniper-art-of-victory-2007-pc": {
+      "id": "sniper-art-of-victory-2007-pc",
+      "name": "Sniper: Art of Victory",
+      "platform": "PC",
+      "size": "2 GB",
+      "hltb": "Main: 2, +Extra: 3",
+      "dev": "City Interactive",
+      "pub": "City Interactive",
+      "notes": "",
+      "release": "07.12.2007",
+      "ea_release": "",
+      "screenshot": "images/screenshots/sniper-art-of-victory-2007-pc.jpg",
+      "logo": "images/logos/sniper-art-of-victory-2007-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/271500",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Sniper%3A_Art_of_Victory",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/15478",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "sniperghostwarrior",
+      "series_status": null,
+      "series_note": "34/100."
+    },
+    "sniper-ghost-warrior-2010-pc": {
+      "id": "sniper-ghost-warrior-2010-pc",
+      "name": "Sniper: Ghost Warrior",
+      "platform": "PC",
+      "size": "6.5 GB",
+      "hltb": "Main: 5, +Extra: 7",
+      "dev": "City Interactive",
+      "pub": "City Interactive",
+      "notes": "",
+      "release": "24.06.2010",
+      "ea_release": "",
+      "screenshot": "images/screenshots/sniper-ghost-warrior-2010-pc.jpg",
+      "logo": "images/logos/sniper-ghost-warrior-2010-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/34830",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Sniper%3A_Ghost_Warrior",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/8686",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "sniperghostwarrior",
+      "series_status": null,
+      "series_note": null
+    },
+    "sniper-ghost-warrior-2-2013-pc": {
+      "id": "sniper-ghost-warrior-2-2013-pc",
+      "name": "Sniper: Ghost Warrior 2",
+      "platform": "PC",
+      "size": "9 GB",
+      "hltb": "Main: 5, +Extra: 7",
+      "dev": "City Interactive",
+      "pub": "City Interactive",
+      "notes": "",
+      "release": "11.03.2013",
+      "ea_release": "",
+      "screenshot": "images/screenshots/sniper-ghost-warrior-2-2013-pc.jpg",
+      "logo": "images/logos/sniper-ghost-warrior-2-2013-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/34870",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Sniper%3A_Ghost_Warrior_2",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/8688",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "sniperghostwarrior",
+      "series_status": null,
+      "series_note": null
+    },
+    "sniper-ghost-warrior-3-2017-pc": {
+      "id": "sniper-ghost-warrior-3-2017-pc",
+      "name": "Sniper: Ghost Warrior 3",
+      "platform": "PC",
+      "size": "50 GB",
+      "hltb": "Main: 12, +Extra: 20",
+      "dev": "CI Games",
+      "pub": "CI Games",
+      "notes": "",
+      "release": "24.04.2017",
+      "ea_release": "",
+      "screenshot": "images/screenshots/sniper-ghost-warrior-3-2017-pc.jpg",
+      "logo": "images/logos/sniper-ghost-warrior-3-2017-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/368070",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Sniper%3A_Ghost_Warrior_3",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/45277",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "sniperghostwarrior",
+      "series_status": null,
+      "series_note": null
+    },
+    "sniper-ghost-warrior-contracts-2019-pc": {
+      "id": "sniper-ghost-warrior-contracts-2019-pc",
+      "name": "Sniper: Ghost Warrior Contracts",
+      "platform": "PC",
+      "size": "20 GB",
+      "hltb": "Main: 12, +Extra: 16",
+      "dev": "CI Games",
+      "pub": "CI Games",
+      "notes": "",
+      "release": "22.11.2019",
+      "ea_release": "",
+      "screenshot": "images/screenshots/sniper-ghost-warrior-contracts-2019-pc.jpg",
+      "logo": "images/logos/sniper-ghost-warrior-contracts-2019-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/973580",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Sniper%3A_Ghost_Warrior_Contracts",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/68384",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "sniperghostwarrior",
+      "series_status": null,
+      "series_note": null
+    },
+    "sniper-ghost-warrior-contracts-2-2021-pc": {
+      "id": "sniper-ghost-warrior-contracts-2-2021-pc",
+      "name": "Sniper Ghost Warrior: Contracts 2",
+      "platform": "PC",
+      "size": "20 GB",
+      "hltb": "Main: 10, +Extra: 16",
+      "dev": "CI Games",
+      "pub": "CI Games",
+      "notes": "",
+      "release": "04.06.2021",
+      "ea_release": "",
+      "screenshot": "images/screenshots/sniper-ghost-warrior-contracts-2-2021-pc.jpg",
+      "logo": "images/logos/sniper-ghost-warrior-contracts-2-2021-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1338770",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Sniper%3A_Ghost_Warrior_Contracts_2",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/93163",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "sniperghostwarrior",
+      "series_status": null,
+      "series_note": null
+    },
+    "tom-clancy-s-ghost-recon-jungle-storm-2004-ps2": {
+      "id": "tom-clancy-s-ghost-recon-jungle-storm-2004-ps2",
+      "name": "Tom Clancy's Ghost Recon: Jungle Storm",
+      "platform": "PS2",
+      "size": "0.8 GB",
+      "hltb": "Main: 10, +Extra: 13",
+      "dev": "Red Storm Entertainment",
+      "pub": "Ubisoft Entertainment",
+      "notes": "",
+      "release": "12.03.2004",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-ghost-recon-jungle-storm-2004-ps2.jpg",
+      "logo": "images/logos/tom-clancy-s-ghost-recon-jungle-storm-2004-ps2.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10437",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "ghostrecon",
+      "series_status": null,
+      "series_note": null
+    },
+    "tom-clancy-s-ghost-recon-2-2004-ps2": {
+      "id": "tom-clancy-s-ghost-recon-2-2004-ps2",
+      "name": "Tom Clancy's Ghost Recon 2",
+      "platform": "PS2",
+      "size": "2.2 GB",
+      "hltb": "Main: 8, +Extra: 10",
+      "dev": "Red Storm Entertainment",
+      "pub": "Ubisoft Entertainment",
+      "notes": "",
+      "release": "25.11.2004",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-ghost-recon-2-2004-ps2.jpg",
+      "logo": "images/logos/tom-clancy-s-ghost-recon-2-2004-ps2.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10426",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "ghostrecon",
+      "series_status": null,
+      "series_note": "\"2007: First Contact\""
+    },
+    "tom-clancy-s-ghost-recon-2-2004-xbox": {
+      "id": "tom-clancy-s-ghost-recon-2-2004-xbox",
+      "name": "Tom Clancy's Ghost Recon 2",
+      "platform": "XBOX",
+      "size": "2.7 GB",
+      "hltb": "Main: 8, +Extra: 10",
+      "dev": "Red Storm Entertainment",
+      "pub": "Ubisoft",
+      "notes": "",
+      "release": "16.11.2004",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-ghost-recon-2-2004-xbox.jpg",
+      "logo": "images/logos/tom-clancy-s-ghost-recon-2-2004-xbox.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10426",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "ghostrecon",
+      "series_status": null,
+      "series_note": "\"2011: Final Assault\""
+    },
+    "tom-clancy-s-ghost-recon-2-summit-strike-2005-xbox": {
+      "id": "tom-clancy-s-ghost-recon-2-summit-strike-2005-xbox",
+      "name": "Tom Clancy's Ghost Recon 2: Summit Strike",
+      "platform": "XBOX",
+      "size": "2.4 GB",
+      "hltb": "Main: 4, +Extra: 5",
+      "dev": "Red Storm Entertainment",
+      "pub": "Ubisoft",
+      "notes": "",
+      "release": "03.08.2005",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-ghost-recon-2-summit-strike-2005-xbox.jpg",
+      "logo": "images/logos/tom-clancy-s-ghost-recon-2-summit-strike-2005-xbox.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10427",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "ghostrecon",
+      "series_status": null,
+      "series_note": null
+    },
+    "tom-clancy-s-ghost-recon-predator-2010-psp": {
+      "id": "tom-clancy-s-ghost-recon-predator-2010-psp",
+      "name": "Tom Clancy's Ghost Recon: Predator",
+      "platform": "PSP",
+      "size": "0.4 GB",
+      "hltb": "Main: 3, +Extra: 5",
+      "dev": "Virtuos",
+      "pub": "Ubisoft",
+      "notes": "",
+      "release": "01.10.2010",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-ghost-recon-predator-2010-psp.jpg",
+      "logo": "images/logos/tom-clancy-s-ghost-recon-predator-2010-psp.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/19508",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "ghostrecon",
+      "series_status": null,
+      "series_note": null
+    },
+    "tom-clancy-s-ghost-recon-2010-wii": {
+      "id": "tom-clancy-s-ghost-recon-2010-wii",
+      "name": "Tom Clancy's Ghost Recon",
+      "platform": "Wii",
+      "size": "2.1 GB",
+      "hltb": "Main: 9",
+      "dev": "Next Level Games",
+      "pub": "Ubisoft",
+      "notes": "",
+      "release": "16.11.2010",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-ghost-recon-2010-wii.jpg",
+      "logo": "images/logos/tom-clancy-s-ghost-recon-2010-wii.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10425",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "ghostrecon",
       "series_status": null,
       "series_note": null
     }
@@ -59091,6 +59547,77 @@
           "display_name": "Sniper Elite III"
         }
       }
+    },
+    "sniperghostwarrior": {
+      "id": "sniperghostwarrior",
+      "name": "Sniper: Ghost Warrior",
+      "logo": "images/series/sniperghostwarrior.png",
+      "order": [
+        "sniper-art-of-victory-2007-pc",
+        "sniper-ghost-warrior-2010-pc",
+        "sniper-ghost-warrior-2-2013-pc",
+        "sniper-ghost-warrior-3-2017-pc",
+        "sniper-ghost-warrior-contracts-2019-pc",
+        "sniper-ghost-warrior-contracts-2-2021-pc"
+      ],
+      "display": {}
+    },
+    "ghostrecon": {
+      "id": "ghostrecon",
+      "name": "Tom Clancy's Ghost Recon",
+      "logo": "images/series/ghostrecon.png",
+      "order": [
+        "tom-clancy-s-ghost-recon-2001-pc",
+        "tom-clancy-s-ghost-recon-jungle-storm-2004-ps2",
+        "tom-clancy-s-ghost-recon-2-2004-ps2",
+        "tom-clancy-s-ghost-recon-2-2004-xbox",
+        "tom-clancy-s-ghost-recon-2-summit-strike-2005-xbox",
+        "tom-clancy-s-ghost-recon-advanced-warfighter-2006-pc",
+        "tom-clancy-s-ghost-recon-advanced-warfighter-2-2007-pc",
+        "tom-clancy-s-ghost-recon-predator-2010-psp",
+        "tom-clancy-s-ghost-recon-2010-wii",
+        "tom-clancy-s-ghost-recon-future-soldier-2012-pc",
+        "tom-clancy-s-ghost-recon-wildlands-2017-pc",
+        "tom-clancy-s-ghost-recon-breakpoint-2019-pc"
+      ],
+      "display": {
+        "tom-clancy-s-ghost-recon-2001-pc": {
+          "display_name": "Ghost Recon"
+        },
+        "tom-clancy-s-ghost-recon-jungle-storm-2004-ps2": {
+          "display_name": "Ghost Recon: Jungle Storm"
+        },
+        "tom-clancy-s-ghost-recon-2-2004-ps2": {
+          "display_name": "Ghost Recon 2"
+        },
+        "tom-clancy-s-ghost-recon-2-2004-xbox": {
+          "display_name": "Ghost Recon 2"
+        },
+        "tom-clancy-s-ghost-recon-2-summit-strike-2005-xbox": {
+          "display_name": "Ghost Recon 2: Summit Strike"
+        },
+        "tom-clancy-s-ghost-recon-advanced-warfighter-2006-pc": {
+          "display_name": "Ghost Recon: Advanced Warfighter"
+        },
+        "tom-clancy-s-ghost-recon-advanced-warfighter-2-2007-pc": {
+          "display_name": "Ghost Recon: Advanced Warfighter 2"
+        },
+        "tom-clancy-s-ghost-recon-predator-2010-psp": {
+          "display_name": "Ghost Recon: Predator"
+        },
+        "tom-clancy-s-ghost-recon-2010-wii": {
+          "display_name": "Ghost Recon"
+        },
+        "tom-clancy-s-ghost-recon-future-soldier-2012-pc": {
+          "display_name": "Ghost Recon: Future Soldier"
+        },
+        "tom-clancy-s-ghost-recon-wildlands-2017-pc": {
+          "display_name": "Ghost Recon: Wildlands"
+        },
+        "tom-clancy-s-ghost-recon-breakpoint-2019-pc": {
+          "display_name": "Ghost Recon: Breakpoint"
+        }
+      }
     }
   },
   "series_order": [
@@ -59125,6 +59652,8 @@
     "callofduty",
     "needforspeed",
     "metalgearsolid",
-    "sniperelite"
+    "sniperelite",
+    "sniperghostwarrior",
+    "ghostrecon"
   ]
 }

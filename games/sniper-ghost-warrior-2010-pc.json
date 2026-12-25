@@ -1,0 +1,43 @@
+{
+  "id": "sniper-ghost-warrior-2010-pc",
+  "name": "Sniper: Ghost Warrior",
+  "platform": "PC",
+  "size": "6.5 GB",
+  "hltb": "Main: 5, +Extra: 7",
+  "dev": "City Interactive",
+  "pub": "City Interactive",
+  "notes": "",
+  "release": "24.06.2010",
+  "ea_release": "",
+  "screenshot": "images/screenshots/sniper-ghost-warrior-2010-pc.jpg",
+  "logo": "images/logos/sniper-ghost-warrior-2010-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/34830",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Sniper%3A_Ghost_Warrior",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/8686",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "sniperghostwarrior",
+  "series_status": null,
+  "series_note": null
+}

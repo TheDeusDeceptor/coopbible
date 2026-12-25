@@ -3,7 +3,7 @@
   "name": "Tom Clancy's Ghost Recon",
   "platform": "PC",
   "size": "1 GB",
-  "hltb": "Main: 10, +Extra: 12",
+  "hltb": "Main: 16, +Extra: 19",
   "dev": "Red Storm Entertainment",
   "pub": "Ubisoft",
   "notes": "",
@@ -41,7 +41,7 @@
     "ownedSteam": false,
     "gamepass": false
   },
-  "series": null,
-  "series_status": null,
-  "series_note": null
+  "series": "ghostrecon",
+  "series_status": "done",
+  "series_note": "**Desert Siege** and **Island Thunder** expansions included."
 }

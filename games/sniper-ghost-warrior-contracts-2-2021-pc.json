@@ -1,0 +1,43 @@
+{
+  "id": "sniper-ghost-warrior-contracts-2-2021-pc",
+  "name": "Sniper Ghost Warrior: Contracts 2",
+  "platform": "PC",
+  "size": "20 GB",
+  "hltb": "Main: 10, +Extra: 16",
+  "dev": "CI Games",
+  "pub": "CI Games",
+  "notes": "",
+  "release": "04.06.2021",
+  "ea_release": "",
+  "screenshot": "images/screenshots/sniper-ghost-warrior-contracts-2-2021-pc.jpg",
+  "logo": "images/logos/sniper-ghost-warrior-contracts-2-2021-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1338770",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Sniper%3A_Ghost_Warrior_Contracts_2",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/93163",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "sniperghostwarrior",
+  "series_status": null,
+  "series_note": null
+}

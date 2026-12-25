@@ -1,0 +1,43 @@
+{
+  "id": "sniper-ghost-warrior-2-2013-pc",
+  "name": "Sniper: Ghost Warrior 2",
+  "platform": "PC",
+  "size": "9 GB",
+  "hltb": "Main: 5, +Extra: 7",
+  "dev": "City Interactive",
+  "pub": "City Interactive",
+  "notes": "",
+  "release": "11.03.2013",
+  "ea_release": "",
+  "screenshot": "images/screenshots/sniper-ghost-warrior-2-2013-pc.jpg",
+  "logo": "images/logos/sniper-ghost-warrior-2-2013-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/34870",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Sniper%3A_Ghost_Warrior_2",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/8688",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "sniperghostwarrior",
+  "series_status": null,
+  "series_note": null
+}

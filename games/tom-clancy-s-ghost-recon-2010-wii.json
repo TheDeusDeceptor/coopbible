@@ -1,0 +1,33 @@
+{
+  "id": "tom-clancy-s-ghost-recon-2010-wii",
+  "name": "Tom Clancy's Ghost Recon",
+  "platform": "Wii",
+  "size": "2.1 GB",
+  "hltb": "Main: 9",
+  "dev": "Next Level Games",
+  "pub": "Ubisoft",
+  "notes": "",
+  "release": "16.11.2010",
+  "ea_release": "",
+  "screenshot": "images/screenshots/tom-clancy-s-ghost-recon-2010-wii.jpg",
+  "logo": "images/logos/tom-clancy-s-ghost-recon-2010-wii.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/10425",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "ghostrecon",
+  "series_status": null,
+  "series_note": null
+}

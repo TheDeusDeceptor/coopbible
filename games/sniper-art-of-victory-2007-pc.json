@@ -1,0 +1,43 @@
+{
+  "id": "sniper-art-of-victory-2007-pc",
+  "name": "Sniper: Art of Victory",
+  "platform": "PC",
+  "size": "2 GB",
+  "hltb": "Main: 2, +Extra: 3",
+  "dev": "City Interactive",
+  "pub": "City Interactive",
+  "notes": "",
+  "release": "07.12.2007",
+  "ea_release": "",
+  "screenshot": "images/screenshots/sniper-art-of-victory-2007-pc.jpg",
+  "logo": "images/logos/sniper-art-of-victory-2007-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/271500",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Sniper%3A_Art_of_Victory",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/15478",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "sniperghostwarrior",
+  "series_status": null,
+  "series_note": "34/100."
+}

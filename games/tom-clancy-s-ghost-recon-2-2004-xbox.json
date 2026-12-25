@@ -1,0 +1,33 @@
+{
+  "id": "tom-clancy-s-ghost-recon-2-2004-xbox",
+  "name": "Tom Clancy's Ghost Recon 2",
+  "platform": "XBOX",
+  "size": "2.7 GB",
+  "hltb": "Main: 8, +Extra: 10",
+  "dev": "Red Storm Entertainment",
+  "pub": "Ubisoft",
+  "notes": "",
+  "release": "16.11.2004",
+  "ea_release": "",
+  "screenshot": "images/screenshots/tom-clancy-s-ghost-recon-2-2004-xbox.jpg",
+  "logo": "images/logos/tom-clancy-s-ghost-recon-2-2004-xbox.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/10426",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "ghostrecon",
+  "series_status": null,
+  "series_note": "\"2011: Final Assault\""
+}

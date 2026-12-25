@@ -1,0 +1,43 @@
+{
+  "id": "sniper-ghost-warrior-3-2017-pc",
+  "name": "Sniper: Ghost Warrior 3",
+  "platform": "PC",
+  "size": "50 GB",
+  "hltb": "Main: 12, +Extra: 20",
+  "dev": "CI Games",
+  "pub": "CI Games",
+  "notes": "",
+  "release": "24.04.2017",
+  "ea_release": "",
+  "screenshot": "images/screenshots/sniper-ghost-warrior-3-2017-pc.jpg",
+  "logo": "images/logos/sniper-ghost-warrior-3-2017-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/368070",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Sniper%3A_Ghost_Warrior_3",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/45277",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "sniperghostwarrior",
+  "series_status": null,
+  "series_note": null
+}

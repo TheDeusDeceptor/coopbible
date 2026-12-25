@@ -1,0 +1,57 @@
+{
+  "id": "ghostrecon",
+  "name": "Tom Clancy's Ghost Recon",
+  "logo": "images/series/ghostrecon.png",
+  "order": [
+    "tom-clancy-s-ghost-recon-2001-pc",
+    "tom-clancy-s-ghost-recon-jungle-storm-2004-ps2",
+    "tom-clancy-s-ghost-recon-2-2004-ps2",
+    "tom-clancy-s-ghost-recon-2-2004-xbox",
+    "tom-clancy-s-ghost-recon-2-summit-strike-2005-xbox",
+    "tom-clancy-s-ghost-recon-advanced-warfighter-2006-pc",
+    "tom-clancy-s-ghost-recon-advanced-warfighter-2-2007-pc",
+    "tom-clancy-s-ghost-recon-predator-2010-psp",
+    "tom-clancy-s-ghost-recon-2010-wii",
+    "tom-clancy-s-ghost-recon-future-soldier-2012-pc",
+    "tom-clancy-s-ghost-recon-wildlands-2017-pc",
+    "tom-clancy-s-ghost-recon-breakpoint-2019-pc"
+  ],
+  "display": {
+    "tom-clancy-s-ghost-recon-2001-pc": {
+      "display_name": "Ghost Recon"
+    },
+    "tom-clancy-s-ghost-recon-jungle-storm-2004-ps2": {
+      "display_name": "Ghost Recon: Jungle Storm"
+    },
+    "tom-clancy-s-ghost-recon-2-2004-ps2": {
+      "display_name": "Ghost Recon 2"
+    },
+    "tom-clancy-s-ghost-recon-2-2004-xbox": {
+      "display_name": "Ghost Recon 2"
+    },
+    "tom-clancy-s-ghost-recon-2-summit-strike-2005-xbox": {
+      "display_name": "Ghost Recon 2: Summit Strike"
+    },
+    "tom-clancy-s-ghost-recon-advanced-warfighter-2006-pc": {
+      "display_name": "Ghost Recon: Advanced Warfighter"
+    },
+    "tom-clancy-s-ghost-recon-advanced-warfighter-2-2007-pc": {
+      "display_name": "Ghost Recon: Advanced Warfighter 2"
+    },
+    "tom-clancy-s-ghost-recon-predator-2010-psp": {
+      "display_name": "Ghost Recon: Predator"
+    },
+    "tom-clancy-s-ghost-recon-2010-wii": {
+      "display_name": "Ghost Recon"
+    },
+    "tom-clancy-s-ghost-recon-future-soldier-2012-pc": {
+      "display_name": "Ghost Recon: Future Soldier"
+    },
+    "tom-clancy-s-ghost-recon-wildlands-2017-pc": {
+      "display_name": "Ghost Recon: Wildlands"
+    },
+    "tom-clancy-s-ghost-recon-breakpoint-2019-pc": {
+      "display_name": "Ghost Recon: Breakpoint"
+    }
+  }
+}
