@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-23T07:07:44Z",
+  "updated": "2026-12-25T03:50:43Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -56369,7 +56369,7 @@
       "release": "22.12.2026",
       "ea_release": "",
       "screenshot": "",
-      "logo": "",
+      "logo": "images/logos/me-coop-2026-pcmod.png",
       "links": [
         {
           "label": "Nexus",
@@ -56497,6 +56497,39 @@
         {
           "label": "HLTB",
           "url": "https://howlongtobeat.com/game/160589",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "sporecoop-2026-pcmod": {
+      "id": "sporecoop-2026-pcmod",
+      "name": "SporeCoop",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 13, +Extra: 29",
+      "dev": "WoodyWizard",
+      "pub": "",
+      "notes": "",
+      "release": "23.10.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/sporecoop-2026-pcmod.jpg",
+      "logo": "images/logos/sporecoop-2026-pcmod.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/8985",
           "icon": "hltb"
         }
       ],
@@ -57290,7 +57323,8 @@
       "re9-co-op-2026-pcmod",
       "me-coop-2026-pcmod",
       "daybreak-2026-pcmod",
-      "elden-vins-nightreign-2025-pcmod"
+      "elden-vins-nightreign-2025-pcmod",
+      "sporecoop-2026-pcmod"
     ],
     "lan-fun": [],
     "coop-beaten": [

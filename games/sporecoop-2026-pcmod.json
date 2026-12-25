@@ -1,0 +1,33 @@
+{
+  "id": "sporecoop-2026-pcmod",
+  "name": "SporeCoop",
+  "platform": "PC",
+  "size": "",
+  "hltb": "Main: 13, +Extra: 29",
+  "dev": "WoodyWizard",
+  "pub": "",
+  "notes": "",
+  "release": "23.10.2026",
+  "ea_release": "",
+  "screenshot": "images/screenshots/sporecoop-2026-pcmod.jpg",
+  "logo": "images/logos/sporecoop-2026-pcmod.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/8985",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": null,
+  "series_status": null,
+  "series_note": null
+}
