@@ -4,8 +4,8 @@
   "platform": "PC",
   "size": "85 GB",
   "hltb": "Main: 10, +Extra: 13",
-  "dev": "",
-  "pub": "",
+  "dev": "Team Ninja",
+  "pub": "Koei Tecmo",
   "notes": "",
   "release": "23.01.2025",
   "ea_release": "",
@@ -16,6 +16,16 @@
       "label": "Steam",
       "url": "https://store.steampowered.com/app/3287520",
       "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/162522",
+      "icon": "hltb"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Ninja_Gaiden_2_Black",
+      "icon": "pcgw"
     }
   ],
   "alt_names": [],

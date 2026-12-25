@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-25T03:58:23Z",
+  "updated": "2026-12-25T04:20:24Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -47878,8 +47878,8 @@
       "platform": "PC",
       "size": "85 GB",
       "hltb": "Main: 10, +Extra: 13",
-      "dev": "",
-      "pub": "",
+      "dev": "Team Ninja",
+      "pub": "Koei Tecmo",
       "notes": "",
       "release": "23.01.2025",
       "ea_release": "",
@@ -47890,6 +47890,16 @@
           "label": "Steam",
           "url": "https://store.steampowered.com/app/3287520",
           "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/162522",
+          "icon": "hltb"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Ninja_Gaiden_2_Black",
+          "icon": "pcgw"
         }
       ],
       "alt_names": [],
@@ -49291,8 +49301,8 @@
       "platform": "PC",
       "size": "40 GB",
       "hltb": "Main: 83, +Extra: 253",
-      "dev": "",
-      "pub": "",
+      "dev": "Grasshopper Manufacture, Supertrick Games",
+      "pub": "GungHo Online Entertainment",
       "notes": "",
       "release": "26.09.2018",
       "ea_release": "",
@@ -49308,6 +49318,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Let_It_Die",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/41848",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],

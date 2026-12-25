@@ -4,8 +4,8 @@
   "platform": "PC",
   "size": "40 GB",
   "hltb": "Main: 83, +Extra: 253",
-  "dev": "",
-  "pub": "",
+  "dev": "Grasshopper Manufacture, Supertrick Games",
+  "pub": "GungHo Online Entertainment",
   "notes": "",
   "release": "26.09.2018",
   "ea_release": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Let_It_Die",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/41848",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],
