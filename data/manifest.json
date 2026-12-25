@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-25T07:05:39Z",
+  "updated": "2026-12-25T07:28:18Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -782,7 +782,7 @@
         "gamepass": false
       },
       "series": "tomclancyssplintercell",
-      "series_status": null,
+      "series_status": "rerun",
       "series_note": "Co-op-able to *some* degree."
     },
     "godfall-ultimate-edition-2020-pc": {
@@ -29006,7 +29006,7 @@
         "gamepass": false
       },
       "series": "tomclancyssplintercell",
-      "series_status": null,
+      "series_status": "rerun",
       "series_note": "Prolouge can be played in Co-op."
     },
     "sven-co-op-1999-pc": {
@@ -46781,7 +46781,7 @@
       },
       "series": "tomclancyssplintercell",
       "series_status": null,
-      "series_note": "Recomp avalible. *Somehow this version considered better...*"
+      "series_note": "*Somehow this version considered better...*"
     },
     "resident-evil-1996-pc": {
       "id": "resident-evil-1996-pc",
@@ -49648,7 +49648,7 @@
         "gamepass": false
       },
       "series": "nomoreheroes",
-      "series_status": null,
+      "series_status": "done",
       "series_note": "*^Original Wii version may offer better experience beacause of control methods.^*"
     },
     "no-more-heroes-2-desperate-struggle-2021-pc": {
@@ -49686,7 +49686,7 @@
         "gamepass": false
       },
       "series": "nomoreheroes",
-      "series_status": null,
+      "series_status": "done",
       "series_note": null
     },
     "travis-strikes-again-no-more-heroes-complete-edition-2019-pc": {
@@ -49724,7 +49724,7 @@
         "gamepass": false
       },
       "series": "nomoreheroes",
-      "series_status": null,
+      "series_status": "done",
       "series_note": null
     },
     "no-more-heroes-iii-2022-pc": {
@@ -49762,7 +49762,7 @@
         "gamepass": false
       },
       "series": "nomoreheroes",
-      "series_status": null,
+      "series_status": "done",
       "series_note": null
     },
     "silent-hill-1999-psx": {
@@ -50214,7 +50214,7 @@
         "gamepass": false
       },
       "series": "silenthill",
-      "series_status": null,
+      "series_status": "done",
       "series_note": null
     },
     "silent-hill-f-2025-pc": {
@@ -55480,7 +55480,7 @@
         "gamepass": false
       },
       "series": "needforspeed",
-      "series_status": null,
+      "series_status": "rerun",
       "series_note": null
     },
     "need-for-speed-undercover-2008-pc": {
