@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-25T03:50:43Z",
+  "updated": "2026-12-25T03:58:23Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -22772,6 +22772,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Everwind",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/173348",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -23349,6 +23354,11 @@
           "label": "Steam",
           "url": "https://store.steampowered.com/app/2212910",
           "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/187122",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -23871,6 +23881,11 @@
           "label": "Steam",
           "url": "https://store.steampowered.com/app/1209970",
           "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/128669",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -25945,7 +25960,7 @@
       "dev": "Garage51",
       "pub": "Garage51",
       "notes": "",
-      "release": "TBA",
+      "release": "2027",
       "ea_release": "",
       "screenshot": "images/screenshots/cordura-unreleased-pc.jpg",
       "logo": "images/logos/cordura-unreleased-pc.png",
@@ -25959,6 +25974,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Cordura",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/183079",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -25997,6 +26017,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Blight%3A_Survival",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/110108",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -26306,7 +26331,7 @@
       "dev": "Antediluvian Interactive",
       "pub": "Antediluvian Interactive",
       "notes": "",
-      "release": "Q4 2026",
+      "release": "Q2 2027",
       "ea_release": "",
       "screenshot": "images/screenshots/expedition-into-darkness-2026-pc.jpg",
       "logo": "images/logos/expedition-into-darkness-2026-pc.png",
@@ -26864,7 +26889,7 @@
       "dev": "FLEXUS",
       "pub": "FLEXUS",
       "notes": "",
-      "release": "2026",
+      "release": "Q1 2027",
       "ea_release": "",
       "screenshot": "images/screenshots/dear-passengers-2026-pc.jpg",
       "logo": "images/logos/dear-passengers-2026-pc.png",
@@ -26930,7 +26955,7 @@
       "dev": "Play2Chill S.A.",
       "pub": "Garage Monkeys",
       "notes": "",
-      "release": "Q1 2027",
+      "release": "Q2 2027",
       "ea_release": "",
       "screenshot": "images/screenshots/car-crime-simulator-2027-pc.jpg",
       "logo": "images/logos/car-crime-simulator-2027-pc.png",
@@ -28407,6 +28432,16 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Dead_Island",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/2302",
+          "icon": "hltb"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/91310/",
+          "icon": "steam"
         }
       ],
       "alt_names": [],
@@ -28445,6 +28480,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Borderlands_2",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1274",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -28739,6 +28779,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/F.E.A.R._3",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/3296",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -28777,6 +28822,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Modern_Warfare_2",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1477",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -28820,6 +28870,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Modern_Warfare_3",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1478",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -28858,6 +28913,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_World_At_War",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1483",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -29384,6 +29444,16 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Dead_Island%3A_Riptide",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/2306",
+          "icon": "hltb"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/216250/",
+          "icon": "steam"
         }
       ],
       "alt_names": [],
@@ -29465,6 +29535,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Borderlands%3A_The_Pre-Sequel",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/21248",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -29597,6 +29672,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/EARTH_DEFENSE_FORCE_4.1_The_Shadow_of_New_Despair",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/33210",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -29686,6 +29766,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Cry_of_Fear",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/2064",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -29828,6 +29913,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Borderlands_3",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/65882",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -29959,6 +30049,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Devil_May_Cry_5",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/57514",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -30276,6 +30371,16 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Juarez%3A_The_Cartel",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1488",
+          "icon": "hltb"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/33420/",
+          "icon": "steam"
         }
       ],
       "alt_names": [],
@@ -31010,6 +31115,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Cuphead",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/21680",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -31091,6 +31201,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Devour",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/88751",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -31162,6 +31277,11 @@
           "label": "Steam",
           "url": "https://store.steampowered.com/app/1929610",
           "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/126538",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -31238,6 +31358,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Chained_Together",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/151698",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -31385,6 +31510,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Doom_3",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/2704",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -31537,6 +31667,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Conan_Exiles",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/43414",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -31856,6 +31991,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Elden_Ring",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/68151",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -31937,6 +32077,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Evil_West",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/85970",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -32056,6 +32201,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Escape_Simulator",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/99223",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -32164,6 +32314,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Escape_Academy",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/109211",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -32211,6 +32366,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Escape_the_Backrooms",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/113741",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -32781,6 +32941,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Contra%3A_Operation_Galuga",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/137796",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -33429,6 +33594,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Dead_Island_2",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/21273",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -33968,6 +34138,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Elden_Ring_Nightreign",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/160589",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -34447,6 +34622,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Darksiders%3A_Genesis",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/68043",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -34540,6 +34720,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/BRAZILIAN_DRUG_DEALER_3%3A_I_OPENED_A_PORTAL_TO_HELL_IN_THE_FAVELA_TRYING_TO_REVIVE_MIT_AIA_I_NEED_TO_CLOSE_IT",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/159137",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -35142,6 +35327,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Earth_Defense_Force%3A_Insect_Armageddon",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/3033",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -35256,6 +35446,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Cat_Quest_III",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/129264",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -35294,6 +35489,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Children_of_Morta",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/22534",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -51455,6 +51655,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Blood_Knights",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/14467",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -51645,6 +51850,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Bound_by_Flame",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/18141",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -52070,6 +52280,16 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1464",
+          "icon": "hltb"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2620/",
+          "icon": "steam"
         }
       ],
       "alt_names": [],
@@ -52108,6 +52328,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_United_Offensive",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1482",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -52179,6 +52404,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty_2",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1465",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -52311,6 +52541,16 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty_4%3A_Modern_Warfare",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1468",
+          "icon": "hltb"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/7940/",
+          "icon": "steam"
         }
       ],
       "alt_names": [],
@@ -52382,6 +52622,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Black_Ops",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1471",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -52491,6 +52736,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Ghosts",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/14322",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -52529,6 +52779,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Advanced_Warfare",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/18220",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -52567,6 +52822,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Black_Ops_III",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/27127",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -52605,6 +52865,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Infinite_Warfare",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/37101",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -52643,6 +52908,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Modern_Warfare_Remastered",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/39302",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -52681,6 +52951,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_WWII",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/46121",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -52719,6 +52994,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Black_Ops_IIII",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/60812",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -52757,6 +53037,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Modern_Warfare",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/63110",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -52866,6 +53151,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Vanguard",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/97310",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -52904,6 +53194,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Modern_Warfare_II",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/109060",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -52942,6 +53237,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Modern_Warfare_III",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/132689",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -53056,6 +53356,11 @@
           "label": "PCGW",
           "url": "https://www.pcgamingwiki.com/wiki/Call_of_Duty%3A_Modern_Warfare_4",
           "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/186586",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
@@ -53090,6 +53395,11 @@
           "label": "Steam",
           "url": "https://store.steampowered.com/app/5609230",
           "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/194741",
+          "icon": "hltb"
         }
       ],
       "alt_names": [],
