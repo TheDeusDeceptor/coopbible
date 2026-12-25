@@ -1,0 +1,47 @@
+{
+  "id": "tom-clancy-s-rainbow-six-3-raven-shield-2003-pc",
+  "name": "Tom Clancy's Rainbow Six 3: Raven Shield",
+  "platform": "PC",
+  "size": "2 GB",
+  "hltb": "Main: 12, +Extra: 13",
+  "dev": "Red Storm Entertainment, Ubisoft Montreal",
+  "pub": "Ubisoft",
+  "notes": "",
+  "release": "18.03.2003",
+  "ea_release": "",
+  "screenshot": "images/screenshots/tom-clancy-s-rainbow-six-3-raven-shield-2003-pc.jpg",
+  "logo": "images/logos/tom-clancy-s-rainbow-six-3-raven-shield-2003-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Rainbow_Six_3%3A_Raven_Shield",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/10448",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [
+    {
+      "name": "Athena Sword",
+      "played": false
+    },
+    {
+      "name": "Iron Wrath",
+      "played": false
+    }
+  ],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "rainbowsix",
+  "series_status": null,
+  "series_note": null
+}

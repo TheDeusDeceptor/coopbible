@@ -1,0 +1,43 @@
+{
+  "id": "tom-clancy-s-rainbow-six-rogue-spear-1999-pc",
+  "name": "Tom Clancy's Rainbow Six: Rogue Spear",
+  "platform": "PC",
+  "size": "0.2 GB",
+  "hltb": "Main: 15, +Extra: 28",
+  "dev": "Red Storm Entertainment",
+  "pub": "Red Storm Entertainment",
+  "notes": "",
+  "release": "22.09.1999",
+  "ea_release": "",
+  "screenshot": "images/screenshots/tom-clancy-s-rainbow-six-rogue-spear-1999-pc.jpg",
+  "logo": "images/logos/tom-clancy-s-rainbow-six-rogue-spear-1999-pc.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/10453",
+      "icon": "hltb"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Rainbow_Six%3A_Rogue_Spear",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [
+    {
+      "name": "Urban Operations",
+      "played": false
+    }
+  ],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "rainbowsix",
+  "series_status": null,
+  "series_note": null
+}

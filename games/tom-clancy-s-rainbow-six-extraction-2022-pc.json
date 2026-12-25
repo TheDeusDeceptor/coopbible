@@ -1,0 +1,43 @@
+{
+  "id": "tom-clancy-s-rainbow-six-extraction-2022-pc",
+  "name": "Tom Clancy's Rainbow Six Extraction",
+  "platform": "PC",
+  "size": "72 GB",
+  "hltb": "Main: 14, +Extra: 46",
+  "dev": "Ubisoft Montreal",
+  "pub": "Ubisoft",
+  "notes": "",
+  "release": "20.01.2022",
+  "ea_release": "",
+  "screenshot": "images/screenshots/tom-clancy-s-rainbow-six-extraction-2022-pc.jpg",
+  "logo": "images/logos/tom-clancy-s-rainbow-six-extraction-2022-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2379390",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Rainbow_Six_Extraction",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/68213",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "rainbowsix",
+  "series_status": null,
+  "series_note": null
+}

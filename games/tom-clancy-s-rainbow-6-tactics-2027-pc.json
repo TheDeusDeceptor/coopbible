@@ -1,0 +1,38 @@
+{
+  "id": "tom-clancy-s-rainbow-6-tactics-2027-pc",
+  "name": "Tom Clancy's Rainbow 6 Tactics",
+  "platform": "PC",
+  "size": "",
+  "hltb": "—",
+  "dev": "Ubisoft Paris",
+  "pub": "Ubisoft",
+  "notes": "",
+  "release": "2027",
+  "ea_release": "",
+  "screenshot": "images/screenshots/tom-clancy-s-rainbow-6-tactics-2027-pc.jpg",
+  "logo": "images/logos/tom-clancy-s-rainbow-6-tactics-2027-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/3621390",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Rainbow_6_Tactics",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "rainbowsix",
+  "series_status": null,
+  "series_note": "Optional, different genre (XCOM-like)."
+}

@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-25T05:19:14Z",
+  "updated": "2026-12-25T06:10:14Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -29346,8 +29346,8 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
+      "series": "rainbowsix",
+      "series_status": "done",
       "series_note": null
     },
     "tom-clancy-s-rainbow-six-vegas-2-2008-pc": {
@@ -29384,8 +29384,8 @@
         "ownedSteam": true,
         "gamepass": false
       },
-      "series": null,
-      "series_status": null,
+      "series": "rainbowsix",
+      "series_status": "done",
       "series_note": null
     },
     "titan-quest-anniversary-edition-2016-pc": {
@@ -45816,7 +45816,7 @@
         "gamepass": false
       },
       "series": "syphonfilter",
-      "series_status": null,
+      "series_status": "rerun",
       "series_note": "*Blast from the past...*"
     },
     "syphon-filter-the-omega-strain-2004-ps2": {
@@ -57326,6 +57326,552 @@
       "series": "ghostrecon",
       "series_status": null,
       "series_note": null
+    },
+    "tom-clancy-s-rainbow-six-1998-pc": {
+      "id": "tom-clancy-s-rainbow-six-1998-pc",
+      "name": "Tom Clancy's Rainbow Six",
+      "platform": "PC",
+      "size": "0.4 GB",
+      "hltb": "Main: 14, +Extra: 17",
+      "dev": "Red Storm Entertainment",
+      "pub": "Red Storm Entertainment",
+      "notes": "",
+      "release": "21.08.1998",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-rainbow-six-1998-pc.jpg",
+      "logo": "images/logos/tom-clancy-s-rainbow-six-1998-pc.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/147720",
+          "icon": "hltb"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Rainbow_Six",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [
+        {
+          "name": "Eagle Watch",
+          "played": false
+        }
+      ],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "rainbowsix",
+      "series_status": null,
+      "series_note": null
+    },
+    "tom-clancy-s-rainbow-six-rogue-spear-1999-pc": {
+      "id": "tom-clancy-s-rainbow-six-rogue-spear-1999-pc",
+      "name": "Tom Clancy's Rainbow Six: Rogue Spear",
+      "platform": "PC",
+      "size": "0.2 GB",
+      "hltb": "Main: 15, +Extra: 28",
+      "dev": "Red Storm Entertainment",
+      "pub": "Red Storm Entertainment",
+      "notes": "",
+      "release": "22.09.1999",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-rainbow-six-rogue-spear-1999-pc.jpg",
+      "logo": "images/logos/tom-clancy-s-rainbow-six-rogue-spear-1999-pc.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10453",
+          "icon": "hltb"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Rainbow_Six%3A_Rogue_Spear",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [
+        {
+          "name": "Urban Operations",
+          "played": false
+        }
+      ],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "rainbowsix",
+      "series_status": null,
+      "series_note": null
+    },
+    "tom-clancy-s-rainbow-six-covert-ops-essentials-2000-pc": {
+      "id": "tom-clancy-s-rainbow-six-covert-ops-essentials-2000-pc",
+      "name": "Tom Clancy's Rainbow Six: Covert Ops Essentials",
+      "platform": "PC",
+      "size": "1 GB",
+      "hltb": "Main: 1",
+      "dev": "Red Storm Entertainment",
+      "pub": "Ubisoft",
+      "notes": "",
+      "release": "28.09.2000",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-rainbow-six-covert-ops-essentials-2000-pc.jpg",
+      "logo": "images/logos/tom-clancy-s-rainbow-six-covert-ops-essentials-2000-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Rainbow_Six%3A_Covert_Ops_Essentials",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10450",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "rainbowsix",
+      "series_status": null,
+      "series_note": null
+    },
+    "tom-clancy-s-rainbow-six-take-down-2001-pc": {
+      "id": "tom-clancy-s-rainbow-six-take-down-2001-pc",
+      "name": "Tom Clancy's Rainbow Six: Take-Down",
+      "platform": "PC",
+      "size": "1 GB",
+      "hltb": "Main: 6",
+      "dev": "Kama Digital Entertainment",
+      "pub": "Kama Digital Entertainment",
+      "notes": "",
+      "release": "19.07.2001",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-rainbow-six-take-down-2001-pc.jpg",
+      "logo": "images/logos/tom-clancy-s-rainbow-six-take-down-2001-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Rainbow_Six%3A_Take-Down",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/41319",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "rainbowsix",
+      "series_status": null,
+      "series_note": null
+    },
+    "tom-clancy-s-rainbow-six-rogue-spear-black-thorn-2001-pc": {
+      "id": "tom-clancy-s-rainbow-six-rogue-spear-black-thorn-2001-pc",
+      "name": "Tom Clancy's Rainbow Six: Rogue Spear: Black Thorn",
+      "platform": "PC",
+      "size": "1 GB",
+      "hltb": "Main: 4",
+      "dev": "Red Storm Entertainment",
+      "pub": "Ubisoft",
+      "notes": "",
+      "release": "15.12.2001",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-rainbow-six-rogue-spear-black-thorn-2001-pc.jpg",
+      "logo": "images/logos/tom-clancy-s-rainbow-six-rogue-spear-black-thorn-2001-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Rainbow_Six%3A_Rogue_Spear%3A_Black_Thorn",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/69788",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "rainbowsix",
+      "series_status": null,
+      "series_note": null
+    },
+    "tom-clancy-s-rainbow-six-lone-wolf-2002-psx": {
+      "id": "tom-clancy-s-rainbow-six-lone-wolf-2002-psx",
+      "name": "Tom Clancy's Rainbow Six: Lone Wolf",
+      "platform": "PSX",
+      "size": "11 MB",
+      "hltb": "Main: 1",
+      "dev": "Red Storm Entertainment",
+      "pub": "Red Storm Entertainment",
+      "notes": "",
+      "release": "04.08.2002",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-rainbow-six-lone-wolf-2002-psx.jpg",
+      "logo": "images/logos/tom-clancy-s-rainbow-six-lone-wolf-2002-psx.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10452",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "rainbowsix",
+      "series_status": "rerun",
+      "series_note": "*Blast from the past...*"
+    },
+    "tom-clancy-s-rainbow-six-3-raven-shield-2003-pc": {
+      "id": "tom-clancy-s-rainbow-six-3-raven-shield-2003-pc",
+      "name": "Tom Clancy's Rainbow Six 3: Raven Shield",
+      "platform": "PC",
+      "size": "2 GB",
+      "hltb": "Main: 12, +Extra: 13",
+      "dev": "Red Storm Entertainment, Ubisoft Montreal",
+      "pub": "Ubisoft",
+      "notes": "",
+      "release": "18.03.2003",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-rainbow-six-3-raven-shield-2003-pc.jpg",
+      "logo": "images/logos/tom-clancy-s-rainbow-six-3-raven-shield-2003-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Rainbow_Six_3%3A_Raven_Shield",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10448",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [
+        {
+          "name": "Athena Sword",
+          "played": false
+        },
+        {
+          "name": "Iron Wrath",
+          "played": false
+        }
+      ],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "rainbowsix",
+      "series_status": null,
+      "series_note": null
+    },
+    "tom-clancy-s-rainbow-six-3-2004-ps2": {
+      "id": "tom-clancy-s-rainbow-six-3-2004-ps2",
+      "name": "Tom Clancy's Rainbow Six 3",
+      "platform": "PS2",
+      "size": "1.9 GB",
+      "hltb": "Main: 7",
+      "dev": "Ubisoft Shanghai",
+      "pub": "Ubisoft Entertainment",
+      "notes": "",
+      "release": "23.03.2004",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-rainbow-six-3-2004-ps2.jpg",
+      "logo": "images/logos/tom-clancy-s-rainbow-six-3-2004-ps2.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10443",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "rainbowsix",
+      "series_status": null,
+      "series_note": null
+    },
+    "tom-clancy-s-rainbow-six-3-black-arrow-2004-xbox": {
+      "id": "tom-clancy-s-rainbow-six-3-black-arrow-2004-xbox",
+      "name": "Tom Clancy's Rainbow Six 3: Black Arrow",
+      "platform": "XBOX",
+      "size": "2.3 GB",
+      "hltb": "Main: 6",
+      "dev": "Ubisoft Montreal",
+      "pub": "Ubisoft",
+      "notes": "",
+      "release": "05.08.2004",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-rainbow-six-3-black-arrow-2004-xbox.jpg",
+      "logo": "images/logos/tom-clancy-s-rainbow-six-3-black-arrow-2004-xbox.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10445",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "rainbowsix",
+      "series_status": null,
+      "series_note": null
+    },
+    "tom-clancy-s-rainbow-six-lockdown-2006-pc": {
+      "id": "tom-clancy-s-rainbow-six-lockdown-2006-pc",
+      "name": "Tom Clancy's Rainbow Six: Lockdown",
+      "platform": "PC",
+      "size": "7 GB",
+      "hltb": "Main: 7, +Extra: 8",
+      "dev": "Red Storm Entertainment",
+      "pub": "Ubisoft",
+      "notes": "",
+      "release": "16.02.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-rainbow-six-lockdown-2006-pc.jpg",
+      "logo": "images/logos/tom-clancy-s-rainbow-six-lockdown-2006-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/15000",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Rainbow_Six%3A_Lockdown",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10451",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "rainbowsix",
+      "series_status": null,
+      "series_note": null
+    },
+    "tom-clancy-s-rainbow-six-critical-hour-2006-xbox": {
+      "id": "tom-clancy-s-rainbow-six-critical-hour-2006-xbox",
+      "name": "Tom Clancy's Rainbow Six: Critical Hour",
+      "platform": "XBOX",
+      "size": "2 GB",
+      "hltb": "Main: 3",
+      "dev": "Ubisoft Quebec",
+      "pub": "Ubisoft Entertainment",
+      "notes": "",
+      "release": "14.03.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-rainbow-six-critical-hour-2006-xbox.jpg",
+      "logo": "images/logos/tom-clancy-s-rainbow-six-critical-hour-2006-xbox.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/15913",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "rainbowsix",
+      "series_status": null,
+      "series_note": null
+    },
+    "tom-clancy-s-rainbow-six-siege-2015-pc": {
+      "id": "tom-clancy-s-rainbow-six-siege-2015-pc",
+      "name": "Tom Clancy's Rainbow Six Siege",
+      "platform": "PC",
+      "size": "65 GB",
+      "hltb": "Main: 3, +Extra: 33",
+      "dev": "Ubisoft Montreal",
+      "pub": "Ubisoft",
+      "notes": "",
+      "release": "01.12.2015",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-rainbow-six-siege-2015-pc.jpg",
+      "logo": "images/logos/tom-clancy-s-rainbow-six-siege-2015-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/359550",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/21279",
+          "icon": "hltb"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Rainbow_Six_Siege",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "rainbowsix",
+      "series_status": null,
+      "series_note": "*_Ahem..._*"
+    },
+    "tom-clancy-s-rainbow-six-extraction-2022-pc": {
+      "id": "tom-clancy-s-rainbow-six-extraction-2022-pc",
+      "name": "Tom Clancy's Rainbow Six Extraction",
+      "platform": "PC",
+      "size": "72 GB",
+      "hltb": "Main: 14, +Extra: 46",
+      "dev": "Ubisoft Montreal",
+      "pub": "Ubisoft",
+      "notes": "",
+      "release": "20.01.2022",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-rainbow-six-extraction-2022-pc.jpg",
+      "logo": "images/logos/tom-clancy-s-rainbow-six-extraction-2022-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2379390",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Rainbow_Six_Extraction",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/68213",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "rainbowsix",
+      "series_status": null,
+      "series_note": null
+    },
+    "tom-clancy-s-rainbow-6-tactics-2027-pc": {
+      "id": "tom-clancy-s-rainbow-6-tactics-2027-pc",
+      "name": "Tom Clancy's Rainbow 6 Tactics",
+      "platform": "PC",
+      "size": "",
+      "hltb": "—",
+      "dev": "Ubisoft Paris",
+      "pub": "Ubisoft",
+      "notes": "",
+      "release": "2027",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tom-clancy-s-rainbow-6-tactics-2027-pc.jpg",
+      "logo": "images/logos/tom-clancy-s-rainbow-6-tactics-2027-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3621390",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Rainbow_6_Tactics",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "rainbowsix",
+      "series_status": null,
+      "series_note": "Optional, different genre (XCOM-like)."
     }
   },
   "lists": {
@@ -59618,6 +60164,30 @@
           "display_name": "Ghost Recon: Breakpoint"
         }
       }
+    },
+    "rainbowsix": {
+      "id": "rainbowsix",
+      "name": "Tom Clancy's Rainbow Six",
+      "logo": "https://cdn2.steamgriddb.com/logo/6bf3f9188c022dc72696c329a4d47b8f.png",
+      "order": [
+        "tom-clancy-s-rainbow-six-1998-pc",
+        "tom-clancy-s-rainbow-six-rogue-spear-1999-pc",
+        "tom-clancy-s-rainbow-six-covert-ops-essentials-2000-pc",
+        "tom-clancy-s-rainbow-six-take-down-2001-pc",
+        "tom-clancy-s-rainbow-six-rogue-spear-black-thorn-2001-pc",
+        "tom-clancy-s-rainbow-six-lone-wolf-2002-psx",
+        "tom-clancy-s-rainbow-six-3-raven-shield-2003-pc",
+        "tom-clancy-s-rainbow-six-3-2004-ps2",
+        "tom-clancy-s-rainbow-six-3-black-arrow-2004-xbox",
+        "tom-clancy-s-rainbow-six-lockdown-2006-pc",
+        "tom-clancy-s-rainbow-six-critical-hour-2006-xbox",
+        "tom-clancy-s-rainbow-six-vegas-2006-pc",
+        "tom-clancy-s-rainbow-six-vegas-2-2008-pc",
+        "tom-clancy-s-rainbow-six-siege-2015-pc",
+        "tom-clancy-s-rainbow-six-extraction-2022-pc",
+        "tom-clancy-s-rainbow-6-tactics-2027-pc"
+      ],
+      "display": {}
     }
   },
   "series_order": [
@@ -59654,6 +60224,7 @@
     "metalgearsolid",
     "sniperelite",
     "sniperghostwarrior",
-    "ghostrecon"
+    "ghostrecon",
+    "rainbowsix"
   ]
 }

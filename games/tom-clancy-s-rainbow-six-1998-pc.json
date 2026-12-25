@@ -1,0 +1,43 @@
+{
+  "id": "tom-clancy-s-rainbow-six-1998-pc",
+  "name": "Tom Clancy's Rainbow Six",
+  "platform": "PC",
+  "size": "0.4 GB",
+  "hltb": "Main: 14, +Extra: 17",
+  "dev": "Red Storm Entertainment",
+  "pub": "Red Storm Entertainment",
+  "notes": "",
+  "release": "21.08.1998",
+  "ea_release": "",
+  "screenshot": "images/screenshots/tom-clancy-s-rainbow-six-1998-pc.jpg",
+  "logo": "images/logos/tom-clancy-s-rainbow-six-1998-pc.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/147720",
+      "icon": "hltb"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Rainbow_Six",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [
+    {
+      "name": "Eagle Watch",
+      "played": false
+    }
+  ],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "rainbowsix",
+  "series_status": null,
+  "series_note": null
+}

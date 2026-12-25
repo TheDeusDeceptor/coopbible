@@ -1,0 +1,43 @@
+{
+  "id": "tom-clancy-s-rainbow-six-lockdown-2006-pc",
+  "name": "Tom Clancy's Rainbow Six: Lockdown",
+  "platform": "PC",
+  "size": "7 GB",
+  "hltb": "Main: 7, +Extra: 8",
+  "dev": "Red Storm Entertainment",
+  "pub": "Ubisoft",
+  "notes": "",
+  "release": "16.02.2006",
+  "ea_release": "",
+  "screenshot": "images/screenshots/tom-clancy-s-rainbow-six-lockdown-2006-pc.jpg",
+  "logo": "images/logos/tom-clancy-s-rainbow-six-lockdown-2006-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/15000",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Rainbow_Six%3A_Lockdown",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/10451",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "rainbowsix",
+  "series_status": null,
+  "series_note": null
+}

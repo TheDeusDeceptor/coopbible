@@ -1,0 +1,43 @@
+{
+  "id": "tom-clancy-s-rainbow-six-siege-2015-pc",
+  "name": "Tom Clancy's Rainbow Six Siege",
+  "platform": "PC",
+  "size": "65 GB",
+  "hltb": "Main: 3, +Extra: 33",
+  "dev": "Ubisoft Montreal",
+  "pub": "Ubisoft",
+  "notes": "",
+  "release": "01.12.2015",
+  "ea_release": "",
+  "screenshot": "images/screenshots/tom-clancy-s-rainbow-six-siege-2015-pc.jpg",
+  "logo": "images/logos/tom-clancy-s-rainbow-six-siege-2015-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/359550",
+      "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/21279",
+      "icon": "hltb"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Tom_Clancy's_Rainbow_Six_Siege",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "rainbowsix",
+  "series_status": null,
+  "series_note": "*_Ahem..._*"
+}
