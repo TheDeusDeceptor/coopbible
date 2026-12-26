@@ -1,0 +1,19 @@
+{
+  "id": "bayonetta",
+  "name": "Bayonetta",
+  "logo": "images/series/bayonetta.png",
+  "order": [
+    "bayonetta-2017-pc",
+    "bayonetta-2-2018-switch",
+    "bayonetta-3-2022-switch",
+    "bayonetta-origins-cereza-and-the-lost-demon-2023-switch"
+  ],
+  "display": {
+    "bayonetta-2017-pc": {
+      "display_release": "2009 *^_(2017)_^*"
+    },
+    "bayonetta-2-2018-switch": {
+      "display_release": "2014 *^_(2018)_^*"
+    }
+  }
+}

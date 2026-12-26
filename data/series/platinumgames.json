@@ -1,0 +1,27 @@
+{
+  "id": "platinumgames",
+  "name": "Platinum Games",
+  "logo": "images/series/platinumgames.png",
+  "order": [
+    "madworld-2009-wii",
+    "vanquish-2017-pc",
+    "anarchy-reigns-2012-ps3",
+    "the-wonderful-101-remastered-2020-pc",
+    "the-legend-of-korra-2014-pc",
+    "transformers-devastation-2015-pc",
+    "star-fox-zero-2016-wiiu",
+    "teenage-mutant-ninja-turtles-mutants-in-manhattan-2016-pc",
+    "nier-automata-2017-pc",
+    "astral-chain-2019-switch",
+    "babylon-s-fall-2022-pc"
+  ],
+  "display": {
+    "vanquish-2017-pc": {
+      "display_release": "2010 *^_(2017)_^*"
+    },
+    "the-wonderful-101-remastered-2020-pc": {
+      "display_name": "The Wonderful 101 _(Remastered)_",
+      "display_release": "2013 *^_(2020)_^*"
+    }
+  }
+}

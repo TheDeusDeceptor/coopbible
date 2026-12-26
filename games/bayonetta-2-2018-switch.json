@@ -1,0 +1,33 @@
+{
+  "id": "bayonetta-2-2018-switch",
+  "name": "Bayonetta 2",
+  "platform": "Switch",
+  "size": "12.5 GB",
+  "hltb": "Main: 9, +Extra: 12",
+  "dev": "PlatinumGames",
+  "pub": "Nintendo",
+  "notes": "",
+  "release": "16.02.2018",
+  "ea_release": "",
+  "screenshot": "images/screenshots/bayonetta-2-2018-switch.jpg",
+  "logo": "images/logos/bayonetta-2-2018-switch.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/967",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "bayonetta",
+  "series_status": "done",
+  "series_note": null
+}

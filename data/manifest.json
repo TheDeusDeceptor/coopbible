@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-26T16:58:45Z",
+  "updated": "2026-12-26T17:21:12Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -910,7 +910,7 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
+      "series": "platinumgames",
       "series_status": null,
       "series_note": null
     },
@@ -7012,7 +7012,7 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
+      "series": "platinumgames",
       "series_status": null,
       "series_note": null,
       "video": "https://video.fastly.steamstatic.com/store_trailers/1190400/447641/58e0914159cbb107597efc44b575522861c22ef6/1751201419/microtrailer.mp4"
@@ -37070,7 +37070,7 @@
         "ownedSteam": true,
         "gamepass": false
       },
-      "series": null,
+      "series": "platinumgames",
       "series_status": null,
       "series_note": null
     },
@@ -51182,7 +51182,7 @@
         "ownedSteam": true,
         "gamepass": false
       },
-      "series": null,
+      "series": "platinumgames",
       "series_status": null,
       "series_note": null
     },
@@ -59458,7 +59458,7 @@
         "installed": false,
         "localCoop": false,
         "authRequired": false,
-        "ownedSteam": false,
+        "ownedSteam": true,
         "gamepass": false
       },
       "series": "crashtime",
@@ -59941,6 +59941,394 @@
         "gamepass": false
       },
       "series": "crashbandicoot",
+      "series_status": null,
+      "series_note": null
+    },
+    "madworld-2009-wii": {
+      "id": "madworld-2009-wii",
+      "name": "MadWorld",
+      "platform": "Wii",
+      "size": "2.3 GB",
+      "hltb": "Main: 5, +Extra: 7",
+      "dev": "PlatinumGames",
+      "pub": "SEGA",
+      "notes": "",
+      "release": "10.03.2009",
+      "ea_release": "",
+      "screenshot": "images/screenshots/madworld-2009-wii.jpg",
+      "logo": "images/logos/madworld-2009-wii.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/5510",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "platinumgames",
+      "series_status": null,
+      "series_note": null
+    },
+    "anarchy-reigns-2012-ps3": {
+      "id": "anarchy-reigns-2012-ps3",
+      "name": "Anarchy Reigns",
+      "platform": "PS3",
+      "size": "11.5 GB",
+      "hltb": "Main: 6, +Extra: 8",
+      "dev": "PlatinumGames",
+      "pub": "SEGA",
+      "notes": "",
+      "release": "05.07.2012",
+      "ea_release": "",
+      "screenshot": "images/screenshots/anarchy-reigns-2012-ps3.jpg",
+      "logo": "images/logos/anarchy-reigns-2012-ps3.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/453",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "platinumgames",
+      "series_status": null,
+      "series_note": null
+    },
+    "the-legend-of-korra-2014-pc": {
+      "id": "the-legend-of-korra-2014-pc",
+      "name": "The Legend of Korra",
+      "platform": "PC",
+      "size": "3 GB",
+      "hltb": "Main: 5, +Extra: 8",
+      "dev": "PlatinumGames",
+      "pub": "Activision",
+      "notes": "",
+      "release": "21.10.2014",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-legend-of-korra-2014-pc.jpg",
+      "logo": "images/logos/the-legend-of-korra-2014-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/The_Legend_of_Korra",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/21724",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "platinumgames",
+      "series_status": null,
+      "series_note": null
+    },
+    "transformers-devastation-2015-pc": {
+      "id": "transformers-devastation-2015-pc",
+      "name": "Transformers: Devastation",
+      "platform": "PC",
+      "size": "9 GB",
+      "hltb": "Main: 5, +Extra: 9",
+      "dev": "PlatinumGames",
+      "pub": "Activision",
+      "notes": "",
+      "release": "06.10.2015",
+      "ea_release": "",
+      "screenshot": "images/screenshots/transformers-devastation-2015-pc.jpg",
+      "logo": "images/logos/transformers-devastation-2015-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Transformers%3A_Devastation",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/26764",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "platinumgames",
+      "series_status": null,
+      "series_note": null
+    },
+    "star-fox-zero-2016-wiiu": {
+      "id": "star-fox-zero-2016-wiiu",
+      "name": "Star Fox Zero",
+      "platform": "WiiU",
+      "size": "4.5 GB",
+      "hltb": "Main: 5, +Extra: 8",
+      "dev": "PlatinumGames",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "21.04.2016",
+      "ea_release": "",
+      "screenshot": "images/screenshots/star-fox-zero-2016-wiiu.jpg",
+      "logo": "images/logos/star-fox-zero-2016-wiiu.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/26780",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "platinumgames",
+      "series_status": null,
+      "series_note": null
+    },
+    "astral-chain-2019-switch": {
+      "id": "astral-chain-2019-switch",
+      "name": "Astral Chain",
+      "platform": "Switch",
+      "size": "9.8 GB",
+      "hltb": "Main: 21, +Extra: 28",
+      "dev": "PlatinumGames",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "30.08.2019",
+      "ea_release": "",
+      "screenshot": "images/screenshots/astral-chain-2019-switch.jpg",
+      "logo": "images/logos/astral-chain-2019-switch.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/64993",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "platinumgames",
+      "series_status": null,
+      "series_note": null
+    },
+    "babylon-s-fall-2022-pc": {
+      "id": "babylon-s-fall-2022-pc",
+      "name": "Babylon's Fall",
+      "platform": "PC",
+      "size": "50 GB",
+      "hltb": "Main: 18, +Extra: 34",
+      "dev": "PlatinumGames",
+      "pub": "Square Enix",
+      "notes": "",
+      "release": "03.03.2022",
+      "ea_release": "",
+      "screenshot": "images/screenshots/babylon-s-fall-2022-pc.jpg",
+      "logo": "images/logos/babylon-s-fall-2022-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Babylon's_Fall",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/65965",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "platinumgames",
+      "series_status": null,
+      "series_note": "Game is no longer playable in any capacity👍"
+    },
+    "bayonetta-2017-pc": {
+      "id": "bayonetta-2017-pc",
+      "name": "Bayonetta",
+      "platform": "PC",
+      "size": "20 GB",
+      "hltb": "Main: 12, +Extra: 16",
+      "dev": "PlatinumGames",
+      "pub": "SEGA",
+      "notes": "",
+      "release": "11.04.2017",
+      "ea_release": "",
+      "screenshot": "images/screenshots/bayonetta-2017-pc.jpg",
+      "logo": "images/logos/bayonetta-2017-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/460790",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Bayonetta",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/966",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": true,
+        "gamepass": false
+      },
+      "series": "bayonetta",
+      "series_status": "done",
+      "series_note": null
+    },
+    "bayonetta-2-2018-switch": {
+      "id": "bayonetta-2-2018-switch",
+      "name": "Bayonetta 2",
+      "platform": "Switch",
+      "size": "12.5 GB",
+      "hltb": "Main: 9, +Extra: 12",
+      "dev": "PlatinumGames",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "16.02.2018",
+      "ea_release": "",
+      "screenshot": "images/screenshots/bayonetta-2-2018-switch.jpg",
+      "logo": "images/logos/bayonetta-2-2018-switch.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/967",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "bayonetta",
+      "series_status": "done",
+      "series_note": null
+    },
+    "bayonetta-3-2022-switch": {
+      "id": "bayonetta-3-2022-switch",
+      "name": "Bayonetta 3",
+      "platform": "Switch",
+      "size": "14.5 GB",
+      "hltb": "Main: 13, +Extra: 19",
+      "dev": "PlatinumGames",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "28.10.2022",
+      "ea_release": "",
+      "screenshot": "images/screenshots/bayonetta-3-2022-switch.jpg",
+      "logo": "images/logos/bayonetta-3-2022-switch.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/51276",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "bayonetta",
+      "series_status": "done",
+      "series_note": null
+    },
+    "bayonetta-origins-cereza-and-the-lost-demon-2023-switch": {
+      "id": "bayonetta-origins-cereza-and-the-lost-demon-2023-switch",
+      "name": "Bayonetta Origins: Cereza and the Lost Demon",
+      "platform": "Switch",
+      "size": "3.2 GB",
+      "hltb": "Main: 14, +Extra: 18",
+      "dev": "PlatinumGames",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "17.03.2023",
+      "ea_release": "",
+      "screenshot": "images/screenshots/bayonetta-origins-cereza-and-the-lost-demon-2023-switch.jpg",
+      "logo": "images/logos/bayonetta-origins-cereza-and-the-lost-demon-2023-switch.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/118219",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "bayonetta",
       "series_status": null,
       "series_note": null
     }
@@ -62455,6 +62843,52 @@
         "crash-bandicoot-4-it-s-about-time-2021-pc"
       ],
       "display": {}
+    },
+    "platinumgames": {
+      "id": "platinumgames",
+      "name": "Platinum Games",
+      "logo": "images/series/platinumgames.png",
+      "order": [
+        "madworld-2009-wii",
+        "vanquish-2017-pc",
+        "anarchy-reigns-2012-ps3",
+        "the-wonderful-101-remastered-2020-pc",
+        "the-legend-of-korra-2014-pc",
+        "transformers-devastation-2015-pc",
+        "star-fox-zero-2016-wiiu",
+        "teenage-mutant-ninja-turtles-mutants-in-manhattan-2016-pc",
+        "nier-automata-2017-pc",
+        "astral-chain-2019-switch",
+        "babylon-s-fall-2022-pc"
+      ],
+      "display": {
+        "vanquish-2017-pc": {
+          "display_release": "2010 *^_(2017)_^*"
+        },
+        "the-wonderful-101-remastered-2020-pc": {
+          "display_name": "The Wonderful 101 _(Remastered)_",
+          "display_release": "2013 *^_(2020)_^*"
+        }
+      }
+    },
+    "bayonetta": {
+      "id": "bayonetta",
+      "name": "Bayonetta",
+      "logo": "images/series/bayonetta.png",
+      "order": [
+        "bayonetta-2017-pc",
+        "bayonetta-2-2018-switch",
+        "bayonetta-3-2022-switch",
+        "bayonetta-origins-cereza-and-the-lost-demon-2023-switch"
+      ],
+      "display": {
+        "bayonetta-2017-pc": {
+          "display_release": "2009 *^_(2017)_^*"
+        },
+        "bayonetta-2-2018-switch": {
+          "display_release": "2014 *^_(2018)_^*"
+        }
+      }
     }
   },
   "series_order": [
@@ -62499,6 +62933,8 @@
     "godofwar",
     "metroid",
     "crashtime",
-    "crashbandicoot"
+    "crashbandicoot",
+    "platinumgames",
+    "bayonetta"
   ]
 }

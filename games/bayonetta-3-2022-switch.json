@@ -1,0 +1,33 @@
+{
+  "id": "bayonetta-3-2022-switch",
+  "name": "Bayonetta 3",
+  "platform": "Switch",
+  "size": "14.5 GB",
+  "hltb": "Main: 13, +Extra: 19",
+  "dev": "PlatinumGames",
+  "pub": "Nintendo",
+  "notes": "",
+  "release": "28.10.2022",
+  "ea_release": "",
+  "screenshot": "images/screenshots/bayonetta-3-2022-switch.jpg",
+  "logo": "images/logos/bayonetta-3-2022-switch.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/51276",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "bayonetta",
+  "series_status": "done",
+  "series_note": null
+}

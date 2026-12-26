@@ -1,0 +1,38 @@
+{
+  "id": "transformers-devastation-2015-pc",
+  "name": "Transformers: Devastation",
+  "platform": "PC",
+  "size": "9 GB",
+  "hltb": "Main: 5, +Extra: 9",
+  "dev": "PlatinumGames",
+  "pub": "Activision",
+  "notes": "",
+  "release": "06.10.2015",
+  "ea_release": "",
+  "screenshot": "images/screenshots/transformers-devastation-2015-pc.jpg",
+  "logo": "images/logos/transformers-devastation-2015-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Transformers%3A_Devastation",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/26764",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "platinumgames",
+  "series_status": null,
+  "series_note": null
+}

@@ -1,0 +1,33 @@
+{
+  "id": "madworld-2009-wii",
+  "name": "MadWorld",
+  "platform": "Wii",
+  "size": "2.3 GB",
+  "hltb": "Main: 5, +Extra: 7",
+  "dev": "PlatinumGames",
+  "pub": "SEGA",
+  "notes": "",
+  "release": "10.03.2009",
+  "ea_release": "",
+  "screenshot": "images/screenshots/madworld-2009-wii.jpg",
+  "logo": "images/logos/madworld-2009-wii.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/5510",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "platinumgames",
+  "series_status": null,
+  "series_note": null
+}
