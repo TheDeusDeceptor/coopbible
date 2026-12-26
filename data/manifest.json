@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-26T12:27:17Z",
+  "updated": "2026-12-26T15:20:38Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -59147,6 +59147,204 @@
       "series": "godofwar",
       "series_status": null,
       "series_note": null
+    },
+    "metroid-prime-remastered-2023-switch": {
+      "id": "metroid-prime-remastered-2023-switch",
+      "name": "Metroid Prime Remastered",
+      "platform": "Switch",
+      "size": "6.8 GB",
+      "hltb": "Main: 14, +Extra: 16",
+      "dev": "Retro Studios",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "08.02.2023",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metroid-prime-remastered-2023-switch.jpg",
+      "logo": "images/logos/metroid-prime-remastered-2023-switch.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/5953",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "metroid",
+      "series_status": null,
+      "series_note": null
+    },
+    "metroid-prime-2-echoes-2009-wii": {
+      "id": "metroid-prime-2-echoes-2009-wii",
+      "name": "Metroid Prime 2: Echoes",
+      "platform": "Wii",
+      "size": "1.7 GB",
+      "hltb": "Main: 17, +Extra: 19",
+      "dev": "Retro Studios",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "11.06.2009",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metroid-prime-2-echoes-2009-wii.jpg",
+      "logo": "images/logos/metroid-prime-2-echoes-2009-wii.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/5954",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "metroid",
+      "series_status": null,
+      "series_note": null
+    },
+    "metroid-prime-3-corruption-2007-wii": {
+      "id": "metroid-prime-3-corruption-2007-wii",
+      "name": "Metroid Prime 3: Corruption",
+      "platform": "Wii",
+      "size": "3.8 GB",
+      "hltb": "Main: 13, +Extra: 15",
+      "dev": "Retro Studios",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "27.08.2007",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metroid-prime-3-corruption-2007-wii.jpg",
+      "logo": "images/logos/metroid-prime-3-corruption-2007-wii.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/5955",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "metroid",
+      "series_status": null,
+      "series_note": null
+    },
+    "metroid-other-m-2010-wii": {
+      "id": "metroid-other-m-2010-wii",
+      "name": "Metroid: Other M",
+      "platform": "Wii",
+      "size": "5.8 GB",
+      "hltb": "Main: 9, +Extra: 11",
+      "dev": "Team Ninja",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "31.08.2010",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metroid-other-m-2010-wii.jpg",
+      "logo": "images/logos/metroid-other-m-2010-wii.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/5960",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "metroid",
+      "series_status": null,
+      "series_note": null
+    },
+    "metroid-dread-2021-switch": {
+      "id": "metroid-dread-2021-switch",
+      "name": "Metroid Dread",
+      "platform": "Switch",
+      "size": "4.3 GB",
+      "hltb": "Main: 9, +Extra: 12",
+      "dev": "MercurySteam",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "08.10.2021",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metroid-dread-2021-switch.jpg",
+      "logo": "images/logos/metroid-dread-2021-switch.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/94075",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "metroid",
+      "series_status": null,
+      "series_note": null
+    },
+    "metroid-prime-4-beyond-2025-switch": {
+      "id": "metroid-prime-4-beyond-2025-switch",
+      "name": "Metroid Prime 4: Beyond",
+      "platform": "Switch",
+      "size": "26.3 GB",
+      "hltb": "Main: 13, +Extra: 16",
+      "dev": "Retro Studios",
+      "pub": "Nintendo",
+      "notes": "",
+      "release": "04.12.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/metroid-prime-4-beyond-2025-switch.jpg",
+      "logo": "images/logos/metroid-prime-4-beyond-2025-switch.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/46437",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "metroid",
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -61600,6 +61798,33 @@
         "god-of-war-laufey-2027-ps5"
       ],
       "display": {}
+    },
+    "metroid": {
+      "id": "metroid",
+      "name": "Metroid",
+      "logo": "images/series/metroid.png",
+      "order": [
+        "metroid-prime-remastered-2023-switch",
+        "metroid-prime-2-echoes-2009-wii",
+        "metroid-prime-3-corruption-2007-wii",
+        "metroid-other-m-2010-wii",
+        "metroid-dread-2021-switch",
+        "metroid-prime-4-beyond-2025-switch"
+      ],
+      "display": {
+        "metroid-prime-remastered-2023-switch": {
+          "display_name": "Metroid Prime _(Remastered)_",
+          "display_release": "2002 *^_(2023)_^*"
+        },
+        "metroid-prime-2-echoes-2009-wii": {
+          "display_name": "Metroid Prime 2: Echoes _(Trilogy)_",
+          "display_release": "2004 *^_(2009)_^*"
+        },
+        "metroid-prime-3-corruption-2007-wii": {
+          "display_name": "Metroid Prime 3: Corruption _(Trilogy)_",
+          "display_release": "2007 *^_(2009)_^*"
+        }
+      }
     }
   },
   "series_order": [
@@ -61641,6 +61866,7 @@
     "turok",
     "fable",
     "katamaridamacy",
-    "godofwar"
+    "godofwar",
+    "metroid"
   ]
 }

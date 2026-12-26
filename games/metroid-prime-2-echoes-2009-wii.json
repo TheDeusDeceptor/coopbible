@@ -1,0 +1,33 @@
+{
+  "id": "metroid-prime-2-echoes-2009-wii",
+  "name": "Metroid Prime 2: Echoes",
+  "platform": "Wii",
+  "size": "1.7 GB",
+  "hltb": "Main: 17, +Extra: 19",
+  "dev": "Retro Studios",
+  "pub": "Nintendo",
+  "notes": "",
+  "release": "11.06.2009",
+  "ea_release": "",
+  "screenshot": "images/screenshots/metroid-prime-2-echoes-2009-wii.jpg",
+  "logo": "images/logos/metroid-prime-2-echoes-2009-wii.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/5954",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "metroid",
+  "series_status": null,
+  "series_note": null
+}

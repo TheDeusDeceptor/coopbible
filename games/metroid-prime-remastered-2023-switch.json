@@ -1,0 +1,33 @@
+{
+  "id": "metroid-prime-remastered-2023-switch",
+  "name": "Metroid Prime Remastered",
+  "platform": "Switch",
+  "size": "6.8 GB",
+  "hltb": "Main: 14, +Extra: 16",
+  "dev": "Retro Studios",
+  "pub": "Nintendo",
+  "notes": "",
+  "release": "08.02.2023",
+  "ea_release": "",
+  "screenshot": "images/screenshots/metroid-prime-remastered-2023-switch.jpg",
+  "logo": "images/logos/metroid-prime-remastered-2023-switch.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/5953",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "metroid",
+  "series_status": null,
+  "series_note": null
+}

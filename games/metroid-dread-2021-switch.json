@@ -1,0 +1,33 @@
+{
+  "id": "metroid-dread-2021-switch",
+  "name": "Metroid Dread",
+  "platform": "Switch",
+  "size": "4.3 GB",
+  "hltb": "Main: 9, +Extra: 12",
+  "dev": "MercurySteam",
+  "pub": "Nintendo",
+  "notes": "",
+  "release": "08.10.2021",
+  "ea_release": "",
+  "screenshot": "images/screenshots/metroid-dread-2021-switch.jpg",
+  "logo": "images/logos/metroid-dread-2021-switch.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/94075",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "metroid",
+  "series_status": null,
+  "series_note": null
+}

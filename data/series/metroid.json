@@ -1,0 +1,27 @@
+{
+  "id": "metroid",
+  "name": "Metroid",
+  "logo": "images/series/metroid.png",
+  "order": [
+    "metroid-prime-remastered-2023-switch",
+    "metroid-prime-2-echoes-2009-wii",
+    "metroid-prime-3-corruption-2007-wii",
+    "metroid-other-m-2010-wii",
+    "metroid-dread-2021-switch",
+    "metroid-prime-4-beyond-2025-switch"
+  ],
+  "display": {
+    "metroid-prime-remastered-2023-switch": {
+      "display_name": "Metroid Prime _(Remastered)_",
+      "display_release": "2002 *^_(2023)_^*"
+    },
+    "metroid-prime-2-echoes-2009-wii": {
+      "display_name": "Metroid Prime 2: Echoes _(Trilogy)_",
+      "display_release": "2004 *^_(2009)_^*"
+    },
+    "metroid-prime-3-corruption-2007-wii": {
+      "display_name": "Metroid Prime 3: Corruption _(Trilogy)_",
+      "display_release": "2007 *^_(2009)_^*"
+    }
+  }
+}

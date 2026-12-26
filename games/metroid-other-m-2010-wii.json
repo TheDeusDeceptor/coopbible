@@ -1,0 +1,33 @@
+{
+  "id": "metroid-other-m-2010-wii",
+  "name": "Metroid: Other M",
+  "platform": "Wii",
+  "size": "5.8 GB",
+  "hltb": "Main: 9, +Extra: 11",
+  "dev": "Team Ninja",
+  "pub": "Nintendo",
+  "notes": "",
+  "release": "31.08.2010",
+  "ea_release": "",
+  "screenshot": "images/screenshots/metroid-other-m-2010-wii.jpg",
+  "logo": "images/logos/metroid-other-m-2010-wii.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/5960",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "metroid",
+  "series_status": null,
+  "series_note": null
+}
