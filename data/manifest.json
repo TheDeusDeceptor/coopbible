@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-25T07:28:18Z",
+  "updated": "2026-12-26T07:59:42Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -57867,6 +57867,125 @@
       "series": "rainbowsix",
       "series_status": null,
       "series_note": "Optional, different genre (XCOM-like)."
+    },
+    "turok-2015-pc": {
+      "id": "turok-2015-pc",
+      "name": "Turok",
+      "platform": "PC",
+      "size": "0.8 GB",
+      "hltb": "Main: 7, +Extra: 9",
+      "dev": "Iguana Entertainment",
+      "pub": "Night Dive Studios",
+      "notes": "",
+      "release": "17.12.2015",
+      "ea_release": "",
+      "screenshot": "images/screenshots/turok-2015-pc.jpg",
+      "logo": "images/logos/turok-2015-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/405820",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Turok_(2015)",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10704",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "turok",
+      "series_status": null,
+      "series_note": null
+    },
+    "turok-2-seeds-of-evil-2017-pc": {
+      "id": "turok-2-seeds-of-evil-2017-pc",
+      "name": "Turok 2: Seeds of Evil",
+      "platform": "PC",
+      "size": "1 GB",
+      "hltb": "Main: 11, +Extra: 15",
+      "dev": "Iguana Entertainment",
+      "pub": "Nightdive Studios",
+      "notes": "",
+      "release": "16.03.2017",
+      "ea_release": "",
+      "screenshot": "images/screenshots/turok-2-seeds-of-evil-2017-pc.jpg",
+      "logo": "images/logos/turok-2-seeds-of-evil-2017-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/405830",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Turok_2%3A_Seeds_of_Evil_(2017)",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10705",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "turok",
+      "series_status": null,
+      "series_note": null
+    },
+    "turok-rage-wars-1999-n64": {
+      "id": "turok-rage-wars-1999-n64",
+      "name": "Turok: Rage Wars",
+      "platform": "N64",
+      "size": "8 MB",
+      "hltb": "Main: 10, +Extra: 20",
+      "dev": "Acclaim Studios Austin",
+      "pub": "Acclaim Entertainment",
+      "notes": "",
+      "release": "23.11.1999",
+      "ea_release": "",
+      "screenshot": "images/screenshots/turok-rage-wars-1999-n64.jpg",
+      "logo": "images/logos/turok-rage-wars-1999-n64.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10709",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "turok",
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -60183,6 +60302,17 @@
         "tom-clancy-s-rainbow-6-tactics-2027-pc"
       ],
       "display": {}
+    },
+    "turok": {
+      "id": "turok",
+      "name": "Turok",
+      "logo": "https://cdn2.steamgriddb.com/logo/05ec04f7fb3bc3281f1db83bfc1a2490.png",
+      "order": [
+        "turok-2015-pc",
+        "turok-2-seeds-of-evil-2017-pc",
+        "turok-rage-wars-1999-n64"
+      ],
+      "display": {}
     }
   },
   "series_order": [
@@ -60220,6 +60350,7 @@
     "sniperelite",
     "sniperghostwarrior",
     "ghostrecon",
-    "rainbowsix"
+    "rainbowsix",
+    "turok"
   ]
 }

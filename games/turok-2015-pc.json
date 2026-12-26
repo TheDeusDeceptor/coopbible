@@ -1,0 +1,43 @@
+{
+  "id": "turok-2015-pc",
+  "name": "Turok",
+  "platform": "PC",
+  "size": "0.8 GB",
+  "hltb": "Main: 7, +Extra: 9",
+  "dev": "Iguana Entertainment",
+  "pub": "Night Dive Studios",
+  "notes": "",
+  "release": "17.12.2015",
+  "ea_release": "",
+  "screenshot": "images/screenshots/turok-2015-pc.jpg",
+  "logo": "images/logos/turok-2015-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/405820",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Turok_(2015)",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/10704",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "turok",
+  "series_status": null,
+  "series_note": null
+}

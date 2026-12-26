@@ -1,0 +1,43 @@
+{
+  "id": "turok-2-seeds-of-evil-2017-pc",
+  "name": "Turok 2: Seeds of Evil",
+  "platform": "PC",
+  "size": "1 GB",
+  "hltb": "Main: 11, +Extra: 15",
+  "dev": "Iguana Entertainment",
+  "pub": "Nightdive Studios",
+  "notes": "",
+  "release": "16.03.2017",
+  "ea_release": "",
+  "screenshot": "images/screenshots/turok-2-seeds-of-evil-2017-pc.jpg",
+  "logo": "images/logos/turok-2-seeds-of-evil-2017-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/405830",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Turok_2%3A_Seeds_of_Evil_(2017)",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/10705",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "turok",
+  "series_status": null,
+  "series_note": null
+}

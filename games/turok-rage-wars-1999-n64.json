@@ -1,0 +1,33 @@
+{
+  "id": "turok-rage-wars-1999-n64",
+  "name": "Turok: Rage Wars",
+  "platform": "N64",
+  "size": "8 MB",
+  "hltb": "Main: 10, +Extra: 20",
+  "dev": "Acclaim Studios Austin",
+  "pub": "Acclaim Entertainment",
+  "notes": "",
+  "release": "23.11.1999",
+  "ea_release": "",
+  "screenshot": "images/screenshots/turok-rage-wars-1999-n64.jpg",
+  "logo": "images/logos/turok-rage-wars-1999-n64.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/10709",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "turok",
+  "series_status": null,
+  "series_note": null
+}
