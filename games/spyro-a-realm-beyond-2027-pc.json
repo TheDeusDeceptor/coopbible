@@ -1,0 +1,43 @@
+{
+  "id": "spyro-a-realm-beyond-2027-pc",
+  "name": "Spyro: A Realm Beyond",
+  "platform": "PC",
+  "size": "20 GB",
+  "hltb": "—",
+  "dev": "Toys for Bob",
+  "pub": "Activision",
+  "notes": "",
+  "release": "02.04.2027",
+  "ea_release": "",
+  "screenshot": "images/screenshots/spyro-a-realm-beyond-2027-pc.jpg",
+  "logo": "images/logos/spyro-a-realm-beyond-2027-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/4245560",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Spyro%3A_A_Realm_Beyond",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/187172",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "spyrothedragon",
+  "series_status": null,
+  "series_note": null
+}

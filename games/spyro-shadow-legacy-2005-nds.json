@@ -1,0 +1,33 @@
+{
+  "id": "spyro-shadow-legacy-2005-nds",
+  "name": "Spyro: Shadow Legacy",
+  "platform": "NDS",
+  "size": "64 MB",
+  "hltb": "Main: 4, +Extra: 8",
+  "dev": "Amaze Entertainment",
+  "pub": "Sierra Entertainment",
+  "notes": "",
+  "release": "18.10.2005",
+  "ea_release": "",
+  "screenshot": "images/screenshots/spyro-shadow-legacy-2005-nds.jpg",
+  "logo": "images/logos/spyro-shadow-legacy-2005-nds.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/9010",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "spyrothedragon",
+  "series_status": null,
+  "series_note": null
+}

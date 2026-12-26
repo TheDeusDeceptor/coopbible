@@ -1,0 +1,33 @@
+{
+  "id": "spyro-the-dragon-1998-psx",
+  "name": "Spyro the Dragon",
+  "platform": "PSX",
+  "size": "0.3 GB",
+  "hltb": "Main: 6, +Extra: 8",
+  "dev": "Insomniac Games",
+  "pub": "Sony Computer Entertainment",
+  "notes": "",
+  "release": "09.09.1998",
+  "ea_release": "",
+  "screenshot": "images/screenshots/spyro-the-dragon-1998-psx.jpg",
+  "logo": "images/logos/spyro-the-dragon-1998-psx.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/9006",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "spyrothedragon",
+  "series_status": null,
+  "series_note": null
+}

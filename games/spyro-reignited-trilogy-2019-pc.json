@@ -1,0 +1,43 @@
+{
+  "id": "spyro-reignited-trilogy-2019-pc",
+  "name": "Spyro Reignited Trilogy",
+  "platform": "PC",
+  "size": "40 GB",
+  "hltb": "Main: 17, +Extra: 27",
+  "dev": "Toys for Bob",
+  "pub": "Activision",
+  "notes": "",
+  "release": "03.09.2019",
+  "ea_release": "",
+  "screenshot": "images/screenshots/spyro-reignited-trilogy-2019-pc.jpg",
+  "logo": "images/logos/spyro-reignited-trilogy-2019-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/996580",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Spyro_Reignited_Trilogy",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/55358",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": true,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "spyrothedragon",
+  "series_status": null,
+  "series_note": "Remake of first three titles."
+}
