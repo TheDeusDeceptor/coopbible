@@ -1,0 +1,38 @@
+{
+  "id": "turok-2008-pc",
+  "name": "Turok",
+  "platform": "PC",
+  "size": "18 GB",
+  "hltb": "Main: 7, +Extra: 9",
+  "dev": "Propaganda Games",
+  "pub": "Disney Interactive Studios, Touchstone Interactive",
+  "notes": "",
+  "release": "22.04.2008",
+  "ea_release": "",
+  "screenshot": "images/screenshots/turok-2008-pc.jpg",
+  "logo": "images/logos/turok-2008-pc.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/10704",
+      "icon": "hltb"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Turok_(2008)",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "turok",
+  "series_status": null,
+  "series_note": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "turok-evolution-2003-pc",
+  "name": "Turok: Evolution",
+  "platform": "PC",
+  "size": "",
+  "hltb": "Main: 11, +Extra: 13",
+  "dev": "Acclaim Studios Austin",
+  "pub": "Acclaim Entertainment",
+  "notes": "",
+  "release": "23.10.2003",
+  "ea_release": "",
+  "screenshot": "images/screenshots/turok-evolution-2003-pc.jpg",
+  "logo": "images/logos/turok-evolution-2003-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Turok%3A_Evolution",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/10708",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "turok",
+  "series_status": null,
+  "series_note": "PC verison is inferior, *but oh, well...*"
+}

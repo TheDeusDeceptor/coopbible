@@ -6,7 +6,20 @@
     "turok-2015-pc",
     "turok-2-seeds-of-evil-2017-pc",
     "turok-rage-wars-1999-n64",
-    "turok-3-shadow-of-oblivion-remastered-2023-pc"
+    "turok-3-shadow-of-oblivion-remastered-2023-pc",
+    "turok-evolution-2003-pc",
+    "turok-2008-pc",
+    "turok-escape-from-lost-valley-2019-pc"
   ],
-  "display": {}
+  "display": {
+    "turok-2015-pc": {
+      "display_name": "Turok _(Dinosaur Hunter)_ _^(Remastered)^_"
+    },
+    "turok-2-seeds-of-evil-2017-pc": {
+      "display_name": "Turok 2: Seeds of Evil _(Remastered)_"
+    },
+    "turok-3-shadow-of-oblivion-remastered-2023-pc": {
+      "display_name": "Turok 3: Shadow of Oblivion _(Remastered)_"
+    }
+  }
 }

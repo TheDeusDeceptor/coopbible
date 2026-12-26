@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-26T08:45:14Z",
+  "updated": "2026-12-26T09:31:16Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -57894,7 +57894,7 @@
         },
         {
           "label": "HLTB",
-          "url": "https://howlongtobeat.com/game/10704",
+          "url": "https://howlongtobeat.com/game/10707",
           "icon": "hltb"
         }
       ],
@@ -58029,6 +58029,125 @@
       "series": "turok",
       "series_status": null,
       "series_note": null
+    },
+    "turok-evolution-2003-pc": {
+      "id": "turok-evolution-2003-pc",
+      "name": "Turok: Evolution",
+      "platform": "PC",
+      "size": "",
+      "hltb": "Main: 11, +Extra: 13",
+      "dev": "Acclaim Studios Austin",
+      "pub": "Acclaim Entertainment",
+      "notes": "",
+      "release": "23.10.2003",
+      "ea_release": "",
+      "screenshot": "images/screenshots/turok-evolution-2003-pc.jpg",
+      "logo": "images/logos/turok-evolution-2003-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Turok%3A_Evolution",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10708",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "turok",
+      "series_status": null,
+      "series_note": "PC verison is inferior, *but oh, well...*"
+    },
+    "turok-2008-pc": {
+      "id": "turok-2008-pc",
+      "name": "Turok",
+      "platform": "PC",
+      "size": "18 GB",
+      "hltb": "Main: 7, +Extra: 9",
+      "dev": "Propaganda Games",
+      "pub": "Disney Interactive Studios, Touchstone Interactive",
+      "notes": "",
+      "release": "22.04.2008",
+      "ea_release": "",
+      "screenshot": "images/screenshots/turok-2008-pc.jpg",
+      "logo": "images/logos/turok-2008-pc.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10704",
+          "icon": "hltb"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Turok_(2008)",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "turok",
+      "series_status": null,
+      "series_note": null
+    },
+    "turok-escape-from-lost-valley-2019-pc": {
+      "id": "turok-escape-from-lost-valley-2019-pc",
+      "name": "Turok: Escape from Lost Valley",
+      "platform": "PC",
+      "size": "4 GB",
+      "hltb": "Main: 3",
+      "dev": "Pillow Pig Games",
+      "pub": "Universal Brand Development, Pillow Pig Games",
+      "notes": "",
+      "release": "25.07.2019",
+      "ea_release": "",
+      "screenshot": "images/screenshots/turok-escape-from-lost-valley-2019-pc.jpg",
+      "logo": "images/logos/turok-escape-from-lost-valley-2019-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1078560",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Turok%3A_Escape_from_Lost_Valley",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/69383",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "turok",
+      "series_status": null,
+      "series_note": "Optional, *cartoon-ish chibi-style spin-off*..."
     }
   },
   "lists": {
@@ -60344,7 +60463,56 @@
         "tom-clancy-s-rainbow-six-extraction-2022-pc",
         "tom-clancy-s-rainbow-6-tactics-2027-pc"
       ],
-      "display": {}
+      "display": {
+        "tom-clancy-s-rainbow-six-1998-pc": {
+          "display_name": "Rainbow Six"
+        },
+        "tom-clancy-s-rainbow-six-rogue-spear-1999-pc": {
+          "display_name": "Rainbow Six: Rogue Spear"
+        },
+        "tom-clancy-s-rainbow-six-covert-ops-essentials-2000-pc": {
+          "display_name": "Rainbow Six: Covert Ops Essentials"
+        },
+        "tom-clancy-s-rainbow-six-take-down-2001-pc": {
+          "display_name": "Rainbow Six: Take-Down"
+        },
+        "tom-clancy-s-rainbow-six-rogue-spear-black-thorn-2001-pc": {
+          "display_name": "Rainbow Six: Rogue Spear: Black Thorn"
+        },
+        "tom-clancy-s-rainbow-six-lone-wolf-2002-psx": {
+          "display_name": "Rainbow Six: Lone Wolf"
+        },
+        "tom-clancy-s-rainbow-six-3-raven-shield-2003-pc": {
+          "display_name": "Rainbow Six 3: Raven Shield"
+        },
+        "tom-clancy-s-rainbow-six-3-2004-ps2": {
+          "display_name": "Rainbow Six 3"
+        },
+        "tom-clancy-s-rainbow-six-3-black-arrow-2004-xbox": {
+          "display_name": "Rainbow Six 3: Black Arrow"
+        },
+        "tom-clancy-s-rainbow-six-lockdown-2006-pc": {
+          "display_name": "Rainbow Six: Lockdown"
+        },
+        "tom-clancy-s-rainbow-six-critical-hour-2006-xbox": {
+          "display_name": "Rainbow Six: Critical Hour"
+        },
+        "tom-clancy-s-rainbow-six-vegas-2006-pc": {
+          "display_name": "Rainbow Six: Vegas"
+        },
+        "tom-clancy-s-rainbow-six-vegas-2-2008-pc": {
+          "display_name": "Rainbow Six: Vegas 2"
+        },
+        "tom-clancy-s-rainbow-six-siege-2015-pc": {
+          "display_name": "Rainbow Six Siege"
+        },
+        "tom-clancy-s-rainbow-six-extraction-2022-pc": {
+          "display_name": "Rainbow Six Extraction"
+        },
+        "tom-clancy-s-rainbow-6-tactics-2027-pc": {
+          "display_name": "Rainbow 6 Tactics"
+        }
+      }
     },
     "turok": {
       "id": "turok",
@@ -60354,9 +60522,22 @@
         "turok-2015-pc",
         "turok-2-seeds-of-evil-2017-pc",
         "turok-rage-wars-1999-n64",
-        "turok-3-shadow-of-oblivion-remastered-2023-pc"
+        "turok-3-shadow-of-oblivion-remastered-2023-pc",
+        "turok-evolution-2003-pc",
+        "turok-2008-pc",
+        "turok-escape-from-lost-valley-2019-pc"
       ],
-      "display": {}
+      "display": {
+        "turok-2015-pc": {
+          "display_name": "Turok _(Dinosaur Hunter)_ _^(Remastered)^_"
+        },
+        "turok-2-seeds-of-evil-2017-pc": {
+          "display_name": "Turok 2: Seeds of Evil _(Remastered)_"
+        },
+        "turok-3-shadow-of-oblivion-remastered-2023-pc": {
+          "display_name": "Turok 3: Shadow of Oblivion _(Remastered)_"
+        }
+      }
     }
   },
   "series_order": [

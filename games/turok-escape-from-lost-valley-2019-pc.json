@@ -1,0 +1,43 @@
+{
+  "id": "turok-escape-from-lost-valley-2019-pc",
+  "name": "Turok: Escape from Lost Valley",
+  "platform": "PC",
+  "size": "4 GB",
+  "hltb": "Main: 3",
+  "dev": "Pillow Pig Games",
+  "pub": "Universal Brand Development, Pillow Pig Games",
+  "notes": "",
+  "release": "25.07.2019",
+  "ea_release": "",
+  "screenshot": "images/screenshots/turok-escape-from-lost-valley-2019-pc.jpg",
+  "logo": "images/logos/turok-escape-from-lost-valley-2019-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1078560",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Turok%3A_Escape_from_Lost_Valley",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/69383",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "turok",
+  "series_status": null,
+  "series_note": "Optional, *cartoon-ish chibi-style spin-off*..."
+}
