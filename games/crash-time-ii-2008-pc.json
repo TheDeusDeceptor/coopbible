@@ -1,0 +1,43 @@
+{
+  "id": "crash-time-ii-2008-pc",
+  "name": "Crash Time II",
+  "platform": "PC",
+  "size": "4.2 GB",
+  "hltb": "Main: 9, +Extra: 11",
+  "dev": "Synetic",
+  "pub": "RTL Playtainment, Meridian4",
+  "notes": "",
+  "release": "27.11.2008",
+  "ea_release": "",
+  "screenshot": "images/screenshots/crash-time-ii-2008-pc.jpg",
+  "logo": "images/logos/crash-time-ii-2008-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/11390",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Crash_Time_2",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/37374",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "crashtime",
+  "series_status": "done",
+  "series_note": null
+}

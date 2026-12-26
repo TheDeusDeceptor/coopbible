@@ -1,0 +1,43 @@
+{
+  "id": "crash-bandicoot-n-sane-trilogy-2018-pc",
+  "name": "Crash Bandicoot N. Sane Trilogy",
+  "platform": "PC",
+  "size": "30 GB",
+  "hltb": "Main: 15, +Extra: 24",
+  "dev": "Vicarious Visions",
+  "pub": "Activision",
+  "notes": "",
+  "release": "29.06.2018",
+  "ea_release": "",
+  "screenshot": "images/screenshots/crash-bandicoot-n-sane-trilogy-2018-pc.jpg",
+  "logo": "images/logos/crash-bandicoot-n-sane-trilogy-2018-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/731490",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Crash_Bandicoot_N._Sane_Trilogy",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/46381",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "crashbandicoot",
+  "series_status": null,
+  "series_note": null
+}

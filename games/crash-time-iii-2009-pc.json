@@ -1,0 +1,43 @@
+{
+  "id": "crash-time-iii-2009-pc",
+  "name": "Crash Time III",
+  "platform": "PC",
+  "size": "4.2 GB",
+  "hltb": "Main: 6, +Extra: 10",
+  "dev": "Synetic",
+  "pub": "RTL Enterprises",
+  "notes": "",
+  "release": "25.11.2009",
+  "ea_release": "",
+  "screenshot": "images/screenshots/crash-time-iii-2009-pc.jpg",
+  "logo": "images/logos/crash-time-iii-2009-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/33620",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Crash_Time_3",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/107157",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "crashtime",
+  "series_status": "done",
+  "series_note": null
+}

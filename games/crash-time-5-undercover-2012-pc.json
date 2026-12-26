@@ -1,0 +1,38 @@
+{
+  "id": "crash-time-5-undercover-2012-pc",
+  "name": "Crash Time 5: Undercover",
+  "platform": "PC",
+  "size": "7 GB",
+  "hltb": "Main: 10, +Extra: 13",
+  "dev": "Synetic",
+  "pub": "DTP Entertainment",
+  "notes": "",
+  "release": "28.09.2012",
+  "ea_release": "",
+  "screenshot": "images/screenshots/crash-time-5-undercover-2012-pc.jpg",
+  "logo": "images/logos/crash-time-5-undercover-2012-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Crash_Time_5%3A_Undercover",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/13455",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "crashtime",
+  "series_status": "done",
+  "series_note": null
+}

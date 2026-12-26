@@ -1,0 +1,33 @@
+{
+  "id": "crash-twinsanity-2004-ps2",
+  "name": "Crash Twinsanity",
+  "platform": "PS2",
+  "size": "1.3 GB",
+  "hltb": "Main: 5, +Extra: 6",
+  "dev": "Traveller's Tales",
+  "pub": "Vivendi Universal Games",
+  "notes": "",
+  "release": "28.09.2004",
+  "ea_release": "",
+  "screenshot": "images/screenshots/crash-twinsanity-2004-ps2.jpg",
+  "logo": "images/logos/crash-twinsanity-2004-ps2.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/1986",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "crashbandicoot",
+  "series_status": null,
+  "series_note": null
+}

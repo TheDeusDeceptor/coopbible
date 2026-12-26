@@ -1,0 +1,33 @@
+{
+  "id": "crash-bandicoot-warped-1998-psx",
+  "name": "Crash Bandicoot: Warped",
+  "platform": "PSX",
+  "size": "99 MB",
+  "hltb": "Main: 5, +Extra: 8",
+  "dev": "Naughty Dog",
+  "pub": "Sony Computer Entertainment America",
+  "notes": "",
+  "release": "03.11.1998",
+  "ea_release": "",
+  "screenshot": "images/screenshots/crash-bandicoot-warped-1998-psx.jpg",
+  "logo": "images/logos/crash-bandicoot-warped-1998-psx.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/1972",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "crashbandicoot",
+  "series_status": null,
+  "series_note": null
+}

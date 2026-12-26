@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-26T15:20:38Z",
+  "updated": "2026-12-26T16:58:45Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -59345,6 +59345,604 @@
       "series": "metroid",
       "series_status": null,
       "series_note": null
+    },
+    "alarm-for-cobra-11-nitro-2006-pc": {
+      "id": "alarm-for-cobra-11-nitro-2006-pc",
+      "name": "Alarm for Cobra 11: Nitro",
+      "platform": "PC",
+      "size": "1.3 GB",
+      "hltb": "Main: 2",
+      "dev": "Synetic",
+      "pub": "RTL Playtainment",
+      "notes": "",
+      "release": "02.11.2006",
+      "ea_release": "",
+      "screenshot": "images/screenshots/alarm-for-cobra-11-nitro-2006-pc.jpg",
+      "logo": "images/logos/alarm-for-cobra-11-nitro-2006-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Alarm_for_Cobra_11%3A_Nitro",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/72665",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": null,
+      "series_status": null,
+      "series_note": null
+    },
+    "crash-time-2007-pc": {
+      "id": "crash-time-2007-pc",
+      "name": "Crash Time",
+      "platform": "PC",
+      "size": "4.2 GB",
+      "hltb": "Main: 7",
+      "dev": "Synetic",
+      "pub": "RTL Playtainment",
+      "notes": "",
+      "release": "07.11.2007",
+      "ea_release": "",
+      "screenshot": "images/screenshots/crash-time-2007-pc.jpg",
+      "logo": "images/logos/crash-time-2007-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Crash_Time",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/107157",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "crashtime",
+      "series_status": "done",
+      "series_note": null
+    },
+    "crash-time-ii-2008-pc": {
+      "id": "crash-time-ii-2008-pc",
+      "name": "Crash Time II",
+      "platform": "PC",
+      "size": "4.2 GB",
+      "hltb": "Main: 9, +Extra: 11",
+      "dev": "Synetic",
+      "pub": "RTL Playtainment, Meridian4",
+      "notes": "",
+      "release": "27.11.2008",
+      "ea_release": "",
+      "screenshot": "images/screenshots/crash-time-ii-2008-pc.jpg",
+      "logo": "images/logos/crash-time-ii-2008-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/11390",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Crash_Time_2",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/37374",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "crashtime",
+      "series_status": "done",
+      "series_note": null
+    },
+    "crash-time-iii-2009-pc": {
+      "id": "crash-time-iii-2009-pc",
+      "name": "Crash Time III",
+      "platform": "PC",
+      "size": "4.2 GB",
+      "hltb": "Main: 6, +Extra: 10",
+      "dev": "Synetic",
+      "pub": "RTL Enterprises",
+      "notes": "",
+      "release": "25.11.2009",
+      "ea_release": "",
+      "screenshot": "images/screenshots/crash-time-iii-2009-pc.jpg",
+      "logo": "images/logos/crash-time-iii-2009-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/33620",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Crash_Time_3",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/107157",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "crashtime",
+      "series_status": "done",
+      "series_note": null
+    },
+    "crash-time-4-the-syndicate-2010-pc": {
+      "id": "crash-time-4-the-syndicate-2010-pc",
+      "name": "Crash Time 4: The Syndicate",
+      "platform": "PC",
+      "size": "4.2 GB",
+      "hltb": "Main: 9, +Extra: 11",
+      "dev": "Synetic",
+      "pub": "DTP Entertainment",
+      "notes": "",
+      "release": "23.12.2010",
+      "ea_release": "",
+      "screenshot": "images/screenshots/crash-time-4-the-syndicate-2010-pc.jpg",
+      "logo": "images/logos/crash-time-4-the-syndicate-2010-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Crash_Time_4%3A_The_Syndicate",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/33240",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "crashtime",
+      "series_status": "done",
+      "series_note": null
+    },
+    "crash-time-5-undercover-2012-pc": {
+      "id": "crash-time-5-undercover-2012-pc",
+      "name": "Crash Time 5: Undercover",
+      "platform": "PC",
+      "size": "7 GB",
+      "hltb": "Main: 10, +Extra: 13",
+      "dev": "Synetic",
+      "pub": "DTP Entertainment",
+      "notes": "",
+      "release": "28.09.2012",
+      "ea_release": "",
+      "screenshot": "images/screenshots/crash-time-5-undercover-2012-pc.jpg",
+      "logo": "images/logos/crash-time-5-undercover-2012-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Crash_Time_5%3A_Undercover",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/13455",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "crashtime",
+      "series_status": "done",
+      "series_note": null
+    },
+    "crash-time-undercover-2024-pc": {
+      "id": "crash-time-undercover-2024-pc",
+      "name": "Crash Time: Undercover",
+      "platform": "PC",
+      "size": "2 GB",
+      "hltb": "Main: 10, +Extra: 13",
+      "dev": "Synetic",
+      "pub": "UniqueGames",
+      "notes": "",
+      "release": "25.07.2024",
+      "ea_release": "",
+      "screenshot": "images/screenshots/crash-time-undercover-2024-pc.jpg",
+      "logo": "images/logos/crash-time-undercover-2024-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1687700",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Crash_Time%3A_Undercover",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/13455",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "crashtime",
+      "series_status": null,
+      "series_note": "Updater re-release of CT5 with same story but new different characters (*due to expired licence*)."
+    },
+    "crash-bandicoot-1996-psx": {
+      "id": "crash-bandicoot-1996-psx",
+      "name": "Crash Bandicoot",
+      "platform": "PSX",
+      "size": "0.4 GB",
+      "hltb": "Main: 6, +Extra: 9",
+      "dev": "Naughty Dog",
+      "pub": "Sony Computer Entertainment",
+      "notes": "",
+      "release": "31.08.1996",
+      "ea_release": "",
+      "screenshot": "images/screenshots/crash-bandicoot-1996-psx.jpg",
+      "logo": "images/logos/crash-bandicoot-1996-psx.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1969",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "crashbandicoot",
+      "series_status": null,
+      "series_note": null
+    },
+    "crash-bandicoot-2-cortex-strikes-back-1997-psx": {
+      "id": "crash-bandicoot-2-cortex-strikes-back-1997-psx",
+      "name": "Crash Bandicoot 2: Cortex Strikes Back",
+      "platform": "PSX",
+      "size": "94 MB",
+      "hltb": "Main: 6, +Extra: 8",
+      "dev": "Naughty Dog",
+      "pub": "Sony Computer Entertainment",
+      "notes": "",
+      "release": "06.11.1997",
+      "ea_release": "",
+      "screenshot": "images/screenshots/crash-bandicoot-2-cortex-strikes-back-1997-psx.jpg",
+      "logo": "images/logos/crash-bandicoot-2-cortex-strikes-back-1997-psx.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1970",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "crashbandicoot",
+      "series_status": null,
+      "series_note": null
+    },
+    "crash-bandicoot-warped-1998-psx": {
+      "id": "crash-bandicoot-warped-1998-psx",
+      "name": "Crash Bandicoot: Warped",
+      "platform": "PSX",
+      "size": "99 MB",
+      "hltb": "Main: 5, +Extra: 8",
+      "dev": "Naughty Dog",
+      "pub": "Sony Computer Entertainment America",
+      "notes": "",
+      "release": "03.11.1998",
+      "ea_release": "",
+      "screenshot": "images/screenshots/crash-bandicoot-warped-1998-psx.jpg",
+      "logo": "images/logos/crash-bandicoot-warped-1998-psx.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1972",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "crashbandicoot",
+      "series_status": null,
+      "series_note": null
+    },
+    "crash-bandicoot-the-wrath-of-cortex-2001-ps2": {
+      "id": "crash-bandicoot-the-wrath-of-cortex-2001-ps2",
+      "name": "Crash Bandicoot: The Wrath of Cortex",
+      "platform": "PS2",
+      "size": "0.3 GB",
+      "hltb": "Main: 7, +Extra: 9",
+      "dev": "Traveller's Tales",
+      "pub": "Konami",
+      "notes": "",
+      "release": "29.10.2001",
+      "ea_release": "",
+      "screenshot": "images/screenshots/crash-bandicoot-the-wrath-of-cortex-2001-ps2.jpg",
+      "logo": "images/logos/crash-bandicoot-the-wrath-of-cortex-2001-ps2.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1975",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "crashbandicoot",
+      "series_status": null,
+      "series_note": null
+    },
+    "crash-twinsanity-2004-ps2": {
+      "id": "crash-twinsanity-2004-ps2",
+      "name": "Crash Twinsanity",
+      "platform": "PS2",
+      "size": "1.3 GB",
+      "hltb": "Main: 5, +Extra: 6",
+      "dev": "Traveller's Tales",
+      "pub": "Vivendi Universal Games",
+      "notes": "",
+      "release": "28.09.2004",
+      "ea_release": "",
+      "screenshot": "images/screenshots/crash-twinsanity-2004-ps2.jpg",
+      "logo": "images/logos/crash-twinsanity-2004-ps2.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1986",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "crashbandicoot",
+      "series_status": null,
+      "series_note": null
+    },
+    "crash-of-the-titans-2007-x360": {
+      "id": "crash-of-the-titans-2007-x360",
+      "name": "Crash of the Titans",
+      "platform": "X360",
+      "size": "3 GB",
+      "hltb": "Main: 7, +Extra: 9",
+      "dev": "Radical Entertainment",
+      "pub": "Sierra Entertainment",
+      "notes": "",
+      "release": "02.10.2007",
+      "ea_release": "",
+      "screenshot": "images/screenshots/crash-of-the-titans-2007-x360.jpg",
+      "logo": "images/logos/crash-of-the-titans-2007-x360.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1980",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "crashbandicoot",
+      "series_status": null,
+      "series_note": null
+    },
+    "crash-mind-over-mutant-2008-x360": {
+      "id": "crash-mind-over-mutant-2008-x360",
+      "name": "Crash: Mind Over Mutant",
+      "platform": "X360",
+      "size": "6 GB",
+      "hltb": "Main: 6, +Extra: 9",
+      "dev": "Radical Entertainment",
+      "pub": "Vivendi Games",
+      "notes": "",
+      "release": "07.10.2008",
+      "ea_release": "",
+      "screenshot": "images/screenshots/crash-mind-over-mutant-2008-x360.jpg",
+      "logo": "images/logos/crash-mind-over-mutant-2008-x360.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/1987",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "crashbandicoot",
+      "series_status": null,
+      "series_note": null
+    },
+    "crash-bandicoot-n-sane-trilogy-2018-pc": {
+      "id": "crash-bandicoot-n-sane-trilogy-2018-pc",
+      "name": "Crash Bandicoot N. Sane Trilogy",
+      "platform": "PC",
+      "size": "30 GB",
+      "hltb": "Main: 15, +Extra: 24",
+      "dev": "Vicarious Visions",
+      "pub": "Activision",
+      "notes": "",
+      "release": "29.06.2018",
+      "ea_release": "",
+      "screenshot": "images/screenshots/crash-bandicoot-n-sane-trilogy-2018-pc.jpg",
+      "logo": "images/logos/crash-bandicoot-n-sane-trilogy-2018-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/731490",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Crash_Bandicoot_N._Sane_Trilogy",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/46381",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "crashbandicoot",
+      "series_status": null,
+      "series_note": null
+    },
+    "crash-bandicoot-4-it-s-about-time-2021-pc": {
+      "id": "crash-bandicoot-4-it-s-about-time-2021-pc",
+      "name": "Crash Bandicoot 4: It's About Time",
+      "platform": "PC",
+      "size": "30 GB",
+      "hltb": "Main: 10, +Extra: 20",
+      "dev": "Toys for Bob",
+      "pub": "Activision",
+      "notes": "",
+      "release": "26.03.2021",
+      "ea_release": "",
+      "screenshot": "images/screenshots/crash-bandicoot-4-it-s-about-time-2021-pc.jpg",
+      "logo": "images/logos/crash-bandicoot-4-it-s-about-time-2021-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1378990",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Crash_Bandicoot_4%3A_It's_About_Time",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/80317",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "crashbandicoot",
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -60330,6 +60928,7 @@
       "portal-2-2011-pc"
     ],
     "backlog": [
+      "alarm-for-cobra-11-nitro-2006-pc",
       "code-vein-ii-2026-pc",
       "code-vein-2019-pc",
       "mortal-shell-ii-2026-pc",
@@ -61825,6 +62424,37 @@
           "display_release": "2007 *^_(2009)_^*"
         }
       }
+    },
+    "crashtime": {
+      "id": "crashtime",
+      "name": "Crash Time",
+      "logo": "images/series/crashtime.png",
+      "order": [
+        "crash-time-2007-pc",
+        "crash-time-ii-2008-pc",
+        "crash-time-iii-2009-pc",
+        "crash-time-4-the-syndicate-2010-pc",
+        "crash-time-5-undercover-2012-pc",
+        "crash-time-undercover-2024-pc"
+      ],
+      "display": {}
+    },
+    "crashbandicoot": {
+      "id": "crashbandicoot",
+      "name": "Crash Bandicoot",
+      "logo": "images/series/crashbandicoot.png",
+      "order": [
+        "crash-bandicoot-1996-psx",
+        "crash-bandicoot-2-cortex-strikes-back-1997-psx",
+        "crash-bandicoot-warped-1998-psx",
+        "crash-bandicoot-the-wrath-of-cortex-2001-ps2",
+        "crash-twinsanity-2004-ps2",
+        "crash-of-the-titans-2007-x360",
+        "crash-mind-over-mutant-2008-x360",
+        "crash-bandicoot-n-sane-trilogy-2018-pc",
+        "crash-bandicoot-4-it-s-about-time-2021-pc"
+      ],
+      "display": {}
     }
   },
   "series_order": [
@@ -61867,6 +62497,8 @@
     "fable",
     "katamaridamacy",
     "godofwar",
-    "metroid"
+    "metroid",
+    "crashtime",
+    "crashbandicoot"
   ]
 }

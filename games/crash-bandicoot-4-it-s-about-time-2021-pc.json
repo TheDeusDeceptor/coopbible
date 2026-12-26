@@ -1,0 +1,43 @@
+{
+  "id": "crash-bandicoot-4-it-s-about-time-2021-pc",
+  "name": "Crash Bandicoot 4: It's About Time",
+  "platform": "PC",
+  "size": "30 GB",
+  "hltb": "Main: 10, +Extra: 20",
+  "dev": "Toys for Bob",
+  "pub": "Activision",
+  "notes": "",
+  "release": "26.03.2021",
+  "ea_release": "",
+  "screenshot": "images/screenshots/crash-bandicoot-4-it-s-about-time-2021-pc.jpg",
+  "logo": "images/logos/crash-bandicoot-4-it-s-about-time-2021-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1378990",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Crash_Bandicoot_4%3A_It's_About_Time",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/80317",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "crashbandicoot",
+  "series_status": null,
+  "series_note": null
+}

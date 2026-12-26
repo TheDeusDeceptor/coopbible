@@ -1,0 +1,33 @@
+{
+  "id": "crash-bandicoot-1996-psx",
+  "name": "Crash Bandicoot",
+  "platform": "PSX",
+  "size": "0.4 GB",
+  "hltb": "Main: 6, +Extra: 9",
+  "dev": "Naughty Dog",
+  "pub": "Sony Computer Entertainment",
+  "notes": "",
+  "release": "31.08.1996",
+  "ea_release": "",
+  "screenshot": "images/screenshots/crash-bandicoot-1996-psx.jpg",
+  "logo": "images/logos/crash-bandicoot-1996-psx.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/1969",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "crashbandicoot",
+  "series_status": null,
+  "series_note": null
+}

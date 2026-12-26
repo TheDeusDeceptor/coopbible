@@ -1,0 +1,38 @@
+{
+  "id": "crash-time-2007-pc",
+  "name": "Crash Time",
+  "platform": "PC",
+  "size": "4.2 GB",
+  "hltb": "Main: 7",
+  "dev": "Synetic",
+  "pub": "RTL Playtainment",
+  "notes": "",
+  "release": "07.11.2007",
+  "ea_release": "",
+  "screenshot": "images/screenshots/crash-time-2007-pc.jpg",
+  "logo": "images/logos/crash-time-2007-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Crash_Time",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/107157",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "crashtime",
+  "series_status": "done",
+  "series_note": null
+}

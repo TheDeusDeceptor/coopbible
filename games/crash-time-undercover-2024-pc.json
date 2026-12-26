@@ -1,0 +1,43 @@
+{
+  "id": "crash-time-undercover-2024-pc",
+  "name": "Crash Time: Undercover",
+  "platform": "PC",
+  "size": "2 GB",
+  "hltb": "Main: 10, +Extra: 13",
+  "dev": "Synetic",
+  "pub": "UniqueGames",
+  "notes": "",
+  "release": "25.07.2024",
+  "ea_release": "",
+  "screenshot": "images/screenshots/crash-time-undercover-2024-pc.jpg",
+  "logo": "images/logos/crash-time-undercover-2024-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1687700",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Crash_Time%3A_Undercover",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/13455",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "crashtime",
+  "series_status": null,
+  "series_note": "Updater re-release of CT5 with same story but new different characters (*due to expired licence*)."
+}
