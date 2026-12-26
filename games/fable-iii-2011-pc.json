@@ -1,0 +1,38 @@
+{
+  "id": "fable-iii-2011-pc",
+  "name": "Fable III",
+  "platform": "PC",
+  "size": "12 GB",
+  "hltb": "Main: 14, +Extra: 26",
+  "dev": "Lionhead Studios",
+  "pub": "Microsoft Studios",
+  "notes": "",
+  "release": "17.05.2011",
+  "ea_release": "",
+  "screenshot": "images/screenshots/fable-iii-2011-pc.jpg",
+  "logo": "images/logos/fable-iii-2011-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Fable_III",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/3316",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "fable",
+  "series_status": null,
+  "series_note": null
+}

@@ -1,0 +1,33 @@
+{
+  "id": "fable-ii-2008-x360",
+  "name": "Fable II",
+  "platform": "X360",
+  "size": "",
+  "hltb": "Main: 13, +Extra: 24",
+  "dev": "Lionhead Studios",
+  "pub": "Microsoft Game Studios",
+  "notes": "",
+  "release": "21.10.2008",
+  "ea_release": "",
+  "screenshot": "images/screenshots/fable-ii-unreleased-x360.jpg",
+  "logo": "images/logos/fable-ii-unreleased-x360.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/3314",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "fable",
+  "series_status": null,
+  "series_note": null
+}

@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-26T09:31:16Z",
+  "updated": "2026-12-26T11:49:13Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -58148,6 +58148,584 @@
       "series": "turok",
       "series_status": null,
       "series_note": "Optional, *cartoon-ish chibi-style spin-off*..."
+    },
+    "fable-anniversary-2014-pc": {
+      "id": "fable-anniversary-2014-pc",
+      "name": "Fable Anniversary",
+      "platform": "PC",
+      "size": "10 GB",
+      "hltb": "Main: 13, +Extra: 21",
+      "dev": "Lionhead Studios",
+      "pub": "Xbox Game Studios",
+      "notes": "",
+      "release": "12.09.2014",
+      "ea_release": "",
+      "screenshot": "images/screenshots/fable-anniversary-2014-pc.jpg",
+      "logo": "images/logos/fable-anniversary-2014-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/288470",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/16586",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "fable",
+      "series_status": null,
+      "series_note": null
+    },
+    "fable-ii-2008-x360": {
+      "id": "fable-ii-2008-x360",
+      "name": "Fable II",
+      "platform": "X360",
+      "size": "",
+      "hltb": "Main: 13, +Extra: 24",
+      "dev": "Lionhead Studios",
+      "pub": "Microsoft Game Studios",
+      "notes": "",
+      "release": "21.10.2008",
+      "ea_release": "",
+      "screenshot": "images/screenshots/fable-ii-unreleased-x360.jpg",
+      "logo": "images/logos/fable-ii-unreleased-x360.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/3314",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "fable",
+      "series_status": null,
+      "series_note": null
+    },
+    "fable-iii-2011-pc": {
+      "id": "fable-iii-2011-pc",
+      "name": "Fable III",
+      "platform": "PC",
+      "size": "12 GB",
+      "hltb": "Main: 14, +Extra: 26",
+      "dev": "Lionhead Studios",
+      "pub": "Microsoft Studios",
+      "notes": "",
+      "release": "17.05.2011",
+      "ea_release": "",
+      "screenshot": "images/screenshots/fable-iii-2011-pc.jpg",
+      "logo": "images/logos/fable-iii-2011-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Fable_III",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/3316",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "fable",
+      "series_status": null,
+      "series_note": null
+    },
+    "fable-the-journey-2012-x360": {
+      "id": "fable-the-journey-2012-x360",
+      "name": "Fable: The Journey",
+      "platform": "X360",
+      "size": "6.3 GB",
+      "hltb": "Main: 9",
+      "dev": "Lionhead Studios",
+      "pub": "Microsoft Studios",
+      "notes": "",
+      "release": "09.10.2012",
+      "ea_release": "",
+      "screenshot": "images/screenshots/fable-the-journey-2012-x360.jpg",
+      "logo": "images/logos/fable-the-journey-2012-x360.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/3317",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "fable",
+      "series_status": null,
+      "series_note": "Kinnect required, unplayable."
+    },
+    "fable-2027-pc": {
+      "id": "fable-2027-pc",
+      "name": "Fable",
+      "platform": "PC",
+      "size": "135 GB",
+      "hltb": "—",
+      "dev": "Playground Games",
+      "pub": "Xbox Game Studios",
+      "notes": "",
+      "release": "23.02.2027",
+      "ea_release": "",
+      "screenshot": "images/screenshots/fable-2027-pc.jpg",
+      "logo": "images/logos/fable-2027-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2769570",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/72574",
+          "icon": "hltb"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Fable_(2027)",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "fable",
+      "series_status": null,
+      "series_note": null
+    },
+    "katamari-damacy-reroll-2018-pc": {
+      "id": "katamari-damacy-reroll-2018-pc",
+      "name": "Katamari Damacy Reroll",
+      "platform": "PC",
+      "size": "6 GB",
+      "hltb": "Main: 5, +Extra: 6",
+      "dev": "Monkeycraft",
+      "pub": "Bandai Namco Entertainment",
+      "notes": "",
+      "release": "06.12.2018",
+      "ea_release": "",
+      "screenshot": "images/screenshots/katamari-damacy-reroll-2018-pc.jpg",
+      "logo": "images/logos/katamari-damacy-reroll-2018-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/848350",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Katamari_Damacy_REROLL",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/62564",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "katamaridamacy",
+      "series_status": "done",
+      "series_note": null
+    },
+    "we-love-katamari-reroll-royal-reverie-2023-pc": {
+      "id": "we-love-katamari-reroll-royal-reverie-2023-pc",
+      "name": "We Love Katamari REROLL+ Royal Reverie",
+      "platform": "PC",
+      "size": "6 GB",
+      "hltb": "Main: 5, +Extra: 9",
+      "dev": "Monkeycraft",
+      "pub": "Bandai Namco Entertainment",
+      "notes": "",
+      "release": "01.06.2023",
+      "ea_release": "",
+      "screenshot": "images/screenshots/we-love-katamari-reroll-royal-reverie-2023-pc.jpg",
+      "logo": "images/logos/we-love-katamari-reroll-royal-reverie-2023-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1730700",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/124026",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "katamaridamacy",
+      "series_status": "done",
+      "series_note": null
+    },
+    "me-my-katamari-2005-psp": {
+      "id": "me-my-katamari-2005-psp",
+      "name": "Me & My Katamari",
+      "platform": "PSP",
+      "size": "1 GB",
+      "hltb": "Main: 6, +Extra: 7",
+      "dev": "Namco",
+      "pub": "Namco",
+      "notes": "",
+      "release": "22.12.2005",
+      "ea_release": "",
+      "screenshot": "images/screenshots/me-my-katamari-2005-psp.jpg",
+      "logo": "images/logos/me-my-katamari-2005-psp.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/5754",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "katamaridamacy",
+      "series_status": null,
+      "series_note": null
+    },
+    "beautiful-katamari-2007-x360": {
+      "id": "beautiful-katamari-2007-x360",
+      "name": "Beautiful Katamari",
+      "platform": "X360",
+      "size": "1.3 GB",
+      "hltb": "Main: 6, +Extra: 11",
+      "dev": "Namco, Now Production",
+      "pub": "Namco Bandai Games",
+      "notes": "",
+      "release": "16.10.2007",
+      "ea_release": "",
+      "screenshot": "images/screenshots/beautiful-katamari-2007-x360.jpg",
+      "logo": "images/logos/beautiful-katamari-2007-x360.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/989",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "katamaridamacy",
+      "series_status": "done",
+      "series_note": null
+    },
+    "i-love-katamari-2008-android": {
+      "id": "i-love-katamari-2008-android",
+      "name": "I Love Katamari",
+      "platform": "Android",
+      "size": "",
+      "hltb": "—",
+      "dev": "Namco",
+      "pub": "Namco",
+      "notes": "",
+      "release": "14.12.2008",
+      "ea_release": "",
+      "screenshot": "images/screenshots/i-love-katamari-2008-android.jpg",
+      "logo": "images/logos/i-love-katamari-2008-android.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/46888",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "katamaridamacy",
+      "series_status": null,
+      "series_note": null
+    },
+    "katamari-forever-2009-ps3": {
+      "id": "katamari-forever-2009-ps3",
+      "name": "Katamari Forever",
+      "platform": "PS3",
+      "size": "13.6 GB",
+      "hltb": "Main: 10, +Extra: 17",
+      "dev": "Genki",
+      "pub": "Namco Bandai Games",
+      "notes": "",
+      "release": "23.07.2009",
+      "ea_release": "",
+      "screenshot": "images/screenshots/katamari-forever-2009-ps3.jpg",
+      "logo": "images/logos/katamari-forever-2009-ps3.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/4942",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "katamaridamacy",
+      "series_status": "done",
+      "series_note": null
+    },
+    "touch-my-katamari-2011-psvita": {
+      "id": "touch-my-katamari-2011-psvita",
+      "name": "Touch My Katamari",
+      "platform": "PSVita",
+      "size": "0.7 GB",
+      "hltb": "Main: 3, +Extra: 4",
+      "dev": "Bandai Namco Games",
+      "pub": "Bandai Namco Games",
+      "notes": "",
+      "release": "17.12.2011",
+      "ea_release": "",
+      "screenshot": "images/screenshots/touch-my-katamari-2011-psvita.jpg",
+      "logo": "images/logos/touch-my-katamari-2011-psvita.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10554",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "katamaridamacy",
+      "series_status": null,
+      "series_note": null
+    },
+    "tap-my-katamari-2016-android": {
+      "id": "tap-my-katamari-2016-android",
+      "name": "Tap My Katamari",
+      "platform": "Android",
+      "size": "",
+      "hltb": "Main: 11, +Extra: 100",
+      "dev": "Namco, Bandai Namco Entertainment",
+      "pub": "Namco, Bandai Namco Entertainment",
+      "notes": "",
+      "release": "04.01.2016",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tap-my-katamari-2016-android.jpg",
+      "logo": "images/logos/tap-my-katamari-2016-android.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/83928",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "katamaridamacy",
+      "series_status": null,
+      "series_note": "Optional (clicker)."
+    },
+    "amazing-katamari-damacy-2017-android": {
+      "id": "amazing-katamari-damacy-2017-android",
+      "name": "Amazing Katamari Damacy",
+      "platform": "Android",
+      "size": "",
+      "hltb": "Main: 9",
+      "dev": "Namco, Paladin Studios",
+      "pub": "Bandai Namco Entertainment, Namco",
+      "notes": "",
+      "release": "17.12.2017",
+      "ea_release": "",
+      "screenshot": "images/screenshots/amazing-katamari-damacy-2017-android.jpg",
+      "logo": "images/logos/amazing-katamari-damacy-2017-android.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/83929",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "katamaridamacy",
+      "series_status": null,
+      "series_note": "Optional (runner)."
+    },
+    "katamari-damacy-rolling-live-2025-mac": {
+      "id": "katamari-damacy-rolling-live-2025-mac",
+      "name": "Katamari Damacy Rolling Live",
+      "platform": "Mac",
+      "size": "",
+      "hltb": "Main: 7, +Extra: 10",
+      "dev": "Bandai Namco Entertainment",
+      "pub": "Bandai Namco Entertainment",
+      "notes": "",
+      "release": "03.04.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/katamari-damacy-rolling-live-2025-mac.jpg",
+      "logo": "images/logos/katamari-damacy-rolling-live-2025-mac.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Katamari_Damacy_Rolling_LIVE",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/166442",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "katamaridamacy",
+      "series_status": null,
+      "series_note": "*Motherfucker...*"
+    },
+    "once-upon-a-katamari-2025-pc": {
+      "id": "once-upon-a-katamari-2025-pc",
+      "name": "Once Upon a Katamari",
+      "platform": "PC",
+      "size": "6 GB",
+      "hltb": "Main: 7, +Extra: 12",
+      "dev": "Rengame",
+      "pub": "Bandai Namco Entertainment",
+      "notes": "",
+      "release": "23.10.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/once-upon-a-katamari-2025-pc.jpg",
+      "logo": "images/logos/once-upon-a-katamari-2025-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1880620",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Once_Upon_a_Katamari",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/171891",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "katamaridamacy",
+      "series_status": "done",
+      "series_note": null
     }
   },
   "lists": {
@@ -59504,7 +60082,7 @@
     "wayofthesamurai": {
       "id": "wayofthesamurai",
       "name": "Way of the Samurai",
-      "logo": "https://i.ibb.co/3yM4JrVC/image.png",
+      "logo": "images/series/wayofthesamurai.png",
       "order": [
         "way-of-the-samurai-2002-ps2",
         "way-of-the-samurai-2-2003-ps2",
@@ -60538,6 +61116,42 @@
           "display_name": "Turok 3: Shadow of Oblivion _(Remastered)_"
         }
       }
+    },
+    "fable": {
+      "id": "fable",
+      "name": "Fable",
+      "logo": "images/series/fable.png",
+      "order": [
+        "fable-anniversary-2014-pc",
+        "fable-ii-2008-x360",
+        "fable-iii-2011-pc",
+        "fable-the-journey-2012-x360",
+        "fable-2027-pc"
+      ],
+      "display": {
+        "fable-anniversary-2014-pc": {
+          "display_name": "Fable _(Anniversary)_"
+        }
+      }
+    },
+    "katamaridamacy": {
+      "id": "katamaridamacy",
+      "name": "Katamari Damacy",
+      "logo": "images/series/katamaridamacy.png",
+      "order": [
+        "katamari-damacy-reroll-2018-pc",
+        "we-love-katamari-reroll-royal-reverie-2023-pc",
+        "me-my-katamari-2005-psp",
+        "beautiful-katamari-2007-x360",
+        "i-love-katamari-2008-android",
+        "katamari-forever-2009-ps3",
+        "touch-my-katamari-2011-psvita",
+        "tap-my-katamari-2016-android",
+        "amazing-katamari-damacy-2017-android",
+        "katamari-damacy-rolling-live-2025-mac",
+        "once-upon-a-katamari-2025-pc"
+      ],
+      "display": {}
     }
   },
   "series_order": [
@@ -60576,6 +61190,8 @@
     "sniperghostwarrior",
     "ghostrecon",
     "rainbowsix",
-    "turok"
+    "turok",
+    "fable",
+    "katamaridamacy"
   ]
 }

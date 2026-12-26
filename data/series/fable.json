@@ -1,0 +1,17 @@
+{
+  "id": "fable",
+  "name": "Fable",
+  "logo": "images/series/fable.png",
+  "order": [
+    "fable-anniversary-2014-pc",
+    "fable-ii-2008-x360",
+    "fable-iii-2011-pc",
+    "fable-the-journey-2012-x360",
+    "fable-2027-pc"
+  ],
+  "display": {
+    "fable-anniversary-2014-pc": {
+      "display_name": "Fable _(Anniversary)_"
+    }
+  }
+}

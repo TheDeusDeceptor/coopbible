@@ -1,0 +1,33 @@
+{
+  "id": "tap-my-katamari-2016-android",
+  "name": "Tap My Katamari",
+  "platform": "Android",
+  "size": "",
+  "hltb": "Main: 11, +Extra: 100",
+  "dev": "Namco, Bandai Namco Entertainment",
+  "pub": "Namco, Bandai Namco Entertainment",
+  "notes": "",
+  "release": "04.01.2016",
+  "ea_release": "",
+  "screenshot": "images/screenshots/tap-my-katamari-2016-android.jpg",
+  "logo": "images/logos/tap-my-katamari-2016-android.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/83928",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "katamaridamacy",
+  "series_status": null,
+  "series_note": "Optional (clicker)."
+}

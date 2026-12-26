@@ -1,0 +1,43 @@
+{
+  "id": "once-upon-a-katamari-2025-pc",
+  "name": "Once Upon a Katamari",
+  "platform": "PC",
+  "size": "6 GB",
+  "hltb": "Main: 7, +Extra: 12",
+  "dev": "Rengame",
+  "pub": "Bandai Namco Entertainment",
+  "notes": "",
+  "release": "23.10.2025",
+  "ea_release": "",
+  "screenshot": "images/screenshots/once-upon-a-katamari-2025-pc.jpg",
+  "logo": "images/logos/once-upon-a-katamari-2025-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1880620",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Once_Upon_a_Katamari",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/171891",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "katamaridamacy",
+  "series_status": "done",
+  "series_note": null
+}

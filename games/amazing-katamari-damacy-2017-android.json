@@ -1,0 +1,33 @@
+{
+  "id": "amazing-katamari-damacy-2017-android",
+  "name": "Amazing Katamari Damacy",
+  "platform": "Android",
+  "size": "",
+  "hltb": "Main: 9",
+  "dev": "Namco, Paladin Studios",
+  "pub": "Bandai Namco Entertainment, Namco",
+  "notes": "",
+  "release": "17.12.2017",
+  "ea_release": "",
+  "screenshot": "images/screenshots/amazing-katamari-damacy-2017-android.jpg",
+  "logo": "images/logos/amazing-katamari-damacy-2017-android.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/83929",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "katamaridamacy",
+  "series_status": null,
+  "series_note": "Optional (runner)."
+}

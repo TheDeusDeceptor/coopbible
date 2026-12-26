@@ -1,0 +1,33 @@
+{
+  "id": "fable-the-journey-2012-x360",
+  "name": "Fable: The Journey",
+  "platform": "X360",
+  "size": "6.3 GB",
+  "hltb": "Main: 9",
+  "dev": "Lionhead Studios",
+  "pub": "Microsoft Studios",
+  "notes": "",
+  "release": "09.10.2012",
+  "ea_release": "",
+  "screenshot": "images/screenshots/fable-the-journey-2012-x360.jpg",
+  "logo": "images/logos/fable-the-journey-2012-x360.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/3317",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "fable",
+  "series_status": null,
+  "series_note": "Kinnect required, unplayable."
+}

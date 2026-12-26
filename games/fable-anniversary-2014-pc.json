@@ -1,0 +1,38 @@
+{
+  "id": "fable-anniversary-2014-pc",
+  "name": "Fable Anniversary",
+  "platform": "PC",
+  "size": "10 GB",
+  "hltb": "Main: 13, +Extra: 21",
+  "dev": "Lionhead Studios",
+  "pub": "Xbox Game Studios",
+  "notes": "",
+  "release": "12.09.2014",
+  "ea_release": "",
+  "screenshot": "images/screenshots/fable-anniversary-2014-pc.jpg",
+  "logo": "images/logos/fable-anniversary-2014-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/288470",
+      "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/16586",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "fable",
+  "series_status": null,
+  "series_note": null
+}

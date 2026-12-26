@@ -1,0 +1,43 @@
+{
+  "id": "katamari-damacy-reroll-2018-pc",
+  "name": "Katamari Damacy Reroll",
+  "platform": "PC",
+  "size": "6 GB",
+  "hltb": "Main: 5, +Extra: 6",
+  "dev": "Monkeycraft",
+  "pub": "Bandai Namco Entertainment",
+  "notes": "",
+  "release": "06.12.2018",
+  "ea_release": "",
+  "screenshot": "images/screenshots/katamari-damacy-reroll-2018-pc.jpg",
+  "logo": "images/logos/katamari-damacy-reroll-2018-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/848350",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Katamari_Damacy_REROLL",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/62564",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "katamaridamacy",
+  "series_status": "done",
+  "series_note": null
+}

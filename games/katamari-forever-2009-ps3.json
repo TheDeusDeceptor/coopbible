@@ -1,0 +1,33 @@
+{
+  "id": "katamari-forever-2009-ps3",
+  "name": "Katamari Forever",
+  "platform": "PS3",
+  "size": "13.6 GB",
+  "hltb": "Main: 10, +Extra: 17",
+  "dev": "Genki",
+  "pub": "Namco Bandai Games",
+  "notes": "",
+  "release": "23.07.2009",
+  "ea_release": "",
+  "screenshot": "images/screenshots/katamari-forever-2009-ps3.jpg",
+  "logo": "images/logos/katamari-forever-2009-ps3.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/4942",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "katamaridamacy",
+  "series_status": "done",
+  "series_note": null
+}

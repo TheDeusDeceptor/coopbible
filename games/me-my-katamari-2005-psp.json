@@ -1,0 +1,33 @@
+{
+  "id": "me-my-katamari-2005-psp",
+  "name": "Me & My Katamari",
+  "platform": "PSP",
+  "size": "1 GB",
+  "hltb": "Main: 6, +Extra: 7",
+  "dev": "Namco",
+  "pub": "Namco",
+  "notes": "",
+  "release": "22.12.2005",
+  "ea_release": "",
+  "screenshot": "images/screenshots/me-my-katamari-2005-psp.jpg",
+  "logo": "images/logos/me-my-katamari-2005-psp.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/5754",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "katamaridamacy",
+  "series_status": null,
+  "series_note": null
+}

@@ -1,0 +1,43 @@
+{
+  "id": "fable-2027-pc",
+  "name": "Fable",
+  "platform": "PC",
+  "size": "135 GB",
+  "hltb": "—",
+  "dev": "Playground Games",
+  "pub": "Xbox Game Studios",
+  "notes": "",
+  "release": "23.02.2027",
+  "ea_release": "",
+  "screenshot": "images/screenshots/fable-2027-pc.jpg",
+  "logo": "images/logos/fable-2027-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2769570",
+      "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/72574",
+      "icon": "hltb"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Fable_(2027)",
+      "icon": "pcgw"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "fable",
+  "series_status": null,
+  "series_note": null
+}

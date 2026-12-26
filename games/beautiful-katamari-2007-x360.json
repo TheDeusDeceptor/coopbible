@@ -1,0 +1,33 @@
+{
+  "id": "beautiful-katamari-2007-x360",
+  "name": "Beautiful Katamari",
+  "platform": "X360",
+  "size": "1.3 GB",
+  "hltb": "Main: 6, +Extra: 11",
+  "dev": "Namco, Now Production",
+  "pub": "Namco Bandai Games",
+  "notes": "",
+  "release": "16.10.2007",
+  "ea_release": "",
+  "screenshot": "images/screenshots/beautiful-katamari-2007-x360.jpg",
+  "logo": "images/logos/beautiful-katamari-2007-x360.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/989",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "katamaridamacy",
+  "series_status": "done",
+  "series_note": null
+}

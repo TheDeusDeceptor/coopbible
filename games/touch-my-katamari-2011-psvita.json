@@ -1,0 +1,33 @@
+{
+  "id": "touch-my-katamari-2011-psvita",
+  "name": "Touch My Katamari",
+  "platform": "PSVita",
+  "size": "0.7 GB",
+  "hltb": "Main: 3, +Extra: 4",
+  "dev": "Bandai Namco Games",
+  "pub": "Bandai Namco Games",
+  "notes": "",
+  "release": "17.12.2011",
+  "ea_release": "",
+  "screenshot": "images/screenshots/touch-my-katamari-2011-psvita.jpg",
+  "logo": "images/logos/touch-my-katamari-2011-psvita.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/10554",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "katamaridamacy",
+  "series_status": null,
+  "series_note": null
+}
