@@ -1,0 +1,33 @@
+{
+  "id": "god-of-war-betrayal-2007-j2me",
+  "name": "God of War: Betrayal",
+  "platform": "J2ME",
+  "size": "",
+  "hltb": "Main: 2, +Extra: 3",
+  "dev": "Javaground",
+  "pub": "Sony Online Entertainment",
+  "notes": "",
+  "release": "20.06.2007",
+  "ea_release": "",
+  "screenshot": "images/screenshots/god-of-war-betrayal-2007-j2me.jpg",
+  "logo": "images/logos/god-of-war-betrayal-2007-j2me.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/55660",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "godofwar",
+  "series_status": null,
+  "series_note": "PC port exists."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "god-of-war-2022-pc",
+  "name": "God of War",
+  "platform": "PC",
+  "size": "70 GB",
+  "hltb": "Main: 21, +Extra: 33",
+  "dev": "Santa Monica Studio",
+  "pub": "PlayStation Publishing LLC",
+  "notes": "",
+  "release": "14.01.2022",
+  "ea_release": "",
+  "screenshot": "images/screenshots/god-of-war-2022-pc.jpg",
+  "logo": "images/logos/god-of-war-2022-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1593500",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/God_of_War",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/38050",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "godofwar",
+  "series_status": "done",
+  "series_note": null
+}

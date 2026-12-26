@@ -1,0 +1,33 @@
+{
+  "id": "god-of-war-ii-2007-ps2",
+  "name": "God of War II",
+  "platform": "PS2",
+  "size": "6.2 GB",
+  "hltb": "Main: 12, +Extra: 13",
+  "dev": "SCE Santa Monica Studio",
+  "pub": "Sony Computer Entertainment",
+  "notes": "",
+  "release": "13.03.2007",
+  "ea_release": "",
+  "screenshot": "images/screenshots/god-of-war-ii-2007-ps2.jpg",
+  "logo": "images/logos/god-of-war-ii-2007-ps2.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/3977",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "godofwar",
+  "series_status": "done",
+  "series_note": null
+}

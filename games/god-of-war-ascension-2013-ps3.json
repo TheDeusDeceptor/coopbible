@@ -1,0 +1,33 @@
+{
+  "id": "god-of-war-ascension-2013-ps3",
+  "name": "God of War: Ascension",
+  "platform": "PS3",
+  "size": "46.2 GB",
+  "hltb": "Main: 9, +Extra: 10",
+  "dev": "SCE Santa Monica Studio",
+  "pub": "Sony Computer Entertainment",
+  "notes": "",
+  "release": "12.03.2013",
+  "ea_release": "",
+  "screenshot": "images/screenshots/god-of-war-ascension-2013-ps3.jpg",
+  "logo": "images/logos/god-of-war-ascension-2013-ps3.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/3980",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "godofwar",
+  "series_status": "done",
+  "series_note": null
+}

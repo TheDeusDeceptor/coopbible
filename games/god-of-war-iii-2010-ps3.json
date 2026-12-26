@@ -1,0 +1,33 @@
+{
+  "id": "god-of-war-iii-2010-ps3",
+  "name": "God of War III",
+  "platform": "PS3",
+  "size": "35.5 GB",
+  "hltb": "Main: 10, +Extra: 11",
+  "dev": "SCE Santa Monica Studio",
+  "pub": "Sony Computer Entertainment",
+  "notes": "",
+  "release": "16.03.2010",
+  "ea_release": "",
+  "screenshot": "images/screenshots/god-of-war-iii-2010-ps3.jpg",
+  "logo": "images/logos/god-of-war-iii-2010-ps3.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/3978",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "godofwar",
+  "series_status": "done",
+  "series_note": null
+}

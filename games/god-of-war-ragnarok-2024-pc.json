@@ -1,0 +1,48 @@
+{
+  "id": "god-of-war-ragnarok-2024-pc",
+  "name": "God of War Ragnarök",
+  "platform": "PC",
+  "size": "190 GB",
+  "hltb": "Main: 27, +Extra: 41",
+  "dev": "Santa Monica Studio",
+  "pub": "PlayStation Publishing LLC",
+  "notes": "",
+  "release": "19.09.2024",
+  "ea_release": "",
+  "screenshot": "images/screenshots/god-of-war-ragnarok-2024-pc.jpg",
+  "logo": "images/logos/god-of-war-ragnarok-2024-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2322010",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/God_of_War_Ragnar%C3%B6k",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/83146",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [
+    {
+      "name": "Valhalla",
+      "played": false
+    }
+  ],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "godofwar",
+  "series_status": "done",
+  "series_note": "*Expansion awaits...*"
+}

@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-26T11:49:13Z",
+  "updated": "2026-12-26T12:27:17Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -58726,6 +58726,427 @@
       "series": "katamaridamacy",
       "series_status": "done",
       "series_note": null
+    },
+    "god-of-war-2005-ps2": {
+      "id": "god-of-war-2005-ps2",
+      "name": "God of War",
+      "platform": "PS2",
+      "size": "6.8 GB",
+      "hltb": "Main: 9, +Extra: 10",
+      "dev": "SCE Santa Monica Studio",
+      "pub": "Sony Computer Entertainment Europe",
+      "notes": "",
+      "release": "22.03.2005",
+      "ea_release": "",
+      "screenshot": "images/screenshots/god-of-war-2005-ps2.jpg",
+      "logo": "images/logos/god-of-war-2005-ps2.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/38050",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "godofwar",
+      "series_status": "done",
+      "series_note": null
+    },
+    "god-of-war-ii-2007-ps2": {
+      "id": "god-of-war-ii-2007-ps2",
+      "name": "God of War II",
+      "platform": "PS2",
+      "size": "6.2 GB",
+      "hltb": "Main: 12, +Extra: 13",
+      "dev": "SCE Santa Monica Studio",
+      "pub": "Sony Computer Entertainment",
+      "notes": "",
+      "release": "13.03.2007",
+      "ea_release": "",
+      "screenshot": "images/screenshots/god-of-war-ii-2007-ps2.jpg",
+      "logo": "images/logos/god-of-war-ii-2007-ps2.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/3977",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "godofwar",
+      "series_status": "done",
+      "series_note": null
+    },
+    "god-of-war-betrayal-2007-j2me": {
+      "id": "god-of-war-betrayal-2007-j2me",
+      "name": "God of War: Betrayal",
+      "platform": "J2ME",
+      "size": "",
+      "hltb": "Main: 2, +Extra: 3",
+      "dev": "Javaground",
+      "pub": "Sony Online Entertainment",
+      "notes": "",
+      "release": "20.06.2007",
+      "ea_release": "",
+      "screenshot": "images/screenshots/god-of-war-betrayal-2007-j2me.jpg",
+      "logo": "images/logos/god-of-war-betrayal-2007-j2me.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/55660",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "godofwar",
+      "series_status": null,
+      "series_note": "PC port exists."
+    },
+    "god-of-war-chains-of-olympus-2008-psp": {
+      "id": "god-of-war-chains-of-olympus-2008-psp",
+      "name": "God of War: Chains of Olympus",
+      "platform": "PSP",
+      "size": "1.2 GB",
+      "hltb": "Main: 5, +Extra: 6",
+      "dev": "Ready at Dawn Studios",
+      "pub": "Sony Computer Entertainment",
+      "notes": "",
+      "release": "04.03.2008",
+      "ea_release": "",
+      "screenshot": "images/screenshots/god-of-war-chains-of-olympus-2008-psp.jpg",
+      "logo": "images/logos/god-of-war-chains-of-olympus-2008-psp.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/3981",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "godofwar",
+      "series_status": "done",
+      "series_note": null
+    },
+    "god-of-war-iii-2010-ps3": {
+      "id": "god-of-war-iii-2010-ps3",
+      "name": "God of War III",
+      "platform": "PS3",
+      "size": "35.5 GB",
+      "hltb": "Main: 10, +Extra: 11",
+      "dev": "SCE Santa Monica Studio",
+      "pub": "Sony Computer Entertainment",
+      "notes": "",
+      "release": "16.03.2010",
+      "ea_release": "",
+      "screenshot": "images/screenshots/god-of-war-iii-2010-ps3.jpg",
+      "logo": "images/logos/god-of-war-iii-2010-ps3.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/3978",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "godofwar",
+      "series_status": "done",
+      "series_note": null
+    },
+    "god-of-war-ghost-of-sparta-2010-psp": {
+      "id": "god-of-war-ghost-of-sparta-2010-psp",
+      "name": "God of War: Ghost of Sparta",
+      "platform": "PSP",
+      "size": "1.2 GB",
+      "hltb": "Main: 6, +Extra: 7",
+      "dev": "Ready At Dawn",
+      "pub": "Sony Computer Entertainment",
+      "notes": "",
+      "release": "02.11.2010",
+      "ea_release": "",
+      "screenshot": "images/screenshots/god-of-war-ghost-of-sparta-2010-psp.jpg",
+      "logo": "images/logos/god-of-war-ghost-of-sparta-2010-psp.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/3982",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "godofwar",
+      "series_status": "done",
+      "series_note": null
+    },
+    "god-of-war-ascension-2013-ps3": {
+      "id": "god-of-war-ascension-2013-ps3",
+      "name": "God of War: Ascension",
+      "platform": "PS3",
+      "size": "46.2 GB",
+      "hltb": "Main: 9, +Extra: 10",
+      "dev": "SCE Santa Monica Studio",
+      "pub": "Sony Computer Entertainment",
+      "notes": "",
+      "release": "12.03.2013",
+      "ea_release": "",
+      "screenshot": "images/screenshots/god-of-war-ascension-2013-ps3.jpg",
+      "logo": "images/logos/god-of-war-ascension-2013-ps3.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/3980",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "godofwar",
+      "series_status": "done",
+      "series_note": null
+    },
+    "god-of-war-iii-remastered-2015-ps4": {
+      "id": "god-of-war-iii-remastered-2015-ps4",
+      "name": "God of War III: Remastered",
+      "platform": "PS4",
+      "size": "20.4 GB",
+      "hltb": "Main: 10, +Extra: 11",
+      "dev": "Red Kite Games, Santa Monica Studio",
+      "pub": "Sony Computer Entertainment",
+      "notes": "",
+      "release": "14.07.2015",
+      "ea_release": "",
+      "screenshot": "images/screenshots/god-of-war-iii-remastered-2015-ps4.jpg",
+      "logo": "images/logos/god-of-war-iii-remastered-2015-ps4.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/3978",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "godofwar",
+      "series_status": null,
+      "series_note": null
+    },
+    "god-of-war-2022-pc": {
+      "id": "god-of-war-2022-pc",
+      "name": "God of War",
+      "platform": "PC",
+      "size": "70 GB",
+      "hltb": "Main: 21, +Extra: 33",
+      "dev": "Santa Monica Studio",
+      "pub": "PlayStation Publishing LLC",
+      "notes": "",
+      "release": "14.01.2022",
+      "ea_release": "",
+      "screenshot": "images/screenshots/god-of-war-2022-pc.jpg",
+      "logo": "images/logos/god-of-war-2022-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1593500",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/God_of_War",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/38050",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "godofwar",
+      "series_status": "done",
+      "series_note": null
+    },
+    "god-of-war-ragnarok-2024-pc": {
+      "id": "god-of-war-ragnarok-2024-pc",
+      "name": "God of War Ragnarök",
+      "platform": "PC",
+      "size": "190 GB",
+      "hltb": "Main: 27, +Extra: 41",
+      "dev": "Santa Monica Studio",
+      "pub": "PlayStation Publishing LLC",
+      "notes": "",
+      "release": "19.09.2024",
+      "ea_release": "",
+      "screenshot": "images/screenshots/god-of-war-ragnarok-2024-pc.jpg",
+      "logo": "images/logos/god-of-war-ragnarok-2024-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2322010",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/God_of_War_Ragnar%C3%B6k",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/83146",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [
+        {
+          "name": "Valhalla",
+          "played": false
+        }
+      ],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "godofwar",
+      "series_status": "done",
+      "series_note": "*Expansion awaits...*"
+    },
+    "god-of-war-sons-of-sparta-2026-ps4": {
+      "id": "god-of-war-sons-of-sparta-2026-ps4",
+      "name": "God of War Sons of Sparta",
+      "platform": "PS4",
+      "size": "8.8 GB",
+      "hltb": "Main: 21, +Extra: 24",
+      "dev": "Mega Cat Studios",
+      "pub": "Sony Interactive Entertainment",
+      "notes": "",
+      "release": "12.02.2026",
+      "ea_release": "",
+      "screenshot": "images/screenshots/god-of-war-sons-of-sparta-2026-ps4.jpg",
+      "logo": "images/logos/god-of-war-sons-of-sparta-2026-ps4.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/181991",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "godofwar",
+      "series_status": null,
+      "series_note": null
+    },
+    "god-of-war-laufey-2027-ps5": {
+      "id": "god-of-war-laufey-2027-ps5",
+      "name": "God of War Laufey",
+      "platform": "PS5",
+      "size": "",
+      "hltb": "—",
+      "dev": "Santa Monica Studio",
+      "pub": "Sony Interactive Entertainment",
+      "notes": "",
+      "release": "20.05.2027",
+      "ea_release": "",
+      "screenshot": "images/screenshots/god-of-war-laufey-2027-ps5.jpg",
+      "logo": "images/logos/god-of-war-laufey-2027-ps5.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/186829",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "godofwar",
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -61107,13 +61528,16 @@
       ],
       "display": {
         "turok-2015-pc": {
-          "display_name": "Turok _(Dinosaur Hunter)_ _^(Remastered)^_"
+          "display_name": "Turok _(Dinosaur Hunter)_ _^(Remastered)^_",
+          "display_release": "1997 *^_(2015)_^*"
         },
         "turok-2-seeds-of-evil-2017-pc": {
-          "display_name": "Turok 2: Seeds of Evil _(Remastered)_"
+          "display_name": "Turok 2: Seeds of Evil _(Remastered)_",
+          "display_release": "1998 *^_(2017)_^*"
         },
         "turok-3-shadow-of-oblivion-remastered-2023-pc": {
-          "display_name": "Turok 3: Shadow of Oblivion _(Remastered)_"
+          "display_name": "Turok 3: Shadow of Oblivion _(Remastered)_",
+          "display_release": "2000 *^_(2023)_^*"
         }
       }
     },
@@ -61130,7 +61554,11 @@
       ],
       "display": {
         "fable-anniversary-2014-pc": {
-          "display_name": "Fable _(Anniversary)_"
+          "display_name": "Fable _(Anniversary)_",
+          "display_release": "2004 *^_(2014)_^*"
+        },
+        "fable-iii-2011-pc": {
+          "display_release": "2010 *^_(2011)_^*"
         }
       }
     },
@@ -61150,6 +61578,26 @@
         "amazing-katamari-damacy-2017-android",
         "katamari-damacy-rolling-live-2025-mac",
         "once-upon-a-katamari-2025-pc"
+      ],
+      "display": {}
+    },
+    "godofwar": {
+      "id": "godofwar",
+      "name": "God of War",
+      "logo": "images/series/godofwar.png",
+      "order": [
+        "god-of-war-2005-ps2",
+        "god-of-war-ii-2007-ps2",
+        "god-of-war-betrayal-2007-j2me",
+        "god-of-war-chains-of-olympus-2008-psp",
+        "god-of-war-iii-2010-ps3",
+        "god-of-war-ghost-of-sparta-2010-psp",
+        "god-of-war-ascension-2013-ps3",
+        "god-of-war-iii-remastered-2015-ps4",
+        "god-of-war-2022-pc",
+        "god-of-war-ragnarok-2024-pc",
+        "god-of-war-sons-of-sparta-2026-ps4",
+        "god-of-war-laufey-2027-ps5"
       ],
       "display": {}
     }
@@ -61192,6 +61640,7 @@
     "rainbowsix",
     "turok",
     "fable",
-    "katamaridamacy"
+    "katamaridamacy",
+    "godofwar"
   ]
 }
