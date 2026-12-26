@@ -1,0 +1,43 @@
+{
+  "id": "turok-3-shadow-of-oblivion-remastered-2023-pc",
+  "name": "Turok 3: Shadow of Oblivion Remastered",
+  "platform": "PC",
+  "size": "0.4 GB",
+  "hltb": "Main: 4, +Extra: 6",
+  "dev": "Nightdive Studios",
+  "pub": "Nightdive Studios",
+  "notes": "",
+  "release": "30.11.2023",
+  "ea_release": "",
+  "screenshot": "images/screenshots/turok-3-shadow-of-oblivion-remastered-2023-pc.jpg",
+  "logo": "images/logos/turok-3-shadow-of-oblivion-remastered-2023-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1996770",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Turok_3%3A_Shadow_of_Oblivion_Remastered",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/10706",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "turok",
+  "series_status": null,
+  "series_note": null
+}
