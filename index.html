@@ -287,6 +287,23 @@
   .series-game-row .g-owner.steam{color:var(--steam);border-color:rgba(102,192,244,.4);background:rgba(102,192,244,.08);}
   .series-game-row .g-note{color:var(--muted);font-size:.8rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
   .series-game-row .empty-cell{color:transparent;}
+  .series-note-group{position:relative;display:grid;grid-template-columns:minmax(200px,1.8fr) 92px 100px 85px 66px 87px minmax(140px,1.3fr);gap:0 5px;padding:0 1.25rem;border-bottom:1px solid var(--border);}
+  body.admin-on .series-note-group{grid-template-columns:minmax(200px,1.8fr) 92px 100px 85px 66px 87px minmax(140px,1.3fr) 92px;}
+  .series-note-group:last-child{border-bottom:none;}
+  .series-note-group > .series-game-row{grid-column:1 / -1;padding-left:0;padding-right:0;}
+  .series-note-group > .series-game-row:last-of-type{border-bottom:none;}
+  .series-note-group > .series-game-row .g-note{visibility:hidden;}
+  .series-note-merged{grid-column:7;grid-row:1 / span var(--n, 2);z-index:2;display:flex;align-items:center;justify-content:center;text-align:center;padding:.45rem .65rem;color:var(--muted);font-size:.8rem;line-height:1.35;border-left:1px solid var(--border);background:var(--card);pointer-events:none;word-break:break-word;}
+  body.admin-on .series-note-merged{border-right:1px solid var(--border);}
+  @media (max-width:1000px){
+    .series-note-group{grid-template-columns:minmax(160px,1.5fr) 82px 86px 82px 64px 82px minmax(120px,1.2fr);padding:0 1rem;}
+    body.admin-on .series-note-group{grid-template-columns:minmax(160px,1.5fr) 82px 86px 82px 64px 82px minmax(120px,1.2fr) 92px;}
+  }
+  @media (max-width:820px){
+    .series-note-group,body.admin-on .series-note-group{display:flex;flex-direction:column;padding:0;}
+    .series-note-group > .series-game-row{padding:.75rem 1rem;}
+    .series-note-merged,body.admin-on .series-note-merged{border-left:0;border-right:0;border-top:1px dashed var(--border);justify-content:flex-start;text-align:left;padding:.55rem 1rem;background:rgba(255,255,255,.018);}
+  }
   .fmt-small{font-size:.82em;}
   .fmt-muted{color:var(--muted);}
   .fmt-strike{text-decoration:line-through;opacity:.65;}
@@ -534,6 +551,10 @@
   .pill.src-hltb:hover{border-color:rgba(251,113,133,.5);}
   .pill.src-sgdb .p-src,.pill .p-src.src-sgdb{background:rgba(167,139,250,.15);color:var(--purple);}
   .pill.src-sgdb:hover{border-color:rgba(167,139,250,.5);}
+  .pill.src-rawg .p-src,.pill .p-src.src-rawg{background:rgba(249,115,22,.16);color:#fb923c;}
+  .pill.src-rawg:hover{border-color:rgba(249,115,22,.5);}
+  .pill.src-aidb .p-src,.pill .p-src.src-aidb{background:rgba(251,191,36,.16);color:var(--gold);}
+  .pill.src-aidb:hover{border-color:rgba(251,191,36,.5);}
   .pill.src-plat .p-src{background:rgba(56,189,248,.12);color:var(--accent);}
   .pill.src-plat:hover{border-color:var(--accent-line);}
   .pill .p-src.src-rom{background:rgba(74,222,128,.15);color:var(--green);}
@@ -919,6 +940,12 @@
   .integ-kind.double{color:var(--purple);background:rgba(167,139,250,.12);border:1px solid rgba(167,139,250,.4);}
   .integ-name{font-size:.85rem;color:#e6ebf2;font-weight:500;}
   .integ-detail{font-size:.78rem;color:var(--muted);font-family:ui-monospace,monospace;}
+  .patch-presets{display:flex;gap:.35rem;flex-wrap:wrap;margin-top:.35rem;}
+  .patch-log{background:#070a10;border:1px solid var(--border);border-radius:8px;padding:.75rem .9rem;max-height:220px;overflow:auto;font:12px/1.5 ui-monospace,Consolas,monospace;white-space:pre-wrap;margin-top:.7rem;}
+  .patch-log .ok{color:var(--green);}
+  .patch-log .skip{color:var(--muted);}
+  .patch-log .bad{color:var(--red);}
+  .patch-log .amb{color:var(--amber);}
   @media (max-width:1100px){.tb-right{width:100%;margin-left:0;padding-top:.6rem;border-top:1px solid var(--border)}.search-box input{width:100%;max-width:280px}}
   @media (max-width:1000px){
     .series-game-row{grid-template-columns:minmax(160px,1.5fr) 82px 86px 82px 64px 82px minmax(120px,1.2fr);gap:5px;padding:.55rem 1rem;font-size:.82rem;}
@@ -1495,6 +1522,7 @@ const GITHUB_REPO  = 'coopbible';
 const PAGES_BASE   = 'https://thedeusdeceptor.github.io/coopbible/';
 const LBDB_WORKFLOW = 'update-lbdb.yml';
 const LBDB_FILE = 'LBDB/metadata.json';
+const AIDB_FILE = 'AIDB/mame_map.json';
 const SIZES_DIR = 'data/sizes/';
 const STEAM_ICON = 'images/icons/steam.png';
 const GAMEPASS_ICON = 'images/icons/gamepass.png';
@@ -3602,6 +3630,7 @@ function toolsModalHTML(){
   const videosActive = toolsActiveTab === 'videos';
   const mediaActive = toolsActiveTab === 'media';
   const updaterActive = toolsActiveTab === 'updater';
+  const patcherActive = toolsActiveTab === 'patcher';
   return `
     <div class="tools-modal${updaterActive ? ' wide' : ''}">
       <div class="admin-head">
@@ -3616,6 +3645,7 @@ function toolsModalHTML(){
         <button class="tools-tab ${integrityActive?'active':''}" data-tab="integrity">Integrity</button>
         <button class="tools-tab ${videosActive?'active':''}" data-tab="videos">Videos</button>
         <button class="tools-tab ${mediaActive?'active':''}" data-tab="media">Media</button>
+        <button class="tools-tab ${patcherActive?'active':''}" data-tab="patcher">Patcher</button>
       </div>
       <div class="admin-body">
         <div id="tools-general" style="${generalActive?'':'display:none'}">
@@ -3735,6 +3765,43 @@ function toolsModalHTML(){
           </div>
         </div>
         <div id="tools-updater" style="${updaterActive?'':'display:none'}"></div>
+        <div id="tools-patcher" style="${patcherActive?'':'display:none'}">
+          <div class="form-section">
+            <div class="sec-title">GitHub File Patcher</div>
+            <div class="plat-hint">
+              Fetches the live file straight from GitHub <code>main</code> at HEAD, runs your exact <code>@@</code>/JSON patch engine atomically, checks HTML inline <code>&lt;script&gt;</code> syntax / JSON validity, then commits only when you click <strong>Commit</strong>. Keep local <code>patcher.html</code> as backup.
+            </div>
+            <div class="field" style="margin-bottom:.75rem;">
+              <label>Target repo path</label>
+              <input type="text" id="pt-path" value="index.html" autocomplete="off" spellcheck="false" style="font-family:ui-monospace,monospace;font-size:.82rem;">
+              <div class="patch-presets">
+                <button type="button" class="upd-chip" data-pt-preset="index.html">index.html</button>
+                <button type="button" class="upd-chip" data-pt-preset="data/platforms.json">data/platforms.json</button>
+                <button type="button" class="upd-chip" data-pt-preset="data/bsides.json">data/bsides.json</button>
+                <button type="button" class="upd-chip" data-pt-preset="data/projects.json">data/projects.json</button>
+              </div>
+            </div>
+            <div id="pt-warn" style="display:none;margin-bottom:.75rem;padding:.55rem .75rem;border:1px solid rgba(245,158,11,.5);background:rgba(245,158,11,.08);border-radius:7px;font-size:.76rem;color:var(--amber);"></div>
+            <div class="field" style="margin-bottom:.65rem;">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:.5rem;">
+                <label style="margin:0">Edits (block or JSON format)</label>
+                <button type="button" class="media-btn" id="pt-load-file" style="padding:.25rem .5rem;font-size:.55rem;">📂 Load file</button>
+                <input type="file" id="pt-file" accept=".txt,.json" style="display:none">
+              </div>
+              <textarea id="pt-edits" spellcheck="false" placeholder="Paste patch blocks or JSON here…" style="min-height:160px;font-family:ui-monospace,Consolas,monospace;font-size:.76rem;"></textarea>
+            </div>
+            <div class="field" style="margin-bottom:.75rem;">
+              <label>Commit message (optional)</label>
+              <input type="text" id="pt-msg" placeholder="Auto-generated from edit IDs if left blank" autocomplete="off" spellcheck="false">
+            </div>
+            <div style="display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;">
+              <button type="button" class="btn primary" id="pt-check">Check (Dry Run)</button>
+              <button type="button" class="btn primary" id="pt-commit" disabled style="background:var(--green);border-color:var(--green);color:#06120b;">Commit to GitHub</button>
+              <button type="button" class="btn" id="pt-reload" style="display:none;">↻ Reload page</button>
+            </div>
+            <pre class="patch-log" id="pt-log">Ready. Pick a target path, paste edits, and click Check (Dry Run).</pre>
+          </div>
+        </div>
       </div>
     </div>`;
 }
@@ -3749,6 +3816,7 @@ function refreshToolsBody(){
   const vids = toolsSlot.querySelector('#tools-videos');
   const med  = toolsSlot.querySelector('#tools-media');
   const upd  = toolsSlot.querySelector('#tools-updater');
+  const pat  = toolsSlot.querySelector('#tools-patcher');
   host.classList.toggle('wide', toolsActiveTab === 'updater');
   if(gen) gen.style.display = toolsActiveTab === 'general' ? '' : 'none';
   if(plat) plat.style.display = toolsActiveTab === 'platforms' ? '' : 'none';
@@ -3757,6 +3825,7 @@ function refreshToolsBody(){
   if(vids) vids.style.display = toolsActiveTab === 'videos' ? '' : 'none';
   if(med) med.style.display = toolsActiveTab === 'media' ? '' : 'none';
   if(upd) upd.style.display = toolsActiveTab === 'updater' ? 'flex' : 'none';
+  if(pat) pat.style.display = toolsActiveTab === 'patcher' ? '' : 'none';
   if(toolsActiveTab === 'general') { renderLbdbStatusInModal(); }
   if(toolsActiveTab === 'updater') { renderUpdaterTab(); }
   if(toolsActiveTab === 'platforms') { renderPlatformRows(); }
@@ -3764,6 +3833,7 @@ function refreshToolsBody(){
   if(toolsActiveTab === 'integrity') { renderIntegrityList(); }
   if(toolsActiveTab === 'videos') { renderVideoList(); }
   if(toolsActiveTab === 'media') { renderMediaRenameList(); }
+  if(toolsActiveTab === 'patcher') { renderPatcherState(); }
 }
 function renderMediaRenameList(){
   const host = toolsSlot.querySelector('#media-list');
@@ -4066,6 +4136,270 @@ function renderIntegrityList(){
     </div>
   `).join('');
   if(summary) summary.textContent = integrityIssues.length + ' issue' + (integrityIssues.length===1?'':'s') + ' found';
+}
+function patcherParseBlocks(text){
+  const edits = [];
+  let cur = null, field = null, buf = [];
+  const flush = () => {
+    if(cur && field){
+      if(buf.length && buf[buf.length - 1] === '') buf.pop();
+      cur[field] = buf.join('\n');
+    }
+    field = null; buf = [];
+  };
+  const lines = text.split(/\r?\n/);
+  const markerRe = new RegExp('^\\x40\\x40\\s*([A-Za-z_]+)\\s*:?\\s*(.*)$');
+  for(let i = 0; i < lines.length; i++){
+    const line = lines[i];
+    const m = line.match(markerRe);
+    if(m){
+      const key = m[1].toLowerCase(), rest = m[2].trim();
+      if(key === 'id'){ flush(); if(cur) edits.push(cur); cur = { id: rest }; continue; }
+      if(!cur) throw new Error('Line ' + (i + 1) + ': found marker "' + key + '" before any id');
+      if(key === 'find' || key === 'replace' || key === 'regex'){ flush(); field = key; buf = []; continue; }
+      if(key === 'skip_if' || key === 'flags' || key === 'all'){ flush(); cur[key] = rest; continue; }
+      if(key === 'end'){ flush(); continue; }
+      throw new Error('Line ' + (i + 1) + ': unknown marker "' + key + '"');
+    } else if(field){
+      buf.push(line);
+    }
+  }
+  flush();
+  if(cur) edits.push(cur);
+  return edits;
+}
+function patcherParseEdits(text){
+  text = String(text).replace(/^\uFEFF/, '');
+  const t = text.trim();
+  if(!t) throw new Error('The edits are empty.');
+  if(t[0] === '[' || t[0] === '{'){
+    let j;
+    try{ j = JSON.parse(t); }catch(e){ throw new Error('Edits JSON is invalid: ' + e.message); }
+    const arr = Array.isArray(j) ? j : j.edits;
+    if(!Array.isArray(arr)) throw new Error('JSON needs an "edits" array.');
+    return arr;
+  }
+  const arr = patcherParseBlocks(text);
+  if(!arr.length) throw new Error('No edits found. Block format starts each edit with id marker.');
+  return arr;
+}
+function patcherCountOf(hay, needle){
+  let n = 0, i = 0;
+  while((i = hay.indexOf(needle, i)) !== -1){ n++; i += needle.length; }
+  return n;
+}
+function patcherApplyEdits(src, edits){
+  const crlf = src.indexOf('\r\n') !== -1;
+  const norm = s => crlf ? String(s).replace(/\r?\n/g, '\r\n') : String(s).replace(/\r\n/g, '\n');
+  const log = [];
+  let out = src, failed = 0, applied = 0, skipped = 0;
+  const lineAt = (s, idx) => s.slice(0, idx).split('\n').length;
+  edits.forEach((e, i) => {
+    const id = (e && e.id) ? e.id : '#' + (i + 1);
+    const fail = msg => { failed++; log.push({ t: 'bad', s: '\u2717 ' + id + ' - ' + msg }); };
+    if(!e || typeof e !== 'object'){ fail('not an edit object'); return; }
+    const replRaw = e.replace == null ? '' : e.replace;
+    const repl = norm(replRaw);
+    const skipIf = (e.skip_if != null && String(e.skip_if) !== '') ? norm(e.skip_if) : null;
+    const all = e.all === true || /^(true|yes|1)$/i.test(String(e.all || ''));
+    if(skipIf && out.indexOf(skipIf) !== -1){
+      skipped++; log.push({ t: 'skip', s: '\u2022 ' + id + ' - already applied (skip_if found)' }); return;
+    }
+    if(e.regex != null && String(e.regex) !== ''){
+      let re;
+      try{ re = new RegExp(norm(e.regex), e.flags || ''); }
+      catch(err){ fail('bad regex: ' + err.message); return; }
+      const probe = new RegExp(re.source, re.flags.replace('g', ''));
+      const m = probe.exec(out);
+      if(!m){
+        if(!skipIf && repl && out.indexOf(repl) !== -1){
+          skipped++; log.push({ t: 'skip', s: '\u2022 ' + id + ' - already applied (replacement present)' }); return;
+        }
+        fail('regex did not match anything'); return;
+      }
+      const where = lineAt(out, m.index);
+      out = out.replace(re, repl);
+      applied++; log.push({ t: 'ok', s: '\u2713 ' + id + ' - applied (regex, line ' + where + ')' });
+      return;
+    }
+    if(e.find != null && String(e.find) !== ''){
+      const find = norm(e.find);
+      const n = patcherCountOf(out, find);
+      if(n === 0){
+        if(!skipIf && repl && out.indexOf(repl) !== -1){
+          skipped++; log.push({ t: 'skip', s: '\u2022 ' + id + ' - already applied (replacement present)' }); return;
+        }
+        fail('anchor NOT FOUND. First line looked for: ' + find.split('\n')[0].slice(0, 90)); return;
+      }
+      if(n > 1 && !all){
+        fail('anchor found ' + n + ' times, needs to be unique (or set all)'); return;
+      }
+      const first = out.indexOf(find);
+      const where = lineAt(out, first);
+      out = out.split(find).join(repl);
+      applied++; log.push({ t: 'ok', s: '\u2713 ' + id + ' - applied (' + (n > 1 ? n + ' places, first ' : '') + 'line ' + where + ')' });
+      return;
+    }
+    fail('needs "find" or "regex"');
+  });
+  return { out: failed ? null : out, log, failed, applied, skipped, crlf };
+}
+function patcherValidateOutput(path, content){
+  if(/\.json$/i.test(path)){
+    try{ JSON.parse(content); return { ok: true, msg: 'JSON syntax check passed.' }; }
+    catch(e){ return { ok: false, msg: 'JSON syntax ERROR: ' + e.message }; }
+  }
+  if(/\.html?$/i.test(path)){
+    const re = /<script\b([^>]*)>([\s\S]*?)<\/script>/gi;
+    let m, idx = 0;
+    while((m = re.exec(content)) !== null){
+      const attrs = m[1] || '';
+      if(/\bsrc\s*=/i.test(attrs)) continue;
+      if(/\btype\s*=\s*["']?module/i.test(attrs)) continue;
+      idx++;
+      try{ new Function(m[2]); }
+      catch(e){ return { ok: false, msg: 'JS syntax ERROR in inline <script> #' + idx + ': ' + e.message }; }
+    }
+    return { ok: true, msg: 'JS syntax check passed (' + idx + ' inline script' + (idx === 1 ? '' : 's') + ').' };
+  }
+  return { ok: true, msg: 'No syntax validator for this file type.' };
+}
+let patcherState = null;
+function patcherShowLog(lines){
+  const el = toolsSlot.querySelector('#pt-log');
+  if(!el) return;
+  el.innerHTML = '';
+  for(const l of lines){
+    const d = document.createElement('div');
+    d.className = l.t || '';
+    d.textContent = l.s;
+    el.appendChild(d);
+  }
+}
+function renderPatcherState(){
+  const warn = toolsSlot.querySelector('#pt-warn');
+  const pathEl = toolsSlot.querySelector('#pt-path');
+  const commitBtn = toolsSlot.querySelector('#pt-commit');
+  if(warn && pathEl){
+    const p = (pathEl.value || '').trim().replace(/^\/+/, '');
+    if(p === MANIFEST_FILE){
+      warn.style.display = '';
+      warn.textContent = 'Warning: patching data/manifest.json directly can desync it from games/*.json and data/lists/*.json.';
+    } else {
+      warn.style.display = 'none';
+    }
+  }
+  if(commitBtn) commitBtn.disabled = !(patcherState && patcherState.ready);
+}
+function bindPatcherTab(){
+  const root = toolsSlot.querySelector('#tools-patcher');
+  if(!root || root._bound) return;
+  root._bound = true;
+  const pathEl = root.querySelector('#pt-path');
+  const editsEl = root.querySelector('#pt-edits');
+  const msgEl = root.querySelector('#pt-msg');
+  const fileEl = root.querySelector('#pt-file');
+  const loadBtn = root.querySelector('#pt-load-file');
+  const checkBtn = root.querySelector('#pt-check');
+  const commitBtn = root.querySelector('#pt-commit');
+  const reloadBtn = root.querySelector('#pt-reload');
+  const invalidate = () => { patcherState = null; renderPatcherState(); };
+  root.querySelectorAll('[data-pt-preset]').forEach(btn => btn.onclick = () => {
+    pathEl.value = btn.dataset.ptPreset;
+    invalidate();
+  });
+  pathEl.addEventListener('input', invalidate);
+  editsEl.addEventListener('input', invalidate);
+  loadBtn.onclick = () => { fileEl.value = ''; fileEl.click(); };
+  fileEl.onchange = () => {
+    const f = fileEl.files && fileEl.files[0];
+    if(!f) return;
+    const r = new FileReader();
+    r.onload = () => { editsEl.value = String(r.result || ''); invalidate(); };
+    r.readAsText(f);
+  };
+  reloadBtn.onclick = () => location.reload();
+  checkBtn.onclick = async () => {
+    if(!getToken()){ showTokenPrompt(); return; }
+    const path = (pathEl.value || '').trim().replace(/^\/+/, '');
+    if(!path || /\.\./.test(path)){ patcherShowLog([{ t:'bad', s:'Invalid target path.' }]); return; }
+    let edits;
+    try{ edits = patcherParseEdits(editsEl.value); }
+    catch(e){ patcherShowLog([{ t:'bad', s:'\u2717 ' + e.message }]); invalidate(); return; }
+    checkBtn.disabled = true; checkBtn.textContent = 'Checking…';
+    invalidate(); reloadBtn.style.display = 'none';
+    try{
+      const baseSha = await ghGetHeadSha();
+      const encPath = path.split('/').map(encodeURIComponent).join('/');
+      const r = await ghFetch(`https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${encPath}?ref=${baseSha}`, {
+        headers: { 'Accept': 'application/vnd.github.raw+json' },
+        cache: 'no-store'
+      });
+      if(!r.ok) throw new Error('Fetch ' + path + ' HTTP ' + r.status);
+      const src = await r.text();
+      const res = patcherApplyEdits(src, edits);
+      const lines = res.log.slice();
+      lines.push({ t:'', s:'' });
+      if(res.failed){
+        lines.push({ t:'bad', s:'FAILED: ' + res.failed + ' edit(s) did not apply. Nothing committed.' });
+        patcherShowLog(lines); return;
+      }
+      lines.push({ t:'ok', s:'All edits matched: ' + res.applied + ' applied, ' + res.skipped + ' skipped. ' + src.length.toLocaleString() + ' -> ' + res.out.length.toLocaleString() + ' chars.' });
+      if(!res.applied){
+        lines.push({ t:'amb', s:'Nothing changed — nothing to commit.' });
+        patcherShowLog(lines); return;
+      }
+      const check = patcherValidateOutput(path, res.out);
+      lines.push({ t: check.ok ? 'ok' : 'bad', s: check.msg });
+      if(!check.ok){ patcherShowLog(lines); return; }
+      const ids = edits.map(e => e && e.id).filter(Boolean).join(', ');
+      patcherState = {
+        ready: true,
+        path,
+        baseSha,
+        content: res.out,
+        defaultMsg: 'Patch ' + path + (ids ? ': ' + ids : '')
+      };
+      if(!msgEl.value.trim()) msgEl.placeholder = patcherState.defaultMsg;
+      lines.push({ t:'amb', s:'Ready to commit to GitHub main (HEAD ' + baseSha.slice(0, 7) + ').' });
+      patcherShowLog(lines);
+      renderPatcherState();
+    }catch(e){
+      patcherShowLog([{ t:'bad', s:'\u2717 ' + e.message }]);
+    }finally{
+      checkBtn.disabled = false; checkBtn.textContent = 'Check (Dry Run)';
+    }
+  };
+  commitBtn.onclick = async () => {
+    if(!patcherState || !patcherState.ready) return;
+    if(!getToken()){ showTokenPrompt(); return; }
+    const ps = patcherState;
+    if(!confirm('Commit patched "' + ps.path + '" directly to GitHub main?')) return;
+    commitBtn.disabled = true; commitBtn.textContent = 'Committing…'; checkBtn.disabled = true;
+    try{
+      const curSha = await ghGetHeadSha();
+      if(curSha !== ps.baseSha) throw new Error('Branch changed on GitHub since Check — run Check again.');
+      const baseTree = await ghGetCommitTree(curSha);
+      const blobSha = await ghCreateBlob(ps.content);
+      const newTree = await ghCreateTree(baseTree, [{ path: ps.path, mode: '100644', type: 'blob', sha: blobSha }]);
+      const msg = (msgEl.value || '').trim() || ps.defaultMsg;
+      const newCommit = await ghCreateCommit(msg, newTree, curSha);
+      await ghUpdateRef(newCommit);
+      patcherState = null;
+      patcherShowLog([
+        { t:'ok', s:'\u2713 Committed ' + ps.path + ' -> ' + newCommit.slice(0, 7) },
+        { t:'amb', s:'GitHub Pages usually updates in 30–60s. Reload when ready.' }
+      ]);
+      reloadBtn.style.display = '';
+      toast('Patched & committed ' + ps.path);
+    }catch(e){
+      patcherShowLog([{ t:'bad', s:'\u2717 Commit failed: ' + e.message }]);
+      toast('Patch commit failed: ' + e.message, 'bad');
+    }finally{
+      checkBtn.disabled = false; commitBtn.textContent = 'Commit to GitHub';
+      renderPatcherState();
+    }
+  };
 }
 function openToolsModal(){
   platDraft = clonePlatforms(PLATFORMS);
@@ -4411,6 +4745,7 @@ function openToolsModal(){
   };
   const mediaRename = toolsSlot.querySelector('#media-rename');
   if(mediaRename) mediaRename.onclick = stageMediaRenames;
+  bindPatcherTab();
 }
 const UPD_FIELDS = [
   ['hltb',      'HLTB'],
@@ -5922,6 +6257,29 @@ async function openSgdbLogoModal(initialName, onPick, aliveFn){
   }
   showLogoPicker(title, items, onPick, { searchable: true, searchValue: q0, onSearch });
 }
+async function rawgSearch(name){
+  const res = await fetchWithTimeout(PROXY_URL + '?action=rawg&q=' + encodeURIComponent(name));
+  if(!res.ok) throw new Error('RAWG proxy HTTP ' + res.status);
+  const data = await res.json();
+  if(data && data.error) throw new Error(data.error);
+  return data;
+}
+function rawgFmtDate(str){
+  if(!str) return '';
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(str).trim());
+  return m ? (m[3] + '.' + m[2] + '.' + m[1]) : String(str).trim();
+}
+function rawgMapToFields(d){
+  const out = {};
+  if(!d) return out;
+  if(d.name) out.name = d.name;
+  if(d.tba) out.release = 'TBA';
+  else if(d.released) out.release = rawgFmtDate(d.released);
+  if(d.developer) out.dev = d.developer;
+  if(d.publisher) out.pub = d.publisher;
+  if(d.screenshots && d.screenshots.length) out.screenshot = d.screenshots[0];
+  return out;
+}
 function corsfixFetchTimed(target, ms = 15000){
   if(typeof corsfix === 'undefined') throw new Error('corsfix failed to load');
   return Promise.race([
@@ -6302,6 +6660,54 @@ function pcgwMapToFields(wikitext){
   const sizes = pcgwExtractSizes(wikitext);
   if(sizes.length) out.size = sizes[0];
   return out;
+}
+let AIDB_INDEX = null, AIDB_LOADING = null;
+function isArcadePlatform(platKey){
+  const k = String(platKey || '').trim().toLowerCase();
+  if(!k) return false;
+  const re = /^(?:arcade|mame|fbneo|fba|neo\s*geo|neogeocd|cps[123]?|naomi|atomiswave|model\s*[23])$/i;
+  if(re.test(k)) return true;
+  const res = resolveRawPlatform(platKey);
+  if(!res) return false;
+  return re.test(res.key) || re.test(res.label || '');
+}
+async function aidbEnsure(){
+  if(AIDB_INDEX) return AIDB_INDEX;
+  if(AIDB_LOADING) return AIDB_LOADING;
+  AIDB_LOADING = (async () => {
+    const res = await fetch(AIDB_FILE, { cache: 'no-cache' });
+    if(!res.ok) throw new Error('AIDB map HTTP ' + res.status);
+    const data = await res.json();
+    const games = data && data.games ? data.games : {};
+    const list = Object.entries(games).map(([romset, g]) => ({ romset, n: g.n || romset, y: g.y || '', m: g.m || '' }));
+    AIDB_INDEX = { games, list };
+    return AIDB_INDEX;
+  })();
+  try{ return await AIDB_LOADING; }
+  catch(e){ AIDB_LOADING = null; throw e; }
+}
+async function aidbLookupRomset(name, altNames){
+  const idx = await aidbEnsure();
+  const qs = [name, ...(Array.isArray(altNames) ? altNames : [])].map(s => String(s || '').trim()).filter(Boolean);
+  for(const q of qs){
+    const ql = q.toLowerCase();
+    if(idx.games[ql]) return ql;
+  }
+  let best = null, bestS = 0;
+  for(const item of idx.list){
+    for(const q of qs){
+      const s = nameSimilarity(item.n, q);
+      if(s > bestS){ bestS = s; best = item; }
+    }
+  }
+  return (best && bestS >= 0.72) ? best.romset : '';
+}
+async function aidbFetch(romset){
+  const res = await fetchWithTimeout(PROXY_URL + '?action=aidb&q=' + encodeURIComponent(romset), {}, 20000);
+  if(!res.ok) throw new Error('AIDB proxy HTTP ' + res.status);
+  const data = await res.json();
+  if(data && data.error) throw new Error(data.error);
+  return data;
 }
 let LBDB_INDEX = null, LBDB_LOADING = null;
 function normKey(s){
@@ -7347,6 +7753,22 @@ function seriesRowAdminHTML(g, disp, idx, slug){
       </div>
     </div>`;
 }
+function seriesGroupByNote(entries){
+  const out = [];
+  let i = 0;
+  while(i < entries.length){
+    const note = String(entries[i].note || '').trim();
+    if(!note){ out.push(entries[i].html); i++; continue; }
+    let j = i + 1;
+    while(j < entries.length && String(entries[j].note || '').trim() === note) j++;
+    const len = j - i;
+    if(len < 2){ out.push(entries[i].html); i++; continue; }
+    const inner = entries.slice(i, j).map((e, k) => e.html.replace(/^(\s*<div class="series-game-row\b[^>]*)(>)/, `$1 style="grid-row:${k + 1}"$2`)).join('');
+    out.push(`<div class="series-note-group" style="--n:${len}">${inner}<div class="series-note-merged" title="${esc(stripSeriesFmt(note))}">${fmtSeriesText(note)}</div></div>`);
+    i = j;
+  }
+  return out.join('');
+}
 function seriesBlockHTML(slug){
   const s = viewSeries(slug);
   if(!s) return '';
@@ -7360,9 +7782,10 @@ function seriesBlockHTML(slug){
       <button type="button" class="del" data-act="series-del" data-slug="${esc(slug)}" title="Delete series"><span class="icon icon-trash"></span></button>
     </div>
     <div class="series-drag-handle" title="Drag to reorder">⋮⋮</div>` : '';
-  const rowsHTML = adminMode
-    ? games.map((g, i) => seriesRowAdminHTML(g, disp[g.id], i, slug)).join('')
-    : games.map(g => seriesRowHTML(g, disp[g.id], slug)).join('');
+  const rowsHTML = seriesGroupByNote(games.map((g, i) => ({
+    note: g.series_note || '',
+    html: adminMode ? seriesRowAdminHTML(g, disp[g.id], i, slug) : seriesRowHTML(g, disp[g.id], slug)
+  })));
   const addRow = adminMode ? `<button type="button" class="series-add-row" data-act="series-add-row" data-slug="${esc(slug)}"><span class="icon icon-plus" style="vertical-align:-2px;margin-right:.4rem"></span>add game to series</button>` : '';
   const totalsHTML = totals.hasAny
     ? (totals.extra && totals.extra !== totals.main
@@ -7440,14 +7863,14 @@ function bsidesBlockHTML(slug){
       <button type="button" class="del" data-act="bsides-del" data-slug="${esc(slug)}" title="Delete B-Sides"><span class="icon icon-trash"></span></button>
     </div>
     <div class="series-drag-handle" title="Drag to reorder">⋮⋮</div>` : '';
-  const rowsHTML = (block.entries || []).map((entry, idx) => {
+  const rowsHTML = seriesGroupByNote((block.entries || []).map((entry, idx) => {
     if(entry.type === 'game'){
       const g = viewGame(entry.id);
-      if(!g) return `<div class="series-game-row game" data-bsides-slug="${esc(slug)}" data-bsides-idx="${idx}"><div class="g-title" style="color:var(--red)">${BSIDES_GAME_ICON}missing: ${esc(entry.id)}</div><div class="empty-cell">—</div><div class="empty-cell">—</div><div class="empty-cell">—</div><div class="empty-cell">—</div><div class="empty-cell">—</div><div class="empty-cell">—</div>${adminMode?`<div class="g-actions"><button type="button" class="del" data-act="bsides-del-entry" title="Remove"><span class="icon icon-trash"></span></button></div>`:`<div class="empty-cell"></div>`}</div>`;
-      return bsidesGameRowHTML(g, disp[entry.id], slug, idx);
+      if(!g) return { note: '', html: `<div class="series-game-row game" data-bsides-slug="${esc(slug)}" data-bsides-idx="${idx}"><div class="g-title" style="color:var(--red)">${BSIDES_GAME_ICON}missing: ${esc(entry.id)}</div><div class="empty-cell">—</div><div class="empty-cell">—</div><div class="empty-cell">—</div><div class="empty-cell">—</div><div class="empty-cell">—</div><div class="empty-cell">—</div>${adminMode?`<div class="g-actions"><button type="button" class="del" data-act="bsides-del-entry" title="Remove"><span class="icon icon-trash"></span></button></div>`:`<div class="empty-cell"></div>`}</div>` };
+      return { note: g.series_note || '', html: bsidesGameRowHTML(g, disp[entry.id], slug, idx) };
     }
-    return bsidesMovieRowHTML(entry, slug, idx);
-  }).join('');
+    return { note: entry.note || '', html: bsidesMovieRowHTML(entry, slug, idx) };
+  }));
   const addRows = adminMode ? `
     <button type="button" class="series-add-row" data-act="bsides-add-game" data-slug="${esc(slug)}"><span class="icon icon-plus" style="vertical-align:-2px;margin-right:.4rem"></span>add game</button>
     <button type="button" class="series-add-row" data-act="bsides-add-movie" data-slug="${esc(slug)}"><span class="icon icon-plus" style="vertical-align:-2px;margin-right:.4rem"></span>add movie</button>
@@ -8311,6 +8734,7 @@ function openEditor(g, opts){
             <span class="src-btn" data-src-dot="lbdb"><span class="dot"></span>LBDB<button type="button" class="lock-toggle" data-lock="lbdb">🔓</button></span>
             <span class="src-btn" data-src-dot="hltb"><span class="dot"></span>HLTB<button type="button" class="lock-toggle" data-lock="hltb">🔓</button></span>
             <span class="src-btn" data-src-dot="sgdb"><span class="dot"></span>SGDB<button type="button" class="lock-toggle" data-lock="sgdb">🔓</button></span>
+            <span class="src-btn" data-src-dot="rawg"><span class="dot"></span>RAWG<button type="button" class="lock-toggle" data-lock="rawg">🔓</button></span>
             <button type="button" class="go-btn" id="parse-go">GO</button>
           </div>
           <div class="quick-parse-bar">
@@ -9708,7 +10132,7 @@ function closeAll(opts){
   closeAllDropdowns();
 }
 modalSlot.addEventListener('click', e => { if(e.target.closest('[data-close]')) closeAll(); });
-const PARSE_SOURCES = ['igdb','steam','pcgw','lbdb','hltb','sgdb'];
+const PARSE_SOURCES = ['igdb','steam','pcgw','lbdb','hltb','sgdb','rawg'];
 function setSrcDot(btn, state){
   if(!btn) return;
   btn.classList.remove('loading','found','notfound','error');
@@ -9778,7 +10202,7 @@ function renderVariantPills(results){
     if(field === 'screenshot' || field === 'logo'){
       const pills = [];
       const textFallback = [];
-      for(const src of PARSE_SOURCES){
+      for(const src of [...PARSE_SOURCES, 'aidb']){
         const r = results[src];
         if(!r || !r.fields) continue;
         if(field === 'screenshot'){
@@ -9788,6 +10212,14 @@ function renderVariantPills(results){
           }
           if(src === 'steam' && r.screenshots && r.screenshots.length){
             pills.push(`<button type="button" class="pill src-steam picker" data-field="screenshot" data-picker="steam-shot"><span class="p-src">steam</span>${r.screenshots.length} shot${r.screenshots.length===1?'':'s'}</button>`);
+            continue;
+          }
+          if(src === 'rawg' && r.screenshots && r.screenshots.length){
+            pills.push(`<button type="button" class="pill src-rawg picker" data-field="screenshot" data-picker="rawg-shot"><span class="p-src">rawg</span>${r.screenshots.length} shot${r.screenshots.length===1?'':'s'}</button>`);
+            continue;
+          }
+          if(src === 'aidb' && r.screenshots && r.screenshots.length){
+            pills.push(`<button type="button" class="pill src-aidb picker" data-field="screenshot" data-picker="aidb-shot"><span class="p-src">aidb</span>${r.screenshots.length} shot${r.screenshots.length===1?'':'s'}</button>`);
             continue;
           }
           if(src === 'lbdb' && r.entries){
@@ -9836,7 +10268,7 @@ function renderVariantPills(results){
       if(!r.fields || r.fields[field] === undefined) continue;
       const val = r.fields[field];
       if(val === null || val === undefined || val === '') continue;
-      const tip = (field === 'release') ? ((src === 'lbdb' && r.bestPlatform) ? ('LBDB: ' + r.bestPlatform) : (src === 'igdb' && r.releaseTip ? r.releaseTip : '')) : '';
+      const tip = (field === 'release') ? ((src === 'lbdb' && r.bestPlatform) ? ('LBDB: ' + r.bestPlatform) : ((src === 'igdb' || src === 'rawg') && r.releaseTip ? r.releaseTip : '')) : '';
       pairs.push({ src, val, tip });
     }
     let romSizeHtml = '';
@@ -9868,9 +10300,10 @@ function renderVariantPills(results){
   const videoHost = modalSlot.querySelector('.pills[data-field="video"]');
   if(videoHost){
     const clips = (results.steam && Array.isArray(results.steam.microtrailers)) ? results.steam.microtrailers : [];
-    videoHost.innerHTML = clips.length
-      ? `<button type="button" class="pill src-steam picker" data-field="video" data-picker="steam-video"><span class="p-src">steam</span>${clips.length} clip${clips.length===1?'':'s'}</button>`
-      : '';
+    const aidbVids = (results.aidb && Array.isArray(results.aidb.videos)) ? results.aidb.videos : [];
+    videoHost.innerHTML =
+      (clips.length ? `<button type="button" class="pill src-steam picker" data-field="video" data-picker="steam-video"><span class="p-src">steam</span>${clips.length} clip${clips.length===1?'':'s'}</button>` : '') +
+      aidbVids.map(v => `<button type="button" class="pill src-aidb" data-field="video" data-value="${esc(v.url)}"><span class="p-src">aidb</span>${esc(v.label)}</button>`).join('');
   }
 }
 function attachPillHandlers(){
@@ -9919,7 +10352,7 @@ function attachPillHandlers(){
         });
         return;
       }
-      if(kind === 'igdb-shot' || kind === 'steam-shot' || kind === 'lbdb-shot'){
+      if(kind === 'igdb-shot' || kind === 'steam-shot' || kind === 'lbdb-shot' || kind === 'rawg-shot' || kind === 'aidb-shot'){
         let items = [], title = '', searchable = false, onSearch = null;
         if(kind === 'igdb-shot' && results.igdb && results.igdb.screenshots){
           items = results.igdb.screenshots.map((s, i) => ({ url: s.url, thumb: s.thumb, label: 'IGDB #' + (i + 1) }));
@@ -9927,6 +10360,12 @@ function attachPillHandlers(){
         } else if(kind === 'steam-shot' && results.steam && results.steam.screenshots){
           items = results.steam.screenshots.map((u, i) => ({ url: u, thumb: u, label: 'Steam #' + (i + 1) }));
           title = 'Steam Screenshots';
+        } else if(kind === 'rawg-shot' && results.rawg && results.rawg.screenshots){
+          items = results.rawg.screenshots.map((u, i) => ({ url: u, thumb: u, label: 'RAWG #' + (i + 1) }));
+          title = 'RAWG Screenshots';
+        } else if(kind === 'aidb-shot' && results.aidb && results.aidb.screenshots){
+          items = results.aidb.screenshots.slice();
+          title = 'Arcade Italia — ' + (results.aidb.romset || nameNow);
         } else if(kind === 'lbdb-shot' && results.lbdb && results.lbdb.entries){
           items = results.lbdb.entries.filter(x => x.screenshot).map(x => ({ url: 'https://images.launchbox-app.com/' + x.screenshot, thumb: 'https://images.launchbox-app.com/' + x.screenshot, label: (x.n || '') + (x.p ? ' · ' + x.p : '') + (x.rel ? ' · ' + x.rel : '') }));
           title = 'LBDB Screenshots';
@@ -9977,7 +10416,7 @@ function attachPillHandlers(){
       toast('HLTB filled');
       return;
     }
-    const map = { name:'#f-name', release:'#f-release', 'ea-release':'#f-ea-release', platform:'#f-platform', size:'#f-size', dev:'#f-dev', pub:'#f-pub', screenshot:'#f-screenshot', logo:'#f-logo' };
+    const map = { name:'#f-name', release:'#f-release', 'ea-release':'#f-ea-release', platform:'#f-platform', size:'#f-size', dev:'#f-dev', pub:'#f-pub', screenshot:'#f-screenshot', logo:'#f-logo', video:'#f-video' };
     const input = modalSlot.querySelector(map[field]);
     if(!input) return;
     input.value = value;
@@ -10007,6 +10446,7 @@ async function runParse(){
     lbdb:  modalSlot.querySelector('[data-src-dot="lbdb"]'),
     hltb:  modalSlot.querySelector('[data-src-dot="hltb"]'),
     sgdb:  modalSlot.querySelector('[data-src-dot="sgdb"]'),
+    rawg:  modalSlot.querySelector('[data-src-dot="rawg"]'),
   };
   const isModsEditor = !!(modalSlot.querySelector('#list-grid input[data-list="mods"]')?.checked || /-pcmod$/i.test(modalSlot.querySelector('#f-id')?.value || ''));
   const allowPCOnly = isPlatformPC(formPlatform) && !isModsEditor;
@@ -10015,7 +10455,7 @@ async function runParse(){
   PARSE_SOURCES.forEach(s => { if(!locked.has(s)) setSrcDot(dots[s], 'loading'); });
   goBtn.disabled = true;
   const parseSession = modalSlot._sessionId;
-  const results = { igdb:null, steam:null, pcgw:null, lbdb:null, hltb:null, sgdb:null, rom:null };
+  const results = { igdb:null, steam:null, pcgw:null, lbdb:null, hltb:null, sgdb:null, rawg:null, aidb:null, rom:null };
   locked.forEach(s => { results[s] = prevResults[s] || { fields:{} }; });
   let ranSteam = false, ranPcgw = false;
 
@@ -10195,6 +10635,38 @@ async function runParse(){
       results.sgdb = { fields:{}, logos: data.logos, gameName: data.gameName };
       setSrcDot(dots.sgdb, 'found');
     }catch(e){ if(modalSlot._sessionId === parseSession){ results.sgdb = { error: e.message }; setSrcDot(dots.sgdb, 'error'); } }
+  })());
+  if(hasCurName && !locked.has('rawg')) tasks.push((async () => {
+    try{
+      const data = await rawgSearch(curName);
+      if(modalSlot._sessionId !== parseSession) return;
+      const tip = Array.isArray(data.platforms) && data.platforms.length ? ('RAWG: ' + data.platforms.slice(0, 6).join(', ')) : '';
+      results.rawg = { fields: rawgMapToFields(data), releaseTip: tip, screenshots: Array.isArray(data.screenshots) ? data.screenshots : [] };
+      setSrcDot(dots.rawg, 'found');
+    }catch(e){ if(modalSlot._sessionId === parseSession){ results.rawg = { error: e.message }; setSrcDot(dots.rawg, 'error'); } }
+  })());
+  if(hasCurName && isArcadePlatform(formPlatform)) tasks.push((async () => {
+    try{
+      const altNamesNow = (modalSlot.querySelector('#f-alt')?.value || '').split(',').map(s => s.trim()).filter(Boolean);
+      const romset = await aidbLookupRomset(curName, altNamesNow);
+      if(modalSlot._sessionId !== parseSession) return;
+      if(!romset) return;
+      const data = await aidbFetch(romset);
+      if(modalSlot._sessionId !== parseSession) return;
+      const fields = {};
+      if(data.shortTitle || data.title) fields.name = data.shortTitle || data.title;
+      if(data.year) fields.release = String(data.year).trim();
+      if(data.manufacturer){ fields.dev = data.manufacturer; fields.pub = data.manufacturer; }
+      if(data.logo) fields.logo = data.logo;
+      const shots = [];
+      if(data.ingame) shots.push({ url: data.ingame, thumb: data.ingame, label: 'In-Game (' + data.romset + ')' });
+      if(data.titleImg) shots.push({ url: data.titleImg, thumb: data.titleImg, label: 'Title (' + data.romset + ')' });
+      if(shots.length) fields.screenshot = shots[0].url;
+      const videos = [];
+      if(data.videoHd) videos.push({ url: data.videoHd, label: 'HD MP4' });
+      if(data.video && data.video !== data.videoHd) videos.push({ url: data.video, label: 'MP4' });
+      results.aidb = { fields, screenshots: shots, videos, romset: data.romset };
+    }catch(_){}
   })());
   if(hasCurName && !isModsEditor && platformSizesFile(formPlatform)) tasks.push((async () => {
     try{
@@ -10390,6 +10862,7 @@ function openSeriesRowDisplayEditor(slug, gameId){
           <button type="button" class="fmt-btn" data-tok="~~"><code>~~text~~</code> → <span class="fmt-strike">strike</span></button>
           <button type="button" class="fmt-btn" data-tok="^"><code>^text^</code> → <span class="fmt-small">smaller</span></button>
           <button type="button" class="fmt-btn" data-tok="_"><code>_text_</code> → <span class="fmt-muted">muted</span></button>
+          <span style="font-size:.7rem;color:var(--muted);margin-top:.15rem;">Same note on adjacent rows merges automatically.</span>
         </div>
       </div>
       <div class="token-actions" style="margin-top:1.2rem">
@@ -11528,6 +12001,7 @@ contentEl.addEventListener('click', e => {
             <button type="button" class="fmt-btn" data-tok="~~"><code>~~text~~</code> → <span class="fmt-strike">strike</span></button>
             <button type="button" class="fmt-btn" data-tok="^"><code>^text^</code> → <span class="fmt-small">smaller</span></button>
             <button type="button" class="fmt-btn" data-tok="_"><code>_text_</code> → <span class="fmt-muted">muted</span></button>
+          <span style="font-size:.7rem;color:var(--muted);margin-top:.15rem;">Same note on adjacent rows merges automatically.</span>
           </div>
         </div>
         <div class="token-actions" style="margin-top:1.2rem">
