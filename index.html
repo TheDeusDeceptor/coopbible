@@ -6665,7 +6665,7 @@ let AIDB_INDEX = null, AIDB_LOADING = null;
 function isArcadePlatform(platKey){
   const k = String(platKey || '').trim().toLowerCase();
   if(!k) return false;
-  const re = /^(?:arcade|mame|fbneo|fba|neo\s*geo|neogeocd|cps[123]?|naomi|atomiswave|model\s*[23])$/i;
+  const re = /^(?:arcade|mame|fbneo|fba|neo\s*geo|neogeocd|cps[123]?|naomi2?|atomiswave|model\s*[23])$/i;
   if(re.test(k)) return true;
   const res = resolveRawPlatform(platKey);
   if(!res) return false;
@@ -6693,11 +6693,22 @@ async function aidbLookupRomset(name, altNames){
     const ql = q.toLowerCase();
     if(idx.games[ql]) return ql;
   }
-  let best = null, bestS = 0;
+  let best = null, bestS = 0, bestLen = Infinity;
   for(const item of idx.list){
+    const fullNoParen = item.n.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+    const headPart = fullNoParen.split(/\s+[-–—]\s+/)[0].trim();
+    const nf = normalizeName(fullNoParen);
+    const nh = normalizeName(headPart);
     for(const q of qs){
-      const s = nameSimilarity(item.n, q);
-      if(s > bestS){ bestS = s; best = item; }
+      const nq = normalizeName(q);
+      if(!nq) continue;
+      let s = 0;
+      if(nq === nf) s = 1.0;
+      else if(nq === nh) s = 0.98;
+      else s = Math.max(nameSimilarity(fullNoParen, q), nameSimilarity(headPart, q));
+      if(s > bestS || (s === bestS && fullNoParen.length < bestLen)){
+        bestS = s; best = item; bestLen = fullNoParen.length;
+      }
     }
   }
   return (best && bestS >= 0.72) ? best.romset : '';
