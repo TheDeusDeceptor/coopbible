@@ -8746,6 +8746,7 @@ function openEditor(g, opts){
             <span class="src-btn" data-src-dot="hltb"><span class="dot"></span>HLTB<button type="button" class="lock-toggle" data-lock="hltb">🔓</button></span>
             <span class="src-btn" data-src-dot="sgdb"><span class="dot"></span>SGDB<button type="button" class="lock-toggle" data-lock="sgdb">🔓</button></span>
             <span class="src-btn" data-src-dot="rawg"><span class="dot"></span>RAWG<button type="button" class="lock-toggle" data-lock="rawg">🔓</button></span>
+            <span class="src-btn" data-src-dot="aidb"><span class="dot"></span>AIDB<button type="button" class="lock-toggle" data-lock="aidb">🔓</button></span>
             <button type="button" class="go-btn" id="parse-go">GO</button>
           </div>
           <div class="quick-parse-bar">
@@ -10143,7 +10144,7 @@ function closeAll(opts){
   closeAllDropdowns();
 }
 modalSlot.addEventListener('click', e => { if(e.target.closest('[data-close]')) closeAll(); });
-const PARSE_SOURCES = ['igdb','steam','pcgw','lbdb','hltb','sgdb','rawg'];
+const PARSE_SOURCES = ['igdb','steam','pcgw','lbdb','hltb','sgdb','rawg','aidb'];
 function setSrcDot(btn, state){
   if(!btn) return;
   btn.classList.remove('loading','found','notfound','error');
@@ -10213,7 +10214,7 @@ function renderVariantPills(results){
     if(field === 'screenshot' || field === 'logo'){
       const pills = [];
       const textFallback = [];
-      for(const src of [...PARSE_SOURCES, 'aidb']){
+      for(const src of PARSE_SOURCES){
         const r = results[src];
         if(!r || !r.fields) continue;
         if(field === 'screenshot'){
@@ -10458,6 +10459,7 @@ async function runParse(){
     hltb:  modalSlot.querySelector('[data-src-dot="hltb"]'),
     sgdb:  modalSlot.querySelector('[data-src-dot="sgdb"]'),
     rawg:  modalSlot.querySelector('[data-src-dot="rawg"]'),
+    aidb:  modalSlot.querySelector('[data-src-dot="aidb"]'),
   };
   const isModsEditor = !!(modalSlot.querySelector('#list-grid input[data-list="mods"]')?.checked || /-pcmod$/i.test(modalSlot.querySelector('#f-id')?.value || ''));
   const allowPCOnly = isPlatformPC(formPlatform) && !isModsEditor;
@@ -10656,29 +10658,33 @@ async function runParse(){
       setSrcDot(dots.rawg, 'found');
     }catch(e){ if(modalSlot._sessionId === parseSession){ results.rawg = { error: e.message }; setSrcDot(dots.rawg, 'error'); } }
   })());
-  if(hasCurName && isArcadePlatform(formPlatform)) tasks.push((async () => {
-    try{
-      const altNamesNow = (modalSlot.querySelector('#f-alt')?.value || '').split(',').map(s => s.trim()).filter(Boolean);
-      const romset = await aidbLookupRomset(curName, altNamesNow);
-      if(modalSlot._sessionId !== parseSession) return;
-      if(!romset) return;
-      const data = await aidbFetch(romset);
-      if(modalSlot._sessionId !== parseSession) return;
-      const fields = {};
-      if(data.shortTitle || data.title) fields.name = data.shortTitle || data.title;
-      if(data.year) fields.release = String(data.year).trim();
-      if(data.manufacturer){ fields.dev = data.manufacturer; fields.pub = data.manufacturer; }
-      if(data.logo) fields.logo = data.logo;
-      const shots = [];
-      if(data.ingame) shots.push({ url: data.ingame, thumb: data.ingame, label: 'In-Game (' + data.romset + ')' });
-      if(data.titleImg) shots.push({ url: data.titleImg, thumb: data.titleImg, label: 'Title (' + data.romset + ')' });
-      if(shots.length) fields.screenshot = shots[0].url;
-      const videos = [];
-      if(data.videoHd) videos.push({ url: data.videoHd, label: 'HD MP4' });
-      if(data.video && data.video !== data.videoHd) videos.push({ url: data.video, label: 'MP4' });
-      results.aidb = { fields, screenshots: shots, videos, romset: data.romset };
-    }catch(_){}
-  })());
+  if(!locked.has('aidb')){
+    if(hasCurName && isArcadePlatform(formPlatform)) tasks.push((async () => {
+      try{
+        const altNamesNow = (modalSlot.querySelector('#f-alt')?.value || '').split(',').map(s => s.trim()).filter(Boolean);
+        const romset = await aidbLookupRomset(curName, altNamesNow);
+        if(modalSlot._sessionId !== parseSession) return;
+        if(!romset){ results.aidb = { fields:{} }; setSrcDot(dots.aidb, 'notfound'); return; }
+        const data = await aidbFetch(romset);
+        if(modalSlot._sessionId !== parseSession) return;
+        const fields = {};
+        if(data.shortTitle || data.title) fields.name = data.shortTitle || data.title;
+        if(data.year) fields.release = String(data.year).trim();
+        if(data.manufacturer){ fields.dev = data.manufacturer; fields.pub = data.manufacturer; }
+        if(data.logo) fields.logo = data.logo;
+        const shots = [];
+        if(data.ingame) shots.push({ url: data.ingame, thumb: data.ingame, label: 'In-Game (' + data.romset + ')' });
+        if(data.titleImg) shots.push({ url: data.titleImg, thumb: data.titleImg, label: 'Title (' + data.romset + ')' });
+        if(shots.length) fields.screenshot = shots[0].url;
+        const videos = [];
+        if(data.videoHd) videos.push({ url: data.videoHd, label: 'HD MP4' });
+        if(data.video && data.video !== data.videoHd) videos.push({ url: data.video, label: 'MP4' });
+        results.aidb = { fields, screenshots: shots, videos, romset: data.romset };
+        setSrcDot(dots.aidb, 'found');
+      }catch(e){ if(modalSlot._sessionId === parseSession){ results.aidb = { error: e.message }; setSrcDot(dots.aidb, 'error'); } }
+    })());
+    else setSrcDot(dots.aidb, '');
+  }
   if(hasCurName && !isModsEditor && platformSizesFile(formPlatform)) tasks.push((async () => {
     try{
       const altNamesNow = (modalSlot.querySelector('#f-alt')?.value || '').split(',').map(s => s.trim()).filter(Boolean);
