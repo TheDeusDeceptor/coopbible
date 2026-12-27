@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-27T18:49:03Z",
+  "updated": "2026-12-27T19:28:09Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -60714,6 +60714,49 @@
       "series": "spyrothedragon",
       "series_status": null,
       "series_note": null
+    },
+    "tomb-raider-i-iii-remastered-starring-lara-croft-2024-pc": {
+      "id": "tomb-raider-i-iii-remastered-starring-lara-croft-2024-pc",
+      "name": "Tomb Raider I-III Remastered Starring Lara Croft",
+      "platform": "PC",
+      "size": "6.2 GiB",
+      "hltb": "Main: 40, +Extra: 71",
+      "dev": "Aspyr, Crystal Dynamics",
+      "pub": "Aspyr",
+      "notes": "",
+      "release": "13.02.2024",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tomb-raider-i-iii-remastered-starring-lara-croft-2024-pc.jpg",
+      "logo": "images/logos/tomb-raider-i-iii-remastered-starring-lara-croft-2024-pc.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10468",
+          "icon": "hltb"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2478970",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Tomb_Raider_I%E2%80%93III_Remastered",
+          "icon": "pcgw"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "tombraider",
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -63291,6 +63334,15 @@
         "spyro-a-realm-beyond-2027-pc"
       ],
       "display": {}
+    },
+    "tombraider": {
+      "id": "tombraider",
+      "name": "Tomb Raider",
+      "logo": "images/series/tombraider.png",
+      "order": [
+        "tomb-raider-i-iii-remastered-starring-lara-croft-2024-pc"
+      ],
+      "display": {}
     }
   },
   "series_order": [
@@ -63338,6 +63390,7 @@
     "crashbandicoot",
     "platinumgames",
     "bayonetta",
-    "spyrothedragon"
+    "spyrothedragon",
+    "tombraider"
   ]
 }
