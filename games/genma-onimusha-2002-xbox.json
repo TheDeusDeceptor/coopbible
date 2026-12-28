@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/genma-onimusha-2002-xbox.jpg",
   "logo": "images/logos/genma-onimusha-2002-xbox.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/3891",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

@@ -3,7 +3,7 @@
   "name": "Grim Dawn",
   "platform": "PC",
   "size": "5 GB",
-  "hltb": "—",
+  "hltb": "Main: 22, +Extra: 50",
   "dev": "Crate Entertainment",
   "pub": "Crate Entertainment",
   "notes": "",
@@ -21,6 +21,11 @@
       "label": "PCGW",
       "url": "https://www.pcgamingwiki.com/wiki/Grim_Dawn",
       "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/11847",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

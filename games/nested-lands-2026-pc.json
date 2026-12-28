@@ -3,7 +3,7 @@
   "name": "Nested Lands",
   "platform": "PC",
   "size": "15 GB",
-  "hltb": "—",
+  "hltb": "+Extra: 21",
   "dev": "1M Bits Horde",
   "pub": "META Publishing",
   "notes": "",
@@ -16,6 +16,11 @@
       "label": "Steam",
       "url": "https://store.steampowered.com/app/2553040",
       "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/180428",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],

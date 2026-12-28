@@ -11,7 +11,13 @@
   "ea_release": "",
   "screenshot": "images/screenshots/medal-of-honor-infiltrator-2003-gba.jpg",
   "logo": "images/logos/medal-of-honor-infiltrator-2003-gba.png",
-  "links": [],
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/5786",
+      "icon": "hltb"
+    }
+  ],
   "alt_names": [],
   "dlc": [],
   "flags": {

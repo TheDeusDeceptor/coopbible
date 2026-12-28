@@ -3,7 +3,7 @@
   "name": "Ghost of Tsushima: Legends",
   "platform": "PC",
   "size": "",
-  "hltb": "—",
+  "hltb": "Main: 5, +Extra: 28",
   "dev": "Sucker Punch Productions, Nixxes Software",
   "pub": "PlayStation Publishing LLC",
   "notes": "",
@@ -16,6 +16,11 @@
       "label": "Steam",
       "url": "https://store.steampowered.com/app/3929730",
       "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/84081",
+      "icon": "hltb"
     }
   ],
   "alt_names": [],
