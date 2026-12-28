@@ -348,7 +348,7 @@
   .modal-alt{font-family:var(--font-body);font-size:.78rem;color:var(--muted);margin-top:.35rem;line-height:1.5;}
   .modal-alt::before{content:"aka ";opacity:.6}
   .modal-alt span + span::before{content:" · "}
-  .tags-row{display:flex;gap:.35rem;flex-wrap:wrap;margin-top:.55rem;height:22px;align-content:flex-start;}
+  .tags-row{display:flex;gap:.35rem;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;margin-top:.55rem;height:22px;align-content:flex-start;}
   .tags-row.flags{margin-top:.3rem}
   .chip{font-family:var(--font-head);font-size:.62rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:.26rem .6rem;border-radius:5px;border:1px solid var(--accent-line);color:var(--accent);background:var(--accent-soft);white-space:nowrap;}
   .chip.coop{border-color:rgba(56,189,248,.4);color:#38bdf8;background:rgba(56,189,248,.08);}
@@ -837,7 +837,7 @@
   .calendar-pages{display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;padding:.85rem 1.5rem .35rem;}
   .calendar-pages .list-cb{font-size:.78rem;padding:.6rem .9rem;gap:.55rem;border-radius:8px;}
   .calendar-pages .list-cb .box{width:15px;height:15px;border-radius:4px;font-size:.82rem;}
-  .calendar-stage{flex:1;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:.5rem 1.5rem 1rem;min-height:0;}
+  .calendar-stage{flex:1;overflow-y:auto;overflow-x:hidden;display:flex;align-items:center;justify-content:center;padding:.5rem 1.5rem 1rem;min-height:0;}
   .cal-outer{position:relative;width:100%;max-width:1180px;margin:0 auto;padding:0 100px;}
   .cal-arrow{position:absolute;top:50%;transform:translateY(-50%);width:90px;height:280px;background:transparent;border:0;padding:0;cursor:pointer;color:var(--cal-bright);display:flex;align-items:center;justify-content:center;transition:color .2s ease, opacity .2s ease;opacity:.55;}
   .cal-arrow#calPrev{left:0;}
@@ -1937,6 +1937,7 @@ function sizeCardChip(sz, plat, g){
   return ovChip(sz);
 }
 const SIZE_DB_CACHE = new Map();
+const SIZE_DB_MISSING = new Set();
 function normSizeSlug(title){
   let s = deburr(String(title || '')).replace(/[™®©℗'’]/g, '').replace(/&/g, ' and ').toLowerCase();
   s = s.replace(/\b(xiii|xii|xi|xiv|xv|viii|vii|iii|ii|vi|ix|iv|x|v)\b/g, m => ROMAN_MAP[m] || m);
@@ -1946,9 +1947,11 @@ function normSizeSlug(title){
 async function sizeDbEnsure(platKey){
   const file = platformSizesFile(platKey);
   if(!file) return null;
+  if(SIZE_DB_MISSING.has(file)) throw new Error('Size DB missing (' + file + ')');
   if(SIZE_DB_CACHE.has(file)) return SIZE_DB_CACHE.get(file);
   const p = (async () => {
     const res = await fetch(file, { cache: 'no-cache' });
+    if(res.status === 404){ SIZE_DB_MISSING.add(file); throw new Error('Size DB HTTP 404 (' + file + ')'); }
     if(!res.ok) throw new Error('Size DB HTTP ' + res.status + ' (' + file + ')');
     const data = await res.json();
     const games = data && data.games ? data.games : {};
@@ -2415,6 +2418,11 @@ function releaseKey(str){
   }
   const ym = s.match(/\b(\d{4})-(\d{2})\b/);
   if(ym) return (+ym[1]) * 10000 + (+ym[2]) * 100 + 1;
+  const seas = /\b(spring|summer|fall|autumn|winter|holiday|early|mid|late)\s+(\d{4})\b/i.exec(s);
+  if(seas){
+    const sm = { early:2, spring:3, mid:6, summer:6, fall:9, autumn:9, late:10, winter:12, holiday:12 }[seas[1].toLowerCase()] || 1;
+    return (+seas[2]) * 10000 + sm * 100 + 1;
+  }
   const xMatch = s.match(/(\d{3})[xX]/);
   if(xMatch) return (+xMatch[1] * 10) * 10000;
   const y = s.match(/(\d{4})/);
@@ -2455,7 +2463,9 @@ function parseReleaseDate(str){
   const d = parseInt(m[1], 10);
   const mo = parseInt(m[2], 10);
   const y = parseInt(m[3], 10);
-  if(d < 1 || d > 31 || mo < 1 || mo > 12 || y < 1900 || y > 2100) return null;
+  if(d < 1 || mo < 1 || mo > 12 || y < 1900 || y > 2100) return null;
+  const dim = [0,31,29,31,30,31,30,31,31,30,31,30,31][mo];
+  if(d > dim) return null;
   return { d, m: mo, y };
 }
 const TAG_LABELS = {
@@ -2742,10 +2752,16 @@ function seriesTotals(slug){
   const s = viewSeries(slug);
   if(!s) return { main: 0, extra: 0, hasAny: false };
   let main = 0, extra = 0, hasAny = false;
-  for(const id of (s.order || [])){
-    const g = viewGame(id);
-    if(!g) continue;
-    const h = g.hltb || '';
+  const disp = s.display || {};
+  for(const entry of (s.order || [])){
+    let h = '';
+    if(entry && typeof entry === 'object' && entry.type === 'sub'){
+      h = entry.hltb || '';
+    } else {
+      const g = viewGame(entry);
+      if(!g) continue;
+      h = (disp[entry] && disp[entry].display_hltb) || g.hltb || '';
+    }
     const mm = String(h).match(/Main:\s*([\d.]+)/i);
     const me = String(h).match(/\+Extra:\s*([\d.]+)/i);
     if(mm || me){
@@ -2880,7 +2896,12 @@ adminToggleBtn.addEventListener('contextmenu', e => {
     toast('Signed out');
   }
 });
-tokenBackdrop.addEventListener('click', e => { if(e.target === tokenBackdrop) closeTokenPrompt(); });
+function bindSafeBackdrop(el, onClose){
+  let downOnBg = false;
+  el.addEventListener('mousedown', e => { downOnBg = (e.target === el); });
+  el.addEventListener('click', e => { if(e.target === el && downOnBg) onClose(); downOnBg = false; });
+}
+bindSafeBackdrop(tokenBackdrop, closeTokenPrompt);
 tokenSlot.addEventListener('click', e => { if(e.target.closest('[data-close]')) closeTokenPrompt(); });
 async function ghFetch(url, opts = {}){
   const tok = getToken();
@@ -3480,7 +3501,7 @@ function openPendingModal(){
   };
 }
 function closePendingModal(){ pendingBackdrop.classList.remove('open'); pendingSlot.innerHTML = ''; refreshScrollJumpVisibility(); }
-pendingBackdrop.addEventListener('click', e => { if(e.target === pendingBackdrop) closePendingModal(); });
+bindSafeBackdrop(pendingBackdrop, closePendingModal);
 let lbdbState = 'idle', lbdbMessage = '', lbdbPollTimer = null, lbdbStartTime = 0, lbdbTimeoutTimer = null;
 let toolsActiveTab = 'general';
 let orphanList = [];
@@ -3587,9 +3608,11 @@ async function downloadSelectedVideos(){
   if(!host || !dlBtn) return;
   const cbs = [...host.querySelectorAll('.video-cb:checked')].filter(cb => !cb.disabled);
   if(!cbs.length){ toast('Select at least one', 'bad'); return; }
+  const dlToken = videoScanToken;
   dlBtn.disabled = true;
   let ok = 0, fail = 0;
   for(let i = 0; i < cbs.length; i++){
+    if(dlToken !== videoScanToken) break;
     const idx = +cbs[i].dataset.idx;
     const item = videoScanResults[idx];
     if(!item) continue;
@@ -4099,6 +4122,7 @@ async function runMediaRenameScan(){
   }
 }
 function stageMediaRenames(){
+  if(totalPendingCount() > 0){ toast('Commit or discard pending changes first', 'bad'); return; }
   if(mediaTreeTruncated){ toast('Git tree was truncated — cannot stage renames safely', 'bad'); return; }
   const host = toolsSlot.querySelector('#media-list');
   if(!host) return;
@@ -4207,6 +4231,7 @@ async function runOrphanScan(){
   }
 }
 function stageOrphanDeletes(){
+  if(totalPendingCount() > 0){ toast('Commit or discard pending changes first', 'bad'); return; }
   const cbs = toolsSlot.querySelectorAll('.orphan-cb:checked');
   if(!cbs.length){ toast('Select at least one file', 'bad'); return; }
   let n = 0;
@@ -4828,10 +4853,15 @@ function openToolsModal(){
       if((!key && !label) || (/^NEW(?:_\d+)?$/.test(key) && !label && !rawAliases.length)) continue;
       const seenSelf = new Set();
       const aliases = [];
+      const allPlatKeysLow = new Set(Object.keys(platDraft).map(x => String(x).trim().toLowerCase()));
       for(const al of rawAliases){
         const ak = al.toLowerCase();
         if(seenSelf.has(ak)) continue;
         seenSelf.add(ak);
+        if(allPlatKeysLow.has(ak) && ak !== key.toLowerCase()){
+          toast('Alias "' + al + '" on ' + key + ' shadows platform key "' + al + '"', 'bad');
+          return;
+        }
         if(seenAliases.has(ak) && seenAliases.get(ak) !== key){
           toast('Duplicate alias "' + al + '" on ' + key + ' and ' + seenAliases.get(ak), 'bad');
           return;
@@ -5050,7 +5080,10 @@ function updPushLog(kind, src, game, msg){
   const ts = [d.getHours(), d.getMinutes(), d.getSeconds()].map(n => String(n).padStart(2, '0')).join(':');
   updState.logs.unshift({ ts, kind, src, game, msg });
   while(updState.logs.length > 250){
-    const evictIdx = updState.logs.findLastIndex(l => l.kind !== 'err');
+    let evictIdx = -1;
+    for(let i = updState.logs.length - 1; i >= 0; i--){
+      if(updState.logs[i].kind !== 'err'){ evictIdx = i; break; }
+    }
     if(evictIdx >= 0) updState.logs.splice(evictIdx, 1);
     else updState.logs.length = 250;
   }
@@ -5060,6 +5093,7 @@ function updPushLog(kind, src, game, msg){
 function updInitState(){
   const items = [];
   const auditSaved = auditLoadSaved();
+  let prunedAudit = false;
   const allIds = new Set([...Object.keys(MANIFEST.games), ...pendingGameWrites.keys()]);
   for(const id of allIds){
     if(pendingGameDeletes.has(id)) continue;
@@ -5079,7 +5113,7 @@ function updInitState(){
     const audHash = auditFieldHash({ name: g.name || id, platform: g.platform || '', cur });
     const savedRaw = auditSaved[id] || null;
     const savedAud = (savedRaw && savedRaw.hash === audHash) ? savedRaw : null;
-    if(savedRaw && !savedAud) delete auditSaved[id];
+    if(savedRaw && !savedAud){ delete auditSaved[id]; prunedAudit = true; }
     items.push({
       id,
       name: g.name || id,
@@ -5104,6 +5138,7 @@ function updInitState(){
       dlcCount: Array.isArray(g.dlc) ? g.dlc.length : 0
     });
   }
+  if(prunedAudit) auditSaveMap(auditSaved);
   items.sort((a,b) => NAME_COLLATOR.compare(a.name, b.name));
   updState = {
     items,
@@ -5267,10 +5302,12 @@ function updFieldHTML(it, k, label){
   </div>`;
 }
 function updSrcBadgesHTML(it){
-  const keys = Object.keys(it.srcStatus || {});
+  const _audMode = updState && updState.mode === 'audit';
+  const srcMap = _audMode ? (it.auditSrcStatus || it.srcStatus || {}) : (it.srcStatus || {});
+  const keys = Object.keys(srcMap);
   if(!keys.length) return '';
   return `<div class="upd-src-row">${UPD_SOURCES.map(([k, lbl]) => {
-    const st = it.srcStatus[k];
+    const st = srcMap[k];
     if(!st) return '';
     if(st === 'ok') return `<span class="upd-ss ok" title="${lbl}: matched">${lbl} ✓</span>`;
     if(st === 'none') return `<span class="upd-ss none" title="${lbl}: no match">${lbl} —</span>`;
@@ -5616,6 +5653,12 @@ function updUpdateCounts(){
     const sp = host.querySelector(`[data-uflt="${k}"] span`);
     if(sp) sp.textContent = '(' + updState.items.filter(it => !it.skipped && updIsMissingField(it, k)).length + ')';
   });
+  if(UPD_DEPOT_DB){
+    const dmSp = host.querySelector('[data-uflt="depotMismatch"] span');
+    if(dmSp) dmSp.textContent = '(' + updState.items.filter(it => !it.skipped && updDepotStatus(it).mismatch).length + ')';
+    const ddSp = host.querySelector('[data-uflt="depotDlc"] span');
+    if(ddSp) ddSp.textContent = '(' + updState.items.filter(it => !it.skipped && updDepotStatus(it).hasPlusDlc).length + ')';
+  }
 }
 function updUpdateRow(id){
   const host = toolsSlot.querySelector('#tools-updater');
@@ -5987,8 +6030,12 @@ function updAddPill(pillsMap, field, src, val, extra){
   const clean = String(val || '').trim().replace(/\s+/g, ' ');
   if(!clean) return;
   const arr = (pillsMap[field] = pillsMap[field] || []);
+  const _sid = field === 'steamLink' ? parseSteamInput(clean) : '';
   const normVal = field.endsWith('Link') ? clean.replace(/\/+$/, '').toLowerCase() : clean.toLowerCase();
-  const existing = arr.find(x => (field.endsWith('Link') ? x.val.replace(/\/+$/, '').toLowerCase() : x.val.toLowerCase()) === normVal);
+  const existing = arr.find(x => {
+    if(_sid && parseSteamInput(x.val) === _sid) return true;
+    return (field.endsWith('Link') ? x.val.replace(/\/+$/, '').toLowerCase() : x.val.toLowerCase()) === normVal;
+  });
   if(existing){
     if(!existing.srcs.includes(src)) existing.srcs.push(src);
     if(extra && extra.link && !existing.link) existing.link = extra.link;
@@ -6771,10 +6818,11 @@ function rawgMapToFields(d){
 }
 function corsfixFetchTimed(target, ms = 15000){
   if(typeof corsfix === 'undefined') throw new Error('corsfix failed to load');
+  let cfTimer;
   return Promise.race([
     corsfix.fetch(target),
-    new Promise((_, rej) => setTimeout(() => rej(new Error('PCGW timeout')), ms))
-  ]);
+    new Promise((_, rej) => { cfTimer = setTimeout(() => rej(new Error('PCGW timeout')), ms); })
+  ]).finally(() => clearTimeout(cfTimer));
 }
 async function pcgwSearch(name){
   const cleanQ = String(name || '').replace(/[®™©℗]/g, '').replace(/\s+/g, ' ').trim();
@@ -7739,9 +7787,7 @@ function showVideoPicker(title, items, onPick, opts){
     input.addEventListener('keydown', e => { if(e.key === 'Enter'){ e.preventDefault(); rerun(); } });
   }
 }
-logopickerBackdrop.addEventListener('click', e => {
-  if(e.target === logopickerBackdrop) closeLogoPicker();
-});
+bindSafeBackdrop(logopickerBackdrop, closeLogoPicker);
 async function saveMediaLocally(kind, gameId, sourceUrl, onDone){
   if(!gameId){ toast('Save the game first (name required)', 'bad'); return; }
   if(!sourceUrl){ toast('Nothing to save', 'bad'); return; }
@@ -7866,7 +7912,7 @@ async function saveMediaLocally(kind, gameId, sourceUrl, onDone){
   contentEl.addEventListener('touchmove', () => {
     if(pressTimer){ clearTimeout(pressTimer); pressTimer = null; }
   }, { passive: true });
-  contentEl.addEventListener('touchend', () => {
+  const resetSmartTouch = () => {
     if(pressTimer){ clearTimeout(pressTimer); pressTimer = null; }
     if(pressCard){
       const v = pressCard.querySelector('.smart-vid');
@@ -7877,7 +7923,10 @@ async function saveMediaLocally(kind, gameId, sourceUrl, onDone){
       }
       pressCard = null;
     }
-  });
+    if(pressSuppress) setTimeout(() => { pressSuppress = false; }, 450);
+  };
+  contentEl.addEventListener('touchend', resetSmartTouch);
+  contentEl.addEventListener('touchcancel', () => { pressSuppress = false; resetSmartTouch(); });
   contentEl.addEventListener('click', e => {
     if(pressSuppress){
       pressSuppress = false;
@@ -7890,7 +7939,8 @@ async function saveMediaLocally(kind, gameId, sourceUrl, onDone){
 let videoObserver = null;
 function attachVideoObservers(){
   if(videoObserver) { videoObserver.disconnect(); videoObserver = null; }
-  const videos = contentEl.querySelectorAll('video[data-autoplay]');
+  const activePane = TAB_PANES.get(tab);
+  const videos = activePane ? activePane.el.querySelectorAll('video[data-autoplay]') : [];
   if(!videos.length) return;
   videoObserver = new IntersectionObserver(entries => {
     for(const e of entries){
@@ -8228,9 +8278,9 @@ function stripSeriesFmt(raw){
     .replace(/\*\*\*([\s\S]+?)\*\*\*/g, '$1')
     .replace(/\*\*([\s\S]+?)\*\*/g, '$1')
     .replace(/~~([\s\S]+?)~~/g, '$1')
-    .replace(/\*(?=\S)([^*]+?)(?<=\S)\*/g, '$1')
+    .replace(/\*([^\s*](?:[^*]*[^\s*])?)\*/g, '$1')
     .replace(/\^([^^]+?)\^/g, '$1')
-    .replace(/(?<![A-Za-z0-9])_([^_]+?)_(?![A-Za-z0-9])/g, '$1');
+    .replace(/(^|[^A-Za-z0-9])_([^_]+?)_(?=[^A-Za-z0-9]|$)/g, '$1$2');
 }
 function fmtSeriesText(raw){
   const ph = [];
@@ -8242,9 +8292,9 @@ function fmtSeriesText(raw){
   s = s.replace(/\*\*\*([\s\S]+?)\*\*\*/g, '<strong><em>$1</em></strong>');
   s = s.replace(/\*\*([\s\S]+?)\*\*/g, '<strong>$1</strong>');
   s = s.replace(/~~([\s\S]+?)~~/g, '<span class="fmt-strike">$1</span>');
-  s = s.replace(/\*(?=\S)([^*]+?)(?<=\S)\*/g, '<em>$1</em>');
+  s = s.replace(/\*([^\s*](?:[^*]*[^\s*])?)\*/g, '<em>$1</em>');
   s = s.replace(/\^([^^]+?)\^/g, '<span class="fmt-small">$1</span>');
-  s = s.replace(/(?<![A-Za-z0-9])_([^_]+?)_(?![A-Za-z0-9])/g, '<span class="fmt-muted">$1</span>');
+  s = s.replace(/(^|[^A-Za-z0-9])_([^_]+?)_(?=[^A-Za-z0-9]|$)/g, '$1<span class="fmt-muted">$2</span>');
   s = s.replace(/\u0000ESC(\d+)\u0000/g, (_, i) => ph[+i] || '');
   return s;
 }
@@ -8281,12 +8331,13 @@ function seriesRowHTML(g, disp, slug){
   const displayName = d.display_name || g.name;
   const displayYear  = d.display_release || extractYear(g.release || g.ea_release);
   const displayPlat  = d.display_platform || g.platform || '';
+  const displayHltb = d.display_hltb || g.hltb;
   return `
     <div class="series-game-row" data-id="${esc(g.id)}" data-series="${esc(slug)}">
       <div class="g-title" title="${esc(stripSeriesFmt(displayName))}"><span class="g-title-txt">${fmtSeriesText(displayName)}</span></div>
       <div class="g-year">${fmtSeriesText(displayYear)}</div>
       <div class="g-platform">${fmtSeriesText(displayPlat)}</div>
-      <div class="g-hltb">${fmtHltb(g.hltb, true)}</div>
+      <div class="g-hltb">${fmtHltb(displayHltb, true)}</div>
       ${statusBadgeFromStatus(g.series_status || '')}
       ${ownerBadgeFromFlags(g)}
       <div class="g-note" title="${esc(stripSeriesFmt(g.series_note || ''))}">${fmtSeriesText(g.series_note || '')}</div>
@@ -8297,13 +8348,14 @@ function seriesRowAdminHTML(g, disp, idx, slug){
   const displayName = d.display_name || g.name;
   const displayYear  = d.display_release || extractYear(g.release || g.ea_release);
   const displayPlat  = d.display_platform || g.platform || '';
+  const displayHltb = d.display_hltb || g.hltb;
   const pend = pendingClassFor(g.id);
   return `
     <div class="series-game-row${pend}" data-id="${esc(g.id)}" data-series="${esc(slug)}" data-idx="${idx}" draggable="true">
       <div class="g-title" title="${esc(stripSeriesFmt(displayName))}"><span class="g-title-txt">${fmtSeriesText(displayName)}</span></div>
       <div class="g-year">${fmtSeriesText(displayYear)}</div>
       <div class="g-platform">${fmtSeriesText(displayPlat)}</div>
-      <div class="g-hltb">${fmtHltb(g.hltb, true)}</div>
+      <div class="g-hltb">${fmtHltb(displayHltb, true)}</div>
       ${statusBadgeFromStatus(g.series_status || '')}
       ${ownerBadgeFromFlags(g)}
       <div class="g-note" title="${esc(stripSeriesFmt(g.series_note || ''))}">${fmtSeriesText(g.series_note || '')}</div>
@@ -8312,6 +8364,28 @@ function seriesRowAdminHTML(g, disp, idx, slug){
         <button type="button" class="disp" data-act="series-edit-row" title="Display override"><span class="icon icon-cog"></span></button>
         <button type="button" class="del" data-act="series-del-row" title="Remove from series"><span class="icon icon-trash"></span></button>
       </div>
+    </div>`;
+}
+function seriesSubRowHTML(entry, idx, slug){
+  const refG = entry.ref ? viewGame(entry.ref) : null;
+  const dispName = entry.name || (refG && refG.name) || 'Sub-entry';
+  const dispPlat = entry.platform || (refG && refG.platform) || '';
+  const owner = refG ? ownerBadgeFromFlags(refG) : `<div class="empty-cell">—</div>`;
+  const actions = adminMode ? `
+      <div class="g-actions">
+        <button type="button" class="disp" data-act="series-edit-sub" title="Edit sub-entry"><span class="icon icon-cog"></span></button>
+        <button type="button" class="del" data-act="series-del-sub" title="Remove sub-entry"><span class="icon icon-trash"></span></button>
+      </div>` : '';
+  return `
+    <div class="series-game-row" data-id="${esc(entry.ref || '')}" data-series="${esc(slug)}" data-idx="${idx}" data-sub="1" ${adminMode ? 'draggable="true"' : ''}>
+      <div class="g-title" title="${esc(stripSeriesFmt(dispName))}"><span class="g-title-txt">${fmtSeriesText(dispName)}</span></div>
+      <div class="g-year">${fmtSeriesText(entry.release || '')}</div>
+      <div class="g-platform">${fmtSeriesText(dispPlat)}</div>
+      <div class="g-hltb">${fmtHltb(entry.hltb || '', true)}</div>
+      ${statusBadgeFromStatus(entry.status || '')}
+      ${owner}
+      <div class="g-note" title="${esc(stripSeriesFmt(entry.note || ''))}">${fmtSeriesText(entry.note || '')}</div>
+      ${actions}
     </div>`;
 }
 function seriesGroupByNote(entries){
@@ -8343,11 +8417,18 @@ function seriesBlockHTML(slug){
       <button type="button" class="del" data-act="series-del" data-slug="${esc(slug)}" title="Delete series"><span class="icon icon-trash"></span></button>
     </div>
     <div class="series-drag-handle" title="Drag to reorder">⋮⋮</div>` : '';
-  const rowsHTML = seriesGroupByNote(games.map((g, i) => ({
-    note: g.series_note || '',
-    html: adminMode ? seriesRowAdminHTML(g, disp[g.id], i, slug) : seriesRowHTML(g, disp[g.id], slug)
-  })));
-  const addRow = adminMode ? `<button type="button" class="series-add-row" data-act="series-add-row" data-slug="${esc(slug)}"><span class="icon icon-plus" style="vertical-align:-2px;margin-right:.4rem"></span>add game to series</button>` : '';
+  const rowItems = [];
+  (s.order || []).forEach((entry, i) => {
+    if(entry && typeof entry === 'object' && entry.type === 'sub'){
+      rowItems.push({ note: entry.note || '', html: seriesSubRowHTML(entry, i, slug) });
+      return;
+    }
+    const g = viewGame(entry);
+    if(!g) return;
+    rowItems.push({ note: g.series_note || '', html: adminMode ? seriesRowAdminHTML(g, disp[g.id], i, slug) : seriesRowHTML(g, disp[g.id], slug) });
+  });
+  const rowsHTML = seriesGroupByNote(rowItems);
+  const addRow = adminMode ? `<button type="button" class="series-add-row" data-act="series-add-row" data-slug="${esc(slug)}"><span class="icon icon-plus" style="vertical-align:-2px;margin-right:.4rem"></span>add game to series</button><button type="button" class="series-add-row" data-act="series-add-sub" data-slug="${esc(slug)}"><span class="icon icon-plus" style="vertical-align:-2px;margin-right:.4rem"></span>add sub-entry (collection game)</button>` : '';
   const totalsHTML = totals.hasAny
     ? (totals.extra && totals.extra !== totals.main
         ? `${totals.main}<span class="sep">to</span>${totals.extra}<span class="unit">hrs</span>`
@@ -8857,6 +8938,7 @@ function modalInfoRows(g, t){
   const rows = [];
   if(t === 'early-access'){
     if(g.ea_release && g.ea_release !== '—') rows.push(infoRow('','Early Access', esc(g.ea_release)));
+    if(g.release && g.release !== '—') rows.push(infoRow('','Release', esc(g.release)));
     if(!rows.length) rows.push(infoRow('','Early Access', '—'));
   } else if(t === 'unreleased'){
     if(g.ea_release && g.ea_release !== '—') rows.push(infoRow('','Early Access', esc(g.ea_release)));
@@ -9070,10 +9152,13 @@ function navigateModal(delta){
         const v = document.createElement('video');
         v.preload = 'metadata';
         v.muted = true;
+        const cleanV = () => { clearTimeout(vt); v.removeAttribute('src'); v.load(); };
+        const vt = setTimeout(cleanV, 10000);
         v.onloadedmetadata = () => {
           if(v.videoWidth && v.videoHeight) heroRatioCache.set(vurl, v.videoWidth / v.videoHeight);
-          v.src = '';
+          cleanV();
         };
+        v.onerror = () => { v.src = ''; clearTimeout(vt); };
         v.src = vurl;
       }
     } else if(ahead.screenshot){
@@ -9718,8 +9803,12 @@ function openEditor(g, opts){
       }
     });
   }
+  const scheduleMatches = () => {
+    clearTimeout(modalSlot._matchTimer);
+    modalSlot._matchTimer = setTimeout(refreshMatches, 150);
+  };
   [nameInput, releaseInput, eaInput, platformInput].forEach(el => {
-    el.addEventListener('input', () => { refreshIdDerived(); refreshMatches(); });
+    el.addEventListener('input', () => { refreshIdDerived(); scheduleMatches(); });
   });
   platformInput.addEventListener('input', () => {
     if(modalSlot._skipPlatSuggestOnce){ modalSlot._skipPlatSuggestOnce = false; return; }
@@ -10748,6 +10837,8 @@ function openConfirmDelete(g){
       pendingGameDeletes.add(id);
     }
     pendingGameWrites.delete(id);
+    pendingGameRenames.delete(id);
+    for(const [op, r] of pendingFileRenames){ if(r && r.gameId === id) pendingFileRenames.delete(op); }
     for(const listId of REAL_LISTS){
       const list = (pendingListWrites.get(listId) || MANIFEST.lists[listId] || []).slice();
       const idx = list.indexOf(id);
@@ -10837,6 +10928,7 @@ function closeAll(opts){
   if(modalSlot._editorKey && !opts.skipSnapshot){ captureEditorDraft(modalSlot._editorKey); }
   modalNavList = [];
   modalNavIdx = -1;
+  modalSlot._sessionId = (modalSlot._sessionId || 0) + 1;
   modalSlot._editorKey = null;
   modalSlot._editorBase = null;
   modalSlot._editorOpts = null;
@@ -11432,7 +11524,9 @@ async function runParse(){
   PARSE_SOURCES.forEach(s => { if(!locked.has(s)) dots[s]?.classList.remove('loading'); });
   renderVariantPills(results);
   if(modalSlot._refreshDlcLookupBtn) modalSlot._refreshDlcLookupBtn();
-  autoAddLinksFromParse(results);
+  const _nowPcOk = isPlatformPC(modalSlot.querySelector('#f-platform')?.value || '');
+  const _nowMod = !!(modalSlot.querySelector('#list-grid input[data-list="mods"]')?.checked || /-pcmod$/i.test(modalSlot.querySelector('#f-id')?.value || ''));
+  autoAddLinksFromParse((_nowPcOk && !_nowMod) ? results : { hltb: results.hltb });
   goBtn.disabled = false;
   const found = PARSE_SOURCES.filter(s => dots[s]?.classList.contains('found'));
   if(found.length === 0) toast('No matches', 'bad');
@@ -11565,8 +11659,81 @@ function closeSeriesHeaderModal(){
   seriesSlot._radarIdx = null;
   refreshScrollJumpVisibility();
 }
-seriesBackdrop.addEventListener('click', e => { if(e.target === seriesBackdrop) closeSeriesHeaderModal(); });
+bindSafeBackdrop(seriesBackdrop, closeSeriesHeaderModal);
 seriesSlot.addEventListener('click', e => { if(e.target.closest('[data-close]')) closeSeriesHeaderModal(); });
+function openSeriesSubEditor(slug, idx){
+  const s = viewSeries(slug);
+  if(!s) return;
+  const existing = (idx != null && s.order && s.order[idx] && typeof s.order[idx] === 'object') ? s.order[idx] : null;
+  const isNew = !existing;
+  const e = existing || { type:'sub', ref:'', name:'', release:'', platform:'', hltb:'', status:null, note:'' };
+  const allIds = new Set([...Object.keys(MANIFEST.games), ...pendingGameWrites.keys()]);
+  const refOpts = [...allIds].filter(id => !pendingGameDeletes.has(id)).map(viewGame).filter(Boolean).sort((a,b) => NAME_COLLATOR.compare(a.name||'', b.name||''));
+  seriesSlot.innerHTML = `
+    <div class="series-header-modal" style="max-width:540px;max-height:92vh;overflow-y:auto">
+      <button class="modal-close" data-close>✕</button>
+      <h2>${isNew ? 'Add Series Sub-Entry' : 'Edit Series Sub-Entry'}</h2>
+      <p style="font-size:.82rem;color:var(--muted);margin-bottom:1rem">For collection releases (e.g. Tomb Raider I–III Remastered). Links to one game record while keeping its own Series row &amp; HLTB.</p>
+      <div class="form-section" style="padding-top:0;border-top:0">
+        <div class="field" style="margin-bottom:.8rem">
+          <label>Linked game (opens its modal on click)</label>
+          <select id="ss-ref">
+            <option value="">— None —</option>
+            ${refOpts.map(g => `<option value="${esc(g.id)}" ${g.id === e.ref ? 'selected' : ''}>${esc(g.name || g.id)} (${esc(g.platform || '?')})</option>`).join('')}
+          </select>
+        </div>
+        <div class="field" style="margin-bottom:.8rem"><label>Name</label><input type="text" id="ss-name" value="${esc(e.name||'')}" placeholder="Tomb Raider *(Remastered)*"></div>
+        <div class="field" style="margin-bottom:.8rem"><label>Release</label><input type="text" id="ss-release" value="${esc(e.release||'')}" placeholder="1996 ^(2024)^"></div>
+        <div class="field" style="margin-bottom:.8rem"><label>Platform</label><input type="text" id="ss-platform" value="${esc(e.platform||'')}" placeholder="PC"></div>
+        <div class="field" style="margin-bottom:.8rem"><label>HLTB (series total uses this)</label><input type="text" id="ss-hltb" value="${esc(e.hltb||'')}" placeholder="Main: 15, +Extra: 18"></div>
+        <div class="field" style="margin-bottom:.8rem"><label>Series note</label><input type="text" id="ss-note" value="${esc(e.note||'')}"></div>
+        <div class="field" style="margin-bottom:.8rem">
+          <label>Status</label>
+          <div class="status-row" id="ss-status">
+            <button type="button" class="status-btn ${e.status==='done'?'on':''}" data-status="done">Done</button>
+            <button type="button" class="status-btn ${e.status==='rerun'?'on rerun':''}" data-status="rerun">Rerun</button>
+          </div>
+        </div>
+      </div>
+      <div class="token-actions" style="margin-top:1.2rem">
+        <button type="button" class="btn" data-close>Cancel</button>
+        <button type="button" class="btn primary" id="ss-save">${isNew ? 'Add' : 'Save'}</button>
+      </div>
+    </div>`;
+  seriesBackdrop.classList.add('open');
+  refreshScrollJumpVisibility();
+  const stRow = seriesSlot.querySelector('#ss-status');
+  stRow.addEventListener('click', ev => {
+    const btn = ev.target.closest('.status-btn'); if(!btn) return;
+    const wasOn = btn.classList.contains('on');
+    stRow.querySelectorAll('.status-btn').forEach(b => b.classList.remove('on','rerun'));
+    if(!wasOn){ btn.classList.add('on'); if(btn.dataset.status === 'rerun') btn.classList.add('rerun'); }
+  });
+  seriesSlot.querySelectorAll('[data-close]').forEach(el => el.onclick = closeSeriesHeaderModal);
+  seriesSlot.querySelector('#ss-save').onclick = () => {
+    const nm = seriesSlot.querySelector('#ss-name').value.trim();
+    if(!nm){ toast('Name is required', 'bad'); return; }
+    const sOn = stRow.querySelector('.status-btn.on');
+    const obj = {
+      type: 'sub',
+      ref: seriesSlot.querySelector('#ss-ref').value || '',
+      name: nm,
+      release: seriesSlot.querySelector('#ss-release').value.trim(),
+      platform: seriesSlot.querySelector('#ss-platform').value.trim(),
+      hltb: seriesSlot.querySelector('#ss-hltb').value.trim(),
+      status: sOn ? sOn.dataset.status : null,
+      note: seriesSlot.querySelector('#ss-note').value.trim()
+    };
+    const copy = pendingSeriesWrites.get(slug) || JSON.parse(JSON.stringify(s));
+    copy.order = (copy.order || []).slice();
+    if(isNew) copy.order.push(obj);
+    else copy.order[idx] = obj;
+    pendingSeriesWrites.set(slug, copy);
+    closeSeriesHeaderModal();
+    invalidateAllPanes(); updatePendingStrip(); renderContent();
+    toast(isNew ? 'Added sub-entry' : 'Saved sub-entry');
+  };
+}
 function openSeriesRowDisplayEditor(slug, gameId){
   const s = viewSeries(slug);
   if(!s) return;
@@ -11596,6 +11763,10 @@ function openSeriesRowDisplayEditor(slug, gameId){
           <input type="text" id="sr-platform" value="${esc(d.display_platform||'')}">
         </div>
         <div class="field" style="margin-bottom:.8rem">
+          <label>Display HLTB (series only)</label>
+          <input type="text" id="sr-hltb" value="${esc(d.display_hltb||'')}" placeholder="e.g. Main: 15, +Extra: 18">
+        </div>
+        <div class="field" style="margin-bottom:.8rem">
           <label>Series note</label>
           <input type="text" id="sr-note" value="${esc(g.series_note||'')}">
         </div>
@@ -11623,7 +11794,7 @@ function openSeriesRowDisplayEditor(slug, gameId){
     </div>`;
   seriesBackdrop.classList.add('open');
   refreshScrollJumpVisibility();
-  bindFormatButtons(seriesSlot, '#sr-name');
+  bindFormatButtons(seriesSlot, '#sr-note');
   const srStatus = seriesSlot.querySelector('#sr-status');
   srStatus.addEventListener('click', ev => {
     const btn = ev.target.closest('.status-btn');
@@ -11642,10 +11813,12 @@ function openSeriesRowDisplayEditor(slug, gameId){
     const nm = seriesSlot.querySelector('#sr-name').value.trim();
     const rl = seriesSlot.querySelector('#sr-release').value.trim();
     const pl = seriesSlot.querySelector('#sr-platform').value.trim();
+    const hl = seriesSlot.querySelector('#sr-hltb').value.trim();
     const obj = {};
     if(nm) obj.display_name = nm;
     if(rl) obj.display_release = rl;
     if(pl) obj.display_platform = pl;
+    if(hl) obj.display_hltb = hl;
     if(Object.keys(obj).length) copy.display[gameId] = obj;
     else delete copy.display[gameId];
     if(MANIFEST.series[slug] && jsonEqual(MANIFEST.series[slug], copy)) pendingSeriesWrites.delete(slug);
@@ -12162,8 +12335,9 @@ async function randomFinishSpin(winnerId, tintPromise, spinToken){
     void randomLogoSlot.offsetWidth;
     randomLogoSlot.classList.add('show', 'clickable');
     randomLogoSlot.onclick = () => {
-      const targetTab = tab === 'series' || tab === 'bsides' || tab === 'radar' ? 'backlog' : tab;
-      openModalAboveOverlay(localWinner, targetTab);
+      const tags = pageTagsOf(localWinner);
+      const targetTab = tags.find(t => randomPages.has(t)) || tags[0] || (REAL_LISTS_SET.has(tab) ? tab : 'released');
+      openModalAboveOverlay(localWinner, targetTab, { listOverride: [localWinner] });
     };
     randomSpinning = false;
     randomSpinBtn.disabled = false;
@@ -12447,7 +12621,7 @@ calNext.addEventListener('click', () => {
   calRender();
 });
 calDayClose.addEventListener('click', calCloseDayModal);
-calDayBackdrop.addEventListener('click', e => { if(e.target === calDayBackdrop) calCloseDayModal(); });
+bindSafeBackdrop(calDayBackdrop, calCloseDayModal);
 window.addEventListener('resize', () => {
   if(calendarOverlay.classList.contains('open')){ calSizeCells(); }
 });
@@ -12764,7 +12938,7 @@ contentEl.addEventListener('click', e => {
       </div>`;
     seriesBackdrop.classList.add('open');
     refreshScrollJumpVisibility();
-    bindFormatButtons(seriesSlot, '#bsr-name');
+    bindFormatButtons(seriesSlot, '#bsr-note');
     const bsrStatus = seriesSlot.querySelector('#bsr-status');
     bsrStatus.addEventListener('click', ev => {
       const btn = ev.target.closest('.status-btn');
@@ -13080,6 +13254,7 @@ contentEl.addEventListener('drop', e => {
       if(dstSec.startsWith('plat-')) return;
     }
   }
+  if(BEATEN_TABS.has(tab) && !confirm('Reorder Beaten list? This changes historical ranks.')) return;
   const list = (pendingListWrites.get(tab) || MANIFEST.lists[tab] || []).slice();
   const fromIdx = list.indexOf(dragSrcId);
   const toIdx = list.indexOf(targetId);
@@ -13830,7 +14005,7 @@ function jumpToSeriesSlug(slug){
 }
 seriesJumpBtn.addEventListener('click', openSeriesJumpDrawer);
 seriesJumpClose.addEventListener('click', closeSeriesJumpDrawer);
-seriesJumpBackdrop.addEventListener('click', e => { if(e.target === seriesJumpBackdrop) closeSeriesJumpDrawer(); });
+bindSafeBackdrop(seriesJumpBackdrop, closeSeriesJumpDrawer);
 seriesJumpSearch.addEventListener('input', renderSeriesJumpGrid);
 seriesJumpSearch.addEventListener('keydown', e => {
   if(e.key === 'Enter'){
@@ -13875,7 +14050,7 @@ function scrollToBottomFully(){
     polls++;
     const h = document.documentElement.scrollHeight;
     const max = h - window.innerHeight;
-    window.scrollTo({ top: max, behavior: polls === 1 ? 'smooth' : 'auto' });
+    window.scrollTo({ top: max, behavior: polls === 1 ? 'smooth' : 'instant' });
     if(Math.abs(h - lastH) < 4) stable++; else { stable = 0; lastH = h; }
     if(stable < 3 && polls < 15) setTimeout(step, 250);
   };
