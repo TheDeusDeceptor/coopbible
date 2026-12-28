@@ -557,6 +557,8 @@
   .pill.src-rawg:hover{border-color:rgba(249,115,22,.5);}
   .pill.src-aidb .p-src,.pill .p-src.src-aidb{background:rgba(251,191,36,.16);color:var(--gold);}
   .pill.src-aidb:hover{border-color:rgba(251,191,36,.5);}
+  .pill.src-wiki .p-src,.pill .p-src.src-wiki{background:rgba(226,232,240,.16);color:#e2e8f0;}
+  .pill.src-wiki:hover{border-color:rgba(226,232,240,.45);}
   .pill.src-plat .p-src{background:rgba(56,189,248,.12);color:var(--accent);}
   .pill.src-plat:hover{border-color:var(--accent-line);}
   .pill .p-src.src-rom{background:rgba(74,222,128,.15);color:var(--green);}
@@ -1289,7 +1291,7 @@
 <div class="toolbar" id="toolbar"></div>
 <main id="content"></main>
 <div class="backdrop" id="backdrop"><div id="modal-slot"></div></div>
-<div class="backdrop" id="token-backdrop" style="z-index:300"><div id="token-slot"></div></div>
+<div class="backdrop" id="token-backdrop" style="z-index:600"><div id="token-slot"></div></div>
 <div class="backdrop" id="picker-backdrop" style="z-index:320"><div id="picker-slot"></div></div>
 <div class="backdrop" id="logopicker-backdrop" style="z-index:330"><div id="logopicker-slot"></div></div>
 <div class="backdrop" id="pending-backdrop" style="z-index:310"><div id="pending-slot"></div></div>
@@ -2316,12 +2318,12 @@ function extractYear(raw){
     if(i === raw && i >= 1900 && i <= 2100) return String(i);
   }
   const s = String(raw).trim();
+  const xMatch = s.match(/\b(\d{3})[xX]\b/);
+  if(xMatch) return xMatch[1] + 'x';
   for(const m of s.matchAll(/\d{4}/g)){
     const y = parseInt(m[0], 10);
     if(y >= 1900 && y <= 2100) return String(y);
   }
-  const xMatch = s.match(/(\d{3})[xX]/);
-  if(xMatch) return xMatch[1] + 'x';
   return '';
 }
 function deriveIdYear(release, eaRelease){
@@ -2364,7 +2366,7 @@ function fmtHltbMain(str){
   if(!str || str === '—') return '—';
   const s = String(str).trim();
   const m = s.match(/^(?:Main|\+Extra):\s*([\d.]+)/i);
-  return m ? `${m[1]} hrs` : esc(s);
+  return m ? `${m[1]} hrs` : s;
 }
 function fmtHltb(str, html){
   if(!str || str === '—') return '—';
@@ -2640,14 +2642,14 @@ function isInAnyBsides(gameId){
   return false;
 }
 function allBsidesGamesInOrder(){
-  const out = [];
+  const out = [], seen = new Set();
   for(const slug of BSIDES.order){
     const block = BSIDES.data[slug];
     if(!block) continue;
     for(const entry of (block.entries || [])){
-      if(entry.type === 'game'){
+      if(entry.type === 'game' && !seen.has(entry.id)){
         const g = viewGame(entry.id);
-        if(g) out.push(g);
+        if(g){ seen.add(entry.id); out.push(g); }
       }
     }
   }
@@ -2722,13 +2724,15 @@ function allSeriesUndoneInOrder(){
   return out;
 }
 function allSeriesInOrder(){
-  const out = [];
+  const out = [], seen = new Set();
   for(const slug of seriesOrderLive()){
     const s = viewSeries(slug);
     if(!s) continue;
     for(const id of (s.order || [])){
+      if(seen.has(id)) continue;
       const g = viewGame(id);
       if(!g) continue;
+      seen.add(id);
       out.push(g);
     }
   }
@@ -2756,7 +2760,8 @@ function seriesTotals(slug){
 }
 function isInAnySeries(gameId){
   if(isInAnyBsides(gameId)) return true;
-  for(const slug of Object.keys(MANIFEST.series)){
+  const allSer = new Set([...Object.keys(MANIFEST.series), ...pendingSeriesWrites.keys()]);
+  for(const slug of allSer){
     if(pendingSeriesDeletes.has(slug)) continue;
     const s = viewSeries(slug);
     if(!s) continue;
@@ -2788,7 +2793,7 @@ function recalcGameSeriesField(gameId){
   if(newSlug === null && currentSlug === null) return;
   const gc = JSON.parse(JSON.stringify(g));
   gc.series = newSlug;
-  if(!newSlug){ gc.series_status = null; gc.series_note = null; }
+  if(!newSlug && !isInAnyBsides(gameId)){ gc.series_status = null; gc.series_note = null; }
   pendingGameWrites.set(gameId, gc);
 }
 function getToken(){ try{ return localStorage.getItem('gh_admin_token') || ''; }catch(e){ return ''; } }
@@ -2956,6 +2961,7 @@ function savePendingToStorage(){
     localStorage.setItem(PENDING_STORAGE_KEY, JSON.stringify(payload));
   }catch(e){
     console.warn('savePendingToStorage failed:', e);
+    toast('Storage full — pending changes NOT saved locally!', 'bad');
   }
 }
 function restorePendingFromStorage(){
@@ -4547,6 +4553,8 @@ function bindPatcherTab(){
     if(!confirm('Commit patched "' + ps.path + '" directly to GitHub main?')) return;
     commitBtn.disabled = true; commitBtn.textContent = 'Committing…'; checkBtn.disabled = true;
     try{
+      if(pendingFileWrites.has(ps.path)) throw new Error('Commit or discard pending edits to "' + ps.path + '" before patching it directly.');
+      if(ps.path === MANIFEST_FILE && totalPendingCount() > 0) throw new Error('Commit or discard pending changes before patching manifest.json directly.');
       const curSha = await ghGetHeadSha();
       if(curSha !== ps.baseSha) throw new Error('Branch changed on GitHub since Check — run Check again.');
       const baseTree = await ghGetCommitTree(curSha);
@@ -5172,7 +5180,7 @@ function updIsMissingField(it, k){
   return false;
 }
 function updMissingKeys(it){ return UPD_FIELDS.map(([k]) => k).filter(k => updIsMissingField(it, k)); }
-function updIsDirty(it){ return UPD_FIELDS.some(([k]) => (it.draft[k] || '') !== (it.cur[k] || '')); }
+function updIsDirty(it){ return UPD_FIELDS.some(([k]) => String(it.draft[k] || '').trim() !== String(it.cur[k] || '').trim()); }
 function updTargetKeys(it){
   if(updState.showAllFields) return UPD_FIELDS;
   const ds = updDepotStatus(it);
@@ -5705,7 +5713,7 @@ function renderUpdaterTab(opts){
     </div>` : `
     <div style="display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;justify-content:space-between;">
       <div class="upd-filters">
-        <button type="button" class="upd-chip ${updState.filters.size===UPD_FIELDS.length?'on':''}" data-uflt="ALL">All missing</button>
+        <button type="button" class="upd-chip ${UPD_FIELDS.every(([fk]) => updState.filters.has(fk))?'on':''}" data-uflt="ALL">All missing</button>
         ${UPD_FIELDS.map(([k, l]) => `<button type="button" class="upd-chip ${updState.filters.has(k)?'on':''}" data-uflt="${k}">${esc(l)} <span style="opacity:.65">(${counts[k]})</span></button>`).join('')}
         ${UPD_DEPOT_DB ? `<button type="button" class="upd-chip ${updState.filters.has('depotMismatch')?'on':''}" data-uflt="depotMismatch">Depot Mismatch <span style="opacity:.65">(${updState.items.filter(it => !it.skipped && updDepotStatus(it).mismatch).length})</span></button><button type="button" class="upd-chip ${updState.filters.has('depotDlc')?'on':''}" data-uflt="depotDlc">Depot +DLC <span style="opacity:.65">(${updState.items.filter(it => !it.skipped && updDepotStatus(it).hasPlusDlc).length})</span></button>` : ''}
       </div>
@@ -5764,7 +5772,7 @@ function renderUpdaterTab(opts){
       if(flt){
         const k = flt.dataset.uflt;
         if(k === 'ALL'){
-          if(updState.filters.size === UPD_FIELDS.length) updState.filters.clear();
+          if(UPD_FIELDS.every(([fk]) => updState.filters.has(fk))) UPD_FIELDS.forEach(([fk]) => updState.filters.delete(fk));
           else UPD_FIELDS.forEach(([fk]) => updState.filters.add(fk));
         } else {
           if(updState.filters.has(k)) updState.filters.delete(k);
@@ -5802,7 +5810,7 @@ function renderUpdaterTab(opts){
       if(e.target.closest('#upd-pause')){
         updRunning = false; updRunId++;
         const p = host.querySelector('#upd-pause');
-        const r = host.querySelector('#upd-parse-all') || host.querySelector('#aud-run-all');
+        const r = host.querySelector('#upd-parse-all') || host.querySelector('#aud-run-all') || host.querySelector('#dlc-run-all');
         const re = host.querySelector('#upd-retry-errs');
         if(p) p.disabled = true;
         if(r) r.disabled = false;
@@ -6560,7 +6568,10 @@ function updCommitItemToPending(it){
   const orig = MANIFEST.games[it.id];
   if(orig && jsonEqual(orig, copy)) pendingGameWrites.delete(it.id);
   else pendingGameWrites.set(it.id, copy);
-  it.cur = { ...it.draft };
+  const _trimmed = {};
+  for(const [fk] of UPD_FIELDS) _trimmed[fk] = val(fk);
+  it.cur = { ..._trimmed };
+  it.draft = { ..._trimmed };
   it.staged = true;
 }
 function closeToolsModal(){
@@ -6571,6 +6582,7 @@ function closeToolsModal(){
   toolsBackdrop.classList.remove('open');
   toolsSlot.innerHTML = '';
   platDraft = null;
+  platSearchTerm = ''; platOpenSet.clear();
   orphanList = [];
   integrityIssues = [];
   videoScanResults = [];
@@ -6598,7 +6610,7 @@ async function igdbSearch(name){
 function igdbFmtDate(unixSec){
   if(!unixSec) return '';
   const d = new Date(unixSec * 1000);
-  return String(d.getDate()).padStart(2,'0') + '.' + String(d.getMonth()+1).padStart(2,'0') + '.' + d.getFullYear();
+  return String(d.getUTCDate()).padStart(2,'0') + '.' + String(d.getUTCMonth()+1).padStart(2,'0') + '.' + d.getUTCFullYear();
 }
 function igdbImg(url, size){
   if(!url) return '';
@@ -6726,6 +6738,13 @@ async function openSgdbLogoModal(initialName, onPick, aliveFn){
     }
   }
   showLogoPicker(title, items, onPick, { searchable: true, searchValue: q0, onSearch });
+}
+async function wikiSearch(name){
+  const res = await fetchWithTimeout(PROXY_URL + '?action=wiki&q=' + encodeURIComponent(name));
+  if(!res.ok) throw new Error('Wiki proxy HTTP ' + res.status);
+  const data = await res.json();
+  if(data && data.error) throw new Error(data.error);
+  return data;
 }
 async function rawgSearch(name){
   const res = await fetchWithTimeout(PROXY_URL + '?action=rawg&q=' + encodeURIComponent(name));
@@ -8079,8 +8098,8 @@ function platformBadgeHTML(g){
 function ownedBadgesHTML(g){
   const fl = g.flags || {};
   const badges = [];
-  if(fl.ownedSteam) badges.push(`<span class="icon-badge" title="Steam"><img src="${STEAM_ICON}" alt="Steam" decoding="async"></span>`);
-  if(fl.gamepass)   badges.push(`<span class="icon-badge" title="Available on GamePass"><img src="${GAMEPASS_ICON}" alt="GamePass" decoding="async"></span>`);
+  if(fl.ownedSteam && !ICON_MISSING.has(STEAM_ICON)) badges.push(`<span class="icon-badge" title="Steam"><img src="${STEAM_ICON}" alt="Steam" loading="lazy" decoding="async" onerror="ICON_MISSING.add(this.getAttribute('src'));this.parentElement.remove();"></span>`);
+  if(fl.gamepass && !ICON_MISSING.has(GAMEPASS_ICON)) badges.push(`<span class="icon-badge" title="Available on GamePass"><img src="${GAMEPASS_ICON}" alt="GamePass" loading="lazy" decoding="async" onerror="ICON_MISSING.add(this.getAttribute('src'));this.parentElement.remove();"></span>`);
   const pb = platformBadgeHTML(g);
   if(pb) badges.push(pb);
   return badges.join('');
@@ -8376,8 +8395,7 @@ function bsidesGameRowHTML(g, disp, slug, idx){
     </div>`;
 }
 function bsidesMovieRowHTML(entry, slug, idx){
-  const statusCls = entry.series_status || '';
-  const statusHTML = statusCls ? `<div class="g-status ${statusCls}">${statusCls.charAt(0).toUpperCase() + statusCls.slice(1)}</div>` : `<div class="empty-cell">—</div>`;
+  const statusHTML = statusBadgeFromStatus(entry.series_status || '');
   const actions = adminMode ? `
       <div class="g-actions">
         <button type="button" class="edit" data-act="bsides-edit-movie" title="Edit movie"><span class="icon icon-pencil"></span></button>
@@ -8408,7 +8426,7 @@ function bsidesBlockHTML(slug){
   const rowsHTML = seriesGroupByNote((block.entries || []).map((entry, idx) => {
     if(entry.type === 'game'){
       const g = viewGame(entry.id);
-      if(!g) return { note: '', html: `<div class="series-game-row game" data-bsides-slug="${esc(slug)}" data-bsides-idx="${idx}"><div class="g-title" style="color:var(--red)">${BSIDES_GAME_ICON}missing: ${esc(entry.id)}</div><div class="empty-cell">—</div><div class="empty-cell">—</div><div class="empty-cell">—</div><div class="empty-cell">—</div><div class="empty-cell">—</div><div class="empty-cell">—</div>${adminMode?`<div class="g-actions"><button type="button" class="del" data-act="bsides-del-entry" title="Remove"><span class="icon icon-trash"></span></button></div>`:`<div class="empty-cell"></div>`}</div>` };
+      if(!g) return { note: '', html: `<div class="series-game-row game" data-bsides-slug="${esc(slug)}" data-bsides-idx="${idx}"><div class="g-title" style="color:var(--red)">${BSIDES_GAME_ICON}missing: ${esc(entry.id)}</div><div class="empty-cell">—</div><div class="empty-cell">—</div><div class="empty-cell">—</div><div class="empty-cell">—</div><div class="empty-cell">—</div><div class="empty-cell">—</div>${adminMode?`<div class="g-actions"><button type="button" class="del" data-act="bsides-del-entry" title="Remove"><span class="icon icon-trash"></span></button></div>`:''}</div>` };
       return { note: g.series_note || '', html: bsidesGameRowHTML(g, disp[entry.id], slug, idx) };
     }
     return { note: entry.note || '', html: bsidesMovieRowHTML(entry, slug, idx) };
@@ -9043,8 +9061,7 @@ function navigateModal(delta){
   modalNavIdx = (modalNavIdx + delta + modalNavList.length) % modalNavList.length;
   const next = modalNavList[modalNavIdx];
   renderModal(next, modalTab || tab);
-  const m = modalSlot.querySelector('.modal');
-  if(m) m.scrollTop = 0;
+  backdrop.scrollTop = 0;
   const ahead = modalNavList[(modalNavIdx + delta + modalNavList.length) % modalNavList.length];
   if(ahead){
     if(ahead.video){
@@ -9131,7 +9148,10 @@ function partsToHltb(main, extra){
   if(!main && isNum(extra)) return `+Extra: ${extra}`;
   return main || '—';
 }
-function hltbIsNumeric(str){ return !str || str === '—' || /^\d/.test(String(str).replace(/^(?:Main|\+Extra):\s*/i,'')); }
+function hltbIsNumeric(str){
+  const s = String(str || '').trim();
+  return !s || s === '—' || /^(?:(?:Main|\+Extra):\s*)?\d+(?:\.\d+)?(?:\s*,\s*\+Extra:\s*\d+(?:\.\d+)?)?$/i.test(s);
+}
 function linkIconGuess(label, url){
   const l = String(label||'').toLowerCase();
   const u = String(url||'').toLowerCase();
@@ -9243,7 +9263,7 @@ function openEditor(g, opts){
     : draft.id;
   const statusVal = draft.series_status || '';
   const archVal = draft.archive_section || '';
-  modalSlot._pillsBound = false;
+
   modalSlot._lockedSources = new Set();
   modalSlot._parseResults = null;
   modalSlot._parsedPlatformPillsHTML = '';
@@ -9278,6 +9298,7 @@ function openEditor(g, opts){
             <span class="src-btn" data-src-dot="sgdb"><span class="dot"></span>SGDB<button type="button" class="lock-toggle" data-lock="sgdb">🔓</button></span>
             <span class="src-btn" data-src-dot="rawg"><span class="dot"></span>RAWG<button type="button" class="lock-toggle" data-lock="rawg">🔓</button></span>
             <span class="src-btn" data-src-dot="aidb"><span class="dot"></span>AIDB<button type="button" class="lock-toggle" data-lock="aidb">🔓</button></span>
+            <span class="src-btn" data-src-dot="wiki"><span class="dot"></span>WIKI<button type="button" class="lock-toggle" data-lock="wiki">🔓</button></span>
             <button type="button" class="go-btn" id="parse-go">GO</button>
           </div>
           <div class="quick-parse-bar">
@@ -9333,6 +9354,7 @@ function openEditor(g, opts){
                   <div style="display:flex;justify-content:space-between;align-items:center;gap:.6rem;">
                     <label style="margin:0">Size</label>
                     <div style="display:flex;gap:.35rem;">
+                      <button type="button" class="media-btn steamdb" id="size-depots" style="padding:.25rem .5rem;font-size:.55rem;" title="Live Steam Depots Calculator">📊 Depots</button>
                       <button type="button" class="media-btn steamdb" id="size-steamdb" style="padding:.25rem .5rem;font-size:.55rem;" title="Open SteamDB Depots">📦 SteamDB</button>
                       <button type="button" class="media-btn" id="size-lookup" style="padding:.25rem .5rem;font-size:.55rem;">🔍 Lookup</button>
                     </div>
@@ -9884,8 +9906,7 @@ function openEditor(g, opts){
     btn.disabled = true; btn.innerHTML = '…Saving';
     await saveMediaLocally('screenshot', gid, url, (path) => {
       if(!isAlive()){ toast('Saved → ' + path); return; }
-      $('#f-screenshot').value = path;
-      $('#f-screenshot').dispatchEvent(new Event('input', { bubbles: true }));
+      const sf = $('#f-screenshot'); if(sf){ sf.value = path; sf.dispatchEvent(new Event('input', { bubbles: true })); }
       btn.classList.add('saved'); btn.innerHTML = '✓ Saved';
       toast('Screenshot saved → ' + path);
     });
@@ -9903,8 +9924,7 @@ function openEditor(g, opts){
     btn.disabled = true; btn.innerHTML = '…Saving';
     await saveMediaLocally('logo', gid, url, (path) => {
       if(!isAlive()){ toast('Saved → ' + path); return; }
-      $('#f-logo').value = path;
-      $('#f-logo').dispatchEvent(new Event('input', { bubbles: true }));
+      const lf = $('#f-logo'); if(lf){ lf.value = path; lf.dispatchEvent(new Event('input', { bubbles: true })); }
       btn.classList.add('saved'); btn.innerHTML = '✓ Saved';
       toast('Logo saved → ' + path);
     });
@@ -9951,6 +9971,108 @@ function openEditor(g, opts){
       $('#f-size').value = pickedSize;
       toast('Size filled: ' + pickedSize);
     }, { altNames: alts });
+  });
+  $('#size-depots').addEventListener('click', async () => {
+    let appid = parseSteamInput($('#qp-steam')?.value || '');
+    if(!appid){
+      for(const row of $('#links-list').querySelectorAll('.link-row')){
+        appid = parseSteamInput((row.querySelector('.link-url')?.value || '').trim());
+        if(appid) break;
+      }
+    }
+    if(!appid){ toast('Add a Steam URL or App ID first', 'bad'); return; }
+    pickerSlot.innerHTML = `
+      <div class="picker-modal" style="max-width:720px;max-height:84vh;display:flex;flex-direction:column;padding:0;overflow:hidden;">
+        <div style="padding:1rem 1.25rem .8rem;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:.65rem;background:linear-gradient(180deg,#121928,#101624);">
+          <h2 style="margin:0">Steam Depots</h2>
+          <span id="dp-sub" style="font-size:.76rem;color:var(--muted);">Loading #${esc(appid)}…</span>
+          <a class="btn steamdb" href="https://steamdb.info/app/${esc(appid)}/depots/" target="_blank" rel="noopener" style="margin-left:auto;padding:.3rem .6rem;font-size:.55rem;text-decoration:none;">↗ SteamDB</a>
+          <button class="modal-close" data-close style="position:static;">✕</button>
+        </div>
+        <div id="dp-body" style="flex:1;overflow-y:auto;padding:.85rem 1.25rem;min-height:180px;">
+          <div style="padding:1.5rem;text-align:center;color:var(--muted);">Fetching depots from Steam PICS…</div>
+        </div>
+        <div style="padding:.75rem 1.25rem;border-top:1px solid var(--border);background:#0c111b;display:flex;align-items:center;gap:.6rem;">
+          <span id="dp-total" style="font-family:var(--font-head);font-size:.72rem;letter-spacing:.08em;color:var(--green);">Total: 0 MB</span>
+          <div style="margin-left:auto;display:flex;gap:.5rem;">
+            <button type="button" class="btn" id="dp-base-only">Base only</button>
+            <button type="button" class="btn" data-close>Cancel</button>
+            <button type="button" class="btn primary" id="dp-apply" disabled>Use Size</button>
+          </div>
+        </div>
+      </div>`;
+    pickerBackdrop.classList.add('open');
+    refreshScrollJumpVisibility();
+    let closed = false;
+    const close = () => { closed = true; pickerBackdrop.classList.remove('open'); pickerSlot.innerHTML = ''; refreshScrollJumpVisibility(); };
+    pickerSlot.querySelectorAll('[data-close]').forEach(el => el.onclick = close);
+    const bodyEl2 = pickerSlot.querySelector('#dp-body');
+    const subEl = pickerSlot.querySelector('#dp-sub');
+    const totEl = pickerSlot.querySelector('#dp-total');
+    const baseBtn = pickerSlot.querySelector('#dp-base-only');
+    const applyBtn = pickerSlot.querySelector('#dp-apply');
+    let depots = [];
+    const checked = new Set();
+    const fmtBytes = b => {
+      const mb = b / (1024 * 1024);
+      if(mb < 100) return (Math.round(mb * 10) / 10) + ' MB';
+      return (Math.round((b / (1024 * 1024 * 1024)) * 10) / 10) + ' GB';
+    };
+    const render = () => {
+      const base = depots.filter(d => !d.skipped && !d.isDlc);
+      const dlcs = depots.filter(d => !d.skipped && d.isDlc);
+      const skip = depots.filter(d => d.skipped);
+      const row = d => {
+        const on = checked.has(d.id);
+        const tag = d.isDlc ? `<span class="dlc-pk-tag" style="background:rgba(167,139,250,.15);color:var(--purple);">DLC${d.dlcAppId ? ' #' + esc(d.dlcAppId) : ''}</span>` : (d.skipped ? `<span class="dlc-pk-tag added">${esc(d.reason || 'skip')}</span>` : `<span class="dlc-pk-tag pcgw">BASE</span>`);
+        const meta = [d.os || 'any OS', d.lang || 'any lang', d.fromApp ? ('from #' + d.fromApp) : ''].filter(Boolean).join(' · ');
+        return `<div class="dlc-pk-row${d.skipped ? ' dim' : ''}${on ? ' sel' : ''}" data-dpid="${esc(d.id)}">
+          <span class="dlc-pk-chk">${on ? '✓' : ''}</span>
+          <div class="dlc-pk-main"><div class="dlc-pk-name">Depot #${esc(d.id)}</div><div class="dlc-pk-note">${esc(meta)}</div></div>
+          <div class="dlc-pk-right">${tag}<span style="font-family:var(--font-head);font-size:.78rem;color:#fff;min-width:62px;text-align:right;">${esc(d.size)}</span></div>
+        </div>`;
+      };
+      bodyEl2.innerHTML =
+        `<div class="dlc-pk-list">${base.map(row).join('') || '<div style="color:var(--muted);font-size:.8rem;">No base depots.</div>'}</div>` +
+        (dlcs.length ? `<div class="dlc-pk-sep">DLC Depots (${dlcs.length})</div><div class="dlc-pk-list">${dlcs.map(row).join('')}</div>` : '') +
+        (skip.length ? `<div class="dlc-pk-sep">Skipped (${skip.length})</div><div class="dlc-pk-list">${skip.map(row).join('')}</div>` : '');
+      let sum = 0;
+      for(const d of depots) if(checked.has(d.id)) sum += d.sizeBytes || 0;
+      const szStr = fmtBytes(sum);
+      totEl.textContent = 'Selected: ' + szStr;
+      applyBtn.disabled = sum <= 0;
+      applyBtn.dataset.sz = szStr;
+    };
+    bodyEl2.addEventListener('click', e => {
+      const r = e.target.closest('.dlc-pk-row[data-dpid]');
+      if(!r) return;
+      const id = r.dataset.dpid;
+      if(checked.has(id)) checked.delete(id); else checked.add(id);
+      render();
+    });
+    baseBtn.onclick = () => {
+      checked.clear();
+      depots.filter(d => !d.skipped && !d.isDlc).forEach(d => checked.add(d.id));
+      render();
+    };
+    applyBtn.onclick = () => {
+      const sz = applyBtn.dataset.sz || '';
+      if(sz){ $('#f-size').value = sz; toast('Size filled: ' + sz); }
+      close();
+    };
+    try{
+      const res = await fetchWithTimeout(PROXY_URL + '?action=steam_depots&q=' + encodeURIComponent(appid), {}, 20000);
+      if(!res.ok) throw new Error('HTTP ' + res.status);
+      const data = await res.json();
+      if(data && data.error) throw new Error(data.error);
+      if(closed) return;
+      depots = Array.isArray(data.depots) ? data.depots : [];
+      depots.filter(d => !d.skipped && !d.isDlc).forEach(d => checked.add(d.id));
+      subEl.textContent = (data.name ? data.name + ' · ' : '') + depots.length + ' depots';
+      render();
+    }catch(e){
+      if(!closed) bodyEl2.innerHTML = `<div style="padding:1.5rem;text-align:center;color:var(--red);">${esc(e.message)}</div>`;
+    }
   });
   $('#size-steamdb').addEventListener('click', () => {
     let appid = parseSteamInput($('#qp-steam')?.value || '');
@@ -10227,7 +10349,7 @@ function openEditor(g, opts){
       [...listGrid.querySelectorAll('input[type=checkbox]')].filter(cb => cb.checked).map(cb => cb.dataset.list)
     );
     const seriesVal = $('#f-series').value.trim() || null;
-    if(checkedLists.size === 0 && !seriesVal){ toast('Pick at least one list (or a series)', 'bad'); return; }
+    if(checkedLists.size === 0 && !seriesVal && !isInAnyBsides(id) && (isNew || !isInAnyBsides(draft.id))){ toast('Pick at least one list (or a series)', 'bad'); return; }
     if(seriesVal && !viewSeries(seriesVal)){ toast('Series "' + seriesVal + '" not found — create it first', 'bad'); return; }
     const releaseVal = releaseInput.value.trim();
     const eaVal      = eaInput.value.trim();
@@ -10721,7 +10843,7 @@ function closeAll(opts){
   backdrop.classList.remove('open');
   backdrop.classList.remove('modal-above-overlay');
   modalSlot.innerHTML = '';
-  modalSlot._pillsBound = false;
+
   modalSlot._parseResults = null;
   modalSlot._lockedSources = null;
   modalSlot._attachId = null;
@@ -10731,7 +10853,7 @@ function closeAll(opts){
   closeAllDropdowns();
 }
 modalSlot.addEventListener('click', e => { if(e.target.closest('[data-close]')) closeAll(); });
-const PARSE_SOURCES = ['igdb','steam','pcgw','lbdb','hltb','sgdb','rawg','aidb'];
+const PARSE_SOURCES = ['igdb','steam','pcgw','lbdb','hltb','sgdb','rawg','aidb','wiki'];
 function setSrcDot(btn, state){
   if(!btn) return;
   btn.classList.remove('loading','found','notfound','error');
@@ -10857,7 +10979,8 @@ function renderVariantPills(results){
         continue;
       }
       if(field === 'release' && Array.isArray(r.dateEntries) && r.dateEntries.length){
-        for(const de of r.dateEntries) if(de && de.val) pairs.push({ src, val: de.val, tip: de.os ? ('PCGW: ' + de.os) : '' });
+        const tipPrefix = src === 'wiki' ? 'Wiki: ' : 'PCGW: ';
+        for(const de of r.dateEntries) if(de && de.val) pairs.push({ src, val: de.val, tip: de.os ? (tipPrefix + de.os) : '' });
         continue;
       }
       if(field === 'release' && Array.isArray(r.dates) && r.dates.length){
@@ -11043,6 +11166,7 @@ async function runParse(){
   const formPlatform = (modalSlot.querySelector('#f-platform')?.value || '').trim();
   const formRelease = (modalSlot.querySelector('#f-release')?.value || '').trim();
   const goBtn = modalSlot.querySelector('#parse-go');
+  if(goBtn && goBtn.disabled) return;
   const dots = {
     igdb:  modalSlot.querySelector('[data-src-dot="igdb"]'),
     steam: modalSlot.querySelector('[data-src-dot="steam"]'),
@@ -11052,6 +11176,7 @@ async function runParse(){
     sgdb:  modalSlot.querySelector('[data-src-dot="sgdb"]'),
     rawg:  modalSlot.querySelector('[data-src-dot="rawg"]'),
     aidb:  modalSlot.querySelector('[data-src-dot="aidb"]'),
+    wiki:  modalSlot.querySelector('[data-src-dot="wiki"]'),
   };
   const isModsEditor = !!(modalSlot.querySelector('#list-grid input[data-list="mods"]')?.checked || /-pcmod$/i.test(modalSlot.querySelector('#f-id')?.value || ''));
   const allowPCOnly = isPlatformPC(formPlatform) && !isModsEditor;
@@ -11060,7 +11185,7 @@ async function runParse(){
   PARSE_SOURCES.forEach(s => { if(!locked.has(s)) setSrcDot(dots[s], 'loading'); });
   goBtn.disabled = true;
   const parseSession = modalSlot._sessionId;
-  const results = { igdb:null, steam:null, pcgw:null, lbdb:null, hltb:null, sgdb:null, rawg:null, aidb:null, rom:null };
+  const results = { igdb:null, steam:null, pcgw:null, lbdb:null, hltb:null, sgdb:null, rawg:null, aidb:null, wiki:null, rom:null };
   locked.forEach(s => { results[s] = prevResults[s] || { fields:{} }; });
   let ranSteam = false, ranPcgw = false;
 
@@ -11277,6 +11402,23 @@ async function runParse(){
     })());
     else setSrcDot(dots.aidb, '');
   }
+  if(hasCurName && !locked.has('wiki')) tasks.push((async () => {
+    try{
+      const data = await wikiSearch(curName);
+      if(modalSlot._sessionId !== parseSession) return;
+      const fields = {};
+      if(data.title) fields.name = data.title;
+      if(data.developer) fields.dev = data.developer;
+      if(data.publisher) fields.pub = data.publisher;
+      const dateEntries = (Array.isArray(data.dates) ? data.dates : []).map(d => {
+        const lbl = [d.plat, d.region].filter(Boolean).join(' · ');
+        return { val: d.val, os: lbl };
+      });
+      if(dateEntries.length) fields.release = dateEntries[0].val;
+      results.wiki = { fields, dateEntries, url: data.url || '', altNames: data.altNames || [] };
+      setSrcDot(dots.wiki, 'found');
+    }catch(e){ if(modalSlot._sessionId === parseSession){ results.wiki = { error: e.message }; setSrcDot(dots.wiki, 'error'); } }
+  })());
   if(hasCurName && !isModsEditor && platformSizesFile(formPlatform)) tasks.push((async () => {
     try{
       const altNamesNow = (modalSlot.querySelector('#f-alt')?.value || '').split(',').map(s => s.trim()).filter(Boolean);
@@ -11963,12 +12105,14 @@ function buildRandomReel(winnerId, winnerIdx, pool){
   const wId = winnerId;
   const nLeft = picks[winnerIdx - 1];
   const nRight = picks[winnerIdx + 1];
-  if((nLeft && nLeft.id === wId) || (nRight && nRight.id === wId)){
+  const dupPositions = [];
+  if(nLeft && nLeft.id === wId) dupPositions.push(winnerIdx - 1);
+  if(nRight && nRight.id === wId) dupPositions.push(winnerIdx + 1);
+  for(const dupIdx of dupPositions){
     for(let k = 0; k < picks.length; k++){
-      if(k === winnerIdx) continue;
-      if(k === winnerIdx - 1 || k === winnerIdx + 1) continue;
+      if(k === winnerIdx || k === winnerIdx - 1 || k === winnerIdx + 1) continue;
       if(picks[k] && picks[k].id !== wId){
-        [picks[winnerIdx], picks[k]] = [picks[k], picks[winnerIdx]];
+        [picks[dupIdx], picks[k]] = [picks[k], picks[dupIdx]];
         break;
       }
     }
@@ -12001,8 +12145,6 @@ function easeOutBack(t, s){
   return 1 + (s + 1) * t1 * t1 * t1 + s * t1 * t1;
 }
 async function randomFinishSpin(winnerId, tintPromise, spinToken){
-  randomRecentWinners.push(winnerId);
-  while(randomRecentWinners.length > RANDOM_BLACKLIST) randomRecentWinners.shift();
   const g = viewGame(winnerId);
   const localWinner = g || null;
   let tint = null;
@@ -12010,6 +12152,8 @@ async function randomFinishSpin(winnerId, tintPromise, spinToken){
     tint = await Promise.race([tintPromise, new Promise(resolve => setTimeout(() => resolve(null), 200))]);
   }
   if(spinToken !== randomSpinToken) return;
+  randomRecentWinners.push(winnerId);
+  while(randomRecentWinners.length > RANDOM_BLACKLIST) randomRecentWinners.shift();
   setTimeout(() => {
     if(spinToken !== randomSpinToken) return;
     if(!localWinner) return;
@@ -12920,7 +13064,7 @@ contentEl.addEventListener('drop', e => {
     const dstHeader = findHdr(draggable);
     if(srcHeader && dstHeader && srcHeader.id !== dstHeader.id){
       const dstSec = dstHeader.id.replace(/^sec-/, '');
-      if(dstSec.startsWith('pc-')){
+      if(srcHeader.id.startsWith('sec-pc-') && dstSec.startsWith('pc-')){
         const archiveVal = dstSec === 'pc-purgatory' ? 'purgatory' : dstSec === 'pc-archive' ? 'archive' : null;
         const g = viewGame(dragSrcId);
         if(g){
