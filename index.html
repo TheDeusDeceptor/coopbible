@@ -2781,7 +2781,7 @@ function isInAnySeries(gameId){
     if(pendingSeriesDeletes.has(slug)) continue;
     const s = viewSeries(slug);
     if(!s) continue;
-    if((s.order || []).includes(gameId)) return true;
+    if((s.order || []).some(x => x === gameId || (x && typeof x === 'object' && x.ref === gameId))) return true;
   }
   return false;
 }
@@ -3103,11 +3103,11 @@ function regenerateManifest(){
     const base = MANIFEST.series[slug];
     const over = pendingSeriesWrites.get(slug);
     const merged = over ? { ...base, ...over } : { ...base };
-    merged.order = (merged.order || []).filter(id => !pendingGameDeletes.has(id));
+    merged.order = (merged.order || []).filter(x => typeof x !== 'string' || !pendingGameDeletes.has(x));
     series[slug] = merged;
   }
   for(const [slug, s] of pendingSeriesWrites){
-    if(!series[slug]) series[slug] = { ...s, order: (s.order || []).filter(id => !pendingGameDeletes.has(id)) };
+    if(!series[slug]) series[slug] = { ...s, order: (s.order || []).filter(x => typeof x !== 'string' || !pendingGameDeletes.has(x)) };
   }
   const baseOrder = pendingSeriesOrder || MANIFEST.series_order || [];
   const order = baseOrder.filter(s => !pendingSeriesDeletes.has(s));
@@ -12804,6 +12804,30 @@ contentEl.addEventListener('click', e => {
     openEditor(null, { presetSeries: sar.dataset.slug });
     return;
   }
+  const sas = e.target.closest('[data-act="series-add-sub"]');
+  if(sas){ e.stopPropagation(); openSeriesSubEditor(sas.dataset.slug, null); return; }
+  const ses = e.target.closest('[data-act="series-edit-sub"]');
+  if(ses){
+    e.stopPropagation();
+    const row = ses.closest('.series-game-row');
+    openSeriesSubEditor(row.dataset.series, +row.dataset.idx);
+    return;
+  }
+  const sds = e.target.closest('[data-act="series-del-sub"]');
+  if(sds){
+    e.stopPropagation();
+    const row = sds.closest('.series-game-row');
+    const slug = row.dataset.series, idx = +row.dataset.idx;
+    const s = viewSeries(slug); if(!s) return;
+    if(!confirm('Remove this sub-entry?')) return;
+    const copy = pendingSeriesWrites.get(slug) || JSON.parse(JSON.stringify(s));
+    copy.order = (copy.order || []).slice();
+    copy.order.splice(idx, 1);
+    pendingSeriesWrites.set(slug, copy);
+    invalidateAllPanes(); updatePendingStrip(); renderContent();
+    toast('Removed sub-entry');
+    return;
+  }
   const seg = e.target.closest('[data-act="series-edit-game"]');
   if(seg){
     e.stopPropagation();
@@ -13086,7 +13110,7 @@ contentEl.addEventListener('dragstart', e => {
   const bsRow = e.target.closest('.series-game-row[data-bsides-slug]');
   if(bsRow && adminMode){ dragSrcBsidesRow = { slug: bsRow.dataset.bsidesSlug, idx: +bsRow.dataset.bsidesIdx }; e.dataTransfer.effectAllowed = 'move'; return; }
   const sRow = e.target.closest('.series-game-row[draggable="true"]');
-  if(sRow){ dragSrcRow = { slug: sRow.dataset.series, id: sRow.dataset.id }; e.dataTransfer.effectAllowed = 'move'; return; }
+  if(sRow){ dragSrcRow = { slug: sRow.dataset.series, id: sRow.dataset.id, idx: +sRow.dataset.idx }; e.dataTransfer.effectAllowed = 'move'; return; }
   const bBlock = e.target.closest('.series-block[data-bsides-slug][draggable="true"]');
   if(bBlock){ dragSrcBsides = bBlock.dataset.bsidesSlug; e.dataTransfer.effectAllowed = 'move'; return; }
   const block = e.target.closest('.series-block[draggable="true"]');
@@ -13108,7 +13132,7 @@ contentEl.addEventListener('dragover', e => {
   const bsRow = e.target.closest('.series-game-row[data-bsides-slug]');
   if(bsRow && dragSrcBsidesRow && bsRow.dataset.bsidesSlug === dragSrcBsidesRow.slug){ e.preventDefault(); bsRow.classList.add('drag-over'); return; }
   const sRow = e.target.closest('.series-game-row[data-series]');
-  if(sRow && dragSrcRow && sRow.dataset.series === dragSrcRow.slug && sRow.dataset.id !== dragSrcRow.id){ e.preventDefault(); sRow.classList.add('drag-over'); return; }
+  if(sRow && dragSrcRow && sRow.dataset.series === dragSrcRow.slug && +sRow.dataset.idx !== dragSrcRow.idx){ e.preventDefault(); sRow.classList.add('drag-over'); return; }
   const draggable = e.target.closest('.card, .beaten-row');
   if(!draggable || !dragSrcId) return;
   if(draggable.dataset.id === dragSrcId) return;
@@ -13203,18 +13227,16 @@ contentEl.addEventListener('drop', e => {
     e.preventDefault();
     sRow.classList.remove('drag-over');
     const targetSlug = sRow.dataset.series;
-    const targetId = sRow.dataset.id;
+    const targetIdx = +sRow.dataset.idx;
     if(targetSlug !== dragSrcRow.slug) { dragSrcRow = null; return; }
-    if(targetId === dragSrcRow.id) { dragSrcRow = null; return; }
+    if(targetIdx === dragSrcRow.idx) { dragSrcRow = null; return; }
     const s = viewSeries(targetSlug);
     if(!s){ dragSrcRow = null; return; }
     const copy = pendingSeriesWrites.get(targetSlug) || JSON.parse(JSON.stringify(s));
     const order = (copy.order || []).slice();
-    const fromIdx = order.indexOf(dragSrcRow.id);
-    const toIdx = order.indexOf(targetId);
-    if(fromIdx < 0 || toIdx < 0){ dragSrcRow = null; return; }
-    order.splice(fromIdx, 1);
-    order.splice(toIdx, 0, dragSrcRow.id);
+    if(dragSrcRow.idx < 0 || dragSrcRow.idx >= order.length || targetIdx < 0 || targetIdx >= order.length){ dragSrcRow = null; return; }
+    const [movedRow] = order.splice(dragSrcRow.idx, 1);
+    order.splice(targetIdx, 0, movedRow);
     copy.order = order;
     pendingSeriesWrites.set(targetSlug, copy);
     invalidateAllPanes();
