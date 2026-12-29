@@ -839,6 +839,7 @@
   .random-overlay.open{display:flex;}
   .random-pages{display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;padding:.85rem 1.5rem .35rem;position:relative;z-index:12;transition:opacity .25s ease;}
   .random-pages.locked{pointer-events:none;opacity:.4;}
+  .random-filter-badge{font-family:var(--font-head);font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:.55rem .8rem;border:1px solid var(--gold-line);border-radius:8px;color:var(--gold);background:var(--gold-soft);white-space:nowrap;align-self:center;}
   .random-pages .list-cb{font-size:.78rem;padding:.6rem .9rem;gap:.55rem;border-radius:8px;}
   .random-pages .list-cb .box{width:15px;height:15px;border-radius:4px;font-size:.82rem;}
   .random-stage{flex:1;display:flex;flex-direction:column;overflow:hidden;position:relative;min-height:0;}
@@ -866,7 +867,7 @@
   .calendar-pages .list-cb{font-size:.78rem;padding:.6rem .9rem;gap:.55rem;border-radius:8px;}
   .calendar-pages .list-cb .box{width:15px;height:15px;border-radius:4px;font-size:.82rem;}
   .calendar-stage{flex:1;overflow-y:auto;overflow-x:hidden;display:flex;align-items:center;justify-content:center;padding:.5rem 1.5rem 1rem;min-height:0;}
-  .cal-outer{position:relative;width:100%;max-width:1180px;margin:0 auto;padding:0 100px;}
+  .cal-outer{position:relative;width:100%;max-width:1180px;margin:auto;padding:0 100px;}
   .cal-arrow{position:absolute;top:50%;transform:translateY(-50%);width:90px;height:280px;background:transparent;border:0;padding:0;cursor:pointer;color:var(--cal-bright);display:flex;align-items:center;justify-content:center;transition:color .2s ease, opacity .2s ease;opacity:.55;}
   .cal-arrow#calPrev{left:0;}
   .cal-arrow#calNext{right:0;}
@@ -2131,6 +2132,7 @@ async function libretroEnsureTree(repo){
     }
     if(!res.ok) throw new Error('Libretro HTTP ' + res.status);
     const data = await res.json();
+    if(data.truncated) toast('Libretro list truncated — some images may be missing', 'bad');
     const list = [];
     for(const t of (data.tree || [])){
       if(t.type !== 'blob') continue;
@@ -2890,15 +2892,17 @@ function showTokenPrompt(){
         <button type="button" class="btn primary" id="token-verify">Verify &amp; Save</button>
       </div>
     </div>`;
+  const tokSession = (tokenSlot._sessionId = (tokenSlot._sessionId || 0) + 1);
   tokenBackdrop.classList.add('open');
   refreshScrollJumpVisibility();
-  setTimeout(() => tokenSlot.querySelector('#token-input').focus(), 50);
+  setTimeout(() => { if(tokenSlot._sessionId === tokSession) tokenSlot.querySelector('#token-input')?.focus(); }, 50);
   tokenSlot.querySelector('#token-verify').onclick = async () => {
-    const t = tokenSlot.querySelector('#token-input').value.trim();
+    const t = tokenSlot.querySelector('#token-input')?.value.trim() || '';
     if(!t){ toast('Paste a token first', 'bad'); return; }
     const btn = tokenSlot.querySelector('#token-verify');
     btn.disabled = true; btn.textContent = 'Checking…';
     const r = await verifyToken(t);
+    if(tokenSlot._sessionId !== tokSession || !tokenBackdrop.classList.contains('open')) return;
     if(r.ok){ setToken(t); closeTokenPrompt(); enterAdmin(); toast('Signed in as ' + r.login); }
     else { toast(r.err, 'bad'); btn.disabled = false; btn.textContent = 'Verify & Save'; }
   };
@@ -2906,7 +2910,7 @@ function showTokenPrompt(){
     if(e.key === 'Enter') tokenSlot.querySelector('#token-verify').click();
   });
 }
-function closeTokenPrompt(){ tokenBackdrop.classList.remove('open'); tokenSlot.innerHTML = ''; refreshScrollJumpVisibility(); }
+function closeTokenPrompt(){ tokenSlot._sessionId = (tokenSlot._sessionId || 0) + 1; tokenBackdrop.classList.remove('open'); tokenSlot.innerHTML = ''; refreshScrollJumpVisibility(); }
 function enterAdmin(){ adminMode = true; bodyEl.classList.add('admin-on'); adminToggleLabel.textContent = 'Exit Admin'; updatePendingStrip(); invalidateAllPanes(); renderContent(); }
 function exitAdmin(){ adminMode = false; voidMode = false; bodyEl.classList.remove('admin-on'); adminToggleLabel.textContent = 'Admin'; toolsBtn.classList.remove('void-on'); invalidateAllPanes(); updatePendingStrip(); renderContent(); }
 async function bootAdminFlow(){
@@ -3475,6 +3479,15 @@ function openPendingModal(){
     else if(key.startsWith('series:')){
       const slug = key.slice(7);
       pendingSeriesWrites.delete(slug);
+      if(!MANIFEST.series[slug]){
+        for(const [gid, gw] of pendingGameWrites){
+          if(gw && gw.series === slug){
+            gw.series = null;
+            const orig = MANIFEST.games[gid];
+            if(orig && jsonEqual(orig, gw)) pendingGameWrites.delete(gid);
+          }
+        }
+      }
       if(pendingSeriesOrder && !(MANIFEST.series_order || []).includes(slug)){
         pendingSeriesOrder = pendingSeriesOrder.filter(s => s !== slug);
         if(pendingSeriesOrder.length === 0) pendingSeriesOrder = null;
@@ -3660,7 +3673,9 @@ async function downloadSelectedVideos(){
   const cbs = [...host.querySelectorAll('.video-cb:checked')].filter(cb => !cb.disabled);
   if(!cbs.length){ toast('Select at least one', 'bad'); return; }
   const dlToken = videoScanToken;
+  const scanBtn = toolsSlot.querySelector('#video-scan');
   dlBtn.disabled = true;
+  if(scanBtn) scanBtn.disabled = true;
   let ok = 0, fail = 0;
   for(let i = 0; i < cbs.length; i++){
     if(dlToken !== videoScanToken) break;
@@ -3687,6 +3702,7 @@ async function downloadSelectedVideos(){
     await new Promise(r => setTimeout(r, 400));
   }
   dlBtn.disabled = false;
+  if(scanBtn) scanBtn.disabled = false;
   dlBtn.textContent = 'Download selected';
   toast('Downloaded ' + ok + (fail ? ' · ' + fail + ' failed' : ''), fail ? 'bad' : 'ok');
 }
@@ -4561,6 +4577,9 @@ function renderPatcherState(){
     if(p === MANIFEST_FILE){
       warn.style.display = '';
       warn.textContent = 'Warning: patching data/manifest.json directly can desync it from games/*.json and data/lists/*.json.';
+    } else if(/^games\/[^/]+\.json$|^data\/lists\/[^/]+\.json$|^data\/series\/[^/]+\.json$|^data\/series_order\.json$/.test(p)){
+      warn.style.display = '';
+      warn.textContent = 'Warning: patching "' + p + '" directly can desync it from data/manifest.json until the next commit.';
     } else {
       warn.style.display = 'none';
     }
@@ -4655,6 +4674,13 @@ function bindPatcherTab(){
     try{
       if(pendingFileWrites.has(ps.path)) throw new Error('Commit or discard pending edits to "' + ps.path + '" before patching it directly.');
       if(ps.path === MANIFEST_FILE && totalPendingCount() > 0) throw new Error('Commit or discard pending changes before patching manifest.json directly.');
+      if(ps.path === 'data/series_order.json' && pendingSeriesOrder) throw new Error('Commit or discard pending series reorder before patching series_order.json directly.');
+      const gm = /^games\/(.+)\.json$/.exec(ps.path);
+      if(gm && (pendingGameWrites.has(gm[1]) || pendingGameDeletes.has(gm[1]))) throw new Error('Commit or discard pending edits to game "' + gm[1] + '" before patching it directly.');
+      const lm = /^data\/lists\/(.+)\.json$/.exec(ps.path);
+      if(lm && pendingListWrites.has(lm[1])) throw new Error('Commit or discard pending edits to list "' + lm[1] + '" before patching it directly.');
+      const sm = /^data\/series\/(.+)\.json$/.exec(ps.path);
+      if(sm && (pendingSeriesWrites.has(sm[1]) || pendingSeriesDeletes.has(sm[1]))) throw new Error('Commit or discard pending edits to series "' + sm[1] + '" before patching it directly.');
       const curSha = await ghGetHeadSha();
       if(curSha !== ps.baseSha) throw new Error('Branch changed on GitHub since Check — run Check again.');
       const baseTree = await ghGetCommitTree(curSha);
@@ -5314,9 +5340,9 @@ function updTargetKeys(it){
   const ds = updDepotStatus(it);
   const depotSizeWant = !!((updState.filters.has('depotMismatch') && ds.mismatch) || (updState.filters.has('depotDlc') && ds.hasPlusDlc));
   if(updState.onlyFilteredFields && updState.filters.size){
-    return UPD_FIELDS.filter(([k]) => ((k === 'size' && depotSizeWant) || updState.filters.has(k)) && ((k === 'size' && depotSizeWant) || updIsMissingField(it, k) || (it.draft[k] || '') !== (it.cur[k] || '')));
+    return UPD_FIELDS.filter(([k]) => ((k === 'size' && depotSizeWant) || updState.filters.has(k)) && ((k === 'size' && depotSizeWant) || updIsMissingField(it, k) || String(it.draft[k] || '').trim() !== String(it.cur[k] || '').trim()));
   }
-  return UPD_FIELDS.filter(([k]) => (k === 'size' && depotSizeWant) || updIsMissingField(it, k) || (it.draft[k] || '') !== (it.cur[k] || ''));
+  return UPD_FIELDS.filter(([k]) => (k === 'size' && depotSizeWant) || updIsMissingField(it, k) || String(it.draft[k] || '').trim() !== String(it.cur[k] || '').trim());
 }
 function updVisibleFields(it){
   return updTargetKeys(it);
@@ -5384,7 +5410,7 @@ function updPillsHTML(it, k){
   }).join('')}</div>`;
 }
 function updFieldHTML(it, k, label){
-  const cur = it.cur[k] || '', val = it.draft[k] || '', ch = val !== cur;
+  const cur = it.cur[k] || '', val = it.draft[k] || '', ch = val.trim() !== cur.trim();
   return `<div class="upd-frow${ch ? ' changed' : ''}">
     <div class="upd-flbl"><span>${esc(label)}</span><span class="cur" title="${esc(cur)}">${cur ? 'Cur: ' + esc(cur) : 'Missing'}</span></div>
     <div class="upd-finp">
@@ -5414,13 +5440,13 @@ function updDlcRowHTML(it){
   const curDlcs = (g && Array.isArray(g.dlc)) ? g.dlc : [];
   const mainCnt = Array.isArray(it.dlcFound) ? it.dlcFound.filter(x => !x.dim).length : 0;
   const dimCnt = Array.isArray(it.dlcFound) ? it.dlcFound.filter(x => x.dim).length : 0;
-  const statusHTML = it.dlcErr
-    ? `<div style="color:var(--red);font-size:.78rem;">Error: ${esc(it.dlcErr)}</div>`
-    : (it.dlcChecked
-        ? (it.dlcFound && it.dlcFound.length
-            ? `<div style="font-size:.8rem;color:#e6ebf2;"><b style="color:var(--green)">${mainCnt}</b> likely / ${dimCnt} other</div>`
-            : `<div style="color:var(--muted);font-size:.78rem;">No DLCs found</div>`)
-        : `<div style="color:var(--muted);font-size:.78rem;">Not checked yet</div>`);
+  const countHTML = it.dlcChecked
+    ? (it.dlcFound && it.dlcFound.length
+        ? `<div style="font-size:.8rem;color:#e6ebf2;"><b style="color:var(--green)">${mainCnt}</b> likely / ${dimCnt} other</div>`
+        : `<div style="color:var(--muted);font-size:.78rem;">No DLCs found</div>`)
+    : (!it.dlcErr ? `<div style="color:var(--muted);font-size:.78rem;">Not checked yet</div>` : '');
+  const errHTML = it.dlcErr ? `<div style="color:var(--red);font-size:.74rem;${countHTML ? 'margin-top:.2rem;' : ''}">Error: ${esc(it.dlcErr)}</div>` : '';
+  const statusHTML = countHTML + errHTML;
   return `<tr data-utr="${esc(it.id)}">
     <td>
       <div class="upd-gname">${esc(it.name)}</div>
@@ -6101,7 +6127,7 @@ function renderUpdaterTab(opts){
         if(it){
           it.draft[k] = t.value;
           const frow = t.closest('.upd-frow');
-          const ch = (it.draft[k] || '') !== (it.cur[k] || '');
+          const ch = String(it.draft[k] || '').trim() !== String(it.cur[k] || '').trim();
           t.classList.toggle('dirty', ch);
           if(frow){
             frow.classList.toggle('changed', ch);
@@ -7049,7 +7075,10 @@ function pcgwParseDateStr(raw){
     return String(mdy[2]).padStart(2,'0') + '.' + String(REL_MONTHS[mdy[1].toLowerCase()]).padStart(2,'0') + '.' + mdy[3];
   }
   const ym = /^(\d{4})-(\d{2})$/.exec(s);
-  if(ym) return ym[1];
+  if(ym){
+    const mn = ['','January','February','March','April','May','June','July','August','September','October','November','December'][+ym[2]] || '';
+    return mn ? (mn + ' ' + ym[1]) : ym[1];
+  }
   const monY = /\b([A-Za-z]+)\s*,?\s*(19\d{2}|20\d{2}|2100)\b/.exec(s);
   if(monY && REL_MONTHS[monY[1].toLowerCase()]) return monY[1] + ' ' + monY[2];
   const qY = /\bQ([1-4])\s*[-/]?\s*(19\d{2}|20\d{2}|2100)\b/i.exec(s);
@@ -7592,13 +7621,11 @@ function showIgdbPicker(hits, onPick){
     igdbPickerClose(hits[+btn.dataset.idx]);
   });
 }
-pickerBackdrop.addEventListener('click', e => {
-  if(e.target === pickerBackdrop){
-    if(igdbPickerClose){ igdbPickerClose(null); return; }
-    pickerBackdrop.classList.remove('open');
-    pickerSlot.innerHTML = '';
-    refreshScrollJumpVisibility();
-  }
+bindSafeBackdrop(pickerBackdrop, () => {
+  if(igdbPickerClose){ igdbPickerClose(null); return; }
+  pickerBackdrop.classList.remove('open');
+  pickerSlot.innerHTML = '';
+  refreshScrollJumpVisibility();
 });
 function ensureEditorHltbLink(url){
   if(!url || !/^https?:\/\//i.test(url)) return;
@@ -8505,7 +8532,6 @@ function seriesBlockHTML(slug){
   const s = viewSeries(slug);
   if(!s) return '';
   const disp = s.display || {};
-  const games = (s.order || []).map(viewGame).filter(Boolean);
   const totals = seriesTotals(slug);
   const pcls = pendingSeriesDeletes.has(slug) ? ' pending-del' : (pendingSeriesWrites.has(slug) ? ' pending' : '');
   const adminCorner = adminMode ? `
@@ -9527,6 +9553,7 @@ function openEditor(g, opts){
                 <div class="field">
                   <label>Alt names (comma-separated)</label>
                   <input type="text" id="f-alt" value="${esc((draft.alt_names||[]).join(', '))}">
+                  <div class="pills" data-field="alt"></div>
                 </div>
                 <div class="field span-2">
                   <div class="matches-box empty" id="matches-box"></div>
@@ -9779,7 +9806,9 @@ function openEditor(g, opts){
     if(exists){
       titleText = isNew ? `ID already exists — pick it to ADD TO LIST instead` : `ID already exists — change the ID to something unique`;
     } else {
-      titleText = `Similar games found — pick one to add to a list, or keep typing`;
+      titleText = isNew
+        ? `Similar games found — pick one to add to a list, or keep typing`
+        : `Similar games exist in the library`;
     }
     matchesBox.classList.remove('empty');
     matchesBox.innerHTML = `
@@ -10256,7 +10285,7 @@ function openEditor(g, opts){
       const data = await res.json();
       if(data && data.error) throw new Error(data.error);
       if(closed) return;
-      depots = Array.isArray(data.depots) ? data.depots : [];
+      depots = (Array.isArray(data.depots) ? data.depots : []).map(d => ({ ...d, id: String(d.id) }));
       depots.filter(d => !d.skipped && !d.isDlc).forEach(d => checked.add(d.id));
       subEl.textContent = (data.name ? data.name + ' · ' : '') + depots.length + ' depots';
       render();
@@ -11224,6 +11253,20 @@ function renderVariantPills(results){
     }
     pillsHost.innerHTML = romSizeHtml + groupedTextPills(pairs, destField);
   }
+  const altHost = modalSlot.querySelector('.pills[data-field="alt"]');
+  if(altHost){
+    const wikiAlts = (results.wiki && Array.isArray(results.wiki.altNames)) ? results.wiki.altNames : [];
+    const seenAlt = new Set();
+    const altItems = [];
+    for(const a of wikiAlts){
+      const clean = String(a || '').trim();
+      const k = clean.toLowerCase();
+      if(!clean || seenAlt.has(k)) continue;
+      seenAlt.add(k);
+      altItems.push(clean);
+    }
+    altHost.innerHTML = altItems.map(a => `<button type="button" class="pill src-wiki" data-field="alt" data-value="${esc(a)}"><span class="p-src">wiki</span>${esc(a)}</button>`).join('');
+  }
   const hltbHost = modalSlot.querySelector('.pills[data-field="hltb"]');
   if(hltbHost){
     const pairs = [];
@@ -11353,6 +11396,18 @@ function attachPillHandlers(){
       return;
     }
     const value = pill.dataset.value || '';
+    if(field === 'alt'){
+      const altInp = modalSlot.querySelector('#f-alt');
+      if(!altInp) return;
+      const cur = altInp.value.split(',').map(s => s.trim()).filter(Boolean);
+      if(!cur.some(x => x.toLowerCase() === value.toLowerCase())){
+        cur.push(value);
+        altInp.value = cur.join(', ');
+        altInp.dispatchEvent(new Event('input', { bubbles: true }));
+        toast('Alt name added');
+      }
+      return;
+    }
     if(field === 'hltb'){
       const parts = hltbToParts(value);
       const numericRadio = modalSlot.querySelector('#f-hltb-type input[value="numeric"]');
@@ -12157,7 +12212,9 @@ function openBsidesHeaderModal(slug){
 function openBsidesMovieEditor(slug, idx){
   const block = viewBsides(slug);
   if(!block) return;
-  const entry = (idx != null && block.entries && block.entries[idx]) ? block.entries[idx] : null;
+  const rawEntry = (idx != null && block.entries && block.entries[idx]) ? block.entries[idx] : null;
+  if(rawEntry && rawEntry.type !== 'movie'){ toast('Entry is not a movie — refresh and retry', 'bad'); return; }
+  const entry = rawEntry;
   const isNew = !entry;
   const e = entry || { type:'movie', name:'', year:'', quality:'', runtime:'', series_status:null, note:'' };
   const statusVal = e.series_status || '';
@@ -12934,6 +12991,7 @@ document.addEventListener('keydown', e => {
   if(e.key !== 'Escape') return;
   if(gtgOverlay.classList.contains('open')){ e.stopImmediatePropagation(); e.preventDefault(); closeGTG(); return; }
   if(driftOverlay.classList.contains('open')){ e.stopImmediatePropagation(); e.preventDefault(); closeDRIFT(); return; }
+  if(tokenBackdrop.classList.contains('open')){ closeTokenPrompt(); return; }
   if(logopickerBackdrop.classList.contains('open')){ closeLogoPicker(); return; }
   if(pickerBackdrop.classList.contains('open')){
     if(igdbPickerClose){ igdbPickerClose(null); } else { pickerBackdrop.classList.remove('open'); pickerSlot.innerHTML = ''; }
@@ -12950,7 +13008,6 @@ document.addEventListener('keydown', e => {
   if(seriesBackdrop.classList.contains('open')){ closeSeriesHeaderModal(); return; }
   if(toolsBackdrop.classList.contains('open')){ closeToolsModal(); return; }
   if(pendingBackdrop.classList.contains('open')){ closePendingModal(); return; }
-  if(tokenBackdrop.classList.contains('open')){ closeTokenPrompt(); return; }
   closeAllDropdowns();
 }, { capture: true });
 document.addEventListener('keydown', e => {
@@ -13385,7 +13442,8 @@ contentEl.addEventListener('drop', e => {
     if(fromIdx < 0 || toIdx < 0){ dragSrcSeries = null; return; }
     order.splice(fromIdx, 1);
     order.splice(toIdx, 0, dragSrcSeries);
-    pendingSeriesOrder = order;
+    if(jsonEqual(MANIFEST.series_order || [], order)) pendingSeriesOrder = null;
+    else pendingSeriesOrder = order;
     invalidateAllPanes();
     updatePendingStrip();
     renderContent();
@@ -13429,7 +13487,8 @@ contentEl.addEventListener('drop', e => {
     const [movedRow] = order.splice(dragSrcRow.idx, 1);
     order.splice(targetIdx, 0, movedRow);
     copy.order = order;
-    pendingSeriesWrites.set(targetSlug, copy);
+    if(MANIFEST.series[targetSlug] && jsonEqual(MANIFEST.series[targetSlug], copy)) pendingSeriesWrites.delete(targetSlug);
+    else pendingSeriesWrites.set(targetSlug, copy);
     invalidateAllPanes();
     updatePendingStrip();
     renderContent();
@@ -13474,7 +13533,8 @@ contentEl.addEventListener('drop', e => {
   if(fromIdx < 0 || toIdx < 0) return;
   list.splice(fromIdx, 1);
   list.splice(toIdx, 0, dragSrcId);
-  pendingListWrites.set(tab, list);
+  if(jsonEqual(MANIFEST.lists[tab] || [], list)) pendingListWrites.delete(tab);
+  else pendingListWrites.set(tab, list);
   updatePendingStrip();
   invalidateAllPanes();
   renderContent();
@@ -14273,7 +14333,7 @@ scrollDownBtn.addEventListener('click', scrollToBottomFully);
 scrollUpBtn.addEventListener('click', () => { window.scrollTo({ top: 0, behavior: 'smooth' }); });
 updateScrollButtons();
 window.addEventListener('beforeunload', e => {
-  if(totalPendingCount() > 0){ e.preventDefault(); e.returnValue = ''; return ''; }
+  if(totalPendingCount() > 0 || editorDrafts.size > 0 || !!modalSlot._editorKey){ e.preventDefault(); e.returnValue = ''; return ''; }
 });
 document.getElementById('guessBtn').addEventListener('click', openGTG);
 document.getElementById('driftBtn').addEventListener('click', openDRIFT);
