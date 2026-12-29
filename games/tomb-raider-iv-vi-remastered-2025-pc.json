@@ -1,0 +1,43 @@
+{
+  "id": "tomb-raider-iv-vi-remastered-2025-pc",
+  "name": "Tomb Raider IV-VI Remastered",
+  "platform": "PC",
+  "size": "11 GB",
+  "hltb": "Main: 35, +Extra: 50",
+  "dev": "Core Design, Aspyr",
+  "pub": "Aspyr",
+  "notes": "",
+  "release": "14.02.2025",
+  "ea_release": "",
+  "screenshot": "images/screenshots/tomb-raider-iv-vi-remastered-2025-pc.jpg",
+  "logo": "images/logos/tomb-raider-iv-vi-remastered-2025-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2525380",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Tomb_Raider_IV%E2%80%93VI_Remastered",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/157979",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "tombraider",
+  "series_status": null,
+  "series_note": "Tomb Raider IV–VI Remastered."
+}

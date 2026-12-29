@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-29T17:16:56Z",
+  "updated": "2026-12-29T18:04:10Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -61138,9 +61138,52 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": null,
+      "series": "tombraider",
       "series_status": null,
-      "series_note": null
+      "series_note": "Tomb Raider I–III Remastered."
+    },
+    "tomb-raider-iv-vi-remastered-2025-pc": {
+      "id": "tomb-raider-iv-vi-remastered-2025-pc",
+      "name": "Tomb Raider IV-VI Remastered",
+      "platform": "PC",
+      "size": "11 GB",
+      "hltb": "Main: 35, +Extra: 50",
+      "dev": "Core Design, Aspyr",
+      "pub": "Aspyr",
+      "notes": "",
+      "release": "14.02.2025",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tomb-raider-iv-vi-remastered-2025-pc.jpg",
+      "logo": "images/logos/tomb-raider-iv-vi-remastered-2025-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/2525380",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Tomb_Raider_IV%E2%80%93VI_Remastered",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/157979",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "tombraider",
+      "series_status": null,
+      "series_note": "Tomb Raider IV–VI Remastered."
     }
   },
   "lists": {
@@ -63724,16 +63767,7 @@
       "name": "Tomb Raider",
       "logo": "images/series/tombraider.png",
       "order": [
-        {
-          "type": "sub",
-          "ref": "tomb-raider-i-iii-remastered-starring-lara-croft-2024-pc",
-          "name": "Tomb Raider _(Remastered)_",
-          "release": "1996 _*^(2024)^*_",
-          "platform": "",
-          "hltb": "Main: 15, +Extra: 18",
-          "status": null,
-          "note": "Tomb Raider I–III Remastered."
-        },
+        "tomb-raider-i-iii-remastered-starring-lara-croft-2024-pc",
         {
           "type": "sub",
           "ref": "tomb-raider-i-iii-remastered-starring-lara-croft-2024-pc",
@@ -63753,9 +63787,41 @@
           "hltb": "Main: 20, +Extra: 23",
           "status": null,
           "note": "Tomb Raider I–III Remastered."
+        },
+        "tomb-raider-iv-vi-remastered-2025-pc",
+        {
+          "type": "sub",
+          "ref": "tomb-raider-iv-vi-remastered-2025-pc",
+          "name": "Tomb Raider: Chronicles _(Remastered)_",
+          "release": "2000 *^_(2025)_^*",
+          "platform": "",
+          "hltb": "Main: 11, +Extra: 12",
+          "status": null,
+          "note": "Tomb Raider IV–VI Remastered."
+        },
+        {
+          "type": "sub",
+          "ref": "tomb-raider-iv-vi-remastered-2025-pc",
+          "name": "Tomb Raider: The Angel of Darkness _(Remastered)_",
+          "release": "2003 *^_(2025)_^*",
+          "platform": "",
+          "hltb": "Main: 14, +Extra: 17",
+          "status": null,
+          "note": "Tomb Raider IV–VI Remastered."
         }
       ],
-      "display": {}
+      "display": {
+        "tomb-raider-iv-vi-remastered-2025-pc": {
+          "display_name": "Tomb Raider: The Last Revelation _(Remastered)_",
+          "display_release": "1999 *^_(2025)_^*",
+          "display_hltb": "Main: 18, +Extra: 23"
+        },
+        "tomb-raider-i-iii-remastered-starring-lara-croft-2024-pc": {
+          "display_name": "Tomb Raider _(Remastered)_",
+          "display_release": "1996 *^_(2024)_^*",
+          "display_hltb": "Main: 15, +Extra: 18"
+        }
+      }
     }
   },
   "series_order": [

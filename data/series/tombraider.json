@@ -3,16 +3,7 @@
   "name": "Tomb Raider",
   "logo": "images/series/tombraider.png",
   "order": [
-    {
-      "type": "sub",
-      "ref": "tomb-raider-i-iii-remastered-starring-lara-croft-2024-pc",
-      "name": "Tomb Raider _(Remastered)_",
-      "release": "1996 _*^(2024)^*_",
-      "platform": "",
-      "hltb": "Main: 15, +Extra: 18",
-      "status": null,
-      "note": "Tomb Raider I–III Remastered."
-    },
+    "tomb-raider-i-iii-remastered-starring-lara-croft-2024-pc",
     {
       "type": "sub",
       "ref": "tomb-raider-i-iii-remastered-starring-lara-croft-2024-pc",
@@ -32,7 +23,39 @@
       "hltb": "Main: 20, +Extra: 23",
       "status": null,
       "note": "Tomb Raider I–III Remastered."
+    },
+    "tomb-raider-iv-vi-remastered-2025-pc",
+    {
+      "type": "sub",
+      "ref": "tomb-raider-iv-vi-remastered-2025-pc",
+      "name": "Tomb Raider: Chronicles _(Remastered)_",
+      "release": "2000 *^_(2025)_^*",
+      "platform": "",
+      "hltb": "Main: 11, +Extra: 12",
+      "status": null,
+      "note": "Tomb Raider IV–VI Remastered."
+    },
+    {
+      "type": "sub",
+      "ref": "tomb-raider-iv-vi-remastered-2025-pc",
+      "name": "Tomb Raider: The Angel of Darkness _(Remastered)_",
+      "release": "2003 *^_(2025)_^*",
+      "platform": "",
+      "hltb": "Main: 14, +Extra: 17",
+      "status": null,
+      "note": "Tomb Raider IV–VI Remastered."
     }
   ],
-  "display": {}
+  "display": {
+    "tomb-raider-iv-vi-remastered-2025-pc": {
+      "display_name": "Tomb Raider: The Last Revelation _(Remastered)_",
+      "display_release": "1999 *^_(2025)_^*",
+      "display_hltb": "Main: 18, +Extra: 23"
+    },
+    "tomb-raider-i-iii-remastered-starring-lara-croft-2024-pc": {
+      "display_name": "Tomb Raider _(Remastered)_",
+      "display_release": "1996 *^_(2024)_^*",
+      "display_hltb": "Main: 15, +Extra: 18"
+    }
+  }
 }
