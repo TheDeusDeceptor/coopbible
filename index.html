@@ -276,6 +276,32 @@
   .series-game-row .g-title-txt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;padding-right:.25em;}
   .fmt-btn{display:flex;align-items:center;gap:.45rem;width:100%;padding:.32rem .55rem;border:1px solid var(--border);border-radius:6px;background:rgba(255,255,255,.02);color:#cbd5e1;font-family:var(--font-body);font-size:.76rem;cursor:pointer;text-align:left;transition:all .14s ease;}
   .fmt-btn:hover{border-color:var(--accent-line);background:var(--accent-soft);color:#fff;}
+  .fmt-bar{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap;padding:.45rem .6rem;border:1px solid var(--border);border-radius:7px;background:rgba(255,255,255,.02);}
+  .fmt-bar-lbl{font-family:var(--font-head);font-size:.54rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-right:.15rem;}
+  .fmt-bar .fmt-btn{width:auto;padding:.24rem .55rem;font-size:.74rem;justify-content:center;}
+  .fmt-bar-hint{margin-left:auto;font-size:.66rem;color:var(--muted);white-space:nowrap;}
+  .sr-grid-2{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-bottom:.8rem;}
+  .sr-hltb-nums{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;}
+  .sr-num-field{display:flex;align-items:center;gap:.45rem;background:#0a0e15;border:1px solid var(--border);border-radius:7px;padding:.1rem .2rem .1rem .6rem;transition:border-color .18s ease,background .18s ease;}
+  .sr-num-field:focus-within{border-color:var(--accent-line);background:rgba(56,189,248,.04);}
+  .sr-num-field span{font-family:var(--font-head);font-size:.54rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);white-space:nowrap;}
+  .sr-num-field input{border:0 !important;background:transparent !important;padding:.48rem .4rem !important;min-width:0;}
+  .sr-lbl-hint{font-family:var(--font-body);font-weight:400;text-transform:none;letter-spacing:0;color:#64748b;font-size:.7rem;}
+  .ss-ref-wrap{position:relative;}
+  .ss-ref-chip{display:flex;align-items:center;gap:.5rem;margin-bottom:.4rem;padding:.38rem .55rem .38rem .7rem;border:1px solid var(--accent-line);background:var(--accent-soft);border-radius:7px;font-size:.82rem;color:#fff;}
+  .ss-ref-chip-txt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .ss-ref-chip-plat{color:var(--accent);font-family:var(--font-head);font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;margin-left:.35rem;}
+  .ss-ref-chip button{width:22px;height:22px;border-radius:5px;border:1px solid transparent;background:transparent;color:var(--muted);cursor:pointer;display:grid;place-items:center;font-size:.75rem;flex-shrink:0;}
+  .ss-ref-chip button:hover{color:var(--red);border-color:rgba(239,68,68,.45);background:rgba(239,68,68,.1);}
+  .ss-ref-drop{display:none;position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:25;max-height:220px;overflow-y:auto;background:#0c1017;border:1px solid var(--border);border-radius:8px;padding:.3rem;box-shadow:0 12px 32px rgba(0,0,0,.65);flex-direction:column;gap:.12rem;}
+  .ss-ref-drop.open{display:flex;}
+  .ss-ref-opt{display:flex;align-items:center;justify-content:space-between;gap:.6rem;width:100%;padding:.42rem .6rem;border:0;border-radius:6px;background:transparent;color:#dbe3ee;font-family:var(--font-body);font-size:.82rem;text-align:left;cursor:pointer;}
+  .ss-ref-opt:hover,.ss-ref-opt.on{background:var(--accent-soft);color:#fff;}
+  .ss-ref-opt > span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;}
+  .ss-ref-meta{font-family:var(--font-head);font-size:.58rem;letter-spacing:.06em;color:var(--muted);white-space:nowrap;flex-shrink:0;}
+  .ss-ref-empty{padding:.6rem .75rem;font-size:.78rem;color:var(--muted);text-align:center;}
+  .sr-head-sub{font-size:.78rem;color:var(--muted);font-weight:400;margin-left:.45rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  @media (max-width:540px){.sr-grid-2{grid-template-columns:1fr;}.fmt-bar-hint{margin-left:0;width:100%;}}
   .series-game-row .g-year,.series-game-row .g-platform{color:#d5dde8;font-family:var(--font-body);font-size:.84rem;font-weight:500;font-variant-numeric:tabular-nums;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
   .series-game-row .g-hltb{color:#cbd5e1;font-family:var(--font-body);font-size:.83rem;font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap;}
   .series-game-row .g-hltb .sep{color:var(--muted);font-weight:400;margin:0 .26em;font-size:.88em;}
@@ -3312,7 +3338,7 @@ function openPendingModal(){
       else if(next.length !== list.length) pendingListWrites.set(listId, next);
     }
     for(const [slug, s] of pendingSeriesWrites){
-      const nextOrder = (s.order || []).filter(x => hasLiveGame(x));
+      const nextOrder = (s.order || []).filter(x => typeof x !== 'string' || hasLiveGame(x));
       const origS = MANIFEST.series[slug];
       s.order = nextOrder;
       if(origS && jsonEqual(origS, s)) pendingSeriesWrites.delete(slug);
@@ -4253,6 +4279,12 @@ function scanSeriesIntegrity(){
     if(!s) continue;
     const order = s.order || [];
     for(const id of order){
+      if(id && typeof id === 'object' && id.type === 'sub'){
+        if(id.ref && (pendingGameDeletes.has(id.ref) || !viewGame(id.ref))){
+          issues.push({ kind: 'dangling', gameId: id.ref, name: id.name || id.ref, detail: `Series "${slug}" sub-entry references missing game "${id.ref}"` });
+        }
+        continue;
+      }
       if(!seenAcrossSeries.has(id)) seenAcrossSeries.set(id, []);
       seenAcrossSeries.get(id).push(slug);
       const g = pendingGameDeletes.has(id) ? null : viewGame(id);
@@ -4287,7 +4319,7 @@ function scanSeriesIntegrity(){
     const s = liveSeriesSlugs.has(g.series) ? viewSeries(g.series) : null;
     if(!s){
       issues.push({ kind: 'dangling', gameId: id, name: g.name || id, detail: `game.series = "${g.series}", which does not exist` });
-    } else if(!(s.order || []).includes(id)){
+    } else if(!(s.order || []).some(x => x === id || (x && typeof x === 'object' && x.ref === id))){
       issues.push({ kind: 'ghost', gameId: id, name: g.name || id, detail: `game.series = "${g.series}", but not in series order` });
     }
   }
@@ -11661,6 +11693,56 @@ function closeSeriesHeaderModal(){
 }
 bindSafeBackdrop(seriesBackdrop, closeSeriesHeaderModal);
 seriesSlot.addEventListener('click', e => { if(e.target.closest('[data-close]')) closeSeriesHeaderModal(); });
+function seriesFmtBarHTML(){
+  return `<div class="fmt-bar">
+    <span class="fmt-bar-lbl">Format</span>
+    <button type="button" class="fmt-btn" data-tok="*" title="Italic: *text*"><em>I</em></button>
+    <button type="button" class="fmt-btn" data-tok="**" title="Bold: **text**"><strong>B</strong></button>
+    <button type="button" class="fmt-btn" data-tok="~~" title="Strike: ~~text~~"><span class="fmt-strike">S</span></button>
+    <button type="button" class="fmt-btn" data-tok="^" title="Small: ^text^"><span class="fmt-small">sm</span></button>
+    <button type="button" class="fmt-btn" data-tok="_" title="Muted: _text_"><span class="fmt-muted">muted</span></button>
+    <span class="fmt-bar-hint">Adjacent identical notes merge</span>
+  </div>`;
+}
+function seriesHltbHTML(prefix, curVal, label, hint){
+  const hp = hltbToParts(curVal);
+  const isNum = hltbIsNumeric(curVal);
+  const hintHTML = hint ? ` <span class="sr-lbl-hint">(${esc(hint)})</span>` : '';
+  return `<div class="field" style="margin-bottom:.8rem">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:.5rem;">
+      <label style="margin:0">${esc(label)}${hintHTML}</label>
+      <div class="radio-row" id="${prefix}-hltb-type" style="margin:0">
+        <label><input type="radio" name="${prefix}hltb" value="numeric" ${isNum?'checked':''}> Numbers</label>
+        <label><input type="radio" name="${prefix}hltb" value="text" ${!isNum?'checked':''}> Text</label>
+      </div>
+    </div>
+    <div id="${prefix}-hltb-num" class="sr-hltb-nums" style="${isNum?'':'display:none'}">
+      <div class="sr-num-field"><span>Main</span><input type="number" id="${prefix}-hltb-main" value="${isNum ? esc(hp.main) : ''}" min="0" max="9999" step="any"></div>
+      <div class="sr-num-field"><span>+Extra</span><input type="number" id="${prefix}-hltb-extra" value="${isNum ? esc(hp.extra) : ''}" min="0" max="9999" step="any"></div>
+    </div>
+    <div id="${prefix}-hltb-txt" style="${isNum?'display:none':''}">
+      <input type="text" id="${prefix}-hltb-raw" value="${!isNum ? esc(curVal||'') : ''}" maxlength="60">
+    </div>
+  </div>`;
+}
+function bindSeriesHltb(host, prefix){
+  const typeEl = host.querySelector(`#${prefix}-hltb-type`);
+  if(!typeEl) return;
+  typeEl.addEventListener('change', e => {
+    const v = e.target.value;
+    host.querySelector(`#${prefix}-hltb-num`).style.display = v === 'numeric' ? '' : 'none';
+    host.querySelector(`#${prefix}-hltb-txt`).style.display = v === 'numeric' ? 'none' : '';
+  });
+}
+function readSeriesHltb(host, prefix){
+  const checked = host.querySelector(`#${prefix}-hltb-type input:checked`);
+  const mode = checked ? checked.value : 'numeric';
+  if(mode === 'numeric'){
+    const raw = partsToHltb(host.querySelector(`#${prefix}-hltb-main`).value, host.querySelector(`#${prefix}-hltb-extra`).value);
+    return raw === '—' ? '' : raw;
+  }
+  return (host.querySelector(`#${prefix}-hltb-raw`).value || '').trim();
+}
 function openSeriesSubEditor(slug, idx){
   const s = viewSeries(slug);
   if(!s) return;
@@ -11668,24 +11750,28 @@ function openSeriesSubEditor(slug, idx){
   const isNew = !existing;
   const e = existing || { type:'sub', ref:'', name:'', release:'', platform:'', hltb:'', status:null, note:'' };
   const allIds = new Set([...Object.keys(MANIFEST.games), ...pendingGameWrites.keys()]);
-  const refOpts = [...allIds].filter(id => !pendingGameDeletes.has(id)).map(viewGame).filter(Boolean).sort((a,b) => NAME_COLLATOR.compare(a.name||'', b.name||''));
+  const allGames = [...allIds].filter(id => !pendingGameDeletes.has(id)).map(viewGame).filter(Boolean).sort((a,b) => NAME_COLLATOR.compare(a.name||'', b.name||''));
+  const seriesRefIds = new Set((s.order || []).filter(x => typeof x === 'string'));
+  let selectedRef = e.ref || '';
   seriesSlot.innerHTML = `
-    <div class="series-header-modal" style="max-width:540px;max-height:92vh;overflow-y:auto">
+    <div class="series-header-modal" style="max-width:560px;max-height:92vh;overflow-y:auto">
       <button class="modal-close" data-close>✕</button>
-      <h2>${isNew ? 'Add Series Sub-Entry' : 'Edit Series Sub-Entry'}</h2>
-      <p style="font-size:.82rem;color:var(--muted);margin-bottom:1rem">For collection releases (e.g. Tomb Raider I–III Remastered). Links to one game record while keeping its own Series row &amp; HLTB.</p>
+      <h2 style="margin-bottom:1rem">${isNew ? 'Add Sub-Entry' : 'Edit Sub-Entry'}</h2>
       <div class="form-section" style="padding-top:0;border-top:0">
         <div class="field" style="margin-bottom:.8rem">
-          <label>Linked game (opens its modal on click)</label>
-          <select id="ss-ref">
-            <option value="">— None —</option>
-            ${refOpts.map(g => `<option value="${esc(g.id)}" ${g.id === e.ref ? 'selected' : ''}>${esc(g.name || g.id)} (${esc(g.platform || '?')})</option>`).join('')}
-          </select>
+          <label>Linked game</label>
+          <div class="ss-ref-wrap">
+            <div class="ss-ref-chip" id="ss-ref-chip" style="display:none"></div>
+            <input type="search" id="ss-ref-q" placeholder="Search game to link…" autocomplete="off" spellcheck="false">
+            <div class="ss-ref-drop" id="ss-ref-drop"></div>
+          </div>
         </div>
-        <div class="field" style="margin-bottom:.8rem"><label>Name</label><input type="text" id="ss-name" value="${esc(e.name||'')}" placeholder="Tomb Raider *(Remastered)*"></div>
-        <div class="field" style="margin-bottom:.8rem"><label>Release</label><input type="text" id="ss-release" value="${esc(e.release||'')}" placeholder="1996 ^(2024)^"></div>
-        <div class="field" style="margin-bottom:.8rem"><label>Platform</label><input type="text" id="ss-platform" value="${esc(e.platform||'')}" placeholder="PC"></div>
-        <div class="field" style="margin-bottom:.8rem"><label>HLTB (series total uses this)</label><input type="text" id="ss-hltb" value="${esc(e.hltb||'')}" placeholder="Main: 15, +Extra: 18"></div>
+        <div class="field" style="margin-bottom:.8rem"><label>Name</label><input type="text" id="ss-name" value="${esc(e.name||'')}"></div>
+        <div class="sr-grid-2">
+          <div class="field"><label>Release</label><input type="text" id="ss-release" value="${esc(e.release||'')}"></div>
+          <div class="field"><label>Platform</label><input type="text" id="ss-platform" value="${esc(e.platform||'')}"></div>
+        </div>
+        ${seriesHltbHTML('ss', e.hltb || '', 'HLTB', 'hrs')}
         <div class="field" style="margin-bottom:.8rem"><label>Series note</label><input type="text" id="ss-note" value="${esc(e.note||'')}"></div>
         <div class="field" style="margin-bottom:.8rem">
           <label>Status</label>
@@ -11694,14 +11780,51 @@ function openSeriesSubEditor(slug, idx){
             <button type="button" class="status-btn ${e.status==='rerun'?'on rerun':''}" data-status="rerun">Rerun</button>
           </div>
         </div>
+        ${seriesFmtBarHTML()}
       </div>
-      <div class="token-actions" style="margin-top:1.2rem">
+      <div class="token-actions" style="margin-top:1.1rem">
         <button type="button" class="btn" data-close>Cancel</button>
         <button type="button" class="btn primary" id="ss-save">${isNew ? 'Add' : 'Save'}</button>
       </div>
     </div>`;
   seriesBackdrop.classList.add('open');
   refreshScrollJumpVisibility();
+  bindSeriesHltb(seriesSlot, 'ss');
+  bindFormatButtons(seriesSlot, '#ss-note');
+  const refChipEl = seriesSlot.querySelector('#ss-ref-chip');
+  const refQEl = seriesSlot.querySelector('#ss-ref-q');
+  const refDropEl = seriesSlot.querySelector('#ss-ref-drop');
+  const renderRefChip = () => {
+    const rg = selectedRef ? viewGame(selectedRef) : null;
+    if(!rg){ refChipEl.innerHTML = ''; refChipEl.style.display = 'none'; return; }
+    refChipEl.style.display = '';
+    refChipEl.innerHTML = `<span class="ss-ref-chip-txt">${esc(rg.name || rg.id)}<span class="ss-ref-chip-plat">${esc(rg.platform || '')}</span></span><button type="button" id="ss-ref-clear" title="Unlink">✕</button>`;
+    refChipEl.querySelector('#ss-ref-clear').onclick = () => { selectedRef = ''; renderRefChip(); };
+  };
+  const renderRefDrop = () => {
+    const q = deburr(refQEl.value || '').toLowerCase().trim();
+    const hits = q
+      ? allGames.filter(g => deburr(g.name || '').toLowerCase().includes(q) || deburr(g.id || '').toLowerCase().includes(q) || (Array.isArray(g.alt_names) && g.alt_names.some(a => deburr(a).toLowerCase().includes(q)))).slice(0, 25)
+      : allGames.filter(g => seriesRefIds.has(g.id)).concat(allGames.filter(g => !seriesRefIds.has(g.id))).slice(0, 20);
+    refDropEl.innerHTML = hits.length
+      ? hits.map(g => `<button type="button" class="ss-ref-opt${g.id === selectedRef ? ' on' : ''}" data-gid="${esc(g.id)}"><span>${esc(g.name || g.id)}</span><span class="ss-ref-meta">${esc(extractYear(g.release || g.ea_release))}${g.platform ? ' · ' + esc(g.platform) : ''}</span></button>`).join('')
+      : '<div class="ss-ref-empty">No matching games</div>';
+    refDropEl.classList.add('open');
+  };
+  let refTimer = null;
+  refQEl.addEventListener('focus', renderRefDrop);
+  refQEl.addEventListener('input', () => { clearTimeout(refTimer); refTimer = setTimeout(renderRefDrop, 100); });
+  refQEl.addEventListener('blur', () => { setTimeout(() => refDropEl.classList.remove('open'), 140); });
+  refDropEl.addEventListener('mousedown', ev => ev.preventDefault());
+  refDropEl.addEventListener('click', ev => {
+    const btn = ev.target.closest('button[data-gid]');
+    if(!btn) return;
+    selectedRef = btn.dataset.gid;
+    refQEl.value = '';
+    refDropEl.classList.remove('open');
+    renderRefChip();
+  });
+  renderRefChip();
   const stRow = seriesSlot.querySelector('#ss-status');
   stRow.addEventListener('click', ev => {
     const btn = ev.target.closest('.status-btn'); if(!btn) return;
@@ -11716,11 +11839,11 @@ function openSeriesSubEditor(slug, idx){
     const sOn = stRow.querySelector('.status-btn.on');
     const obj = {
       type: 'sub',
-      ref: seriesSlot.querySelector('#ss-ref').value || '',
+      ref: selectedRef,
       name: nm,
       release: seriesSlot.querySelector('#ss-release').value.trim(),
       platform: seriesSlot.querySelector('#ss-platform').value.trim(),
-      hltb: seriesSlot.querySelector('#ss-hltb').value.trim(),
+      hltb: readSeriesHltb(seriesSlot, 'ss'),
       status: sOn ? sOn.dataset.status : null,
       note: seriesSlot.querySelector('#ss-note').value.trim()
     };
@@ -11744,28 +11867,21 @@ function openSeriesRowDisplayEditor(slug, gameId){
   seriesSlot._gameId = gameId;
   seriesSlot._isRowEdit = true;
   const statusVal = g.series_status || '';
+  const hltbHint = (g.hltb && g.hltb !== '—') ? ('game: ' + (hltbIsNumeric(g.hltb) ? fmtHltb(g.hltb, false) : g.hltb)) : '';
   seriesSlot.innerHTML = `
-    <div class="series-header-modal" style="max-width:520px;max-height:92vh;overflow-y:auto">
+    <div class="series-header-modal" style="max-width:560px;max-height:92vh;overflow-y:auto">
       <button class="modal-close" data-close>✕</button>
-      <h2>Display &amp; Series — ${esc(g.name)}</h2>
-      <p style="font-size:.82rem;color:var(--muted);margin-bottom:1rem">Display fields override only inside this series; Note and Status save on the game.</p>
+      <h2 style="margin-bottom:1rem">Display &amp; Series<span class="sr-head-sub" title="${esc(g.name)}">${esc(g.name)}</span></h2>
       <div class="form-section" style="padding-top:0;border-top:0">
         <div class="field" style="margin-bottom:.8rem">
           <label>Display name</label>
           <input type="text" id="sr-name" value="${esc(d.display_name||'')}">
         </div>
-        <div class="field" style="margin-bottom:.8rem">
-          <label>Display release</label>
-          <input type="text" id="sr-release" value="${esc(d.display_release||'')}">
+        <div class="sr-grid-2">
+          <div class="field"><label>Display release</label><input type="text" id="sr-release" value="${esc(d.display_release||'')}"></div>
+          <div class="field"><label>Display platform</label><input type="text" id="sr-platform" value="${esc(d.display_platform||'')}"></div>
         </div>
-        <div class="field" style="margin-bottom:.8rem">
-          <label>Display platform</label>
-          <input type="text" id="sr-platform" value="${esc(d.display_platform||'')}">
-        </div>
-        <div class="field" style="margin-bottom:.8rem">
-          <label>Display HLTB (series only)</label>
-          <input type="text" id="sr-hltb" value="${esc(d.display_hltb||'')}" placeholder="e.g. Main: 15, +Extra: 18">
-        </div>
+        ${seriesHltbHTML('sr', d.display_hltb || '', 'Display HLTB', hltbHint)}
         <div class="field" style="margin-bottom:.8rem">
           <label>Series note</label>
           <input type="text" id="sr-note" value="${esc(g.series_note||'')}">
@@ -11777,23 +11893,16 @@ function openSeriesRowDisplayEditor(slug, gameId){
             <button type="button" class="status-btn ${statusVal==='rerun'?'on rerun':''}" data-status="rerun">Rerun</button>
           </div>
         </div>
-        <div class="plat-hint" style="margin-bottom:0;display:flex;flex-direction:column;gap:.3rem;">
-          <strong>Format selection (click to wrap/unwrap):</strong>
-          <button type="button" class="fmt-btn" data-tok="*"><code>*text*</code> → <em>italic</em></button>
-          <button type="button" class="fmt-btn" data-tok="**"><code>**text**</code> → <strong>bold</strong></button>
-          <button type="button" class="fmt-btn" data-tok="~~"><code>~~text~~</code> → <span class="fmt-strike">strike</span></button>
-          <button type="button" class="fmt-btn" data-tok="^"><code>^text^</code> → <span class="fmt-small">smaller</span></button>
-          <button type="button" class="fmt-btn" data-tok="_"><code>_text_</code> → <span class="fmt-muted">muted</span></button>
-          <span style="font-size:.7rem;color:var(--muted);margin-top:.15rem;">Same note on adjacent rows merges automatically.</span>
-        </div>
+        ${seriesFmtBarHTML()}
       </div>
-      <div class="token-actions" style="margin-top:1.2rem">
+      <div class="token-actions" style="margin-top:1.1rem">
         <button type="button" class="btn" data-close>Cancel</button>
         <button type="button" class="btn primary" id="sr-save">Save</button>
       </div>
     </div>`;
   seriesBackdrop.classList.add('open');
   refreshScrollJumpVisibility();
+  bindSeriesHltb(seriesSlot, 'sr');
   bindFormatButtons(seriesSlot, '#sr-note');
   const srStatus = seriesSlot.querySelector('#sr-status');
   srStatus.addEventListener('click', ev => {
@@ -11813,7 +11922,7 @@ function openSeriesRowDisplayEditor(slug, gameId){
     const nm = seriesSlot.querySelector('#sr-name').value.trim();
     const rl = seriesSlot.querySelector('#sr-release').value.trim();
     const pl = seriesSlot.querySelector('#sr-platform').value.trim();
-    const hl = seriesSlot.querySelector('#sr-hltb').value.trim();
+    const hl = readSeriesHltb(seriesSlot, 'sr');
     const obj = {};
     if(nm) obj.display_name = nm;
     if(rl) obj.display_release = rl;
@@ -12917,23 +13026,15 @@ contentEl.addEventListener('click', e => {
     seriesSlot._bgid = gid;
     const bStatusVal = g.series_status || '';
     seriesSlot.innerHTML = `
-      <div class="series-header-modal" style="max-width:520px;max-height:92vh;overflow-y:auto">
+      <div class="series-header-modal" style="max-width:560px;max-height:92vh;overflow-y:auto">
         <button class="modal-close" data-close>✕</button>
-        <h2>Display &amp; Series — ${esc(g.name)}</h2>
-        <p style="font-size:.82rem;color:var(--muted);margin-bottom:1rem">Display fields override only inside this B-Sides block; Note and Status save on the game.</p>
+        <h2 style="margin-bottom:1rem">Display &amp; Series<span class="sr-head-sub" title="${esc(g.name)}">${esc(g.name)}</span></h2>
         <div class="form-section" style="padding-top:0;border-top:0">
           <div class="field" style="margin-bottom:.8rem">
             <label>Display name</label>
             <input type="text" id="bsr-name" value="${esc(d.display_name||'')}">
           </div>
-          <div class="field" style="margin-bottom:.8rem">
-            <label>Display release</label>
-            <input type="text" id="bsr-release" value="${esc(d.display_release||'')}">
-          </div>
-          <div class="field" style="margin-bottom:.8rem">
-            <label>Display platform</label>
-            <input type="text" id="bsr-platform" value="${esc(d.display_platform||'')}">
-          </div>
+          <div class="sr-grid-2"><div class="field"><label>Display release</label><input type="text" id="bsr-release" value="${esc(d.display_release||'')}"></div><div class="field"><label>Display platform</label><input type="text" id="bsr-platform" value="${esc(d.display_platform||'')}"></div></div>
           <div class="field" style="margin-bottom:.8rem">
             <label>Series note</label>
             <input type="text" id="bsr-note" value="${esc(g.series_note||'')}">
@@ -12945,17 +13046,9 @@ contentEl.addEventListener('click', e => {
               <button type="button" class="status-btn ${bStatusVal==='rerun'?'on rerun':''}" data-status="rerun">Rerun</button>
             </div>
           </div>
-          <div class="plat-hint" id="bsr-fmt-hint" style="margin-bottom:0;display:flex;flex-direction:column;gap:.3rem;">
-            <strong>Format selection (click to wrap/unwrap):</strong>
-            <button type="button" class="fmt-btn" data-tok="*"><code>*text*</code> → <em>italic</em></button>
-            <button type="button" class="fmt-btn" data-tok="**"><code>**text**</code> → <strong>bold</strong></button>
-            <button type="button" class="fmt-btn" data-tok="~~"><code>~~text~~</code> → <span class="fmt-strike">strike</span></button>
-            <button type="button" class="fmt-btn" data-tok="^"><code>^text^</code> → <span class="fmt-small">smaller</span></button>
-            <button type="button" class="fmt-btn" data-tok="_"><code>_text_</code> → <span class="fmt-muted">muted</span></button>
-          <span style="font-size:.7rem;color:var(--muted);margin-top:.15rem;">Same note on adjacent rows merges automatically.</span>
-          </div>
+          ${seriesFmtBarHTML()}
         </div>
-        <div class="token-actions" style="margin-top:1.2rem">
+        <div class="token-actions" style="margin-top:1.1rem">
           <button type="button" class="btn" data-close>Cancel</button>
           <button type="button" class="btn primary" id="bsr-save">Save</button>
         </div>
