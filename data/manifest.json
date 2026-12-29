@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-28T20:56:26Z",
+  "updated": "2026-12-29T17:05:56Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -61138,7 +61138,7 @@
         "ownedSteam": false,
         "gamepass": false
       },
-      "series": "tombraider",
+      "series": null,
       "series_status": null,
       "series_note": null
     }
@@ -63723,9 +63723,7 @@
       "id": "tombraider",
       "name": "Tomb Raider",
       "logo": "images/series/tombraider.png",
-      "order": [
-        "tomb-raider-i-iii-remastered-starring-lara-croft-2024-pc"
-      ],
+      "order": [],
       "display": {}
     }
   },
