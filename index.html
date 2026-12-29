@@ -6905,8 +6905,9 @@ async function openSgdbLogoModal(initialName, onPick, aliveFn){
   }
   showLogoPicker(title, items, onPick, { searchable: true, searchValue: q0, onSearch });
 }
-async function wikiSearch(name){
-  const res = await fetchWithTimeout(PROXY_URL + '?action=wiki&q=' + encodeURIComponent(name));
+async function wikiSearch(name, year){
+  const y = extractYear(year);
+  const res = await fetchWithTimeout(PROXY_URL + '?action=wiki&q=' + encodeURIComponent(name) + (y ? '&y=' + encodeURIComponent(y) : ''));
   if(!res.ok) throw new Error('Wiki proxy HTTP ' + res.status);
   const data = await res.json();
   if(data && data.error) throw new Error(data.error);
@@ -11255,17 +11256,26 @@ function renderVariantPills(results){
   }
   const altHost = modalSlot.querySelector('.pills[data-field="alt"]');
   if(altHost){
-    const wikiAlts = (results.wiki && Array.isArray(results.wiki.altNames)) ? results.wiki.altNames : [];
-    const seenAlt = new Set();
-    const altItems = [];
-    for(const a of wikiAlts){
-      const clean = String(a || '').trim();
-      const k = clean.toLowerCase();
-      if(!clean || seenAlt.has(k)) continue;
-      seenAlt.add(k);
-      altItems.push(clean);
-    }
-    altHost.innerHTML = altItems.map(a => `<button type="button" class="pill src-wiki" data-field="alt" data-value="${esc(a)}"><span class="p-src">wiki</span>${esc(a)}</button>`).join('');
+    const grouped = new Map();
+    const addAlt = (src, list) => {
+      for(const a of (list || [])){
+        const clean = String(a || '').trim();
+        const k = clean.toLowerCase();
+        if(!clean) continue;
+        if(!grouped.has(k)) grouped.set(k, { val: clean, sources: [] });
+        const g = grouped.get(k);
+        if(!g.sources.includes(src)) g.sources.push(src);
+      }
+    };
+    if(results.wiki) addAlt('wiki', results.wiki.altNames);
+    if(results.rawg) addAlt('rawg', results.rawg.altNames);
+    altHost.innerHTML = [...grouped.values()].map(g => {
+      if(g.sources.length === 1){
+        const s = g.sources[0];
+        return `<button type="button" class="pill src-${s}" data-field="alt" data-value="${esc(g.val)}"><span class="p-src">${s}</span>${esc(g.val)}</button>`;
+      }
+      return `<button type="button" class="pill" data-field="alt" data-value="${esc(g.val)}">${g.sources.map(s => `<span class="p-src src-${s}">${s}</span>`).join('')}${esc(g.val)}</button>`;
+    }).join('');
   }
   const hltbHost = modalSlot.querySelector('.pills[data-field="hltb"]');
   if(hltbHost){
@@ -11647,7 +11657,7 @@ async function runParse(){
       const data = await rawgSearch(curName);
       if(modalSlot._sessionId !== parseSession) return;
       const tip = Array.isArray(data.platforms) && data.platforms.length ? ('RAWG: ' + data.platforms.slice(0, 6).join(', ')) : '';
-      results.rawg = { fields: rawgMapToFields(data), releaseTip: tip, screenshots: Array.isArray(data.screenshots) ? data.screenshots : [] };
+      results.rawg = { fields: rawgMapToFields(data), releaseTip: tip, screenshots: Array.isArray(data.screenshots) ? data.screenshots : [], altNames: Array.isArray(data.altNames) ? data.altNames : [] };
       setSrcDot(dots.rawg, 'found');
     }catch(e){ if(modalSlot._sessionId === parseSession){ results.rawg = { error: e.message }; setSrcDot(dots.rawg, 'error'); } }
   })());
@@ -11680,7 +11690,7 @@ async function runParse(){
   }
   if(hasCurName && !locked.has('wiki')) tasks.push((async () => {
     try{
-      const data = await wikiSearch(curName);
+      const data = await wikiSearch(curName, formRelease || modalSlot.querySelector('#f-ea-release')?.value || '');
       if(modalSlot._sessionId !== parseSession) return;
       const fields = {};
       if(data.title) fields.name = data.title;
