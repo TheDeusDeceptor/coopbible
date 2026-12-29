@@ -271,6 +271,8 @@
   .series-game-row.drag-over{background:var(--accent-soft);}
   .series-game-row.pending{background:rgba(74,222,128,.05);}
   .series-game-row.pending-del{background:rgba(239,68,68,.05);}
+  .series-game-row.no-link{cursor:default;}
+  .series-game-row.broken-ref .g-title-txt{color:var(--red);}
   .series-game-row .g-title{color:#eef2f7;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:flex;align-items:center;gap:.5rem;}
   .series-game-row .g-title .type-icon{width:14px;height:14px;flex-shrink:0;color:var(--accent);}
   .series-game-row .g-title-txt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;padding-right:.25em;}
@@ -2740,12 +2742,21 @@ function allSeriesUndoneInOrder(){
   for(const slug of seriesOrderLive()){
     const s = viewSeries(slug);
     if(!s) continue;
-    for(const id of (s.order || [])){
-      if(seen.has(id)) continue;
-      const g = viewGame(id);
+    for(const entry of (s.order || [])){
+      if(entry && typeof entry === 'object' && entry.type === 'sub'){
+        if(!entry.ref || seen.has(entry.ref)) continue;
+        if((entry.status || '') === 'done') continue;
+        const g = viewGame(entry.ref);
+        if(!g) continue;
+        seen.add(entry.ref);
+        out.push(g);
+        continue;
+      }
+      if(seen.has(entry)) continue;
+      const g = viewGame(entry);
       if(!g) continue;
       if((g.series_status || '') === 'done') continue;
-      seen.add(id);
+      seen.add(entry);
       out.push(g);
     }
   }
@@ -2769,8 +2780,9 @@ function allSeriesInOrder(){
   for(const slug of seriesOrderLive()){
     const s = viewSeries(slug);
     if(!s) continue;
-    for(const id of (s.order || [])){
-      if(seen.has(id)) continue;
+    for(const entry of (s.order || [])){
+      const id = typeof entry === 'string' ? entry : (entry && typeof entry === 'object' && entry.type === 'sub' ? entry.ref : '');
+      if(!id || seen.has(id)) continue;
       const g = viewGame(id);
       if(!g) continue;
       seen.add(id);
@@ -2821,7 +2833,7 @@ function seriesSlugsContaining(gameId){
   for(const slug of seriesOrderLive()){
     const s = viewSeries(slug);
     if(!s) continue;
-    if((s.order || []).includes(gameId)) out.push(slug);
+    if((s.order || []).some(x => x === gameId || (x && typeof x === 'object' && x.type === 'sub' && x.ref === gameId))) out.push(slug);
   }
   return out;
 }
@@ -3371,8 +3383,14 @@ function openPendingModal(){
           const s = viewSeries(slug);
           if(!s) continue;
           const copy = pendingSeriesWrites.get(slug) || JSON.parse(JSON.stringify(s));
-          if((copy.order || []).includes(gid)){
-            copy.order = copy.order.map(x => x === gid ? renamedFrom : x);
+          let changedSer = false;
+          const nextOrder = (copy.order || []).map(x => {
+            if(x === gid){ changedSer = true; return renamedFrom; }
+            if(x && typeof x === 'object' && x.type === 'sub' && x.ref === gid){ changedSer = true; return { ...x, ref: renamedFrom }; }
+            return x;
+          });
+          if(changedSer || (copy.display && copy.display[gid])){
+            copy.order = nextOrder;
             if(copy.display && copy.display[gid]){ copy.display[renamedFrom] = copy.display[gid]; delete copy.display[gid]; }
             pendingSeriesWrites.set(slug, copy);
           }
@@ -4291,12 +4309,22 @@ function scanSeriesIntegrity(){
   const liveSeriesSlugs = new Set(seriesOrderLive());
   for(const slug of liveSeriesSlugs){
     const s = viewSeries(slug);
-    if(!s) continue;
+    if(!s){
+      issues.push({ kind: 'dangling', gameId: slug, name: slug, detail: `series_order.json lists missing series "${slug}"` });
+      continue;
+    }
     const order = s.order || [];
+    const subRefsThisSeries = new Set();
     for(const id of order){
       if(id && typeof id === 'object' && id.type === 'sub'){
-        if(id.ref && (pendingGameDeletes.has(id.ref) || !viewGame(id.ref))){
-          issues.push({ kind: 'dangling', gameId: id.ref, name: id.name || id.ref, detail: `Series "${slug}" sub-entry references missing game "${id.ref}"` });
+        if(id.ref){
+          if(pendingGameDeletes.has(id.ref) || !viewGame(id.ref)){
+            issues.push({ kind: 'dangling', gameId: id.ref, name: id.name || id.ref, detail: `Series "${slug}" sub-entry references missing game "${id.ref}"` });
+          } else if(!subRefsThisSeries.has(id.ref)){
+            subRefsThisSeries.add(id.ref);
+            if(!seenAcrossSeries.has(id.ref)) seenAcrossSeries.set(id.ref, []);
+            if(!seenAcrossSeries.get(id.ref).includes(slug)) seenAcrossSeries.get(id.ref).push(slug);
+          }
         }
         continue;
       }
@@ -8432,18 +8460,22 @@ function seriesRowAdminHTML(g, disp, idx, slug){
     </div>`;
 }
 function seriesSubRowHTML(entry, idx, slug){
-  const refG = entry.ref ? viewGame(entry.ref) : null;
+  const hasRef = !!entry.ref;
+  const refG = (hasRef && !pendingGameDeletes.has(entry.ref)) ? viewGame(entry.ref) : null;
+  const brokenRef = hasRef && !refG;
   const dispName = entry.name || (refG && refG.name) || 'Sub-entry';
   const dispPlat = entry.platform || (refG && refG.platform) || '';
   const owner = refG ? ownerBadgeFromFlags(refG) : `<div class="empty-cell">—</div>`;
+  const rowCls = 'series-game-row' + (!refG ? ' no-link' : '') + (brokenRef ? ' broken-ref' : '');
+  const titleTip = brokenRef ? ('Missing linked game: ' + entry.ref) : stripSeriesFmt(dispName);
   const actions = adminMode ? `
       <div class="g-actions">
         <button type="button" class="disp" data-act="series-edit-sub" title="Edit sub-entry"><span class="icon icon-cog"></span></button>
         <button type="button" class="del" data-act="series-del-sub" title="Remove sub-entry"><span class="icon icon-trash"></span></button>
       </div>` : '';
   return `
-    <div class="series-game-row" data-id="${esc(entry.ref || '')}" data-series="${esc(slug)}" data-idx="${idx}" data-sub="1" ${adminMode ? 'draggable="true"' : ''}>
-      <div class="g-title" title="${esc(stripSeriesFmt(dispName))}"><span class="g-title-txt">${fmtSeriesText(dispName)}</span></div>
+    <div class="${rowCls}" data-id="${esc(refG ? entry.ref : '')}" data-series="${esc(slug)}" data-idx="${idx}" data-sub="1" ${adminMode ? 'draggable="true"' : ''}>
+      <div class="g-title" title="${esc(titleTip)}"><span class="g-title-txt">${fmtSeriesText(dispName)}</span></div>
       <div class="g-year">${fmtSeriesText(entry.release || '')}</div>
       <div class="g-platform">${fmtSeriesText(dispPlat)}</div>
       <div class="g-hltb">${fmtHltb(entry.hltb || '', true)}</div>
@@ -10507,7 +10539,9 @@ function openEditor(g, opts){
       [...listGrid.querySelectorAll('input[type=checkbox]')].filter(cb => cb.checked).map(cb => cb.dataset.list)
     );
     const seriesVal = $('#f-series').value.trim() || null;
-    if(checkedLists.size === 0 && !seriesVal && !isInAnyBsides(id) && (isNew || !isInAnyBsides(draft.id))){ toast('Pick at least one list (or a series)', 'bad'); return; }
+    const oldSerSlug = isNew ? null : (draft.series || null);
+    const stillInSeries = seriesSlugsContaining(id).some(s => s !== oldSerSlug || seriesVal === s) || (!isNew && draft.id !== id && seriesSlugsContaining(draft.id).some(s => s !== oldSerSlug || seriesVal === s));
+    if(checkedLists.size === 0 && !seriesVal && !stillInSeries && !isInAnyBsides(id) && (isNew || !isInAnyBsides(draft.id))){ toast('Pick at least one list (or a series)', 'bad'); return; }
     if(seriesVal && !viewSeries(seriesVal)){ toast('Series "' + seriesVal + '" not found — create it first', 'bad'); return; }
     const releaseVal = releaseInput.value.trim();
     const eaVal      = eaInput.value.trim();
@@ -10655,13 +10689,16 @@ function openEditor(g, opts){
         const idx = list.indexOf(oldId);
         if(idx >= 0){ list[idx] = id; pendingListWrites.set(listId, list); }
       }
-      for(const slug of Object.keys(MANIFEST.series)){
+      for(const slug of new Set([...Object.keys(MANIFEST.series), ...pendingSeriesWrites.keys()])){
         const s = viewSeries(slug);
         if(!s) continue;
-        const order = (s.order || []).slice();
-        const idx = order.indexOf(oldId);
-        if(idx >= 0){
-          order[idx] = id;
+        let changedSer = false;
+        const order = (s.order || []).map(x => {
+          if(x === oldId){ changedSer = true; return id; }
+          if(x && typeof x === 'object' && x.type === 'sub' && x.ref === oldId){ changedSer = true; return { ...x, ref: id }; }
+          return x;
+        });
+        if(changedSer || (s.display && s.display[oldId])){
           const copy = pendingSeriesWrites.get(slug) || JSON.parse(JSON.stringify(s));
           copy.order = order;
           if(copy.display && copy.display[oldId]){
@@ -10669,12 +10706,6 @@ function openEditor(g, opts){
             delete copy.display[oldId];
           }
           pendingSeriesWrites.set(slug, copy);
-        }
-      }
-      for(const [slug, s] of pendingSeriesWrites){
-        if(s && s.order && s.order.includes(oldId)){
-          s.order = s.order.map(x => x === oldId ? id : x);
-          if(s.display && s.display[oldId]){ s.display[id] = s.display[oldId]; delete s.display[oldId]; }
         }
       }
       for(const slug of BSIDES.order){
@@ -12949,8 +12980,9 @@ contentEl.addEventListener('click', e => {
     const s = viewSeries(slug);
     if(!s) return;
     if(!confirm('Delete series "' + (s.name || slug) + '"? This will also clear series fields on all its games.')) return;
+    const refIds = [...new Set((s.order || []).map(x => typeof x === 'string' ? x : (x && typeof x === 'object' && x.type === 'sub' ? x.ref : '')).filter(Boolean))];
     const gSnap = {};
-    for(const id of (s.order || [])){
+    for(const id of refIds){
       const g = viewGame(id);
       if(!g) continue;
       if(g.series === slug){
@@ -12960,7 +12992,7 @@ contentEl.addEventListener('click', e => {
     pendingSeriesDeleteSnapshots.set(slug, gSnap);
     pendingSeriesDeletes.add(slug);
     pendingSeriesWrites.delete(slug);
-    for(const id of (s.order || [])){
+    for(const id of refIds){
       const g = viewGame(id);
       if(!g) continue;
       if(g.series === slug){ recalcGameSeriesField(id); }
