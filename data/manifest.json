@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-29T17:05:56Z",
+  "updated": "2026-12-29T17:16:56Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -63723,7 +63723,38 @@
       "id": "tombraider",
       "name": "Tomb Raider",
       "logo": "images/series/tombraider.png",
-      "order": [],
+      "order": [
+        {
+          "type": "sub",
+          "ref": "tomb-raider-i-iii-remastered-starring-lara-croft-2024-pc",
+          "name": "Tomb Raider _(Remastered)_",
+          "release": "1996 _*^(2024)^*_",
+          "platform": "",
+          "hltb": "Main: 15, +Extra: 18",
+          "status": null,
+          "note": "Tomb Raider I–III Remastered."
+        },
+        {
+          "type": "sub",
+          "ref": "tomb-raider-i-iii-remastered-starring-lara-croft-2024-pc",
+          "name": "Tomb Raider II _(Remastered)_",
+          "release": "1997 _*^(2024)^*_",
+          "platform": "",
+          "hltb": "Main: 16, +Extra: 20",
+          "status": null,
+          "note": "Tomb Raider I–III Remastered."
+        },
+        {
+          "type": "sub",
+          "ref": "tomb-raider-i-iii-remastered-starring-lara-croft-2024-pc",
+          "name": "Tomb Raider III _(Remastered)_",
+          "release": "1998 ^_*(2024)*_^",
+          "platform": "",
+          "hltb": "Main: 20, +Extra: 23",
+          "status": null,
+          "note": "Tomb Raider I–III Remastered."
+        }
+      ],
       "display": {}
     }
   },
