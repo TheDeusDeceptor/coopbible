@@ -2449,16 +2449,21 @@ function releaseKey(str){
     const sm = { early:2, spring:3, mid:6, summer:6, fall:9, autumn:9, late:10, winter:12, holiday:12 }[seas[1].toLowerCase()] || 1;
     return (+seas[2]) * 10000 + sm * 100 + 1;
   }
-  const xMatch = s.match(/(\d{3})[xX]/);
-  if(xMatch) return (+xMatch[1] * 10) * 10000;
+  const xMatch = s.match(/\b(\d{3})[xX]\b/);
+  if(xMatch) return (+xMatch[1] * 10) * 10000; // B186
   const y = s.match(/(\d{4})/);
   return y ? +y[1]*10000 : 0;
 }
 function sizeKey(str){
   if(!str || str === '—') return -1;
-  const m = String(str).match(/([\d.]+)\s*(TB|GB|MB|KB)/i);
+  const m = String(str).match(/(\d+(?:[.,]\d+)*)\s*(TiB|GiB|MiB|KiB|TB|GB|MB|KB)\b/i);
   if(!m) return -1;
-  const v = parseFloat(m[1]), u = m[2].toUpperCase();
+  let numStr = m[1];
+  if(/^\d{1,3}(?:,\d{3})+(?:\.\d+)?$/.test(numStr)) numStr = numStr.replace(/,/g, '');
+  else numStr = numStr.replace(',', '.');
+  const v = parseFloat(numStr);
+  if(!isFinite(v)) return -1;
+  const u = m[2].toUpperCase().replace('IB', 'B');
   if(u==='TB') return v*1024;
   if(u==='GB') return v;
   if(u==='MB') return v/1024;
@@ -3349,7 +3354,9 @@ function openPendingModal(){
     if(key.startsWith('game:')){
       const gid = key.slice(5);
       pendingGameWrites.delete(gid);
+      editorDrafts.delete(gid);
       const renamedFrom = pendingGameRenames.get(gid);
+      if(renamedFrom) editorDrafts.delete(renamedFrom);
       if(renamedFrom){
         pendingGameRenames.delete(gid);
         pendingGameDeletes.delete(renamedFrom);
@@ -4225,10 +4232,18 @@ async function runOrphanScan(){
         if(b) logoBasenames.add(b);
       }
     }
+    const seriesLogoBasenames = new Set(seriesSlugs);
+    const addSeriesLogo = (logo) => {
+      if(!logo) return;
+      const b = String(logo).split('/').pop().replace(/\.[^.]+$/, '');
+      if(b) seriesLogoBasenames.add(b);
+    };
+    for(const slug of Object.keys(MANIFEST.series)) addSeriesLogo(MANIFEST.series[slug] && MANIFEST.series[slug].logo);
+    for(const slug of BSIDES.order) addSeriesLogo(BSIDES.data[slug] && BSIDES.data[slug].logo);
     const folderMap = {
       'images/screenshots/': new Set([...gameIds, ...shotBasenames]),
-      'images/logos/': new Set([...gameIds, ...logoBasenames, ...seriesSlugs]),
-      'images/series/': seriesSlugs
+      'images/logos/': new Set([...gameIds, ...logoBasenames, ...seriesLogoBasenames]),
+      'images/series/': seriesLogoBasenames
     };
     const orphans = [];
     for(const item of tree){
@@ -5196,6 +5211,8 @@ function updSyncWithLiveGames(){
   if(!updState) return;
   const byId = new Map(updState.items.map(it => [it.id, it]));
   const allIds = new Set([...Object.keys(MANIFEST.games), ...pendingGameWrites.keys()]);
+  const auditSaved = updState.auditSaved || (updState.auditSaved = auditLoadSaved());
+  let prunedAudit = false;
   const next = [];
   for(const id of allIds){
     if(pendingGameDeletes.has(id)) continue;
@@ -5215,6 +5232,9 @@ function updSyncWithLiveGames(){
     const dlcCount = Array.isArray(g.dlc) ? g.dlc.length : 0;
     const existing = byId.get(id);
     if(existing){
+      const prevHash = auditFieldHash({ name: existing.name || id, platform: existing.platform || '', cur: existing.cur });
+      const nextHash = auditFieldHash({ name: g.name || id, platform: g.platform || '', cur });
+      const auditChanged = nextHash !== prevHash;
       const changedExt = !jsonEqual(existing.cur, cur);
       existing.name = g.name || id;
       existing.platform = g.platform || '';
@@ -5225,17 +5245,30 @@ function updSyncWithLiveGames(){
         existing.draft = { ...cur };
         existing.staged = false;
       }
+      if(auditChanged){
+        existing.auditStatus = 'unchecked';
+        existing.auditFindings = [];
+        existing.auditSrcStatus = {};
+        if(auditSaved[id]){ delete auditSaved[id]; prunedAudit = true; }
+      }
       next.push(existing);
     } else {
+      const audHash = auditFieldHash({ name: g.name || id, platform: g.platform || '', cur });
+      const savedRaw = auditSaved[id] || null;
+      const savedAud = (savedRaw && savedRaw.hash === audHash) ? savedRaw : null;
+      if(savedRaw && !savedAud){ delete auditSaved[id]; prunedAudit = true; }
       next.push({
         id, name: g.name || id, platform: g.platform || '', tabs: mem,
-        cur, draft: { ...cur }, pills: {}, srcStatus: {},
+        cur, draft: { ...cur }, pills: {}, srcStatus: {}, auditSrcStatus: {},
         parsed: false, hadError: false, parsing: false, staged: false, skipped: false,
-        auditStatus: 'unchecked', auditFindings: [], auditing: false,
+        auditStatus: savedAud ? (savedAud.status || 'unchecked') : 'unchecked',
+        auditFindings: savedAud && Array.isArray(savedAud.findings) ? savedAud.findings : [],
+        auditing: false,
         dlcFound: null, dlcChecked: false, dlcChecking: false, dlcErr: '', dlcCount
       });
     }
   }
+  if(prunedAudit) auditSaveMap(auditSaved);
   next.sort((a,b) => NAME_COLLATOR.compare(a.name, b.name));
   updState.items = next;
 }
@@ -5335,7 +5368,7 @@ function updFieldHTML(it, k, label){
 }
 function updSrcBadgesHTML(it){
   const _audMode = updState && updState.mode === 'audit';
-  const srcMap = _audMode ? (it.auditSrcStatus || it.srcStatus || {}) : (it.srcStatus || {});
+  const srcMap = _audMode ? (it.auditSrcStatus || {}) : (it.srcStatus || {});
   const keys = Object.keys(srcMap);
   if(!keys.length) return '';
   return `<div class="upd-src-row">${UPD_SOURCES.map(([k, lbl]) => {
@@ -5596,7 +5629,7 @@ function updAuditRowHTML(it){
       </div>`).join('')
     : (it.auditStatus === 'verified'
         ? '<div class="aud-item sev-ok"><div class="aud-msg">All filled fields match sources</div></div>'
-        : (Object.values(it.srcStatus || {}).some(v => String(v).startsWith('err:'))
+        : (Object.values(it.auditSrcStatus || {}).some(v => String(v).startsWith('err:'))
             ? '<div class="aud-item sev-med"><div class="aud-msg" style="color:var(--red);">Source error — check badges / Log</div></div>'
             : '<span style="color:var(--muted);font-size:.78rem;">Not audited yet</span>'));
   return `<tr data-utr="${esc(it.id)}">
@@ -6367,7 +6400,7 @@ async function runUpdaterAll(onlyErrors){
 async function auditUpdaterOne(it, myToken, isBatch, myRunId){
   const audAborted = () => myToken !== updToken || (isBatch && (!updRunning || (myRunId != null && myRunId !== updRunId)));
   it.auditing = true;
-  it.srcStatus = {};
+  it.auditSrcStatus = {};
   updUpdateRow(it.id);
   const findings = [];
   const steamId = parseSteamInput(it.cur.steamLink || '');
@@ -6417,13 +6450,13 @@ async function auditUpdaterOne(it, myToken, isBatch, myRunId){
         }
         if(wt){
           pcgwSteamId = pcgwExtractSteamId(wt);
-          it.srcStatus.pcgw = 'ok';
+          it.auditSrcStatus.pcgw = 'ok';
         } else {
-          it.srcStatus.pcgw = 'none';
+          it.auditSrcStatus.pcgw = 'none';
         }
       }catch(e){
         if(updIsAbortErr(e) || audAborted()) return;
-        it.srcStatus.pcgw = 'err:' + e.message;
+        it.auditSrcStatus.pcgw = 'err:' + e.message;
         updPushLog('err', 'pcgw', it.name, 'Audit: ' + e.message);
       }
     }
@@ -6444,7 +6477,7 @@ async function auditUpdaterOne(it, myToken, isBatch, myRunId){
       try{
         const sd = await updExecWithRetry(() => steamSearch(steamId), myToken, isBatch, myRunId);
         if(audAborted()) return;
-        it.srcStatus.steam = 'ok';
+        it.auditSrcStatus.steam = 'ok';
         if(sd && sd.name && bestTitleSim(sd.name) < 0.7){
           findings.push({
             sev: 'high',
@@ -6454,7 +6487,7 @@ async function auditUpdaterOne(it, myToken, isBatch, myRunId){
         }
       }catch(e){
         if(updIsAbortErr(e) || audAborted()) return;
-        it.srcStatus.steam = 'err:' + e.message;
+        it.auditSrcStatus.steam = 'err:' + e.message;
         updPushLog('err', 'steam', it.name, 'Audit #' + steamId + ': ' + e.message);
       }
     }
@@ -6488,7 +6521,7 @@ async function auditUpdaterOne(it, myToken, isBatch, myRunId){
         }
 
         if(hits.length){
-          it.srcStatus.hltb = hltbErr ? ('err:' + hltbErr) : 'ok';
+          it.auditSrcStatus.hltb = hltbErr ? ('err:' + hltbErr) : 'ok';
           const sorted = hits.slice().sort((a,b) => bestTitleSim(b.game_name || b.name || '') - bestTitleSim(a.game_name || a.name || ''));
           const byId = hltbId ? hits.find(h => String(h.game_id || '') === hltbId) : null;
           const topSim = sorted[0] ? bestTitleSim(sorted[0].game_name || sorted[0].name || '') : 0;
@@ -6538,17 +6571,17 @@ async function auditUpdaterOne(it, myToken, isBatch, myRunId){
             }
           }
         } else {
-          it.srcStatus.hltb = 'none';
+          it.auditSrcStatus.hltb = 'none';
         }
       }catch(e){
         if(updIsAbortErr(e) || audAborted()) return;
-        it.srcStatus.hltb = 'err:' + e.message;
+        it.auditSrcStatus.hltb = 'err:' + e.message;
         updPushLog('err', 'hltb', it.name, 'Audit: ' + e.message);
       }
     }
 
     if(audAborted()) return;
-    const hasErr = Object.values(it.srcStatus).some(v => String(v).startsWith('err:'));
+    const hasErr = Object.values(it.auditSrcStatus).some(v => String(v).startsWith('err:'));
     it.auditFindings = findings;
     if(findings.length > 0){
       it.auditStatus = 'flagged';
@@ -6714,7 +6747,7 @@ function igdbMapToFields(hit){
   return out;
 }
 function igdbPlatformString(hit){ return (hit.platforms || []).map(p => p.name).join(', '); }
-function igdbReleaseYear(hit){ return hit.first_release_date ? String(new Date(hit.first_release_date * 1000).getFullYear()) : ''; }
+function igdbReleaseYear(hit){ return hit.first_release_date ? String(new Date(hit.first_release_date * 1000).getUTCFullYear()) : ''; }
 function igdbReleasePlatformTip(hit){
   const frd = hit && hit.first_release_date;
   if(!frd || !Array.isArray(hit.release_dates)) return '';
@@ -8892,7 +8925,11 @@ function renderContent(){
   updateBeatenIndicator();
   const pane = getPane(tab);
   TAB_PANES.forEach((p, id) => {
-    if(id !== tab){ p.el.classList.remove('active'); p.el.style.display = 'none'; }
+    if(id !== tab){
+      p.el.classList.remove('active');
+      p.el.style.display = 'none';
+      p.el.querySelectorAll('video').forEach(v => { try{ v.pause(); }catch(_){} });
+    }
   });
   pane.el.classList.add('active');
   pane.el.style.display = 'block';
@@ -9267,7 +9304,7 @@ function partsToHltb(main, extra){
 }
 function hltbIsNumeric(str){
   const s = String(str || '').trim();
-  return !s || s === '—' || /^(?:(?:Main|\+Extra):\s*)?\d+(?:\.\d+)?(?:\s*,\s*\+Extra:\s*\d+(?:\.\d+)?)?$/i.test(s);
+  return !s || s === '—' || /^(?:Main:\s*\d+(?:\.\d+)?(?:\s*,\s*\+Extra:\s*\d+(?:\.\d+)?)?|\+Extra:\s*\d+(?:\.\d+)?|\d+(?:\.\d+)?)$/i.test(s);
 }
 function linkIconGuess(label, url){
   const l = String(label||'').toLowerCase();
@@ -10655,6 +10692,35 @@ function openEditor(g, opts){
       bsidesStage();
       const renameOrigin = pendingGameRenames.get(oldId) || (MANIFEST.games[oldId] ? oldId : '');
       if(renameOrigin){
+        if(MANIFEST.games[renameOrigin] && !pendingGameDeleteSnapshots.has(renameOrigin)){
+          const snap = {
+            game: JSON.parse(JSON.stringify(MANIFEST.games[renameOrigin])),
+            listSlots: {}, seriesSlots: {}, bsidesSlots: {}, seriesDisplay: {}, bsidesDisplay: {},
+            priorDraft: null
+          };
+          for(const lid of REAL_LISTS){
+            const l = MANIFEST.lists[lid] || [];
+            const li = l.indexOf(renameOrigin);
+            if(li >= 0) snap.listSlots[lid] = li;
+          }
+          for(const sslug of Object.keys(MANIFEST.series)){
+            const s0 = MANIFEST.series[sslug];
+            if(!s0) continue;
+            const si = (s0.order || []).indexOf(renameOrigin);
+            if(si >= 0) snap.seriesSlots[sslug] = si;
+            if(s0.display && s0.display[renameOrigin]) snap.seriesDisplay[sslug] = JSON.parse(JSON.stringify(s0.display[renameOrigin]));
+          }
+          for(const bslug of Object.keys(BSIDES_ORIGINAL.data || {})){
+            const b0 = BSIDES_ORIGINAL.data[bslug];
+            if(!b0 || !b0.entries) continue;
+            for(let bi = 0; bi < b0.entries.length; bi++){
+              const be = b0.entries[bi];
+              if(be.type === 'game' && be.id === renameOrigin){ snap.bsidesSlots[bslug] = { idx: bi, entry: JSON.parse(JSON.stringify(be)) }; break; }
+            }
+            if(b0.display && b0.display[renameOrigin]) snap.bsidesDisplay[bslug] = JSON.parse(JSON.stringify(b0.display[renameOrigin]));
+          }
+          pendingGameDeleteSnapshots.set(renameOrigin, snap);
+        }
         pendingGameRenames.delete(oldId);
         pendingGameDeletes.add(renameOrigin);
         if(id !== renameOrigin) pendingGameRenames.set(id, renameOrigin);
@@ -10726,7 +10792,7 @@ function openEditor(g, opts){
   });
   let storedDraft = editorDrafts.get(modalSlot._editorKey);
   if(storedDraft && storedDraft._sourceHash){
-    const cur = MANIFEST.games[modalSlot._editorKey];
+    const cur = modalSlot._editorKey === '__new__' ? null : viewGame(modalSlot._editorKey);
     const curHash = cur ? simpleHash(JSON.stringify(cur)) : null;
     if(curHash !== storedDraft._sourceHash){ editorDrafts.delete(modalSlot._editorKey); storedDraft = null; }
   }
@@ -10923,7 +10989,7 @@ function captureEditorDraft(key){
     name: row.querySelector('.dlc-name').value,
     played: row.querySelector('.dlc-played-toggle').classList.contains('on')
   }));
-  const sourceGame = MANIFEST.games[key];
+  const sourceGame = key === '__new__' ? null : viewGame(key);
   const snapshot = {
     _sourceHash: sourceGame ? simpleHash(JSON.stringify(sourceGame)) : null,
     id: fId.value,
