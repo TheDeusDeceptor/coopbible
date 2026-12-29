@@ -322,9 +322,10 @@
   .series-note-group:last-child{border-bottom:none;}
   .series-note-group > .series-game-row{grid-column:1 / -1;padding-left:0;padding-right:0;}
   .series-note-group > .series-game-row:last-of-type{border-bottom:none;}
+  .series-note-group > .series-game-row:not(:last-of-type){border-bottom:none;}
+  .series-note-group > .series-game-row:not(:last-of-type)::after{content:"";grid-column:1 / 7;position:absolute;left:0;right:0;bottom:0;height:1px;pointer-events:none;background:linear-gradient(to right, var(--border) 0%, var(--border) calc(100% - 80px), transparent 100%);}
   .series-note-group > .series-game-row .g-note{visibility:hidden;}
-  .series-note-merged{grid-column:7;grid-row:1 / span var(--n, 2);z-index:2;display:flex;align-items:center;justify-content:center;text-align:center;padding:.45rem .75rem;color:#9aa5b8;font-size:.8rem;line-height:1.38;border-left:2px solid var(--accent-line);background:rgba(255,255,255,.022);pointer-events:none;word-break:break-word;}
-  body.admin-on .series-note-merged{border-right:1px solid var(--border);}
+  .series-note-merged{grid-column:7;grid-row:1 / span var(--n, 2);z-index:2;display:flex;align-items:center;justify-content:center;text-align:center;padding:.45rem .75rem;color:var(--muted);font-size:.8rem;line-height:1.38;pointer-events:none;word-break:break-word;}
   @media (max-width:1000px){
     .series-note-group{grid-template-columns:minmax(160px,1.5fr) 82px 86px 82px 64px 82px minmax(120px,1.2fr);padding:0 1rem;}
     body.admin-on .series-note-group{grid-template-columns:minmax(160px,1.5fr) 82px 86px 82px 64px 82px minmax(120px,1.2fr) 92px;}
@@ -332,7 +333,9 @@
   @media (max-width:820px){
     .series-note-group,body.admin-on .series-note-group{display:flex;flex-direction:column;padding:0;}
     .series-note-group > .series-game-row{padding:.75rem 1rem;}
-    .series-note-merged,body.admin-on .series-note-merged{border-left:0;border-right:0;border-top:1px dashed var(--border);justify-content:flex-start;text-align:left;padding:.55rem 1rem;background:rgba(255,255,255,.018);}
+    .series-note-group > .series-game-row:not(:last-of-type){border-bottom:1px solid var(--border);}
+    .series-note-group > .series-game-row:not(:last-of-type)::after{display:none;}
+    .series-note-merged,body.admin-on .series-note-merged{border-top:1px dashed var(--border);justify-content:flex-start;text-align:left;padding:.55rem 1rem;}
   }
   .fmt-small{font-size:.82em;}
   .fmt-muted{color:var(--muted);}
