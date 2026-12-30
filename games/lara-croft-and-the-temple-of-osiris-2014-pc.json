@@ -1,0 +1,43 @@
+{
+  "id": "lara-croft-and-the-temple-of-osiris-2014-pc",
+  "name": "Lara Croft and the Temple of Osiris",
+  "platform": "PC",
+  "size": "5 GB",
+  "hltb": "Main: 5, +Extra: 7",
+  "dev": "Crystal Dynamics",
+  "pub": "Square Enix",
+  "notes": "",
+  "release": "08.12.2014",
+  "ea_release": "",
+  "screenshot": "images/screenshots/lara-croft-and-the-temple-of-osiris-2014-pc.jpg",
+  "logo": "images/logos/lara-croft-and-the-temple-of-osiris-2014-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/289690",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Lara_Croft_and_the_Temple_of_Osiris",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/21699",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "tombraider",
+  "series_status": null,
+  "series_note": null
+}

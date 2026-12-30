@@ -1,0 +1,43 @@
+{
+  "id": "shadow-of-the-tomb-raider-definitive-edition-2019-pc",
+  "name": "Shadow of the Tomb Raider: Definitive Edition",
+  "platform": "PC",
+  "size": "40 GB",
+  "hltb": "Main: 13, +Extra: 26",
+  "dev": "Eidos Montréal, Crystal Dynamics",
+  "pub": "Square Enix",
+  "notes": "",
+  "release": "19.11.2019",
+  "ea_release": "",
+  "screenshot": "images/screenshots/shadow-of-the-tomb-raider-unreleased-pc.jpg",
+  "logo": "images/logos/shadow-of-the-tomb-raider-definitive-edition-2019-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Shadow_of_the_Tomb_Raider",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/51233",
+      "icon": "hltb"
+    },
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/750920",
+      "icon": "steam"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "tombraider",
+  "series_status": null,
+  "series_note": null
+}

@@ -1,0 +1,33 @@
+{
+  "id": "tomb-raider-definitive-edition-2024-pc",
+  "name": "Tomb Raider: Definitive Edition",
+  "platform": "PC",
+  "size": "24.2 GB",
+  "hltb": "Main: 11, +Extra: 16",
+  "dev": "Crystal Dynamics",
+  "pub": "Square Enix",
+  "notes": "",
+  "release": "24.04.2024",
+  "ea_release": "",
+  "screenshot": "images/screenshots/tomb-raider-definitive-edition-2024-pc.jpg",
+  "logo": "images/logos/tomb-raider-definitive-edition-2024-pc.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/102192",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "tombraider",
+  "series_status": "rerun",
+  "series_note": null
+}

@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-30T10:36:48Z",
+  "updated": "2026-12-30T21:53:32Z",
   "games": {
     "deep-rock-galactic-2020-pc": {
       "id": "deep-rock-galactic-2020-pc",
@@ -61184,6 +61184,353 @@
       "series": "tombraider",
       "series_status": null,
       "series_note": "Tomb Raider IV–VI Remastered."
+    },
+    "the-tomb-raider-trilogy-2011-ps3": {
+      "id": "the-tomb-raider-trilogy-2011-ps3",
+      "name": "The Tomb Raider Trilogy",
+      "platform": "PS3",
+      "size": "22.7 GB",
+      "hltb": "Main: 39, +Extra: 46",
+      "dev": "Crystal Dynamics",
+      "pub": "Eidos Interactive",
+      "notes": "",
+      "release": "22.03.2011",
+      "ea_release": "",
+      "screenshot": "images/screenshots/the-tomb-raider-trilogy-unreleased-ps3.jpg",
+      "logo": "images/logos/the-tomb-raider-trilogy-unreleased-ps3.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10473",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "tombraider",
+      "series_status": null,
+      "series_note": "The Tomb Raider Trilogy."
+    },
+    "tomb-raider-underworld-2008-x360": {
+      "id": "tomb-raider-underworld-2008-x360",
+      "name": "Tomb Raider: Underworld",
+      "platform": "X360",
+      "size": "5.3 GB",
+      "hltb": "Main: 10, +Extra: 12",
+      "dev": "Crystal Dynamics",
+      "pub": "Eidos Interactive",
+      "notes": "",
+      "release": "18.11.2008",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tomb-raider-underworld-unreleased-x360.jpg",
+      "logo": "images/logos/tomb-raider-underworld-unreleased-x360.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/10482",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "tombraider",
+      "series_status": null,
+      "series_note": "Because of **two**(!) exclusive story DLCs."
+    },
+    "lara-croft-and-the-guardian-of-light-2010-pc": {
+      "id": "lara-croft-and-the-guardian-of-light-2010-pc",
+      "name": "Lara Croft and the Guardian of Light",
+      "platform": "PC",
+      "size": "7 GB",
+      "hltb": "Main: 6, +Extra: 8",
+      "dev": "Crystal Dynamics",
+      "pub": "Square Enix",
+      "notes": "",
+      "release": "28.09.2010",
+      "ea_release": "",
+      "screenshot": "images/screenshots/lara-croft-and-the-guardian-of-light-2010-pc.jpg",
+      "logo": "images/logos/lara-croft-and-the-guardian-of-light-2010-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/35130",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Lara_Croft_and_the_Guardian_of_Light",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/5181",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "tombraider",
+      "series_status": null,
+      "series_note": null
+    },
+    "tomb-raider-definitive-edition-2024-pc": {
+      "id": "tomb-raider-definitive-edition-2024-pc",
+      "name": "Tomb Raider: Definitive Edition",
+      "platform": "PC",
+      "size": "24.2 GB",
+      "hltb": "Main: 11, +Extra: 16",
+      "dev": "Crystal Dynamics",
+      "pub": "Square Enix",
+      "notes": "",
+      "release": "24.04.2024",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tomb-raider-definitive-edition-2024-pc.jpg",
+      "logo": "images/logos/tomb-raider-definitive-edition-2024-pc.png",
+      "links": [
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/102192",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "tombraider",
+      "series_status": "rerun",
+      "series_note": null
+    },
+    "lara-croft-and-the-temple-of-osiris-2014-pc": {
+      "id": "lara-croft-and-the-temple-of-osiris-2014-pc",
+      "name": "Lara Croft and the Temple of Osiris",
+      "platform": "PC",
+      "size": "5 GB",
+      "hltb": "Main: 5, +Extra: 7",
+      "dev": "Crystal Dynamics",
+      "pub": "Square Enix",
+      "notes": "",
+      "release": "08.12.2014",
+      "ea_release": "",
+      "screenshot": "images/screenshots/lara-croft-and-the-temple-of-osiris-2014-pc.jpg",
+      "logo": "images/logos/lara-croft-and-the-temple-of-osiris-2014-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/289690",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Lara_Croft_and_the_Temple_of_Osiris",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/21699",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "tombraider",
+      "series_status": null,
+      "series_note": null
+    },
+    "rise-of-the-tomb-raider-2016-pc": {
+      "id": "rise-of-the-tomb-raider-2016-pc",
+      "name": "Rise of the Tomb Raider",
+      "platform": "PC",
+      "size": "25 GB",
+      "hltb": "Main: 13, +Extra: 22",
+      "dev": "Crystal Dynamics",
+      "pub": "Microsoft Studios, Square Enix",
+      "notes": "",
+      "release": "28.01.2016",
+      "ea_release": "",
+      "screenshot": "images/screenshots/rise-of-the-tomb-raider-2016-pc.jpg",
+      "logo": "images/logos/rise-of-the-tomb-raider-2016-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/391220",
+          "icon": "steam"
+        },
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Rise_of_the_Tomb_Raider",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/19266",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "tombraider",
+      "series_status": "rerun",
+      "series_note": null
+    },
+    "shadow-of-the-tomb-raider-definitive-edition-2019-pc": {
+      "id": "shadow-of-the-tomb-raider-definitive-edition-2019-pc",
+      "name": "Shadow of the Tomb Raider: Definitive Edition",
+      "platform": "PC",
+      "size": "40 GB",
+      "hltb": "Main: 13, +Extra: 26",
+      "dev": "Eidos Montréal, Crystal Dynamics",
+      "pub": "Square Enix",
+      "notes": "",
+      "release": "19.11.2019",
+      "ea_release": "",
+      "screenshot": "images/screenshots/shadow-of-the-tomb-raider-unreleased-pc.jpg",
+      "logo": "images/logos/shadow-of-the-tomb-raider-definitive-edition-2019-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Shadow_of_the_Tomb_Raider",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/51233",
+          "icon": "hltb"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/750920",
+          "icon": "steam"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "tombraider",
+      "series_status": null,
+      "series_note": null
+    },
+    "tomb-raider-legacy-of-atlantis-2027-pc": {
+      "id": "tomb-raider-legacy-of-atlantis-2027-pc",
+      "name": "Tomb Raider: Legacy of Atlantis",
+      "platform": "PC",
+      "size": "80 GB",
+      "hltb": "—",
+      "dev": "Crystal Dynamics, Flying Wild Hog",
+      "pub": "Amazon Game Studios",
+      "notes": "",
+      "release": "12.02.2027",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tomb-raider-legacy-of-atlantis-2027-pc.jpg",
+      "logo": "images/logos/tomb-raider-legacy-of-atlantis-2027-pc.png",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3558670",
+          "icon": "steam"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/178948",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "tombraider",
+      "series_status": null,
+      "series_note": "Second(**!**) remake of first game."
+    },
+    "tomb-raider-catalyst-2028-pc": {
+      "id": "tomb-raider-catalyst-2028-pc",
+      "name": "Tomb Raider: Catalyst",
+      "platform": "PC",
+      "size": "",
+      "hltb": "—",
+      "dev": "Crystal Dynamics",
+      "pub": "Amazon Game Studios",
+      "notes": "",
+      "release": "2028",
+      "ea_release": "",
+      "screenshot": "images/screenshots/tomb-raider-catalyst-2028-pc.jpg",
+      "logo": "images/logos/tomb-raider-catalyst-2028-pc.png",
+      "links": [
+        {
+          "label": "PCGW",
+          "url": "https://www.pcgamingwiki.com/wiki/Tomb_Raider%3A_Catalyst",
+          "icon": "pcgw"
+        },
+        {
+          "label": "HLTB",
+          "url": "https://howlongtobeat.com/game/178950",
+          "icon": "hltb"
+        }
+      ],
+      "alt_names": [],
+      "dlc": [],
+      "flags": {
+        "installed": false,
+        "localCoop": false,
+        "authRequired": false,
+        "ownedSteam": false,
+        "gamepass": false
+      },
+      "series": "tombraider",
+      "series_status": null,
+      "series_note": null
     }
   },
   "lists": {
@@ -63808,7 +64155,26 @@
           "hltb": "Main: 14, +Extra: 17",
           "status": null,
           "note": "Tomb Raider IV–VI Remastered."
-        }
+        },
+        "the-tomb-raider-trilogy-2011-ps3",
+        {
+          "type": "sub",
+          "ref": "the-tomb-raider-trilogy-2011-ps3",
+          "name": "Tomb Raider: Anniversary",
+          "release": "2007 *^_(2011)_^*",
+          "platform": "",
+          "hltb": "Main: 12, +Extra: 15",
+          "status": null,
+          "note": "The Tomb Raider Trilogy."
+        },
+        "tomb-raider-underworld-2008-x360",
+        "lara-croft-and-the-guardian-of-light-2010-pc",
+        "tomb-raider-definitive-edition-2024-pc",
+        "lara-croft-and-the-temple-of-osiris-2014-pc",
+        "rise-of-the-tomb-raider-2016-pc",
+        "shadow-of-the-tomb-raider-definitive-edition-2019-pc",
+        "tomb-raider-legacy-of-atlantis-2027-pc",
+        "tomb-raider-catalyst-2028-pc"
       ],
       "display": {
         "tomb-raider-iv-vi-remastered-2025-pc": {
@@ -63820,6 +64186,22 @@
           "display_name": "Tomb Raider _(Remastered)_",
           "display_release": "1996 *^_(2024)_^*",
           "display_hltb": "Main: 15, +Extra: 18"
+        },
+        "the-tomb-raider-trilogy-2011-ps3": {
+          "display_name": "Tomb Raider: Legend",
+          "display_release": "2006 *^_(2011)_^*",
+          "display_hltb": "Main: 7, +Extra: 9"
+        },
+        "tomb-raider-definitive-edition-2024-pc": {
+          "display_name": "Tomb Raider _(Definitive Edition)_",
+          "display_release": "2013 *^_(2024)_^*"
+        },
+        "rise-of-the-tomb-raider-2016-pc": {
+          "display_release": "2015 *^_(2016)_^*"
+        },
+        "shadow-of-the-tomb-raider-definitive-edition-2019-pc": {
+          "display_name": "Shadow of the Tomb Raider _(Definitive Edition)_",
+          "display_release": "2018 *^_(2019)_^*"
         }
       }
     }

@@ -1,0 +1,33 @@
+{
+  "id": "tomb-raider-underworld-2008-x360",
+  "name": "Tomb Raider: Underworld",
+  "platform": "X360",
+  "size": "5.3 GB",
+  "hltb": "Main: 10, +Extra: 12",
+  "dev": "Crystal Dynamics",
+  "pub": "Eidos Interactive",
+  "notes": "",
+  "release": "18.11.2008",
+  "ea_release": "",
+  "screenshot": "images/screenshots/tomb-raider-underworld-unreleased-x360.jpg",
+  "logo": "images/logos/tomb-raider-underworld-unreleased-x360.png",
+  "links": [
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/10482",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "tombraider",
+  "series_status": null,
+  "series_note": "Because of **two**(!) exclusive story DLCs."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "rise-of-the-tomb-raider-2016-pc",
+  "name": "Rise of the Tomb Raider",
+  "platform": "PC",
+  "size": "25 GB",
+  "hltb": "Main: 13, +Extra: 22",
+  "dev": "Crystal Dynamics",
+  "pub": "Microsoft Studios, Square Enix",
+  "notes": "",
+  "release": "28.01.2016",
+  "ea_release": "",
+  "screenshot": "images/screenshots/rise-of-the-tomb-raider-2016-pc.jpg",
+  "logo": "images/logos/rise-of-the-tomb-raider-2016-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/391220",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Rise_of_the_Tomb_Raider",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/19266",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "tombraider",
+  "series_status": "rerun",
+  "series_note": null
+}

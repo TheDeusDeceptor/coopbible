@@ -1,0 +1,38 @@
+{
+  "id": "tomb-raider-legacy-of-atlantis-2027-pc",
+  "name": "Tomb Raider: Legacy of Atlantis",
+  "platform": "PC",
+  "size": "80 GB",
+  "hltb": "—",
+  "dev": "Crystal Dynamics, Flying Wild Hog",
+  "pub": "Amazon Game Studios",
+  "notes": "",
+  "release": "12.02.2027",
+  "ea_release": "",
+  "screenshot": "images/screenshots/tomb-raider-legacy-of-atlantis-2027-pc.jpg",
+  "logo": "images/logos/tomb-raider-legacy-of-atlantis-2027-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/3558670",
+      "icon": "steam"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/178948",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "tombraider",
+  "series_status": null,
+  "series_note": "Second(**!**) remake of first game."
+}

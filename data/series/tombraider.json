@@ -44,7 +44,26 @@
       "hltb": "Main: 14, +Extra: 17",
       "status": null,
       "note": "Tomb Raider IV–VI Remastered."
-    }
+    },
+    "the-tomb-raider-trilogy-2011-ps3",
+    {
+      "type": "sub",
+      "ref": "the-tomb-raider-trilogy-2011-ps3",
+      "name": "Tomb Raider: Anniversary",
+      "release": "2007 *^_(2011)_^*",
+      "platform": "",
+      "hltb": "Main: 12, +Extra: 15",
+      "status": null,
+      "note": "The Tomb Raider Trilogy."
+    },
+    "tomb-raider-underworld-2008-x360",
+    "lara-croft-and-the-guardian-of-light-2010-pc",
+    "tomb-raider-definitive-edition-2024-pc",
+    "lara-croft-and-the-temple-of-osiris-2014-pc",
+    "rise-of-the-tomb-raider-2016-pc",
+    "shadow-of-the-tomb-raider-definitive-edition-2019-pc",
+    "tomb-raider-legacy-of-atlantis-2027-pc",
+    "tomb-raider-catalyst-2028-pc"
   ],
   "display": {
     "tomb-raider-iv-vi-remastered-2025-pc": {
@@ -56,6 +75,22 @@
       "display_name": "Tomb Raider _(Remastered)_",
       "display_release": "1996 *^_(2024)_^*",
       "display_hltb": "Main: 15, +Extra: 18"
+    },
+    "the-tomb-raider-trilogy-2011-ps3": {
+      "display_name": "Tomb Raider: Legend",
+      "display_release": "2006 *^_(2011)_^*",
+      "display_hltb": "Main: 7, +Extra: 9"
+    },
+    "tomb-raider-definitive-edition-2024-pc": {
+      "display_name": "Tomb Raider _(Definitive Edition)_",
+      "display_release": "2013 *^_(2024)_^*"
+    },
+    "rise-of-the-tomb-raider-2016-pc": {
+      "display_release": "2015 *^_(2016)_^*"
+    },
+    "shadow-of-the-tomb-raider-definitive-edition-2019-pc": {
+      "display_name": "Shadow of the Tomb Raider _(Definitive Edition)_",
+      "display_release": "2018 *^_(2019)_^*"
     }
   }
 }

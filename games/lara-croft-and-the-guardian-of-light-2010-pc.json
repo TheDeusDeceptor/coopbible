@@ -1,0 +1,43 @@
+{
+  "id": "lara-croft-and-the-guardian-of-light-2010-pc",
+  "name": "Lara Croft and the Guardian of Light",
+  "platform": "PC",
+  "size": "7 GB",
+  "hltb": "Main: 6, +Extra: 8",
+  "dev": "Crystal Dynamics",
+  "pub": "Square Enix",
+  "notes": "",
+  "release": "28.09.2010",
+  "ea_release": "",
+  "screenshot": "images/screenshots/lara-croft-and-the-guardian-of-light-2010-pc.jpg",
+  "logo": "images/logos/lara-croft-and-the-guardian-of-light-2010-pc.png",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/35130",
+      "icon": "steam"
+    },
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Lara_Croft_and_the_Guardian_of_Light",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/5181",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "tombraider",
+  "series_status": null,
+  "series_note": null
+}

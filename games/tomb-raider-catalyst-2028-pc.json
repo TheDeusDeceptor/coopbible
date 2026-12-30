@@ -1,0 +1,38 @@
+{
+  "id": "tomb-raider-catalyst-2028-pc",
+  "name": "Tomb Raider: Catalyst",
+  "platform": "PC",
+  "size": "",
+  "hltb": "—",
+  "dev": "Crystal Dynamics",
+  "pub": "Amazon Game Studios",
+  "notes": "",
+  "release": "2028",
+  "ea_release": "",
+  "screenshot": "images/screenshots/tomb-raider-catalyst-2028-pc.jpg",
+  "logo": "images/logos/tomb-raider-catalyst-2028-pc.png",
+  "links": [
+    {
+      "label": "PCGW",
+      "url": "https://www.pcgamingwiki.com/wiki/Tomb_Raider%3A_Catalyst",
+      "icon": "pcgw"
+    },
+    {
+      "label": "HLTB",
+      "url": "https://howlongtobeat.com/game/178950",
+      "icon": "hltb"
+    }
+  ],
+  "alt_names": [],
+  "dlc": [],
+  "flags": {
+    "installed": false,
+    "localCoop": false,
+    "authRequired": false,
+    "ownedSteam": false,
+    "gamepass": false
+  },
+  "series": "tombraider",
+  "series_status": null,
+  "series_note": null
+}
