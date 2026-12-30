@@ -622,6 +622,10 @@
   .dlc-pk-tag.steam{background:rgba(56,189,248,.16);color:#38bdf8;}
   .dlc-pk-tag.added{background:rgba(125,135,152,.16);color:var(--muted);border:1px solid var(--border);}
   .pill.picker::after{content:"▾";margin-left:.25rem;font-size:.7em;opacity:.6;}
+  .pill.match{border-color:rgba(74,222,128,.45);background:rgba(74,222,128,.06);color:#eef2f7;}
+  .pill.match:hover{border-color:var(--green);}
+  .pill .p-tag{font-family:var(--font-head);font-size:.48rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#94a3b8;background:rgba(255,255,255,.06);border-radius:3px;padding:.08rem .28rem;margin-left:.06rem;flex-shrink:0;}
+  .pill.match .p-tag{color:#86efac;background:rgba(74,222,128,.14);}
   .logo-picker{background:var(--card);border:1px solid var(--border);border-radius:12px;width:100%;max-width:820px;padding:1.4rem;position:relative;}
   .logo-picker.wide{max-width:980px;}
   .logo-picker h2{font-family:var(--font-head);font-weight:700;font-size:1rem;color:#fff;margin-bottom:.4rem;display:flex;align-items:center;gap:.55rem;}
@@ -9945,6 +9949,7 @@ function openEditor(g, opts){
     el.addEventListener('input', () => { refreshIdDerived(); scheduleMatches(); });
   });
   platformInput.addEventListener('input', () => {
+    if(modalSlot._parseResults) renderReleasePills(modalSlot._parseResults, modalSlot._targetList === 'early-access' ? 'ea-release' : 'release');
     if(modalSlot._skipPlatSuggestOnce){ modalSlot._skipPlatSuggestOnce = false; return; }
     const host = modalSlot.querySelector('.pills[data-field="platform"]');
     if(!host) return;
@@ -11108,6 +11113,113 @@ function closeAll(opts){
 }
 modalSlot.addEventListener('click', e => { if(e.target.closest('[data-close]')) closeAll(); });
 const PARSE_SOURCES = ['igdb','steam','pcgw','lbdb','hltb','sgdb','rawg','aidb','wiki'];
+function shortReleasePlatKey(raw){
+  const r = String(raw || '').trim();
+  if(!r) return '';
+  const m = resolveRawPlatform(r);
+  if(m && m.key) return m.key;
+  if(/windows|\bpc\b|steam|gog|epic games|ubisoft|ea\s*app|origin|retail|digital/i.test(r)) return 'PC';
+  if(/playstation\s*5/i.test(r)) return 'PS5';
+  if(/playstation\s*4/i.test(r)) return 'PS4';
+  if(/playstation\s*3/i.test(r)) return 'PS3';
+  if(/playstation\s*2/i.test(r)) return 'PS2';
+  if(/playstation\s*portable|\bpsp\b/i.test(r)) return 'PSP';
+  if(/playstation\s*vita/i.test(r)) return 'PSV';
+  if(/playstation/i.test(r)) return 'PS1';
+  if(/xbox\s*series/i.test(r)) return 'XSX';
+  if(/xbox\s*one/i.test(r)) return 'XB1';
+  if(/xbox\s*360/i.test(r)) return 'X360';
+  if(/nintendo\s*switch/i.test(r)) return 'Switch';
+  if(/game\s*boy\s*advance/i.test(r)) return 'GBA';
+  if(/nintendo\s*ds/i.test(r)) return 'NDS';
+  if(/gamecube/i.test(r)) return 'GC';
+  return r.length > 12 ? r.slice(0, 12) : r;
+}
+function renderReleasePills(results, destField){
+  const pillsHost = modalSlot.querySelector(`.pills[data-field="${destField}"]`);
+  if(!pillsHost || !results) return;
+  const curPlatRaw = (modalSlot.querySelector('#f-platform')?.value || '').trim();
+  const curPlatKey = curPlatRaw ? shortReleasePlatKey(curPlatRaw).toLowerCase() : '';
+  const sortDt = v => { const k = releaseKey(v); return k > 0 ? k : 99999999; };
+  const grouped = new Map();
+  const add = (src, val, plats, tip) => {
+    const clean = String(val || '').trim().replace(/\s+/g, ' ');
+    if(!clean) return;
+    const k = clean.toLowerCase();
+    if(!grouped.has(k)) grouped.set(k, { val: clean, sources: [], plats: [], tips: [] });
+    const g = grouped.get(k);
+    if(!g.sources.includes(src)) g.sources.push(src);
+    for(const p of (plats || [])){
+      const pk = shortReleasePlatKey(p);
+      if(pk && !g.plats.some(x => x.toLowerCase() === pk.toLowerCase())) g.plats.push(pk);
+    }
+    if(tip && !g.tips.includes(tip)) g.tips.push(tip);
+  };
+  for(const src of PARSE_SOURCES){
+    const r = results[src];
+    if(!r) continue;
+    if(Array.isArray(r.dateEntries) && r.dateEntries.length){
+      const tipPrefix = src === 'wiki' ? 'Wiki: ' : 'PCGW: ';
+      const earliestByPlat = new Map();
+      for(const de of r.dateEntries){
+        if(!de || !de.val) continue;
+        const rawPlat = String(de.os || '').split(' · ')[0].trim();
+        const pk = rawPlat ? shortReleasePlatKey(rawPlat) : '';
+        const mapKey = pk ? pk.toLowerCase() : ('__none_' + de.val);
+        const prev = earliestByPlat.get(mapKey);
+        if(!prev || sortDt(de.val) < sortDt(prev.val)){
+          earliestByPlat.set(mapKey, { val: de.val, pk, tip: de.os ? (tipPrefix + de.os) : '' });
+        }
+      }
+      for(const it of earliestByPlat.values()){
+        add(src, it.val, it.pk ? [it.pk] : [], it.tip);
+      }
+      continue;
+    }
+    if(Array.isArray(r.dates) && r.dates.length){
+      for(const dt of r.dates) if(dt) add(src, dt, [], '');
+      continue;
+    }
+    if(!r.fields || !r.fields.release) continue;
+    const val = r.fields.release;
+    let plats = [], tip = '';
+    if(src === 'lbdb' && r.bestPlatform){
+      plats = [r.bestPlatform];
+      tip = 'LBDB: ' + r.bestPlatform;
+    } else if(src === 'igdb' && r.releaseTip){
+      tip = r.releaseTip;
+      plats = r.releaseTip.replace(/^IGDB:\s*/i, '').split(',').map(s => s.trim()).filter(Boolean);
+    } else if(src === 'rawg' && r.releaseTip){
+      tip = r.releaseTip;
+    } else if(src === 'steam'){
+      plats = ['PC'];
+      tip = 'Steam: PC';
+    } else if(src === 'aidb'){
+      plats = ['Arcade'];
+      tip = 'AIDB: Arcade';
+    }
+    add(src, val, plats, tip);
+  }
+  const items = [...grouped.values()].map(g => {
+    const isMatch = !!(curPlatKey && g.plats.some(p => p.toLowerCase() === curPlatKey));
+    const orderedPlats = curPlatKey
+      ? g.plats.filter(p => p.toLowerCase() === curPlatKey).concat(g.plats.filter(p => p.toLowerCase() !== curPlatKey))
+      : g.plats;
+    return { ...g, isMatch, orderedPlats };
+  });
+  items.sort((a, b) => (b.isMatch - a.isMatch) || (b.sources.length - a.sources.length) || (sortDt(a.val) - sortDt(b.val)));
+  pillsHost.innerHTML = items.map(g => {
+    const tipAttr = g.tips.length ? ` title="${esc(g.tips.join(' · '))}"` : '';
+    const visPlats = g.orderedPlats.slice(0, 3);
+    const extraCnt = g.orderedPlats.length - visPlats.length;
+    const tagHTML = visPlats.map(p => `<span class="p-tag">${esc(p)}</span>`).join('') + (extraCnt > 0 ? `<span class="p-tag">+${extraCnt}</span>` : '');
+    const cls = (g.sources.length === 1 ? `pill src-${g.sources[0]}` : 'pill') + (g.isMatch ? ' match' : '');
+    const badges = g.sources.length === 1
+      ? `<span class="p-src">${g.sources[0]}</span>`
+      : g.sources.map(s => `<span class="p-src src-${s}">${s}</span>`).join('');
+    return `<button type="button" class="${cls}" data-field="${destField}" data-value="${esc(g.val)}"${tipAttr}>${badges}${esc(g.val)}${tagHTML}</button>`;
+  }).join('');
+}
 function setSrcDot(btn, state){
   if(!btn) return;
   btn.classList.remove('loading','found','notfound','error');
@@ -11147,6 +11259,7 @@ function renderVariantPills(results){
     const destField = (field === 'release' && isEaTarget) ? 'ea-release' : field;
     const pillsHost = modalSlot.querySelector(`.pills[data-field="${destField}"]`);
     if(!pillsHost) continue;
+    if(field === 'release'){ renderReleasePills(results, destField); continue; }
     if(field === 'platform'){
       const grouped = new Map();
       const addRaw = (raw, src) => {
